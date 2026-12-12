@@ -20,7 +20,8 @@
   .card h3{margin:.1em 0 .4em;font-size:20px} .card p{color:var(--muted);font-size:15.5px}
   .card a{display:inline-block;margin-top:.6em}
   figure{margin:26px 0} figure img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
-  .pair{display:grid;gap:14px} @media(min-width:640px){.pair{grid-template-columns:1fr 1fr}}
+  .pair{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+  .pair .cell span{display:block;font:11px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
   figcaption{color:var(--muted);font-size:14.5px;margin-top:.55em}
   .questions{margin:30px 0 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 2px}
   .questions p{margin:.3em 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -50,24 +51,31 @@
   <h2>The doctrine, before and after</h2>
   <figure>
     <div class="pair">
-      <img src="assets/img/graph-before-broken.jpg" alt="The graph on the Author’s phone, before the fix: the wordmark colliding with an anchor, an anchor off the right edge, the expanded verse family hidden behind the detail panel.">
-      <img src="assets/img/graph-after-fixed.png" alt="The graph after the fix, captured in a real browser at 360 by 640: the Greater Canon expanded, all six verses visible in the space above the open detail panel.">
+      <div class="cell"><span>Before — where we started</span>
+      <img src="assets/img/graph-before-start.png" alt="The first graph build: all thirty nodes at once on one dark canvas — gold verse diamonds, teal relation circles, violet sect hexagons, rose crux triangles and the Holy Office star, every edge drawn, no labels, the cryptic on the surface."></div>
+      <div class="cell"><span>After — the current build</span>
+      <img src="assets/img/graph-after-current.png" alt="The current graph at rest on the same phone viewport: four anchors only — the Greater Canon, the Ten Churches as one knot, the Lesser Canon, and the Cruxes — each labelled, with room around them."></div>
     </div>
-    <figcaption><strong>The Graph.</strong> Before — the Author’s own phone capture of the v4 build: the
-    wordmark sits on the Cruxes anchor, an anchor runs off the right edge, and the Greater Canon’s verses
-    fan out behind the detail panel. After — the fixed build, captured in a real browser at her phone’s
-    size (360×640): the family re-solves into the space above the panel, every verse visible, nothing
-    behind the furniture. <a href="graph/">Open the graph →</a></figcaption>
+    <figcaption><strong>The Graph.</strong> Before — where we started: the first build, before any of the
+    Author’s glance rulings — thirty nodes and every thread between them on one canvas, the cryptic worn
+    on the surface and nothing readable at a glance. After — the current build at rest in the same
+    viewport: four anchors, labels on, space around them; everything else waits in the delve, where the
+    cryptic belongs. The failures in between — the unreadable glance, the colliding delve, the family
+    fanning behind the panel — are in the study, where they were measured. <a href="graph/">Open the graph →</a></figcaption>
   </figure>
   <figure>
     <div class="pair">
-      <img src="assets/img/header-wordless.png" alt="The Covenings page header before: a wordless row of icons and seven unexplained segments.">
-      <img src="assets/img/header-speaking.png" alt="The Covenings page header after: named toggles — Status, Contents, Colophon — and a position readout in words.">
+      <div class="cell"><span>Before — where we started</span>
+      <img src="assets/img/page-before-start.png" alt="The original Session 1 reference page at phone width: the course-packet header, pill after pill of counts and claims, text running to the edges — controls and panels thrown at the reader."></div>
+      <div class="cell"><span>After — the current build</span>
+      <img src="assets/img/header-speaking.png" alt="The Covenings page header after: named toggles — Status, Contents, Colophon — and a position readout in words."></div>
     </div>
-    <figcaption><strong>The Covenings page.</strong> Before — the wordless icon line: three cold reads
-    failed at the same place, because a relay a stranger cannot read has not relayed. After — the header
-    learned to speak: named toggles and a position readout in words (“§1 · Scripture — 1 of 9”), and the
-    fourth cold read ruled CONFORMS. Session 3’s whole arc, in one pair. <a href="study/">The full study →</a></figcaption>
+    <figcaption><strong>The Covenings page.</strong> Before — where we started: the original page, before
+    the Implementation Council — the Session 1 build the Author named for the house’s habit: controls
+    and panels thrown at the reader, furniture over content. After — the current build: one slim
+    labelled line for a header, named toggles and a position readout in words (“§1 · Scripture — 1 of 9”),
+    the proceedings beneath it. The wordless header that three cold reads failed along the way is in the
+    study, where it belongs. <a href="study/">The full study →</a></figcaption>
   </figure>
 
   <div class="cards">

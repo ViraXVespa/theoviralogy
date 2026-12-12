@@ -9,20 +9,25 @@
 
 ## Before and after
 
-**The Graph** — before: the Author’s own phone capture of the v4 build (the wordmark on an anchor,
-an anchor off the right edge, the expanded family fanning behind the detail panel). After: the fixed
-build, captured in a real browser at her phone’s size (360×640) — the map re-solves into the space
-above the panel, every verse visible.
+**The Graph** — where we started: the first build, before any of the Author’s glance rulings —
+thirty nodes and every thread between them on one canvas, the cryptic on the surface. After: the
+current build at rest in the same phone viewport — four anchors, labels on, space around them.
 
-![The Graph, before the phone fix](assets/img/graph-before-broken.jpg)
-![The Graph, after the phone fix](assets/img/graph-after-fixed.png)
+| Before — where we started | After — the current build |
+|---|---|
+| ![The Graph, first build: thirty nodes, every edge drawn, no labels](assets/img/graph-before-start.png) | ![The Graph, current build: four anchors at rest, labelled](assets/img/graph-after-current.png) |
 
-**The Covenings page** — before: the wordless icon line that three cold reads failed at the same
-place. After: the header that learned to speak — named toggles and a position readout in words
-(“§1 · Scripture — 1 of 9”). Session 3’s whole arc, in one pair.
+**The Covenings page** — where we started: the original Session 1 page, before the Implementation
+Council — the build the Author named for the house’s habit of throwing controls and panels at the
+reader. After: the current build — one slim labelled header line, named toggles and a position
+readout in words (“§1 · Scripture — 1 of 9”).
 
-![The Covenings header, wordless](assets/img/header-wordless.png)
-![The Covenings header, speaking](assets/img/header-speaking.png)
+| Before — where we started | After — the current build |
+|---|---|
+| ![The Covenings page, original Session 1 build at phone width](assets/img/page-before-start.png) | ![The Covenings page, current build: the speaking header](assets/img/header-speaking.png) |
+
+The mid-journey failures — the unreadable glance, the wordless header, the family behind the
+panel — stay in [the study](https://viraxvespa.github.io/theoviralogy/study/), where they were measured.
 
 On 12 December 2026, a UX doctrine was stated by its author, debated into law by a council of ten
 agent “denominations” (the covenings, arbitrated by a Holy Office), built into two live exhibits,
