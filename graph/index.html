@@ -365,6 +365,22 @@ function visibleRoles(){
    fitView frames the solved boxes — so no label collides, truncates, or
    leaves the viewport in ANY state. Nodes then animate (interpolate) from
    their current positions to the solved resting state. */
+/* Ordered families: children carry a canonical sequence (the children array
+   IS that sequence) and are laid out so the eye traces it in one sweep.
+   A-GC: verses in reading order I→VI. A-CRUX: Crux I, II, III, the glosses.
+   A-LC: the lesser canon in its listed order. A-CH (the churches knot) has
+   no intrinsic order — it keeps the stable grid arrangement. */
+const ORDERED_FAMS={"A-GC":1,"A-CRUX":1,"A-LC":1};
+/* canonical crux sequence — orders a crux's positions' families and a
+   church's held positions (by crux, then by subscription within the crux) */
+const CRUX_RANK={c1:0,c2:1,c3:2,cg:3,LA:4,LB:5,LC:6,Llaw:7};
+/* delve-ring order: positions by (crux sequence, subscription desc);
+   relations, verses and cruxes keep corpus order; the Office comes last */
+function delveRank(id){const n=byId[id];if(!n)return[9,0,0];
+  if(n.type==="position")return[CRUX_RANK[n.crux]!==undefined?CRUX_RANK[n.crux]:9,-n.n,ALL.indexOf(n)];
+  if(n.type==="office")return[99,0,0];
+  return[50,ALL.indexOf(n),0]}
+function delveSortCmp(a,b){const ra=delveRank(a),rb=delveRank(b);return ra[0]-rb[0]||ra[1]-rb[1]||ra[2]-rb[2]}
 let MODE="wide",VW=0,VH=0,panelTopY=0;
 const FS={al:17,as:12,label:14.5,tally:11.5,pos:11.5,rel:11.5};
 function applyFS(){const s=VW<430?{al:15,as:10.5,label:11.5,tally:10.5,pos:11,rel:11}:{al:17,as:12,label:14.5,tally:11.5,pos:11.5,rel:11.5};for(const k in s)FS[k]=s[k]}
@@ -383,16 +399,17 @@ function labelLines(n){
   if(n.type==="relation")return[{t:n.label,f:FS.rel}];
   const L=[{t:n.label||"",f:FS.label}]; if(n.sub&&!(VW<430&&panelTopY>0))L.push({t:n.sub,f:FS.tally}); return L;
 }
-function textW(t,f){ctx.font=f+"px ui-monospace,monospace";return ctx.measureText(t).width}
+const _twCache=new Map();
+function textW(t,f){const k=f+"|"+t;let w=_twCache.get(k);if(w===undefined){ctx.font=f+"px ui-monospace,monospace";w=ctx.measureText(t).width;if(_twCache.size>4000)_twCache.clear();_twCache.set(k,w)}return w}
+function lineMetrics(lines){let tw=0,th=0;lines.forEach(L=>{tw=Math.max(tw,textW(L.t,L.f));th+=L.f*1.3});return{tw:tw,th:th}}
 function frameLines(n){ /* in transit an anchor sheds its sub-line: name only
    while it is gliding, the full heading when settled — less text in flight */
   const L=labelLines(n);
   if(n.type==="anchor"&&L.length>1&&n.tx!==undefined&&Math.hypot(n.cx-n.tx,n.cy-n.ty)>25)return[L[0]];
   return L;
 }
-function labelBox(n,x,y,r,dir,lines){
-  lines=lines||labelLines(n); let tw=0,th=0;
-  lines.forEach(L=>{tw=Math.max(tw,textW(L.t,L.f));th+=L.f*1.3});
+function labelBox(n,x,y,r,dir,lines,mt){
+  lines=lines||labelLines(n); const m=mt||lineMetrics(lines),tw=m.tw,th=m.th;
   let x0,x1,y0,y1;
   if(dir==="above"){x0=Math.min(x-r,x-tw/2);x1=Math.max(x+r,x+tw/2);y0=y-r-5-th;y1=y+r}
   else if(dir==="left"){x0=x-r-7-tw;x1=x+r;y0=y-Math.max(r,th/2);y1=y+Math.max(r,th/2)}
@@ -400,9 +417,33 @@ function labelBox(n,x,y,r,dir,lines){
   else{x0=Math.min(x-r,x-tw/2);x1=Math.max(x+r,x+tw/2);y0=y-r;y1=y+r+5+th}
   return{x0:x0,x1:x1,y0:y0,y1:y1};
 }
+/* ============ SOLVED-LAYOUT CACHE ============
+   The graph's content is static and its states enumerable, so a solved
+   layout is memoized and re-used instead of re-solving on every open.
+   The key carries the full geometry — viewport size, mode, and the panel's
+   measured top edge — so a resize, orientation change, or differently
+   sized panel produces a different key and a fresh solve: the cache can
+   never resurrect a layout solved for another geometry. */
+const layoutCache=new Map();
+function layoutKey(){return [expanded||"",focusId||"",deepId||"",VW,VH,MODE,Math.round(panelTopY)].join("|")}
 function solve(){
+  solveStamp++;
   const vis=visibleRoles(), P={};
+  let ordPairs=[]; /* consecutive pairs of an ordered family, with the axis
+     and direction along which the sequence must stay monotonic */
   ALL.forEach(n=>{n.receded=(n.type==="anchor"&&!!expanded&&n.id!==expanded);n.ghost=false});
+  const key=layoutKey(), hit=layoutCache.get(key);
+  if(hit){
+    if(expanded&&focusId&&deepId===focusId){const F=byId[expanded];if(F)F.children.forEach(id=>{if(id!==focusId)byId[id].ghost=true})}
+    ALL.forEach(n=>{
+      const p=hit.P[n.id];
+      if(p){ if(n.ca<.02){const par=byId[parentOf[n.id]]||byId[focusId]||n; const ja=ALL.indexOf(n)*2.39996; n.cx=(par.cx!==undefined?par.cx:p[0])+Math.cos(ja)*9; n.cy=(par.cy!==undefined?par.cy:p[1])+Math.sin(ja)*9; n.cr=p[2]}
+        n.tx=p[0];n.ty=p[1];n.tr=p[2];n.ta=p[3];n.dir=p[4] }
+      else n.ta=0;
+    });
+    view.x=hit.view[0];view.y=hit.view[1];view.k=hit.view[2];
+    return;
+  }
   const cx=VW/2;
   const put=(id,x,y,r,dir,alpha)=>{P[id]={x:x,y:y,r:r,dir:dir||"below",alpha:alpha}};
   const RT=regionTop(),RB=regionBot(),RH=Math.max(RB-RT,120),RCY=RT+RH*.54,NARROW=VW<430;
@@ -418,6 +459,7 @@ function solve(){
       const fn=byId[focusId], FCY=RT+RH*.57;
       put(focusId,cx,FCY,baseR(fn)*1.22,"below",1);
       const dv=[...delveSet(focusId),...(deepId===focusId?[...deepSet(focusId)]:[])].filter((v,i,a)=>a.indexOf(v)===i&&vis.get(v)==="delve");
+      dv.sort(delveSortCmp); /* canonical order around the ring, from the top, clockwise */
       const Rd=Math.min(Math.min(VW,RH)*.36,Math.max(Math.min(VW,RH)*.27,dv.length*34));
       dv.forEach((id,i)=>{const n=byId[id];const a=-Math.PI/2+i*(Math.PI*2/Math.max(dv.length,1));
         const x=cx+Math.cos(a)*Rd*1.12,y=FCY+Math.sin(a)*Rd*.92;
@@ -437,21 +479,46 @@ function solve(){
       const rows=Math.ceil(n/cols), cellW=VW*.88/cols, cellH=Math.min(170,(RH*(RH<380?.78:.70))/rows);
       const gx=cx-((cols-1)*cellW)/2, gy=RT+RH*.585-((rows-1)*cellH)/2;
       const kScale=(NARROW?(n>8?.78:.82):1)*(RH<380?.9:1);
-      kids.forEach((id,i)=>{const node=byId[id];const col=i%cols,row=(i/cols)|0;
+      const ordered=!!ORDERED_FAMS[expanded], slot={};
+      kids.forEach((id,i)=>{const node=byId[id];const row=(i/cols)|0,pos=i%cols;
         /* last row centred when it is short */
         const inRow=Math.min(cols,n-row*cols), off=(cols-inRow)*cellW/2;
+        /* ordered families run in a snake path: the canonical sequence flows
+           along each row and drops to the next row's near end, so the eye
+           traces I→II→III… in one sweep, never backtracking */
+        const col=ordered&&row%2===1?(inRow-1-pos):pos;
+        slot[id]={row:row,col:col};
         put(id,gx+col*cellW+off,gy+row*cellH,baseR(node)*kScale,"below",1)});
+      if(ordered)for(let i=0;i<kids.length;i++)for(let j=i+1;j<kids.length;j++){
+        /* every pair of slots keeps its reading geometry: a later row stays
+           below an earlier one, and within a row the slot order stays the
+           left-to-right order — so the solved fan cannot scramble the
+           sequence even where wide labels push hard against each other */
+        const A=slot[kids[i]],B=slot[kids[j]];
+        if(A.row!==B.row)ordPairs.push({a:kids[i],b:kids[j],axis:"y",dir:1});
+        else if(A.col<B.col)ordPairs.push({a:kids[i],b:kids[j],axis:"x",dir:1});
+        else if(B.col<A.col)ordPairs.push({a:kids[j],b:kids[i],axis:"x",dir:1});
+      }
     }
   }
-  /* relaxation — label boxes are obstacles; deterministic order & count */
+  /* relaxation — label boxes are obstacles; deterministic order & count.
+     Label metrics are measured ONCE per solve (text measurement was the
+     solver's dominant cost); the loop below is arithmetic only. */
   const ids=Object.keys(P).sort();
+  const MT={}; ids.forEach(id=>{MT[id]=lineMetrics(labelLines(byId[id]))});
+  /* box offsets relative to the node centre — a node's radius and label are
+     fixed for the whole solve, so the relaxation loop below runs on scalar
+     arithmetic with no per-pair measurement or allocation */
+  const BOFF={}; ids.forEach(id=>{const p=P[id],b=labelBox(byId[id],0,0,p.r,p.dir,null,MT[id]);BOFF[id]=[b.x0,b.x1,b.y0,b.y1]});
   const mass=id=>{const r=vis.get(id);return byId[id].type==="anchor"?3:r==="focus"?5:r==="delve"?.8:1};
-  for(let it=0;it<1000;it++){ let worst=0;
+  const ordViol=()=>{let ov=0;for(const pr of ordPairs){const A=P[pr.a],B=P[pr.b];if(!A||!B)continue;
+    const m=pr.axis==="x"?(B.x-A.x)*pr.dir:(B.y-A.y)*pr.dir; if(6-m>ov)ov=6-m} return ov};
+  let bestScore=1e9, stall=0;
+  for(let it=0;it<1000;it++){ let worst=0,ordWorst=0;
     for(let i=0;i<ids.length;i++)for(let j=i+1;j<ids.length;j++){
-      const A=P[ids[i]],B=P[ids[j]];
-      const ba=labelBox(byId[ids[i]],A.x,A.y,A.r,A.dir), bb=labelBox(byId[ids[j]],B.x,B.y,B.r,B.dir);
-      ba.x0-=3;ba.x1+=3;ba.y0-=3;ba.y1+=3;bb.x0-=3;bb.x1+=3;bb.y0-=3;bb.y1+=3;
-      const ox=Math.min(ba.x1,bb.x1)-Math.max(ba.x0,bb.x0), oy=Math.min(ba.y1,bb.y1)-Math.max(ba.y0,bb.y0);
+      const A=P[ids[i]],B=P[ids[j]],OA=BOFF[ids[i]],OB=BOFF[ids[j]];
+      const ox=Math.min(A.x+OA[1],B.x+OB[1])-Math.max(A.x+OA[0],B.x+OB[0])+6,
+            oy=Math.min(A.y+OA[3],B.y+OB[3])-Math.max(A.y+OA[2],B.y+OB[2])+6;
       if(ox>0&&oy>0){ worst=Math.max(worst,Math.min(ox,oy));
         const ma=mass(ids[i]),mb=mass(ids[j]),tot=ma+mb;
         if(Math.abs(ox-oy)<Math.max(ox,oy)*.25){ /* near-square overlap: split diagonally to break axis-cycling jams */
@@ -465,19 +532,33 @@ function solve(){
       if(d>0.01&&d<md){const push=(md-d)/2,ux=dx/d,uy=dy/d,ma=mass(ids[i]),mb=mass(ids[j]),tot=ma+mb;
         A.x-=ux*push*2*(mb/tot);A.y-=uy*push*2*(mb/tot);B.x+=ux*push*2*(ma/tot);B.y+=uy*push*2*(ma/tot)}
     }
-    ids.forEach(id=>{const p=P[id],b=labelBox(byId[id],p.x,p.y,p.r,p.dir);
-      if(b.x0<8)p.x+=8-b.x0; if(b.x1>VW-8)p.x-=b.x1-(VW-8);
-      if(b.y0<RT)p.y+=RT-b.y0; if(b.y1>RB)p.y-=b.y1-RB});
-    if(worst<=0.5){ /* the clamp itself can push a node back into a neighbour —
+    /* order constraints — a later term of an ordered sequence may not cross
+       back over its predecessor along the reading path; violations push the
+       pair apart along the path axis, weighted like collision pushes */
+    for(const pr of ordPairs){const A=P[pr.a],B=P[pr.b];if(!A||!B)continue;
+      const m=pr.axis==="x"?(B.x-A.x)*pr.dir:(B.y-A.y)*pr.dir, v=6-m;
+      if(v>0){ordWorst=Math.max(ordWorst,v);const ma=mass(pr.a),mb=mass(pr.b),tot=ma+mb;
+        if(pr.axis==="x"){A.x-=pr.dir*v*(mb/tot);B.x+=pr.dir*v*(ma/tot)}
+        else{A.y-=pr.dir*v*(mb/tot);B.y+=pr.dir*v*(ma/tot)}}}
+    ids.forEach(id=>{const p=P[id],O=BOFF[id];
+      if(p.x+O[0]<8)p.x+=8-(p.x+O[0]); if(p.x+O[1]>VW-8)p.x-=(p.x+O[1])-(VW-8);
+      if(p.y+O[2]<RT)p.y+=RT-(p.y+O[2]); if(p.y+O[3]>RB)p.y-=(p.y+O[3])-RB});
+    /* stall exit: a state whose score has not improved in 200 iterations is
+       not converging in this geometry — take the best state reached rather
+       than burning the full iteration cap on the tap handler's thread */
+    const score=worst+ordWorst;
+    if(score<bestScore-0.01){bestScore=score;stall=0}else stall++;
+    if(stall>200)break;
+    if(worst<=0.5&&ordWorst<=0.5){ /* the clamp itself can push a node back into a neighbour —
        a state is solved only when verified AFTER clamping */
       let w2=0;
       for(let i=0;i<ids.length;i++)for(let j=i+1;j<ids.length;j++){
-        const A=P[ids[i]],B=P[ids[j]];
-        const ba=labelBox(byId[ids[i]],A.x,A.y,A.r,A.dir), bb=labelBox(byId[ids[j]],B.x,B.y,B.r,B.dir);
-        const ox=Math.min(ba.x1,bb.x1)-Math.max(ba.x0,bb.x0)+6, oy=Math.min(ba.y1,bb.y1)-Math.max(ba.y0,bb.y0)+6;
+        const A=P[ids[i]],B=P[ids[j]],OA=BOFF[ids[i]],OB=BOFF[ids[j]];
+        const ox=Math.min(A.x+OA[1],B.x+OB[1])-Math.max(A.x+OA[0],B.x+OB[0])+6,
+              oy=Math.min(A.y+OA[3],B.y+OB[3])-Math.max(A.y+OA[2],B.y+OB[2])+6;
         if(ox>0&&oy>0)w2=Math.max(w2,Math.min(ox,oy));
       }
-      if(w2<=0.5)break;
+      if(w2<=0.5&&ordViol()<=0.5)break;
     }
   }
   ALL.forEach(n=>{
@@ -487,6 +568,10 @@ function solve(){
     else n.ta=0;
   });
   fitView(P);
+  const rec={P:{},view:[view.x,view.y,view.k]};
+  Object.keys(P).forEach(id=>{const p=P[id];rec.P[id]=[p.x,p.y,p.r,p.alpha,p.dir]});
+  layoutCache.set(key,rec);
+  if(layoutCache.size>32)layoutCache.delete(layoutCache.keys().next().value);
 }
 /* ============ VIEW ============ */
 let view={x:0,y:0,k:1}, detailOpen=false;
@@ -541,15 +626,36 @@ const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
    claim (readable at ANY frozen instant, mid-remap included), so every
    rendered frame is itself pushed toward solved: while nodes interpolate
    between two solved resting states, this pass keeps their label boxes
-   apart and inside the frame at every instant along the way. */
-function relaxFrame(){
+   apart and inside the frame at every instant along the way.
+   Cost discipline: label metrics are measured once per node per FRAME (not
+   per pair per iteration), and the pass is skipped entirely once the map
+   has converged and nothing has moved since — an idle map costs no
+   relaxation work at all. */
+let solveStamp=0, relaxedStamp=-1, relaxSnap=null, adoptedStamp=-1;
+function relaxNeeded(){
+  if(!relaxSnap)return true;
+  let moved=false,traveling=false;
+  for(let i=0;i<ALL.length;i++){const n=ALL[i];if(n.ca<=.05)continue;const s=relaxSnap[i];
+    if(!s||Math.abs(n.cx-s[0])>.5||Math.abs(n.cy-s[1])>.5||Math.abs(n.cr-s[2])>.5)moved=true;
+    if(Math.abs(n.cx-n.tx)>.5||Math.abs(n.cy-n.ty)>.5)traveling=true}
+  /* at rest there is no relaxation work — even where a deep state's geometry
+     admits no fully converged pass, the map rests at the equilibrium the
+     transit reached instead of paying for the attempt every frame forever */
+  if(!moved&&!traveling)return false;
+  if(relaxedStamp!==solveStamp)return true;
+  return moved;
+}
+function relaxFrame(finalPass){
   const vis=ALL.filter(n=>n.ca>.05);
+  if(!vis.length){relaxSnap=ALL.map(n=>[n.cx,n.cy,n.cr]);relaxedStamp=solveStamp;return}
+  const FM=vis.map(n=>{const lines=frameLines(n);return{n:n,lines:lines,mt:lineMetrics(lines)}});
   const mass=n=>n.type==="anchor"?3:(selected&&n.id===selected.id)?5:1;
+  let converged=false;
   for(let it=0;it<40;it++){
     let worst=0;
-    for(let i=0;i<vis.length;i++)for(let j=i+1;j<vis.length;j++){
-      const A=vis[i],B=vis[j];
-      const ba=labelBox(A,A.cx,A.cy,A.cr,A.dir,frameLines(A)),bb=labelBox(B,B.cx,B.cy,B.cr,B.dir,frameLines(B));
+    for(let i=0;i<FM.length;i++)for(let j=i+1;j<FM.length;j++){
+      const A=FM[i].n,B=FM[j].n;
+      const ba=labelBox(A,A.cx,A.cy,A.cr,A.dir,FM[i].lines,FM[i].mt),bb=labelBox(B,B.cx,B.cy,B.cr,B.dir,FM[j].lines,FM[j].mt);
       ba.x0-=2;ba.x1+=2;ba.y0-=2;ba.y1+=2;bb.x0-=2;bb.x1+=2;bb.y0-=2;bb.y1+=2;
       const ox=Math.min(ba.x1,bb.x1)-Math.max(ba.x0,bb.x0),oy=Math.min(ba.y1,bb.y1)-Math.max(ba.y0,bb.y0);
       if(ox>0&&oy>0){ worst=Math.max(worst,Math.min(ox,oy));
@@ -558,31 +664,48 @@ function relaxFrame(){
         else{const s=(A.cy<=B.cy?-1:1)*(oy+1);A.cy+=s*(mb/tot);B.cy-=s*(ma/tot)} }
     }
     const RT=regionTop(),RB=regionBot();
-    vis.forEach(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));
+    FM.forEach(F=>{const n=F.n,b=labelBox(n,n.cx,n.cy,n.cr,n.dir,F.lines,F.mt);
       if(b.x0<4)n.cx+=4-b.x0; if(b.x1>VW-4)n.cx-=b.x1-(VW-4);
       if(b.y0<RT)n.cy+=RT-b.y0; if(b.y1>RB)n.cy-=b.y1-RB});
     if(worst<=0.5){ /* verify after clamping, same rule as the solver */
       let w2=0;
-      for(let i=0;i<vis.length;i++)for(let j=i+1;j<vis.length;j++){
-        const A=vis[i],B=vis[j];
-        const ba=labelBox(A,A.cx,A.cy,A.cr,A.dir,frameLines(A)),bb=labelBox(B,B.cx,B.cy,B.cr,B.dir,frameLines(B));
+      for(let i=0;i<FM.length;i++)for(let j=i+1;j<FM.length;j++){
+        const A=FM[i].n,B=FM[j].n;
+        const ba=labelBox(A,A.cx,A.cy,A.cr,A.dir,FM[i].lines,FM[i].mt),bb=labelBox(B,B.cx,B.cy,B.cr,B.dir,FM[j].lines,FM[j].mt);
         const ox=Math.min(ba.x1,bb.x1)-Math.max(ba.x0,bb.x0)+4, oy=Math.min(ba.y1,bb.y1)-Math.max(ba.y0,bb.y0)+4;
         if(ox>0&&oy>0)w2=Math.max(w2,Math.min(ox,oy));
       }
-      if(w2<=0.5)break;
+      if(w2<=0.5){converged=true;break}
     }
   }
+  relaxSnap=ALL.map(n=>[n.cx,n.cy,n.cr]);
+  if(converged)relaxedStamp=solveStamp;
+  if(finalPass){ /* arrival adoption: the resting state IS this pass's result.
+       Solver targets in a deep state can graze by more than the lerp's snap
+       distance; without adoption the lerp pulls every node back into the
+       graze each frame and the map trembles at rest forever. Adopting the
+       relaxed positions as targets — once per solved state, only when the
+       whole map has arrived — ends the fight at the best arrangement the
+       relaxation found. */
+    vis.forEach(n=>{n.tx=n.cx;n.ty=n.cy}); relaxedStamp=solveStamp; }
 }
+let lastT=0;
 function draw(){
   ctx.clearRect(0,0,W(),H());
   ctx.fillStyle="rgba(255,255,255,.25)";
   for(let i=0;i<60;i++){const x=(i*197.3)%W(),y=(i*311.7)%H();ctx.fillRect(x,y,1,1)}
-  const rate=REDUCED?1:.13;
+  /* easing is time-based, not per-frame: the remap takes the same wall-clock
+     time at 30fps as at 120fps, instead of stretching when frames drop */
+  const nowT=performance.now(), dt=lastT?Math.min(100,nowT-lastT):16.7; lastT=nowT;
+  const rate=REDUCED?1:1-Math.pow(0.845,dt/16.667);
+  let arrived=true;
   ALL.forEach(n=>{ if(n.tx===undefined){n.cx=0;n.cy=0;n.cr=10;n.ca=0}
     n.cx+=(n.tx-n.cx)*rate; n.cy+=(n.ty-n.cy)*rate; n.cr+=(n.tr-n.cr)*rate; n.ca+=(n.ta-n.ca)*rate;
     if(Math.abs(n.tx-n.cx)<.08)n.cx=n.tx; if(Math.abs(n.ty-n.cy)<.08)n.cy=n.ty;
-    if(Math.abs(n.tr-n.cr)<.08)n.cr=n.tr; if(Math.abs(n.ta-n.ca)<.01)n.ca=n.ta });
-  relaxFrame();
+    if(Math.abs(n.tr-n.cr)<.08)n.cr=n.tr; if(Math.abs(n.ta-n.ca)<.01)n.ca=n.ta;
+    if(n.ca>.05&&(Math.abs(n.tx-n.cx)>1.5||Math.abs(n.ty-n.cy)>1.5||Math.abs(n.ta-n.ca)>.02))arrived=false });
+  if(arrived&&adoptedStamp!==solveStamp){adoptedStamp=solveStamp;relaxFrame(true)}
+  else if(relaxNeeded())relaxFrame(false);
   ctx.save();ctx.translate(view.x,view.y);ctx.scale(view.k,view.k);
   EDGES.forEach(e=>{
     const a=byId[e.a],b=byId[e.b]; if(!a||!b)return;
@@ -656,7 +779,7 @@ function openDetail(n){
     const rels=NODES.filter(r=>r.type==="relation"&&relAdj[r.id].has(n.id));
     if(rels.length)h+='<p class="meta">EMBEDDED RELATIONS — '+rels.map(r=>esc(r.title)).join(' · ')+'</p><p class="meta">The relations surface around the focused verse on the map.</p>'}
   else if(n.type==="sect"){h+='<p class="meta">'+esc(n.desk)+'</p><p><em>'+esc(n.creed)+'</em></p><dl><dt>CRUX I</dt><dd>'+esc(n.c1)+'</dd><dt>CRUX II</dt><dd>'+esc(n.c2)+'</dd><dt>CRUX III</dt><dd>'+esc(n.c3)+'</dd><dt>GLOSSES</dt><dd>'+esc(n.gloss)+'</dd></dl><p class="meta">HOLY OFFICE —</p><p>“'+esc(n.verdict)+'”</p>';
-    const held=NODES.filter(x=>x.type==="position"&&x.sects.indexOf(n.id)>=0).sort((a,b)=>b.n-a.n);
+    const held=NODES.filter(x=>x.type==="position"&&x.sects.indexOf(n.id)>=0).sort((a,b)=>((CRUX_RANK[a.crux]!==undefined?CRUX_RANK[a.crux]:9)-(CRUX_RANK[b.crux]!==undefined?CRUX_RANK[b.crux]:9))||(b.n-a.n));
     if(held.length)h+='<p class="meta">POSITIONS HELD — SURFACED AROUND THE CHURCH ON THE MAP · TAP TO GO</p>'+held.map(p=>'<button type="button" class="famrow" data-tap="'+p.id+'"><span>'+esc(p.label)+' <small>— '+p.n+' of 10 · '+esc(byId[p.crux].label||byId[p.crux].title)+'</small></span><span class="chev">›</span></button>').join('')}
   else if(n.type==="lesser")h+='<blockquote>“'+esc(n.text)+'”</blockquote><p>'+esc(n.gloss)+'</p><p><em>'+esc(n.doctrine)+'</em></p><p class="meta">'+esc(n.source)+'</p>';
   else if(n.type==="lsub"){h+='<p>'+esc(n.text)+'</p>'+n.sections.map(function(s){let o='<p class="meta">'+esc(s.h)+'</p>';if(s.q)o+='<blockquote>“'+esc(s.q)+'”</blockquote>';if(s.list)o+=s.list.map(function(li){return '<p>'+esc(li)+'</p>'}).join('');if(s.note)o+='<p>'+esc(s.note)+'</p>';return o}).join('')}
@@ -666,7 +789,7 @@ function openDetail(n){
   if(n.verdict)h+='<p class="meta">HOLY OFFICE · SESSION 2 —</p><p>“'+esc(n.verdict)+'”</p>';
   const subs=NODES.filter(function(x){return x.type==="position"&&x.crux===n.id}).sort(function(a,b){return b.n-a.n});
   if(subs.length)h+='<p class="meta">POSITIONS BY SUBSCRIPTION — SURFACED AROUND THE FOCUSED NODE · TAP TO GO</p>'+subs.map(function(p){return '<button type="button" class="famrow" data-tap="'+p.id+'"><span>'+esc(p.label)+' <small>— '+p.n+' of 10</small></span><span class="chev">›</span></button>'}).join('');
-  if(n.id==="L0"){const s2=NODES.filter(function(x){return x.type==="position"&&x.fam==="s2"}).sort(function(a,b){return b.n-a.n});
+  if(n.id==="L0"){const s2=NODES.filter(function(x){return x.type==="position"&&x.fam==="s2"}).sort(function(a,b){return ((CRUX_RANK[a.crux]!==undefined?CRUX_RANK[a.crux]:9)-(CRUX_RANK[b.crux]!==undefined?CRUX_RANK[b.crux]:9))||(b.n-a.n)});
     if(s2.length)h+='<p class="meta">SESSION 2 POSITIONS — TAP TO GO</p>'+s2.map(function(p){return '<button type="button" class="famrow" data-tap="'+p.id+'"><span>'+esc(p.label)+' <small>— '+p.n+' of 10 · '+esc(byId[p.crux].label||"")+'</small></span><span class="chev">›</span></button>'}).join('')}
   if(n.type!=="anchor"&&(deepSet(n.id).size||n.type==="crux"||n.type==="lcrux"||n.type==="llaw"))
     h+='<button id="delveBtn">'+(deepId===n.id?'Return to the surface':'Delve deeper — debate threads')+'</button>';
@@ -678,14 +801,17 @@ function openDetail(n){
   requestAnimationFrame(()=>detail.classList.add("open"));
   document.getElementById("closeBtn").onclick=closeDetail;
   body.querySelectorAll("[data-tap]").forEach(function(b){b.onclick=function(){const t=byId[b.getAttribute("data-tap")];if(t)tapNode(t)}});
-  const db=document.getElementById("delveBtn");if(db)db.onclick=function(){deepId=deepId===n.id?null:n.id;solve();openDetail(n)};
+  const db=document.getElementById("delveBtn");if(db)db.onclick=function(){deepId=deepId===n.id?null:n.id;openDetail(n)};
 }
 function closeDetail(){selected=null;deepId=null;detailOpen=false;panelTopY=0;detail.classList.remove("open");detail.hidden=true;solve()}
 function tapNode(n){
-  if(!n){focusId=null;deepId=null;solve();closeDetail();return}
+  /* openDetail/closeDetail each end in exactly one solve() with the panel
+     state already settled — solving here first would pay the solver twice
+     per tap for an intermediate state no frame ever renders */
+  if(!n){focusId=null;deepId=null;closeDetail();return}
   if(n.type==="anchor"){
-    if(expanded===n.id){expanded=(ANCHOR_SET==="one"&&n.id!=="A-CONV")?"A-CONV":null;focusId=null;deepId=null;solve();closeDetail()}
-    else{expanded=n.id;focusId=null;deepId=null;solve();openDetail(n)}
+    if(expanded===n.id){expanded=(ANCHOR_SET==="one"&&n.id!=="A-CONV")?"A-CONV":null;focusId=null;deepId=null;closeDetail()}
+    else{expanded=n.id;focusId=null;deepId=null;openDetail(n)}
     return;
   }
   if(parentOf[n.id]&&parentOf[n.id]!==expanded&&n.type!=="position"&&n.type!=="relation"){
@@ -693,7 +819,7 @@ function tapNode(n){
     if(byId[parentOf[n.id]])expanded=parentOf[n.id];
   }
   focusId=n.id; if(deepId&&deepId!==n.id)deepId=null;
-  solve(); openDetail(n);
+  openDetail(n);
 }
 let pointers=new Map(),downPos=null,moved=false,lastPinch=0;
 cv.addEventListener("pointerdown",e=>{cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});downPos={x:e.clientX,y:e.clientY};moved=false});
@@ -712,7 +838,7 @@ cv.addEventListener("pointerup",endPointer);cv.addEventListener("pointercancel",
 cv.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.08:.93;const nk=Math.max(.3,Math.min(3,view.k*f));const s=nk/view.k;view.x=e.clientX-(e.clientX-view.x)*s;view.y=e.clientY-(e.clientY-view.y)*s;view.k=nk},{passive:false});
 addEventListener("keydown",e=>{if(e.key==="Escape"){if(selected)closeDetail();focusId=null;deepId=null;solve()}});
 document.getElementById("btnLabels").onclick=()=>{showLabels=!showLabels};
-document.getElementById("btnReset").onclick=()=>{expanded=null;focusId=null;deepId=null;solve();closeDetail()};
+document.getElementById("btnReset").onclick=()=>{expanded=null;focusId=null;deepId=null;closeDetail()};
 document.getElementById("btnAll").onclick=()=>{fitView()};
 /* ============ INIT & PROBE API ============
    __graph exists so the page can be verified the way it is used: every
