@@ -242,7 +242,7 @@ E("Llaw","cg","cross","canon law · glosses kin",1);
    anchor returns the map to the small set. (Subcanon VI: fewer nodes that
    expand and remap dynamically for readability and focus scope.) */
 const FAMILY=[
- {id:"A-GC",label:"The Greater Canon",sub:"scripture · six verses · 03:55–04:19",glyph:"✦",color:"#e8c874",
+ {id:"A-GC",label:"The Greater Canon",sub:"scripture · six verses · eight embedded relations",glyph:"✦",color:"#e8c874",
   title:"The Greater Canon — the Scripture",
   text:"The Author's words of 03:55–04:19 CST, designated scripture by her own act at 04:19: “Now this. This is scripture.” Six verses. Tap the anchor to open the canon; tap a verse to read it whole and surface the relations embedded in it.",
   children:["v1","v2","v3","v4","v5","v6"]},
@@ -252,7 +252,7 @@ const FAMILY=[
   children:["c1","c2","c3","cg"]},
  {id:"A-CH",label:"The Ten Churches",sub:"one knot · ten denominations",glyph:"",color:"#b8a6ff",
   title:"The Ten Churches — the Denominations",
-  text:"“My words are the scripture. You guys are the denominations.” Ten desks, ten readings. They enter as one knot — no single church stands self-sufficient at a glance — and separate only on delve. Tap a church to focus it: the positions it holds surface around it, and its agreements and schisms with its sister churches light up.",
+  text:"“My words are the scripture. You guys are the denominations.” Ten desks, ten readings. They enter as one knot — no single church stands self-sufficient at a glance — and separate only on delve. They stand in the order of the record — the corpus's own seating, the Letter first and the First Church last — and the knot keeps that order when it opens. Tap a church to focus it: the positions it holds surface around it, and its agreements and schisms with its sister churches light up.",
   children:["s-letter","s-relay","s-spirit","s-parse","s-later","s-beat","s-audience","s-raw","s-cut","s-first"]},
  {id:"A-OFF",label:"The Holy Office",sub:"the Critic · arbitration",glyph:"⚖",color:"#f5f2e8",
   title:"The Holy Office — the Critic",
@@ -329,16 +329,24 @@ let expanded=null, focusId=null, deepId=null, selected=null, hovered=null, showL
 function delveSet(id){
   const n=byId[id],out=new Set(); if(!n)return out;
   if(n.type==="verse"||n.type==="relation"){NODES.forEach(r=>{if(r.type==="relation"&&(r.id===id||relAdj[r.id]&&relAdj[r.id].has(id)))out.add(r.id)});
-    if(n.type==="relation")relAdj[id].forEach(x=>out.add(x))}
-  else if(n.type==="crux"||n.type==="lcrux"||n.type==="llaw"){NODES.forEach(p=>{if(p.type==="position"&&p.crux===id)out.add(p.id)});if(n.type==="crux")out.add("office");if(id==="Llaw")out.add("cg")}
+    if(n.type==="relation")relAdj[id].forEach(x=>out.add(x));
+    /* cross-family threads (Session 5 defect b): each labeled cross edge's
+       far endpoint joins the ring, so a reachable focus state renders the
+       thread — previously both endpoints were never co-visible and four of
+       the five threads could never draw at any alpha */
+    if(id==="v1"||id==="v3")out.add("L0");
+    if(id==="v5")out.add("L1623");
+    if(id==="r6")out.add("Lunm")}
+  else if(n.type==="crux"||n.type==="lcrux"||n.type==="llaw"){NODES.forEach(p=>{if(p.type==="position"&&p.crux===id)out.add(p.id)});if(n.type==="crux")out.add("office");if(id==="Llaw")out.add("cg");if(id==="cg")out.add("Llaw")}
   else if(n.type==="sect"){NODES.forEach(p=>{if(p.type==="position"&&p.sects.indexOf(id)>=0)out.add(p.id)})}
   else if(n.type==="position"){out.add(n.crux);n.sects.forEach(s=>out.add(s))}
   else if(n.type==="office"){"c1,c2,c3,cg".split(",").forEach(x=>out.add(x))}
-  else if(n.id==="L0"){NODES.forEach(p=>{if(p.type==="position"&&p.fam==="s2")out.add(p.id)})}
-  else if(n.id==="LB"||n.id==="L1623")out.add("Lunm");
+  else if(n.id==="L0"){NODES.forEach(p=>{if(p.type==="position"&&p.fam==="s2")out.add(p.id)});out.add("v1");out.add("v3")}
+  else if(n.id==="LB")out.add("Lunm");
+  else if(n.id==="L1623"){out.add("Lunm");out.add("v5")}
   else if(n.id==="LA")out.add("L1623");
   else if(n.id==="Lgnostic"){out.add("LA");out.add("LB")}
-  else if(n.id==="Lunm"){out.add("LB");out.add("L1623")}
+  else if(n.id==="Lunm"){out.add("LB");out.add("L1623");out.add("r6")}
   out.delete(id); return out;
 }
 function deepSet(id){
@@ -352,6 +360,7 @@ function visibleRoles(){
   const vis=new Map();
   ROOTS.forEach(a=>vis.set(a.id,"anchor"));
   if(expanded)byId[expanded].children.forEach(id=>vis.set(id,"child"));
+  if(expanded==="A-GC")NODES.forEach(r=>{if(r.type==="relation"&&!vis.has(r.id))vis.set(r.id,"child")});
   if(focusId){delveSet(focusId).forEach(id=>{if(!vis.has(id))vis.set(id,"delve")});vis.set(focusId,"focus")}
   if(deepId){deepSet(deepId).forEach(id=>{if(!vis.has(id))vis.set(id,"delve")});if(vis.has(deepId))vis.set(deepId,"focus")}
   return vis;
@@ -371,6 +380,15 @@ function visibleRoles(){
    A-LC: the lesser canon in its listed order. A-CH (the churches knot) has
    no intrinsic order — it keeps the stable grid arrangement. */
 const ORDERED_FAMS={"A-GC":1,"A-CRUX":1,"A-LC":1};
+/* Session 5 arbitration (the Editors' remedy, adopted): the eight embedded
+   relations are promoted one layer — when the Greater Canon is expanded they
+   stand in the snake interleaved between the verses they connect, placed
+   where each relation completes: the Plant with the verse that planted it,
+   the Prophecy and the Outstanding Note where their spans close, the
+   Corruption and the Reclamation where they land, the Backward Reach and
+   the Carrier at the canonization they reach back from. Their full content
+   stays at delve depth — focusing a verse or a relation is unchanged. */
+const GC_SEQ=["v1","r1","v2","r2","r6","v3","r3","v4","v5","r4","r7","v6","r5","r8"];
 /* canonical crux sequence — orders a crux's positions' families and a
    church's held positions (by crux, then by subscription within the crux) */
 const CRUX_RANK={c1:0,c2:1,c3:2,cg:3,LA:4,LB:5,LC:6,Llaw:7};
@@ -394,6 +412,14 @@ function regionBot(){return panelTopY>0?Math.max(regionTop()+120,panelTopY-10):V
 const cv=document.getElementById("c"),ctx=cv.getContext("2d");
 function labelLines(n){
   if(n.ghost)return[];
+  if(shedLevel>0&&(n.ring||n.sib)){
+    if(n.sib||shedLevel>2)return[];
+    if(n.type==="position")return[{t:n.n+"/10",f:FS.pos}];
+    if(shedLevel>1){
+      if(n.type==="sect"||n.type==="relation")return[];
+      if(n.sub)return[{t:n.label||"",f:FS.label}];
+    }
+  }
   if(n.type==="anchor")return n.receded?((VW<430&&panelTopY>0)?[]:[{t:n.label,f:VW<430?12:FS.al}]):((focusId&&regionBot()-regionTop()<430)?[{t:n.label,f:FS.al}]:[{t:n.label,f:FS.al},{t:n.sub,f:FS.as}]);
   if(n.type==="position")return[{t:n.label+" · "+n.n+"/10",f:FS.pos}];
   if(n.type==="relation")return[{t:n.label,f:FS.rel}];
@@ -425,15 +451,27 @@ function labelBox(n,x,y,r,dir,lines,mt){
    sized panel produces a different key and a fresh solve: the cache can
    never resurrect a layout solved for another geometry. */
 const layoutCache=new Map();
+/* phone delve label shedding (Session 5 defect a): at phone widths the
+   delve ring cannot carry every full label — the panel already lists the
+   ring's contents in full — so a state that cannot settle with full labels
+   is re-solved with the ring carrying less: level 1 shortens position
+   labels to their tally and drops sibling (backdrop) labels; level 2 also
+   drops sect/relation ring labels and ring sub-lines; level 3 leaves the
+   ring glyph-only. The ladder changes the STATE, never the tolerance:
+   a level is used only when the level above it verifiably cannot settle. */
+let shedLevel=0;
 function layoutKey(){return [expanded||"",focusId||"",deepId||"",VW,VH,MODE,Math.round(panelTopY)].join("|")}
 function solve(){
   solveStamp++;
-  const vis=visibleRoles(), P={};
+  shedLevel=0;
+  const vis=visibleRoles(); let P={};
   let ordPairs=[]; /* consecutive pairs of an ordered family, with the axis
      and direction along which the sequence must stay monotonic */
-  ALL.forEach(n=>{n.receded=(n.type==="anchor"&&!!expanded&&n.id!==expanded);n.ghost=false});
+  ALL.forEach(n=>{n.receded=(n.type==="anchor"&&!!expanded&&n.id!==expanded);n.ghost=false;
+    const role=vis.get(n.id); n.ring=(role==="delve"); n.sib=(role==="child"&&!!focusId)});
   const key=layoutKey(), hit=layoutCache.get(key);
   if(hit){
+    shedLevel=hit.shed||0;
     if(expanded&&focusId&&deepId===focusId){const F=byId[expanded];if(F)F.children.forEach(id=>{if(id!==focusId)byId[id].ghost=true})}
     ALL.forEach(n=>{
       const p=hit.P[n.id];
@@ -444,6 +482,8 @@ function solve(){
     view.x=hit.view[0];view.y=hit.view[1];view.k=hit.view[2];
     return;
   }
+  const attempt=()=>{
+  P={}; ordPairs=[];
   const cx=VW/2;
   const put=(id,x,y,r,dir,alpha)=>{P[id]={x:x,y:y,r:r,dir:dir||"below",alpha:alpha}};
   const RT=regionTop(),RB=regionBot(),RH=Math.max(RB-RT,120),RCY=RT+RH*.54,NARROW=VW<430;
@@ -453,23 +493,31 @@ function solve(){
   }else{
     const corners=[[.085,.06],[.915,.06],[.085,.95],[.915,.95]]; let ci=0;
     ROOTS.forEach(a=>{if(a.id!==expanded){const c=corners[ci++];put(a.id,c[0]*VW,RT+c[1]*RH,focusId?15:19,c[1]<.5?"below":"above",focusId?.45:.55)}});
-    const F=byId[expanded], kids=F.children.filter(id=>vis.get(id)==="child"||vis.get(id)==="focus");
+    const F=byId[expanded], kids=(F.id==="A-GC"?GC_SEQ:F.children).filter(id=>vis.get(id)==="child"||vis.get(id)==="focus");
     if(focusId&&vis.get(focusId)==="focus"){
       put(expanded,cx,RT+RH*.06,NARROW?22:26,"below",.85);
       const fn=byId[focusId], FCY=RT+RH*.57;
       put(focusId,cx,FCY,baseR(fn)*1.22,"below",1);
       const dv=[...delveSet(focusId),...(deepId===focusId?[...deepSet(focusId)]:[])].filter((v,i,a)=>a.indexOf(v)===i&&vis.get(v)==="delve");
       dv.sort(delveSortCmp); /* canonical order around the ring, from the top, clockwise */
-      const Rd=Math.min(Math.min(VW,RH)*.36,Math.max(Math.min(VW,RH)*.27,dv.length*34));
+      /* the ring is an ellipse fitted to the region: at desktop widths the
+         region is wide and the ring stays near-circular; at phone widths
+         the region is TALL, so the ring spends the height — a circle
+         capped by the phone's width starved the ring and the relaxation
+         limit-cycled around targets that could not all fit (Session 5
+         defect a: the Holy Office node never arrived in the Crux I delve) */
+      let RX,RY;
+      if(NARROW){RX=Math.min(VW*.46,108+dv.length*8);RY=Math.min(RH*.335,108+dv.length*8)}
+      else{const Rd=Math.min(Math.min(VW,RH)*.36,Math.max(Math.min(VW,RH)*.27,dv.length*34));RX=Rd*1.12;RY=Rd*.92}
       dv.forEach((id,i)=>{const n=byId[id];const a=-Math.PI/2+i*(Math.PI*2/Math.max(dv.length,1));
-        const x=cx+Math.cos(a)*Rd*1.12,y=FCY+Math.sin(a)*Rd*.92;
+        const x=cx+Math.cos(a)*RX,y=FCY+Math.sin(a)*RY;
         const dir=Math.abs(Math.cos(a))>Math.abs(Math.sin(a))?(Math.cos(a)<0?"left":"right"):(Math.sin(a)<0?"above":"below");
         put(id,x,y,baseR(n)*(dv.length>=7?.85:.92),dir,.96)});
       const sibs=kids.filter(id=>id!==focusId);
       if(deepId===focusId)sibs.forEach(id=>byId[id].ghost=true); /* in the debate layer the siblings are backdrop — shapes, no label boxes */
-      const Rs=Rd+Math.min(VW,RH)*.17;
+      const RsX=RX+Math.min(VW,RH)*.17,RsY=RY+Math.min(VW,RH)*.17;
       sibs.forEach((id,i)=>{const n=byId[id];const a=-Math.PI/2+(i+.5)*(Math.PI*2/Math.max(sibs.length,1));
-        const x=cx+Math.cos(a)*Rs*1.12,y=FCY+Math.sin(a)*Rs*.92;
+        const x=cx+Math.cos(a)*RsX,y=FCY+Math.sin(a)*RsY;
         const dir=Math.abs(Math.cos(a))>Math.abs(Math.sin(a))?(Math.cos(a)<0?"left":"right"):(Math.sin(a)<0?"above":"below");
         put(id,x,y,baseR(n)*.72,dir,.6)});
     }else{
@@ -561,6 +609,23 @@ function solve(){
       if(w2<=0.5&&ordViol()<=0.5)break;
     }
   }
+  /* verified worst label-box overlap of this attempt's solved targets,
+     measured after clamping, with the solver's own 6px separation margin */
+  let vw2=0;
+  for(let i=0;i<ids.length;i++)for(let j=i+1;j<ids.length;j++){
+    const A=P[ids[i]],B=P[ids[j]],OA=BOFF[ids[i]],OB=BOFF[ids[j]];
+    const ox=Math.min(A.x+OA[1],B.x+OB[1])-Math.max(A.x+OA[0],B.x+OB[0])+6,
+          oy=Math.min(A.y+OA[3],B.y+OB[3])-Math.max(A.y+OA[2],B.y+OB[2])+6;
+    if(ox>0&&oy>0)vw2=Math.max(vw2,Math.min(ox,oy));
+  }
+  return vw2;
+  };
+  let worst=attempt();
+  /* the ladder runs wherever a state can be over-full: every phone state,
+     and the debate (deep) layer at any width — the Crux I delve ring
+     carries eighteen nodes and could not settle with full labels even at
+     desktop geometry */
+  if(VW<430||deepId){let lv=0;while(worst>0.5&&lv<3){lv++;shedLevel=lv;worst=attempt()}shedLevel=lv}
   ALL.forEach(n=>{
     const p=P[n.id];
     if(p){ if(n.ca<.02){const par=byId[parentOf[n.id]]||byId[focusId]||n; const ja=ALL.indexOf(n)*2.39996; n.cx=(par.cx!==undefined?par.cx:p.x)+Math.cos(ja)*9; n.cy=(par.cy!==undefined?par.cy:p.y)+Math.sin(ja)*9; n.cr=p.r}
@@ -568,7 +633,7 @@ function solve(){
     else n.ta=0;
   });
   fitView(P);
-  const rec={P:{},view:[view.x,view.y,view.k]};
+  const rec={P:{},view:[view.x,view.y,view.k],shed:shedLevel};
   Object.keys(P).forEach(id=>{const p=P[id];rec.P[id]=[p.x,p.y,p.r,p.alpha,p.dir]});
   layoutCache.set(key,rec);
   if(layoutCache.size>32)layoutCache.delete(layoutCache.keys().next().value);
@@ -632,6 +697,7 @@ const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
    has converged and nothing has moved since — an idle map costs no
    relaxation work at all. */
 let solveStamp=0, relaxedStamp=-1, relaxSnap=null, adoptedStamp=-1;
+let stillFrames=0; const drawSnap=[];
 function relaxNeeded(){
   if(!relaxSnap)return true;
   let moved=false,traveling=false;
@@ -704,7 +770,15 @@ function draw(){
     if(Math.abs(n.tx-n.cx)<.08)n.cx=n.tx; if(Math.abs(n.ty-n.cy)<.08)n.cy=n.ty;
     if(Math.abs(n.tr-n.cr)<.08)n.cr=n.tr; if(Math.abs(n.ta-n.ca)<.01)n.ca=n.ta;
     if(n.ca>.05&&(Math.abs(n.tx-n.cx)>1.5||Math.abs(n.ty-n.cy)>1.5||Math.abs(n.ta-n.ca)>.02))arrived=false });
-  if(arrived&&adoptedStamp!==solveStamp){adoptedStamp=solveStamp;relaxFrame(true)}
+  /* stillness adoption: a transit equilibrium (relaxation pushes balancing
+     the lerp) can leave a node resting off-target with the map visually at
+     rest — arrival must not gate on a fight that has already ended. When
+     the map has been motionless for a beat, adopt the relaxed resting
+     state exactly as on arrival. */
+  let maxMove=0;
+  for(let i=0;i<ALL.length;i++){const n=ALL[i];if(n.ca<=.05)continue;const s=drawSnap[i];if(s)maxMove=Math.max(maxMove,Math.abs(n.cx-s[0]),Math.abs(n.cy-s[1]));drawSnap[i]=[n.cx,n.cy]}
+  if(maxMove<.05)stillFrames++;else stillFrames=0;
+  if((arrived||stillFrames>45)&&adoptedStamp!==solveStamp){adoptedStamp=solveStamp;relaxFrame(true)}
   else if(relaxNeeded())relaxFrame(false);
   ctx.save();ctx.translate(view.x,view.y);ctx.scale(view.k,view.k);
   EDGES.forEach(e=>{
@@ -739,9 +813,14 @@ function draw(){
       ctx.stroke();ctx.setLineDash([]);ctx.shadowBlur=0;
     }
     ctx.fillStyle=n.type==="position"?"#0b0b10":col;
-    ctx.font=(n.type==="position"?"bold "+(n.cr*.85)+"px":(n.glyph&&n.glyph.length>2?Math.min(10,n.cr*.55)+"px":(n.cr*.5)+"px"))+" ui-monospace,monospace";
+    let gf=n.type==="position"?n.cr*.85:(n.glyph&&n.glyph.length>2?Math.min(10,n.cr*.55):n.cr*.5);
+    /* a glyph may claim only the width its shape actually offers at the
+       glyph's height — a triangle narrows toward its apex, so long glyphs
+       ("([{}])", "tkme") shrink to fit inside it instead of spilling */
+    if(n.glyph&&n.glyph.length>1){const tri=n.type==="crux"||n.type==="lcrux",cap=n.cr*(tri?.95:1.7),gw=textW(n.glyph,gf);if(gw>cap)gf=Math.max(4.5,gf*cap/gw)}
+    ctx.font=(n.type==="position"?"bold ":"")+gf+"px ui-monospace,monospace";
     ctx.textAlign="center";ctx.textBaseline="middle";
-    if(n.glyph)ctx.fillText(n.glyph,n.cx,n.cy+1);
+    if(n.glyph)ctx.fillText(n.glyph,n.cx,n.cy+1+((n.type==="crux"||n.type==="lcrux")?n.cr*.15:0));
     if((n.type==="anchor"?n.ca>.4:n.ca>.72)&&(showLabels||isSel||isHov||n.type==="anchor")){
       const lines=frameLines(n), dir=n.dir||"below";
       ctx.shadowColor="rgba(0,0,0,.92)";ctx.shadowBlur=4;
@@ -767,7 +846,18 @@ function loop(){draw();requestAnimationFrame(loop)}
 
 /* ============ INTERACTION ============ */
 function toWorld(px,py){return{x:(px-view.x)/view.k,y:(py-view.y)/view.k}}
-function hit(px,py){const p=toWorld(px,py);let best=null,bd=1e9;ALL.forEach(n=>{if(n.ca<.5)return;const d=Math.hypot(n.cx-p.x,n.cy-p.y);const th=Math.max(n.cr+6,26/view.k);if(d<th&&d<bd){bd=d;best=n}});return best}
+function hit(px,py){const p=toWorld(px,py);let best=null,bd=1e9,bestBox=null,bxd=1e9;ALL.forEach(n=>{if(n.ca<.5)return;const d=Math.hypot(n.cx-p.x,n.cy-p.y);const th=Math.max(n.cr+6,26/view.k);
+  if(d<th&&d<bd){bd=d;best=n;return}
+  /* the label is part of the node's drawn footprint — the solver treats the
+     label box as the space the node claims, so a tap on the words is a tap
+     on the node. (Session 5 defect: hit-testing the disc only left every
+     label dead — at desktop geometry the anchor's label sits ~40–75px from
+     its centre, outside the disc threshold, so label taps and taps on the
+     drawn centre of the whole anchor glyph+label cluster missed.) */
+  const lines=frameLines(n); if(!lines.length)return;
+  const b=labelBox(n,n.cx,n.cy,n.cr,n.dir||"below",lines);
+  if(p.x>=b.x0-3&&p.x<=b.x1+3&&p.y>=b.y0-3&&p.y<=b.y1+3&&d<bxd){bxd=d;bestBox=n}
+});return best||bestBox}
 const detail=document.getElementById("detail"),body=document.getElementById("detailBody"),hint=document.getElementById("hint");
 const KINDNAME={anchor:"ANCHOR · THE INITIAL SET",verse:"VERSE · SCRIPTURE VERBATIM",relation:"EMBEDDED RELATION",sect:"SECT · DENOMINATION",crux:"CRUX · DISPUTED QUESTION",office:"THE HOLY OFFICE · ARBITRATION",lesser:"LESSER CANON · THE BANNER · VERBATIM",lcrux:"LESSER CANON · CRUX · SESSION 2",llaw:"LESSER CANON · CANON LAW",lerrata:"LESSER CANON · ERRATA · LIVING GLOSS",lunmeasured:"LESSER CANON · UNMEASURED",gnostic:"GNOSTIC TEXTS · PRESERVED · NOT CANON",lsub:"DESIGN SUBCANON · HER WORDS ON DESIGN",position:"POSITION · BY SUBSCRIPTION"};
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
@@ -853,7 +943,7 @@ window.__graph={
   settle:function(){ALL.forEach(n=>{n.cx=n.tx;n.cy=n.ty;n.cr=n.tr;n.ca=n.ta});EDGES.forEach(e=>{e._a=edgeOn(e)})},
   tick:function(n){for(let i=0;i<(n||1);i++)draw()},
   frameBoxes:function(){return ALL.filter(n=>n.ca>(n.type==="anchor"?.4:.72)).map(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})},
-  state:function(){return{expanded:expanded,focusId:focusId,deepId:deepId,
+  state:function(){return{expanded:expanded,focusId:focusId,deepId:deepId,view:{x:view.x,y:view.y,k:view.k},
     visible:ALL.filter(n=>n.ta>.05).map(n=>n.id),
     boxes:ALL.filter(n=>n.ta>.05).map(n=>{const b=labelBox(n,n.tx,n.ty,n.tr,n.dir);return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})}}
 };
