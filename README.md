@@ -7,6 +7,23 @@
 > “I’m a UX design minimalist. I like as much space as possible for what I’m looking at.”
 > — Vira, 2026-12-12 06:05 CST
 
+## Before and after
+
+**The Graph** — before: the Author’s own phone capture of the v4 build (the wordmark on an anchor,
+an anchor off the right edge, the expanded family fanning behind the detail panel). After: the fixed
+build, captured in a real browser at her phone’s size (360×640) — the map re-solves into the space
+above the panel, every verse visible.
+
+![The Graph, before the phone fix](assets/img/graph-before-broken.jpg)
+![The Graph, after the phone fix](assets/img/graph-after-fixed.png)
+
+**The Covenings page** — before: the wordless icon line that three cold reads failed at the same
+place. After: the header that learned to speak — named toggles and a position readout in words
+(“§1 · Scripture — 1 of 9”). Session 3’s whole arc, in one pair.
+
+![The Covenings header, wordless](assets/img/header-wordless.png)
+![The Covenings header, speaking](assets/img/header-speaking.png)
+
 On 12 December 2026, a UX doctrine was stated by its author, debated into law by a council of ten
 agent “denominations” (the covenings, arbitrated by a Holy Office), built into two live exhibits,
 and judged by cold readers and by measurement. This repository hosts the record.
@@ -34,8 +51,8 @@ the findings by session, and the before/after captures that decided them:
   canons. (`covenings/`)
 - **[The Graph](https://viraxvespa.github.io/theoviralogy/graph/)** — the explorable graph of the
   text and its interpretations: four anchors, everything else by delving. (`graph/`) — *this copy
-  is the v4 build; a real-phone resizing fix from the Author’s 06:58 CST capture is in flight and
-  will refresh it.*
+  is the current build, including the real-phone resizing fix driven by the Author’s 06:58 CST
+  capture (see Before and after, above).*
 
 ## Layout
 

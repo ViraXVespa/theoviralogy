@@ -20,6 +20,7 @@
   .card h3{margin:.1em 0 .4em;font-size:20px} .card p{color:var(--muted);font-size:15.5px}
   .card a{display:inline-block;margin-top:.6em}
   figure{margin:26px 0} figure img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
+  .pair{display:grid;gap:14px} @media(min-width:640px){.pair{grid-template-columns:1fr 1fr}}
   figcaption{color:var(--muted);font-size:14.5px;margin-top:.55em}
   .questions{margin:30px 0 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 2px}
   .questions p{margin:.3em 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -45,6 +46,29 @@
     <p><span class="q">What can this do for me?</span> <a href="study/">The Design Doctrine Study →</a></p>
     <p><span class="q">Which one is the Mormons?</span> <a href="mormons/">The side article →</a></p>
   </div>
+
+  <h2>The doctrine, before and after</h2>
+  <figure>
+    <div class="pair">
+      <img src="assets/img/graph-before-broken.jpg" alt="The graph on the Author’s phone, before the fix: the wordmark colliding with an anchor, an anchor off the right edge, the expanded verse family hidden behind the detail panel.">
+      <img src="assets/img/graph-after-fixed.png" alt="The graph after the fix, captured in a real browser at 360 by 640: the Greater Canon expanded, all six verses visible in the space above the open detail panel.">
+    </div>
+    <figcaption><strong>The Graph.</strong> Before — the Author’s own phone capture of the v4 build: the
+    wordmark sits on the Cruxes anchor, an anchor runs off the right edge, and the Greater Canon’s verses
+    fan out behind the detail panel. After — the fixed build, captured in a real browser at her phone’s
+    size (360×640): the family re-solves into the space above the panel, every verse visible, nothing
+    behind the furniture. <a href="graph/">Open the graph →</a></figcaption>
+  </figure>
+  <figure>
+    <div class="pair">
+      <img src="assets/img/header-wordless.png" alt="The Covenings page header before: a wordless row of icons and seven unexplained segments.">
+      <img src="assets/img/header-speaking.png" alt="The Covenings page header after: named toggles — Status, Contents, Colophon — and a position readout in words.">
+    </div>
+    <figcaption><strong>The Covenings page.</strong> Before — the wordless icon line: three cold reads
+    failed at the same place, because a relay a stranger cannot read has not relayed. After — the header
+    learned to speak: named toggles and a position readout in words (“§1 · Scripture — 1 of 9”), and the
+    fourth cold read ruled CONFORMS. Session 3’s whole arc, in one pair. <a href="study/">The full study →</a></figcaption>
+  </figure>
 
   <div class="cards">
     <div class="card">

@@ -26,7 +26,7 @@ canvas:active{cursor:grabbing}
 .legend span{display:flex;align-items:center;gap:5px}
 .dot{width:7px;height:7px;border-radius:50%;display:inline-block}
 /* single detail surface */
-#detail{position:fixed;left:50%;transform:translate(-50%,16px);bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:min(680px,calc(100vw - 20px));max-height:52vh;overflow:auto;background:rgba(12,12,20,.92);border:1px solid rgba(255,255,255,.14);border-radius:16px;backdrop-filter:blur(14px);padding:18px 20px 20px;z-index:10;opacity:0;pointer-events:none;transition:.25s}
+#detail{position:fixed;left:50%;transform:translate(-50%,16px);bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:min(680px,calc(100vw - 20px));max-height:44vh;overflow:auto;background:rgba(12,12,20,.92);border:1px solid rgba(255,255,255,.14);border-radius:16px;backdrop-filter:blur(14px);padding:18px 20px 20px;z-index:10;opacity:0;pointer-events:none;transition:.25s}
 #detail.open{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
 #detail .kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:6px}
 #detail h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:24px;line-height:1.1;margin:0 28px 8px 0}
@@ -39,8 +39,12 @@ canvas:active{cursor:grabbing}
 #closeBtn{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:transparent;color:#fff;cursor:pointer;font-size:18px;line-height:1}
 #delveBtn{margin-top:14px;font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:transparent;border:1px solid rgba(232,200,116,.45);color:var(--gold);border-radius:999px;padding:8px 14px;cursor:pointer}
 #delveBtn:hover{background:rgba(232,200,116,.12)}
+.famrow{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;margin:6px 0;padding:11px 13px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.10);border-radius:10px;color:#e8e6df;font-family:Georgia,serif;font-size:15.5px;line-height:1.35;text-align:left;cursor:pointer}
+.famrow small{font-family:ui-monospace,monospace;font-size:11px;color:var(--dim)}
+.famrow .chev{color:var(--gold);font-family:ui-monospace,monospace;font-size:16px;flex:none}
+.famrow:hover,.famrow:active{border-color:rgba(232,200,116,.55);background:rgba(232,200,116,.07)}
 #detail::-webkit-scrollbar{width:4px}#detail::-webkit-scrollbar-thumb{background:#333;border-radius:4px}
-@media(max-width:600px){.legend{display:none}#detail{max-height:58vh} .mark{font-size:10px}}
+@media(max-width:600px){.legend{display:none}#detail{max-height:36vh} .mark{font-size:9.5px;letter-spacing:.16em;white-space:nowrap} .hint{left:16px;white-space:normal;text-align:right;line-height:1.55}}
 @media(prefers-reduced-motion:reduce){#detail{transition:none}}
 </style>
 </head>
@@ -361,15 +365,23 @@ function visibleRoles(){
    fitView frames the solved boxes — so no label collides, truncates, or
    leaves the viewport in ANY state. Nodes then animate (interpolate) from
    their current positions to the solved resting state. */
-let MODE="wide",VW=1240,VH=800;
+let MODE="wide",VW=0,VH=0,panelTopY=0;
 const FS={al:17,as:12,label:14.5,tally:11.5,pos:11.5,rel:11.5};
+function applyFS(){const s=VW<430?{al:15,as:10.5,label:11.5,tally:10.5,pos:11,rel:11}:{al:17,as:12,label:14.5,tally:11.5,pos:11.5,rel:11.5};for(const k in s)FS[k]=s[k]}
+/* The map area is the REAL visible viewport minus what the map must never
+   touch: the wordmark/controls band at the top, and — while the detail
+   panel is open — the panel itself. The panel's area is NOT map area:
+   panelTopY is the panel's measured top edge, and the layout re-solves
+   into the space above it whenever the panel opens, closes, or resizes. */
+function regionTop(){return 56}
+function regionBot(){return panelTopY>0?Math.max(regionTop()+120,panelTopY-10):VH-(VW<430?52:40)}
 const cv=document.getElementById("c"),ctx=cv.getContext("2d");
 function labelLines(n){
   if(n.ghost)return[];
-  if(n.type==="anchor")return n.receded?[{t:n.label,f:FS.al}]:[{t:n.label,f:FS.al},{t:n.sub,f:FS.as}];
+  if(n.type==="anchor")return n.receded?((VW<430&&panelTopY>0)?[]:[{t:n.label,f:VW<430?12:FS.al}]):((focusId&&regionBot()-regionTop()<430)?[{t:n.label,f:FS.al}]:[{t:n.label,f:FS.al},{t:n.sub,f:FS.as}]);
   if(n.type==="position")return[{t:n.label+" · "+n.n+"/10",f:FS.pos}];
   if(n.type==="relation")return[{t:n.label,f:FS.rel}];
-  const L=[{t:n.label||"",f:FS.label}]; if(n.sub)L.push({t:n.sub,f:FS.tally}); return L;
+  const L=[{t:n.label||"",f:FS.label}]; if(n.sub&&!(VW<430&&panelTopY>0))L.push({t:n.sub,f:FS.tally}); return L;
 }
 function textW(t,f){ctx.font=f+"px ui-monospace,monospace";return ctx.measureText(t).width}
 function frameLines(n){ /* in transit an anchor sheds its sub-line: name only
@@ -393,40 +405,42 @@ function solve(){
   ALL.forEach(n=>{n.receded=(n.type==="anchor"&&!!expanded&&n.id!==expanded);n.ghost=false});
   const cx=VW/2;
   const put=(id,x,y,r,dir,alpha)=>{P[id]={x:x,y:y,r:r,dir:dir||"below",alpha:alpha}};
+  const RT=regionTop(),RB=regionBot(),RH=Math.max(RB-RT,120),RCY=RT+RH*.54,NARROW=VW<430;
   if(!expanded){
-    const pos=ANCHOR_SET==="four"?{"A-GC":[.27,.31],"A-CRUX":[.73,.29],"A-CH":[.27,.71],"A-LC":[.73,.69]}:{"A-GC":[.26,.30],"A-CRUX":[.74,.28],"A-LC":[.50,.52],"A-CH":[.26,.74],"A-OFF":[.74,.72],"A-CONV":[.5,.48]};
-    ROOTS.forEach(a=>{const q=pos[a.id]||[.5,.5];put(a.id,q[0]*VW,q[1]*VH,31,"below",1)});
+    const pos=ANCHOR_SET==="four"?(NARROW?{"A-GC":[.30,.16],"A-CRUX":[.70,.39],"A-CH":[.30,.62],"A-LC":[.70,.85]}:{"A-GC":[.27,.31],"A-CRUX":[.73,.29],"A-CH":[.27,.71],"A-LC":[.73,.69]}):{"A-GC":[.26,.30],"A-CRUX":[.74,.28],"A-LC":[.50,.52],"A-CH":[.26,.74],"A-OFF":[.74,.72],"A-CONV":[.5,.48]};
+    ROOTS.forEach(a=>{const q=pos[a.id]||[.5,.5];put(a.id,q[0]*VW,RT+q[1]*RH,31,"below",1)});
   }else{
-    const corners=[[.085,.14],[.915,.14],[.085,.86],[.915,.86]]; let ci=0;
-    ROOTS.forEach(a=>{if(a.id!==expanded){const c=corners[ci++];put(a.id,c[0]*VW,c[1]*VH,focusId?15:19,c[1]<.5?"below":"above",focusId?.45:.55)}});
+    const corners=[[.085,.06],[.915,.06],[.085,.95],[.915,.95]]; let ci=0;
+    ROOTS.forEach(a=>{if(a.id!==expanded){const c=corners[ci++];put(a.id,c[0]*VW,RT+c[1]*RH,focusId?15:19,c[1]<.5?"below":"above",focusId?.45:.55)}});
     const F=byId[expanded], kids=F.children.filter(id=>vis.get(id)==="child"||vis.get(id)==="focus");
     if(focusId&&vis.get(focusId)==="focus"){
-      put(expanded,cx,VH*.115,26,"below",.85);
-      const fn=byId[focusId];
-      put(focusId,cx,VH*.52,baseR(fn)*1.22,"below",1);
+      put(expanded,cx,RT+RH*.06,NARROW?22:26,"below",.85);
+      const fn=byId[focusId], FCY=RT+RH*.57;
+      put(focusId,cx,FCY,baseR(fn)*1.22,"below",1);
       const dv=[...delveSet(focusId),...(deepId===focusId?[...deepSet(focusId)]:[])].filter((v,i,a)=>a.indexOf(v)===i&&vis.get(v)==="delve");
-      const Rd=Math.min(Math.min(VW,VH)*.34,Math.max(Math.min(VW,VH)*.26,dv.length*34));
+      const Rd=Math.min(Math.min(VW,RH)*.36,Math.max(Math.min(VW,RH)*.27,dv.length*34));
       dv.forEach((id,i)=>{const n=byId[id];const a=-Math.PI/2+i*(Math.PI*2/Math.max(dv.length,1));
-        const x=cx+Math.cos(a)*Rd*1.12,y=VH*.52+Math.sin(a)*Rd*.92;
+        const x=cx+Math.cos(a)*Rd*1.12,y=FCY+Math.sin(a)*Rd*.92;
         const dir=Math.abs(Math.cos(a))>Math.abs(Math.sin(a))?(Math.cos(a)<0?"left":"right"):(Math.sin(a)<0?"above":"below");
-        put(id,x,y,baseR(n)*.92,dir,.96)});
+        put(id,x,y,baseR(n)*(dv.length>=7?.85:.92),dir,.96)});
       const sibs=kids.filter(id=>id!==focusId);
       if(deepId===focusId)sibs.forEach(id=>byId[id].ghost=true); /* in the debate layer the siblings are backdrop — shapes, no label boxes */
-      const Rs=Rd+Math.min(VW,VH)*.17;
+      const Rs=Rd+Math.min(VW,RH)*.17;
       sibs.forEach((id,i)=>{const n=byId[id];const a=-Math.PI/2+(i+.5)*(Math.PI*2/Math.max(sibs.length,1));
-        const x=cx+Math.cos(a)*Rs*1.12,y=VH*.52+Math.sin(a)*Rs*.92;
+        const x=cx+Math.cos(a)*Rs*1.12,y=FCY+Math.sin(a)*Rs*.92;
         const dir=Math.abs(Math.cos(a))>Math.abs(Math.sin(a))?(Math.cos(a)<0?"left":"right"):(Math.sin(a)<0?"above":"below");
         put(id,x,y,baseR(n)*.72,dir,.6)});
     }else{
-      put(expanded,cx,VH*.155,35,"below",1);
+      put(expanded,cx,RT+RH*.10,NARROW?21:35,"below",1);
       const n=kids.length;
-      const cols=n<=1?1:n===4?(MODE==="wide"?4:2):n<=6?3:n<=9?3:5;
-      const rows=Math.ceil(n/cols), cellW=VW*.88/cols, cellH=Math.min(185,(VH*.60)/rows);
-      const gx=cx-((cols-1)*cellW)/2, gy=VH*.60-((rows-1)*cellH)/2;
+      const cols=n<=1?1:n===4?(MODE==="wide"?4:2):n<=6?(NARROW?2:3):n<=9?3:(NARROW?3:5);
+      const rows=Math.ceil(n/cols), cellW=VW*.88/cols, cellH=Math.min(170,(RH*(RH<380?.78:.70))/rows);
+      const gx=cx-((cols-1)*cellW)/2, gy=RT+RH*.585-((rows-1)*cellH)/2;
+      const kScale=(NARROW?(n>8?.78:.82):1)*(RH<380?.9:1);
       kids.forEach((id,i)=>{const node=byId[id];const col=i%cols,row=(i/cols)|0;
         /* last row centred when it is short */
         const inRow=Math.min(cols,n-row*cols), off=(cols-inRow)*cellW/2;
-        put(id,gx+col*cellW+off,gy+row*cellH,baseR(node),"below",1)});
+        put(id,gx+col*cellW+off,gy+row*cellH,baseR(node)*kScale,"below",1)});
     }
   }
   /* relaxation — label boxes are obstacles; deterministic order & count */
@@ -453,7 +467,7 @@ function solve(){
     }
     ids.forEach(id=>{const p=P[id],b=labelBox(byId[id],p.x,p.y,p.r,p.dir);
       if(b.x0<8)p.x+=8-b.x0; if(b.x1>VW-8)p.x-=b.x1-(VW-8);
-      if(b.y0<8)p.y+=8-b.y0; if(b.y1>VH-8)p.y-=b.y1-(VH-8)});
+      if(b.y0<RT)p.y+=RT-b.y0; if(b.y1>RB)p.y-=b.y1-RB});
     if(worst<=0.5){ /* the clamp itself can push a node back into a neighbour —
        a state is solved only when verified AFTER clamping */
       let w2=0;
@@ -483,16 +497,17 @@ function fitView(P){
     if(px===undefined)return; const b=labelBox(n,px,py,pr,pd||"below");
     x0=Math.min(x0,b.x0);y0=Math.min(y0,b.y0);x1=Math.max(x1,b.x1);y1=Math.max(y1,b.y1);any=true });
   if(!any)return;
-  const reserve=detailOpen?Math.min(H()*.36,330):64;
+  /* frame the solved boxes inside the map area only — never under the
+     wordmark/controls band, never behind the detail panel */
+  const RT=regionTop(),RB=regionBot(),AH=Math.max(RB-RT,80);
   const bw=Math.max(x1-x0,10), bh=Math.max(y1-y0,10);
-  view.k=Math.min(1.3,(W()-20)/bw,(H()-16-reserve)/bh);
+  view.k=Math.min(1,(W()-16)/bw,AH/bh);
   view.x=(W()-bw*view.k)/2-x0*view.k;
-  view.y=8+((H()-8-reserve-bh*view.k)/2)-y0*view.k;
+  view.y=RT+(AH-bh*view.k)/2-y0*view.k;
 }
 function resize(){const d=Math.min(devicePixelRatio||1,2);cv.width=W()*d;cv.height=H()*d;ctx.setTransform(d,0,0,d,0,0);
-  const m=(innerHeight>innerWidth*1.02)?"tall":"wide";
-  VW=m==="tall"?840:1240; VH=m==="tall"?1360:800;
-  if(m!==MODE){MODE=m;solve()} else fitView()}
+  const nw=W(),nh=H(),m=(nh>nw*1.02)?"tall":"wide";
+  if(nw!==VW||nh!==VH||m!==MODE){VW=nw;VH=nh;MODE=m;applyFS();if(detailOpen&&!detail.hidden)panelTopY=detail.offsetTop;solve()} else fitView()}
 addEventListener("resize",resize);
 
 /* ============ DRAW ============ */
@@ -542,9 +557,10 @@ function relaxFrame(){
         if(ox<oy){const s=(A.cx<=B.cx?-1:1)*(ox+1);A.cx+=s*(mb/tot);B.cx-=s*(ma/tot)}
         else{const s=(A.cy<=B.cy?-1:1)*(oy+1);A.cy+=s*(mb/tot);B.cy-=s*(ma/tot)} }
     }
+    const RT=regionTop(),RB=regionBot();
     vis.forEach(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));
       if(b.x0<4)n.cx+=4-b.x0; if(b.x1>VW-4)n.cx-=b.x1-(VW-4);
-      if(b.y0<4)n.cy+=4-b.y0; if(b.y1>VH-4)n.cy-=b.y1-(VH-4)});
+      if(b.y0<RT)n.cy+=RT-b.y0; if(b.y1>RB)n.cy-=b.y1-RB});
     if(worst<=0.5){ /* verify after clamping, same rule as the solver */
       let w2=0;
       for(let i=0;i<vis.length;i++)for(let j=i+1;j<vis.length;j++){
@@ -635,13 +651,13 @@ function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function openDetail(n){
   selected=n;hint.style.opacity=0;detail.hidden=false;detailOpen=true;
   let h='<button id="closeBtn" aria-label="Close detail">×</button><div class="kicker" style="color:'+nodeColor(n)+'">'+KINDNAME[n.type]+'</div><h2>'+esc(n.title)+'</h2>';
-  if(n.type==="anchor"){h+='<p>'+esc(n.text)+'</p><p class="meta">IN THIS FAMILY —</p>'+n.children.map(id=>{const c=byId[id];return '<p>'+esc(c.label||c.title)+(c.sub?' — '+esc(c.sub):'')+'</p>'}).join('')+'<p class="meta">Tap the anchor again to collapse the family back into the small set.</p>'}
+  if(n.type==="anchor"){h+='<p>'+esc(n.text)+'</p><p class="meta">IN THIS FAMILY — TAP A ROW TO GO TO IT</p>'+n.children.map(id=>{const c=byId[id];return '<button type="button" class="famrow" data-tap="'+id+'"><span>'+esc(c.label||c.title)+(c.sub?' <small>— '+esc(c.sub)+'</small>':'')+'</span><span class="chev">›</span></button>'}).join('')+'<p class="meta">Tap the anchor again to collapse the family back into the small set.</p>'}
   else if(n.type==="verse"){h+='<blockquote>“'+esc(n.text)+'”</blockquote>';
     const rels=NODES.filter(r=>r.type==="relation"&&relAdj[r.id].has(n.id));
     if(rels.length)h+='<p class="meta">EMBEDDED RELATIONS — '+rels.map(r=>esc(r.title)).join(' · ')+'</p><p class="meta">The relations surface around the focused verse on the map.</p>'}
   else if(n.type==="sect"){h+='<p class="meta">'+esc(n.desk)+'</p><p><em>'+esc(n.creed)+'</em></p><dl><dt>CRUX I</dt><dd>'+esc(n.c1)+'</dd><dt>CRUX II</dt><dd>'+esc(n.c2)+'</dd><dt>CRUX III</dt><dd>'+esc(n.c3)+'</dd><dt>GLOSSES</dt><dd>'+esc(n.gloss)+'</dd></dl><p class="meta">HOLY OFFICE —</p><p>“'+esc(n.verdict)+'”</p>';
     const held=NODES.filter(x=>x.type==="position"&&x.sects.indexOf(n.id)>=0).sort((a,b)=>b.n-a.n);
-    if(held.length)h+='<p class="meta">POSITIONS HELD — SURFACED AROUND THE CHURCH ON THE MAP</p>'+held.map(p=>'<p>'+esc(p.label)+' — '+p.n+' of 10 · '+esc(byId[p.crux].label||byId[p.crux].title)+'</p>').join('')}
+    if(held.length)h+='<p class="meta">POSITIONS HELD — SURFACED AROUND THE CHURCH ON THE MAP · TAP TO GO</p>'+held.map(p=>'<button type="button" class="famrow" data-tap="'+p.id+'"><span>'+esc(p.label)+' <small>— '+p.n+' of 10 · '+esc(byId[p.crux].label||byId[p.crux].title)+'</small></span><span class="chev">›</span></button>').join('')}
   else if(n.type==="lesser")h+='<blockquote>“'+esc(n.text)+'”</blockquote><p>'+esc(n.gloss)+'</p><p><em>'+esc(n.doctrine)+'</em></p><p class="meta">'+esc(n.source)+'</p>';
   else if(n.type==="lsub"){h+='<p>'+esc(n.text)+'</p>'+n.sections.map(function(s){let o='<p class="meta">'+esc(s.h)+'</p>';if(s.q)o+='<blockquote>“'+esc(s.q)+'”</blockquote>';if(s.list)o+=s.list.map(function(li){return '<p>'+esc(li)+'</p>'}).join('');if(s.note)o+='<p>'+esc(s.note)+'</p>';return o}).join('')}
   else if(n.type==="gnostic"){h+='<p>'+esc(n.text)+'</p><p>'+esc(n.replaces)+'</p><p class="meta">READING (implementation, labelled as such; her words govern where they speak):</p>'+n.reading.map(function(r){return '<p>'+esc(r)+'</p>'}).join('')+'<p class="meta">'+esc(n.filed)+'</p>'}
@@ -649,17 +665,22 @@ function openDetail(n){
   else h+='<p>'+esc(n.text)+'</p>';
   if(n.verdict)h+='<p class="meta">HOLY OFFICE · SESSION 2 —</p><p>“'+esc(n.verdict)+'”</p>';
   const subs=NODES.filter(function(x){return x.type==="position"&&x.crux===n.id}).sort(function(a,b){return b.n-a.n});
-  if(subs.length)h+='<p class="meta">POSITIONS BY SUBSCRIPTION — SURFACED AROUND THE FOCUSED NODE</p>'+subs.map(function(p){return '<p>'+esc(p.label)+' — '+p.n+' of 10</p>'}).join('');
+  if(subs.length)h+='<p class="meta">POSITIONS BY SUBSCRIPTION — SURFACED AROUND THE FOCUSED NODE · TAP TO GO</p>'+subs.map(function(p){return '<button type="button" class="famrow" data-tap="'+p.id+'"><span>'+esc(p.label)+' <small>— '+p.n+' of 10</small></span><span class="chev">›</span></button>'}).join('');
   if(n.id==="L0"){const s2=NODES.filter(function(x){return x.type==="position"&&x.fam==="s2"}).sort(function(a,b){return b.n-a.n});
-    if(s2.length)h+='<p class="meta">SESSION 2 POSITIONS —</p>'+s2.map(function(p){return '<p>'+esc(p.label)+' — '+p.n+' of 10 · '+esc(byId[p.crux].label||"")+'</p>'}).join('')}
+    if(s2.length)h+='<p class="meta">SESSION 2 POSITIONS — TAP TO GO</p>'+s2.map(function(p){return '<button type="button" class="famrow" data-tap="'+p.id+'"><span>'+esc(p.label)+' <small>— '+p.n+' of 10 · '+esc(byId[p.crux].label||"")+'</small></span><span class="chev">›</span></button>'}).join('')}
   if(n.type!=="anchor"&&(deepSet(n.id).size||n.type==="crux"||n.type==="lcrux"||n.type==="llaw"))
     h+='<button id="delveBtn">'+(deepId===n.id?'Return to the surface':'Delve deeper — debate threads')+'</button>';
-  body.innerHTML=h;requestAnimationFrame(()=>detail.classList.add("open"));
-  fitView();
+  body.innerHTML=h;
+  panelTopY=detail.offsetTop; /* the panel is laid out now (still fading in):
+     measure where its top edge sits, then re-solve the map into the space
+     above it — an expanded family fans out over the panel's ground no more */
+  solve();
+  requestAnimationFrame(()=>detail.classList.add("open"));
   document.getElementById("closeBtn").onclick=closeDetail;
+  body.querySelectorAll("[data-tap]").forEach(function(b){b.onclick=function(){const t=byId[b.getAttribute("data-tap")];if(t)tapNode(t)}});
   const db=document.getElementById("delveBtn");if(db)db.onclick=function(){deepId=deepId===n.id?null:n.id;solve();openDetail(n)};
 }
-function closeDetail(){selected=null;deepId=null;detailOpen=false;detail.classList.remove("open");detail.hidden=true;fitView()}
+function closeDetail(){selected=null;deepId=null;detailOpen=false;panelTopY=0;detail.classList.remove("open");detail.hidden=true;solve()}
 function tapNode(n){
   if(!n){focusId=null;deepId=null;solve();closeDetail();return}
   if(n.type==="anchor"){
@@ -696,8 +717,7 @@ document.getElementById("btnAll").onclick=()=>{fitView()};
 /* ============ INIT & PROBE API ============
    __graph exists so the page can be verified the way it is used: every
    interactive state driven and captured, not just the at-rest map. */
-ALL.forEach(n=>{n.cx=VW/2;n.cy=VH/2;n.cr=10;n.ca=0;n.tx=VW/2;n.ty=VH/2;n.tr=10;n.ta=0;n.dir="below"});
-MODE=(innerHeight>innerWidth*1.02)?"tall":"wide"; VW=MODE==="tall"?840:1240; VH=MODE==="tall"?1360:800;
+ALL.forEach(n=>{n.cx=innerWidth/2;n.cy=innerHeight/2;n.cr=10;n.ca=0;n.tx=innerWidth/2;n.ty=innerHeight/2;n.tr=10;n.ta=0;n.dir="below"});
 resize(); solve(); loop();
 window.__graph={
   expand:function(id){expanded=id;focusId=null;deepId=null;solve()},
