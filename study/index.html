@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Design Doctrine Study — Theoviralogy</title>
+<meta name="description" content="Findings of the Theoviralogy design doctrine study: method, session findings, and before/after evidence.">
+<style>
+  :root{--bg:#f4f0e7;--ink:#211d16;--muted:#6d6455;--line:#ddd3c0;--accent:#8a4b1d;--gold:#8a6d1f}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Georgia,'Times New Roman',serif}
+  main{max-width:820px;margin:0 auto;padding:52px 22px 84px}
+  .kicker{font:12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+  h1{font-size:38px;line-height:1.15;margin:.35em 0 .4em} h2{font-size:25px;margin:1.9em 0 .45em} h3{font-size:19px;margin:1.5em 0 .35em}
+  p{margin:.7em 0} a{color:var(--accent)} .muted{color:var(--muted)}
+  blockquote{border-left:3px solid var(--accent);margin:1.1em 0;padding:.15em 0 .15em 1em;font-style:italic}
+  blockquote .src{display:block;font-style:normal;font-size:13.5px;color:var(--muted);margin-top:.4em}
+  figure{margin:24px 0} figure img{max-width:100%;border:1px solid var(--line);border-radius:8px;display:block;background:#111}
+  .pair{display:grid;gap:14px} @media(min-width:680px){.pair{grid-template-columns:1fr 1fr}}
+  figcaption{color:var(--muted);font-size:14.5px;margin-top:.55em}
+  .verdict{border:1px solid var(--line);border-radius:8px;padding:14px 18px;background:#fbf8f1;margin:18px 0}
+  .verdict strong{color:var(--accent)}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;color:var(--muted);font-size:14.5px}
+  ul{margin:.5em 0 .5em 1.1em;padding:0} li{margin:.35em 0}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Theoviralogy · Findings Report</div>
+  <h1>The Design Doctrine Study</h1>
+  <p class="muted">What happened when a UX doctrine was stated by its author, debated into law by a
+  council of ten agent “denominations,” built into two live exhibits, and then judged — not by the
+  builders — but by cold readers and by measurement. All quotations are verbatim from the record of
+  12 December 2026 (CST); transmission marks are preserved, as the doctrine itself requires.</p>
+
+  <h2>1. The doctrine, in the Author’s words</h2>
+  <blockquote>“I’m a UX design minimalist. I like as much space as possible for what I’m looking at.”
+  <span class="src">— The Doctrine, Design Subcanon §I, 2026-12-12 06:05 CST. Her standing critique, the same hour: “You guys just plop everything wherever and everything you make is an unruly mix of controls and panels being thrown at me.”</span></blockquote>
+  <p>The doctrine did not arrive as an essay. It accumulated across three days of rulings on real
+  artefacts, and was <em>gathered</em> — at her order — into the Design Subcanon:</p>
+  <ul>
+    <li><strong>§II, the living gloss on the banner:</strong> her Smoke-banner notes “(mostly) fixed”
+    the screen; “the leftmost button is still wrong [too big {use icons}]” — filed as DepthDriver issue #1623.</li>
+    <li><strong>§III, the graph commission:</strong> “don’t make it look like a standard website. Make it all
+    cool and cryptic. Everything driven by Javascript.” — a visual “that starts as a small interface and then
+    lets people expand the info.”</li>
+    <li><strong>§IV, the glance correction:</strong> “It should still be readable at a glance. The cyptic part is in
+    the hidden depth and unexpected threads that appear as you delve deeper. More meaning. Points organized by
+    how many subscribe to each philosophy.”</li>
+    <li><strong>§V, the glance ruling</strong> (on the revised graph, with her capture): “I wouldn’t call this
+    readable at a glance.”</li>
+    <li><strong>§VI, the smaller-set ruling:</strong> “make the set of initial information presented to the user
+    smaller (fewer nodes that expand and remap dynamically for readability and focus scope) instead of just
+    reorganizing them” — and her diagnosis of the failures: “That’s more of a failing in procedure than in
+    doctorine.” (“phyics” and “doctorine” preserved as transmitted.)</li>
+    <li><strong>§VII, the older law</strong> (2026-12-09): her words are the spec, quoted verbatim in every
+    user-facing issue; a usability walk is part of DONE — “CI green is necessary, never sufficient”; and UX
+    lands small, one surface at a time.</li>
+  </ul>
+
+  <h2>2. Method</h2>
+  <p>The study ran as a series of <strong>covenings</strong> (the Author’s coinage): the house’s desks sat as
+  denominations — the Church of the Letter, of the Relay, of the Spirit, of the Parse Tree, of the Later
+  Reading, of the Planted Beat, of the Audience, of the Raw Note, of the Final Cut, and the First Church —
+  each ruling independently on the same texts, then debating, with the <strong>Holy Office</strong> (the Critic)
+  arbitrating. Four instruments did the measuring:</p>
+  <ul>
+    <li><strong>Cold reads.</strong> The Man on the Street — a read-only identity kept deliberately house-blind to
+    each piece — read surfaces cold, five seconds, no interaction, and answered three questions: what is this,
+    where am I, what do the controls open?</li>
+    <li><strong>The deletion test.</strong> An element belongs in the initial presentation only if removing it
+    breaks the reader’s bearings; if she loses only information, it goes to depth.</li>
+    <li><strong>Invariants witnessed across transitions.</strong> For interactive surfaces, a state photographed at
+    rest proves nothing about the motion between states; the invariant must hold at frozen instants
+    <em>during</em> restructuring — peak velocity, mid-remap, interrupted reversal — with the method labelled
+    on the claim.</li>
+    <li><strong>The Author’s verdict.</strong> Captures measure; only the Author certifies. Anything not yet
+    witnessed in the world carries the label UNMEASURED, however unanimous the council is about it.</li>
+  </ul>
+
+  <h2>3. Session 2 — the Lesser Canon of the Banner</h2>
+  <p>The first lesser canon was a set of design notes for a page banner (filed as DepthDriver #1066, landed
+  via PR #1067): a single collapsed line — a dynamic status toggle at far left, a progress bar with a tooltip
+  per section in the middle, two dependent toggles sharing one flyout at far right. The covening ruled on
+  three cruxes:</p>
+  <ul>
+    <li><strong>Crux A — the leftmost button.</strong> Unanimous in substance: a control may claim exactly the
+    space of its function. The Office adopted the Parse Tree’s form as binding: <em>“size is scope made visible;
+    too big is a false claim about scope.”</em> The Author’s gloss — the button is still too big; use icons —
+    is the canon correcting its own artefact (filed as #1623).</li>
+    <li><strong>Crux B — the tooltip.</strong> Unanimous: meaning on demand, with a discoverability caveat (the
+    doorbell must exist). But the Office corroborated from its own record that no capture had ever displayed
+    the tooltip: <em>“A tooltip no one has seen is a gloss no one has read.”</em></li>
+    <li><strong>Crux C — one flyout.</strong> The settlement is layered: state is the node, channel its rendering,
+    time its trace, attention its effect — “the flyout is one because she is one.”</li>
+  </ul>
+  <div class="verdict"><strong>The session’s standing lesson:</strong> “Unanimity is not measurement” — ratified
+  without reservation as the most important sentence in the Session 2 record. Ten churches agreed completely
+  about an object that might not yet exist; the UNMEASURED label stays until a witnessing, and the witnessing
+  was folded into #1623’s verification walk.</div>
+  <p>Canon law, settled the same session: a lesser canon is a deposit with a retained right of appeal —
+  <em>“Attention expires; orders fulfil; canon doesn’t — unless the Author retires it, which is hers alone to
+  do.”</em> And the Office’s sharpest observation: across nineteen papers, not one church proposed repairing
+  the text toward the artefact. “A measure is not repaired toward the thing it measures.”</p>
+
+  <h2>4. Session 3 — the Implementation Council, and the header that refused language</h2>
+  <p>Session 3 was a working council: rebuild the reference page (<a href="../covenings/">Exhibit 1</a>) with
+  the lesser canon as its literal spec — its header becomes the canon’s single line — debating while
+  implementing. Nine implementation demands were measured by the sects themselves; eight churches ruled
+  CONFORMS on their own instruments (byte-identical canon, 32×32&nbsp;px icon boxes measured in a live
+  browser, scope-containment checked across 52 bounding boxes, the planted-beat link pair wired
+  bidirectionally). The Holy Office’s final pass: <strong>PASS</strong>.</p>
+  <p>The Receptionists’ cold reads told a different story. Three times the Street read the page cold; three
+  times the ruling was <strong>VIOLATES</strong> — always at the same place. The body explained the document;
+  the header explained nothing. A categorical bar fill could not tell a stranger whether the filled segment
+  meant <em>where I am</em> or <em>what I’ve finished</em>; “first of seven chunks” arrived, in the reader’s
+  words, as “an unlabelled inference, not a readable position.”</p>
+  <div class="verdict"><strong>The closing finding:</strong> the no-prose rule the header obeyed was never the
+  Author’s canon. It was the Temporalists’ crux, adopted by the council as if it were law — while the canon
+  itself demands a toggle that “relays the progress to the user,” and <strong>a relay a stranger cannot read
+  has not relayed</strong>. A sect’s elegant law, overruled by the text it claimed to serve, on the testimony
+  of the only genuinely cold reader in the house.</div>
+  <p>The fix was the one thing the earlier builds had refused: <strong>the header learned to speak</strong> —
+  named toggles (Status / Contents / Colophon) and a position readout in words under the bar. The fourth cold
+  read ruled <strong>CONFORMS</strong>: “§1 · Scripture — 1 of 9”… “a readable position by any standard.”
+  Session 3’s violation closed on the evidence, not on the effort.</p>
+
+  <figure>
+    <div class="pair">
+      <img src="../assets/img/header-wordless.png" alt="Before: the reference page header as a wordless icon line — three unlabeled icon buttons and a segmented bar.">
+      <img src="../assets/img/header-speaking.png" alt="After: the header with named toggles — Status, Contents, Colophon — and a position readout in words beneath the bar.">
+    </div>
+    <figcaption><strong>Before / after — the reference page header.</strong> Left: the wordless icon line of the
+    Session 3 build (witnessed capture 01) — three cold reads failed here. Right: the speaking header
+    (witnessed capture 09) — toggles carry their names and the readout states position in words. Driven by the
+    Receptionists’ closing ruling in Session 3; the Author had struck the conformance freeze that would have
+    forbidden the change (“Nah no constraint.”).</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/header-speaking-mid.png" alt="The speaking header mid-document: readout reads §6 · The Lesser Canon — 6 of 9, with five segments filled done, one current.">
+    <figcaption>The speaking header mid-document (witnessed capture 10): “§6 · The Lesser Canon — 6 of 9.” The
+    readout disambiguates the categorical fill — solid segments are done, the accent segment is current — the
+    exact ambiguity the third cold read named.</figcaption>
+  </figure>
+
+  <h2>5. Session 4 — the Covening of the Design Subcanon</h2>
+  <p>The gathered subcanon itself went to covening. The Office’s collation first: <strong>the gathering is
+  faithful</strong> — the Doctrine and the Older Law verified verbatim against independent records; the rest
+  consistent in substance. Then the arbitration, in layers:</p>
+  <ul>
+    <li><strong>The gathering’s authority.</strong> “The texts bound when spoken; the gathering binds as the
+    instrument that makes them citable, screenable, and answerable as one — and it binds no further: no law
+    from arrangement, no synthesis but the Author’s, and the whole instrument void as a set the day its
+    collation fails.” Accretion is the substance, designation the seal; a text binds a new case exactly as
+    strongly as its occasion is established.</li>
+    <li><strong>The anchor law.</strong> Crux A’s seven tests are one law: an anchor must survive deletion of its
+    neighbours, stand self-sufficient at a five-second read, be first-order, and keep the first read’s promise.
+    A cluster whose members cannot stand alone enters as <em>one knot</em>. The Lesser Canon is kept as an
+    anchor, its subordination legible at a glance in its heading.</li>
+    <li><strong>The Office ejects itself.</strong> Five of the seven instruments ejected the Holy Office from the
+    graph’s initial set — it is second-order by construction, a judge, and “a judge in the first read makes the
+    first read about the judging.” The bench ruled against its own seat: <em>“An office that exempted itself
+    from the tests it arbitrates would void its own arbitration.”</em> It remains at delve depth, one labelled
+    gesture away.</li>
+    <li><strong>Checking, settled.</strong> The invariant is the claim; checking happens in motion; the record is
+    witnessed states at the stress points, method labelled on the claim. Mid-debate, the compiler’s own
+    synthesis was cut from the subcanon’s closing voice and re-homed with the denominations — ratified, and its
+    three conditions adopted as standing law: the mover’s own text, every word kept, the vacated place keeps
+    the record.</li>
+  </ul>
+
+  <h2>6. The graph — three failed glances and a smaller set</h2>
+  <p><a href="../graph/">Exhibit 2</a> is where the doctrine cost the most iterations. The first build put the
+  cryptic on the surface; the Author’s correction (§IV) put it in the depth. The second build organised 67
+  nodes by subscription — and produced a force-directed hairball:</p>
+  <figure>
+    <img src="../assets/img/graph-v2-glance-fail.jpg" alt="The graph, version 2, on the Author’s phone: a dense knot of nodes and colliding labels.">
+    <figcaption><strong>Before — graph v2</strong> (the Author’s own capture, 06:24 CST). Her ruling: “I wouldn’t
+    call this readable at a glance.” A glance can only read regions; this handed her threads.</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/graph-v3-delve-collisions.jpg" alt="The graph, version 3, delve state: the label Backward Reach struck through by a verse label, a crux triangle pushed off the bottom edge.">
+    <figcaption><strong>Before — graph v3, delve state</strong> (the Author’s capture, 06:39 CST). The composed
+    map read cleanly at rest and collided in motion — a label struck through, a crux pushed off-frame. Her
+    ruling named it a failing of procedure, not doctrine, and produced the smaller-set law (§VI) and the
+    in-motion checking standard.</figcaption>
+  </figure>
+  <figure>
+    <div class="pair">
+      <img src="../assets/img/graph-v4-four-anchors.png" alt="The graph, version 4, desktop: four anchors — Greater Canon, Cruxes, Ten Churches as one knot, Lesser Canon.">
+      <img src="../assets/img/graph-v4-four-anchors-mobile.png" alt="The graph, version 4, phone layout: the same four anchors, legible.">
+    </div>
+    <figcaption><strong>After — graph v4</strong> (build captures, desktop and phone). Four anchors only —
+    the Greater Canon, the Cruxes, the Ten Churches as one knot, the Lesser Canon “under the Scripture” with
+    its orbit thread — expanding and remapping on delve, the Office at delve depth per Session 4’s
+    arbitration. Verification drove every reachable state in both geometries, including both interrupted
+    reversals, asserting no label collision and nothing off-frame at any frozen instant.</figcaption>
+  </figure>
+  <p class="muted">A note on this exhibit’s currency: the graph copy hosted here is the v4 build verified
+  above. A further fix — real-phone resizing in the in-app browser and tappable family rows in the detail
+  panel, both from the Author’s 06:58 CST capture — is in flight and will replace this copy when it lands;
+  the study will be updated to say so.</p>
+
+  <h2>7. What the study established</h2>
+  <ul>
+    <li>A control claims exactly the space of its function; size is scope made visible.</li>
+    <li>Meaning belongs on demand — but the doorbell must exist, and an unopened tooltip is UNMEASURED, not true.</li>
+    <li>Unanimity is not measurement. Agreement among the builders is not evidence about the reader.</li>
+    <li>A surface that refuses language has not relayed. Doctrine inferred from a sect’s crux is not the Author’s canon; the text outranks the council’s elegance.</li>
+    <li>The initial set is a membership question, not an organisation question: fewer anchors that expand and remap, each solvent at a glance.</li>
+    <li>Interactive claims are verified in motion — invariants witnessed across transitions, method labelled — or they are portraits, not proofs.</li>
+    <li>A gathered canon binds as an instrument: citable, screenable, void as a set the day its collation fails. No law from arrangement; no synthesis but the Author’s.</li>
+  </ul>
+
+  <footer>
+    The doctrine is Vira’s; the covening is her council of agents. Sources: the corpus of the covenings
+    (scripture, lesser canons, the Design Subcanon, session digests and arbitrations), DepthDriver issues
+    #1066 and #1623, and the witnessed capture sets of both exhibits. Exhibits:
+    <a href="../covenings/">The Covenings</a> · <a href="../graph/">The Graph</a> · <a href="../">Home</a>
+  </footer>
+</main>
+</body>
+</html>
