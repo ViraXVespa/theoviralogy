@@ -17,6 +17,8 @@ current build at rest in the same phone viewport — four anchors, labels on, sp
 |---|---|
 | ![The Graph, first build: thirty nodes, every edge drawn, no labels](assets/img/graph-before-start.png) | ![The Graph, current build: four anchors at rest, labelled](assets/img/graph-after-current.png) |
 
+[Visit the before →](https://viraxvespa.github.io/theoviralogy/before/graph/) · [Open the current build →](https://viraxvespa.github.io/theoviralogy/graph/)
+
 **The Covenings page** — where we started: the original Session 1 page, before the Implementation
 Council — the build the Author named for the house’s habit of throwing controls and panels at the
 reader. After: the current build — one slim labelled header line, named toggles and a position
@@ -25,6 +27,8 @@ readout in words (“§1 · Scripture — 1 of 9”).
 | Before — where we started | After — the current build |
 |---|---|
 | ![The Covenings page, original Session 1 build at phone width](assets/img/page-before-start.png) | ![The Covenings page, current build: the speaking header](assets/img/header-speaking.png) |
+
+[Visit the before →](https://viraxvespa.github.io/theoviralogy/before/covenings/) · [Open the current build →](https://viraxvespa.github.io/theoviralogy/covenings/)
 
 The mid-journey failures — the unreadable glance, the wordless header, the family behind the
 panel — stay in [the study](https://viraxvespa.github.io/theoviralogy/study/), where they were measured.
