@@ -61,6 +61,9 @@ a.famrow{text-decoration:none}
 #beatrow[hidden]{display:none}
 #beatCaption{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.5;overflow-wrap:break-word}
 #beatCaption b{color:#cfc4f5;font-weight:400;display:block;line-height:1.5;overflow-wrap:break-word}
+#beatCaption span{display:block;color:var(--dim);line-height:1.5;overflow-wrap:break-word}
+#beatCaption.monument b{color:var(--gold)}
+#beatCaption.monument span{color:var(--ink)}
 #beatSlider{flex:2 1 200px;accent-color:#b7a6e8;height:34px;cursor:pointer;min-width:120px}
 #btnBeatClose{background:transparent;border:1px solid rgba(255,255,255,.18);color:var(--dim);width:30px;height:30px;border-radius:50%;cursor:pointer;flex:none;font-size:13px}
 @media(max-width:600px){#beatCaption{font-size:11px;flex:1 1 100%;order:2}#beatSlider{flex:1 1 100%;order:1;height:36px;min-width:0}}
@@ -444,6 +447,9 @@ function timeVis(id){const n=byId[id];if(!n)return false;
   /* in a session view, that session's own records are gated by the
      progression stage: a position is absent before the stage it was filed */
   if(sessionView!==null&&n.tIntro===sessionView&&n.tIntro===timeIdx&&effProg()<iStageOf(n))return false;
+  if(typeof evCur!=="undefined"&&evCur!==null&&n.evIntro!==undefined&&n.evIntro>evCur)return false;
+  /* during playback the event ledger gates: a record exists only from
+     the beat that introduced it — the accretion, piece by piece */
   return true}
 /* ============ SESSIONS — how each Covening played out ============
    One record per Covening: its specimen, its cruxes, where the churches
@@ -1080,6 +1086,7 @@ function nodeColor(n){return n.type==="anchor"?n.color:n.type==="position"?(n.fa
 function edgeOn(e){
   if(e.tIntro!==undefined&&e.tIntro>timeIdx)return 0; /* a thread introduced after the selected stop does not exist yet at that stop */
   if(e.iStage!==undefined&&sessionView!==null&&e.tIntro===sessionView&&effProg()<e.iStage)return 0; /* nor before its stage in the session's progression */
+  if(typeof evCur!=="undefined"&&evCur!==null&&e.evIntro!==undefined&&e.evIntro>evCur)return 0; /* nor before its event in the ledger */
   const A=byId[e.a],B=byId[e.b]; if(!A||!B||A.ta<.05||B.ta<.05)return 0;
   const m=Math.min(A.ta,B.ta);
   switch(e.kind){
@@ -1276,6 +1283,14 @@ function draw(){
       if(p<.18){ctx.globalAlpha=(1-p/.18)*.5;ctx.beginPath();ctx.arc(A.cx,A.cy,A.cr+3,0,7);ctx.strokeStyle=f.col;ctx.lineWidth=1.4/view.k;ctx.stroke()}
       if(p>.85){ctx.globalAlpha=(p-.85)/.15*.45;ctx.beginPath();ctx.arc(B.cx,B.cy,B.cr+4,0,7);ctx.strokeStyle=f.col;ctx.lineWidth=1.4/view.k;ctx.stroke()}
     }
+    ctx.globalAlpha=1}
+  /* monument halos — a landmark beat rings its subject, once, and the
+     ring decays: a monument is dwell and emphasis, never a strobe */
+  if(typeof halos!=="undefined"&&halos.length){const nowH=performance.now();
+    halos=halos.filter(h=>nowH-h.t0<2000);
+    for(const h of halos){const n=byId[h.id];if(!n||n.ca<.05)continue;const p=(nowH-h.t0)/2000;if(p<0)continue;
+      ctx.globalAlpha=(1-p)*.5;ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+6+p*48,0,7);ctx.strokeStyle=nodeColor(n);ctx.lineWidth=2/view.k;ctx.stroke();
+      ctx.globalAlpha=(1-p)*.28;ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+3+p*30,0,7);ctx.stroke()}
     ctx.globalAlpha=1}
   ALL.forEach(n=>{
     if(n.ca<.02)return;
@@ -1530,48 +1545,132 @@ updateDepthUI();
    time axis or the map pauses instantly; the depth axis is configuration
    and stays live. The playhead scrubs both ways: every beat's state is
    recomputable, so a scrub lands its beat fully rendered. */
-const BEATS=[];
-if(window.__SESSION){const P=PROG[window.__SESSION];const last=P.reached!==undefined?P.reached:P.stages.length-1;
-  for(let s=0;s<=last;s++)BEATS.push({kind:"stage",sess:window.__SESSION,stage:s,label:"Session "+window.__SESSION+" · "+P.stages[s]})}
-else{for(let i=0;i<EVENTS.length;i++){BEATS.push({kind:"canon",time:i,label:EVENTS[i].full});
-  if(i>=1&&i<=6){const P=PROG[i];const last=P.reached!==undefined?P.reached:P.stages.length-1;
-    for(let s=0;s<=last;s++)BEATS.push({kind:"stage",sess:i,stage:s,label:"Session "+i+" · "+P.stages[s]})}}}
+const LEDGER6={"rulings": [{"church": "s-letter"}, {"church": "s-later"}, {"church": "s-spirit"}, {"church": "s-first"}, {"church": "s-beat"}, {"church": "s-raw"}, {"church": "s-parse"}, {"church": "s-audience"}, {"church": "s-cut"}, {"church": "s-relay"}], "crossover": [{"rev": "s-parse", "tgt": "s-letter", "verdict": "CONCUR, with one adoption"}, {"rev": "s-parse", "tgt": "s-later", "verdict": "CONCUR, one remedy demoted"}, {"rev": "s-parse", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole"}, {"rev": "s-parse", "tgt": "s-first", "verdict": "method concurred; one correction ACCEPTED; one prior resisted"}, {"rev": "s-parse", "tgt": "s-beat", "verdict": "CONCUR, with the packet's most uncomfortable sentence adopted"}, {"rev": "s-parse", "tgt": "s-raw", "verdict": "the cut concurred, the retirement DISSENTED"}, {"rev": "s-first", "tgt": "s-letter", "verdict": "CONCUR, with one adoption and one displacement"}, {"rev": "s-first", "tgt": "s-later", "verdict": "CONCUR"}, {"rev": "s-first", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole"}, {"rev": "s-first", "tgt": "s-beat", "verdict": "CONCUR, with a category adopted"}, {"rev": "s-first", "tgt": "s-raw", "verdict": "the cut CONCURRED, the retirement DISSENTED"}, {"rev": "s-first", "tgt": "s-parse", "verdict": "CONCUR, the correction exchange closed both ways"}, {"rev": "s-first", "tgt": "s-audience", "verdict": "CONCUR"}, {"rev": "s-first", "tgt": "s-cut", "verdict": "CONCUR, with their grid adopted"}, {"rev": "s-first", "tgt": "s-relay", "verdict": "REVIEWED as adopted text, custody note honoured"}, {"rev": "s-relay", "tgt": "s-letter", "verdict": "CONCUR, with one adoption and one sharpening"}, {"rev": "s-relay", "tgt": "s-later", "verdict": "CONCUR, the closest kin"}, {"rev": "s-relay", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole, with the method adopted"}, {"rev": "s-relay", "tgt": "s-first", "verdict": "CONCUR in method; a custody entry answered"}, {"rev": "s-relay", "tgt": "s-beat", "verdict": "CONCUR, with two adoptions and a label defended"}, {"rev": "s-relay", "tgt": "s-raw", "verdict": "CONCUR in the cut, DISSENT in the retirement"}, {"rev": "s-relay", "tgt": "s-parse", "verdict": "CONCUR, with two corrections adopted"}, {"rev": "s-relay", "tgt": "s-audience", "verdict": "CONCUR, their category adopted and their sentence seconded"}, {"rev": "s-relay", "tgt": "s-cut", "verdict": "CONCUR, with their grid adopted whole"}, {"rev": "s-cut", "tgt": "s-letter", "verdict": "CONCUR, with one sharpening"}, {"rev": "s-cut", "tgt": "s-later", "verdict": "CONCUR, one remedy cut"}, {"rev": "s-cut", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole; the packet's strongest print"}, {"rev": "s-cut", "tgt": "s-first", "verdict": "frame concurred, one prior resisted"}, {"rev": "s-cut", "tgt": "s-beat", "verdict": "CONCUR, the round's most instructive collision"}, {"rev": "s-cut", "tgt": "s-raw", "verdict": "the cut concurred, the retirement DISSENTED"}, {"rev": "s-cut", "tgt": "s-parse", "verdict": "CONCUR, the measurement spine acknowledged"}, {"rev": "s-cut", "tgt": "s-audience", "verdict": "CONCUR, with their discipline adopted"}, {"rev": "s-cut", "tgt": "s-relay", "verdict": "UNREVIEWED, text outstanding (at writing)"}, {"rev": "s-later", "tgt": "s-letter", "verdict": "CONCUR, with one adoption"}, {"rev": "s-later", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole, their method named as kin"}, {"rev": "s-later", "tgt": "s-first", "verdict": "CONCUR, the correction exchange closed"}, {"rev": "s-later", "tgt": "s-beat", "verdict": "CONCUR, a category adopted, an asterisk carried"}, {"rev": "s-later", "tgt": "s-raw", "verdict": "the cut CONCURRED, the retirement DISSENTED"}, {"rev": "s-later", "tgt": "s-parse", "verdict": "CONCUR, and the edition-naming schism answered"}, {"rev": "s-later", "tgt": "s-audience", "verdict": "CONCUR, whole"}, {"rev": "s-later", "tgt": "s-cut", "verdict": "CONCUR, their grid adopted, their cut of the remedy accepted in placement, held in principle"}, {"rev": "s-later", "tgt": "s-relay", "verdict": "REVIEWED as adopted text, custody honoured, CONCUR"}, {"rev": "s-letter", "tgt": "s-later", "verdict": "CONCUR, their law adopted, one remedy narrowed"}, {"rev": "s-letter", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole, their method adopted"}, {"rev": "s-letter", "tgt": "s-first", "verdict": "CONCUR, one correction ACCEPTED against this church's own ruling, one restatement concurred"}, {"rev": "s-letter", "tgt": "s-beat", "verdict": "CONCUR, two categories adopted"}, {"rev": "s-letter", "tgt": "s-raw", "verdict": "the cut CONCURRED, the retirement DISSENTED"}, {"rev": "s-letter", "tgt": "s-parse", "verdict": "CONCUR, their census adopted as the measurement spine"}, {"rev": "s-letter", "tgt": "s-audience", "verdict": "CONCUR, their category adopted, their sentence seconded"}, {"rev": "s-letter", "tgt": "s-cut", "verdict": "CONCUR, their grid adopted, one residue ANSWERED"}, {"rev": "s-letter", "tgt": "s-relay", "verdict": "REVIEWED as adopted text, custody honoured, its guard adopted"}, {"rev": "s-raw", "tgt": "s-letter", "verdict": "CONCUR, both adoptions taken"}, {"rev": "s-raw", "tgt": "s-later", "verdict": "CONCUR, the closest kin after the Relay"}, {"rev": "s-raw", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole; the walk demanded exists, and it is theirs"}, {"rev": "s-raw", "tgt": "s-first", "verdict": "CONCUR in method; one correction ACCEPTED and adopted"}, {"rev": "s-raw", "tgt": "s-beat", "verdict": "CONCUR, a category adopted, an emphasis corrected"}, {"rev": "s-raw", "tgt": "s-parse", "verdict": "CONCUR, the census acknowledged as the measurement spine"}, {"rev": "s-raw", "tgt": "s-audience", "verdict": "CONCUR, their discipline honoured"}, {"rev": "s-raw", "tgt": "s-cut", "verdict": "CONCUR, their grid adopted, one residue re-denominated"}, {"rev": "s-raw", "tgt": "s-relay", "verdict": "REVIEWED as adopted text, custody honoured \u2014 and the note itself named this round's parable"}, {"rev": "s-spirit", "tgt": "s-letter", "verdict": "CONCUR, with the packet's purest specimen adopted"}, {"rev": "s-spirit", "tgt": "s-later", "verdict": "CONCUR, nearly whole"}, {"rev": "s-spirit", "tgt": "s-first", "verdict": "method CONCURRED; one correction ACCEPTED against this seat; one prior resisted in raw form"}, {"rev": "s-spirit", "tgt": "s-beat", "verdict": "CONCUR, two adoptions, one scope amendment to this seat's own ruling"}, {"rev": "s-spirit", "tgt": "s-raw", "verdict": "the cut CONCURRED, the retirement DISSENTED, on intent grounds"}, {"rev": "s-spirit", "tgt": "s-parse", "verdict": "CONCUR, nearly whole; one caution ACCEPTED and entered"}, {"rev": "s-spirit", "tgt": "s-audience", "verdict": "CONCUR, their category and their sentence adopted"}, {"rev": "s-spirit", "tgt": "s-cut", "verdict": "CONCUR, their grid adopted whole, one item re-denominated"}, {"rev": "s-spirit", "tgt": "s-relay", "verdict": "REVIEWED as adopted text, custody honoured; CONCUR, nearly whole, its guard adopted as law"}, {"rev": "s-beat", "tgt": "s-letter", "verdict": "CONCUR, two adoptions"}, {"rev": "s-beat", "tgt": "s-later", "verdict": "CONCUR, the closest kin on method"}, {"rev": "s-beat", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole; the packet's strongest evidence discipline"}, {"rev": "s-beat", "tgt": "s-first", "verdict": "frame CONCURRED, one correction ACCEPTED against this seat's own ruling"}, {"rev": "s-beat", "tgt": "s-raw", "verdict": "the cut CONCURRED, the retirement DISSENTED"}, {"rev": "s-beat", "tgt": "s-parse", "verdict": "CONCUR, the measurement spine adopted"}, {"rev": "s-beat", "tgt": "s-audience", "verdict": "CONCUR, their category adopted, their sentence seconded"}, {"rev": "s-beat", "tgt": "s-cut", "verdict": "CONCUR, their grid adopted whole"}, {"rev": "s-beat", "tgt": "s-relay", "verdict": "CONCUR, reviewed as adopted text, custody honoured"}, {"rev": "s-audience", "tgt": "s-letter", "verdict": "CONCUR, one adoption, one scope correction joined"}, {"rev": "s-audience", "tgt": "s-later", "verdict": "CONCUR, the closest kin after the Relay"}, {"rev": "s-audience", "tgt": "s-spirit", "verdict": "CONCUR, nearly whole, their method noted as the round's standard"}, {"rev": "s-audience", "tgt": "s-first", "verdict": "CONCUR, the correction exchange closed"}, {"rev": "s-audience", "tgt": "s-beat", "verdict": "CONCUR, the packet's sharpest risk adopted"}, {"rev": "s-audience", "tgt": "s-raw", "verdict": "the cut CONCURRED, the retirement DISSENTED, on this church's home ground"}, {"rev": "s-audience", "tgt": "s-parse", "verdict": "CONCUR, the measurement spine acknowledged, one agreement made explicit"}, {"rev": "s-audience", "tgt": "s-cut", "verdict": "CONCUR, their grid adopted, one residue re-denominated"}, {"rev": "s-audience", "tgt": "s-relay", "verdict": "CONCUR, guard adopted, the custody note entered as evidence"}, {"rev": "s-parse", "tgt": "s-audience", "verdict": "CONCUR, a category and a law adopted", "supp": "S1"}, {"rev": "s-parse", "tgt": "s-cut", "verdict": "CONCUR, the grid and the sharpest Smoke cut adopted", "supp": "S1"}, {"rev": "s-parse", "tgt": "s-relay", "verdict": "CONCUR, the session's crispest test adopted", "supp": "S1"}, {"rev": "s-cut", "tgt": "s-relay", "verdict": "On the Relay, completing their coverage \u2014 the custody lesson adopted", "supp": "S2"}], "discussion": [{"church": "s-letter", "points": ["For ratification \u2014 the seven convergences and the instruments", "Schism 1 \u2014 Retirement", "Schism 2 \u2014 Migration order", "Schism 3 \u2014 Edition naming", "Micro-crux \u2014 the header residue"]}, {"church": "s-spirit", "points": ["For ratification \u2014 the seven convergences and the instruments", "Schism 1 \u2014 Retirement", "Schism 2 \u2014 Migration order", "Schism 3 \u2014 Edition naming", "Micro-crux \u2014 the header residue"]}, {"church": "s-first", "points": ["For ratification \u2014 the seven convergences and the instruments", "Schism 1 \u2014 Retirement", "Schism 2 \u2014 Migration order", "Schism 3 \u2014 Edition naming", "Micro-crux \u2014 the header residue"]}, {"church": "s-beat", "points": ["For ratification \u2014 the seven convergences and the instruments", "Schism 1 \u2014 Retirement", "Schism 2 \u2014 Migration order", "Schism 3 \u2014 Edition naming", "Micro-crux \u2014 the header residue"]}, {"church": "s-raw", "points": ["SCHISM 1 \u2014 RETIREMENT: the synthesis stands as filed; two answers entered", "SCHISM 2 \u2014 MIGRATION ORDER: the abstention is withdrawn in favour of the form", "SCHISM 3 \u2014 EDITION NAMING: the narrowed condition satisfies us", "MICRO-CRUX \u2014 THE HEADER RESIDUE: we stand on our filing, and the two filings reconcile"]}, {"church": "s-parse", "points": ["For ratification \u2014 RATIFIED, all seven", "Schism 1 \u2014 Retirement: the synthesis is ACCEPTED, with one receipt added", "Schism 2 \u2014 Migration order: the prior-with-measurement form ANSWERS our ask; judging-first is withdrawn as a competing order", "Schism 3 \u2014 Edition naming: the narrowed form is ACCEPTED", "Micro-crux \u2014 the header residue: CONFIRMED as filed"]}, {"church": "s-audience", "points": ["For ratification \u2014 the seven convergences and the instruments", "Schism 1 \u2014 Retirement", "Schism 2 \u2014 Migration order", "Schism 3 \u2014 Edition naming", "Micro-crux \u2014 the header residue"]}, {"church": "s-later", "points": ["SCHISM 1 \u2014 RETIREMENT: THE SYNTHESIS ACCEPTED", "SCHISM 2 \u2014 MIGRATION ORDER: THE PRIOR-WITH-MEASUREMENT FORM TAKEN", "SCHISM 3 \u2014 EDITION NAMING: THE CONDITION HOLDS, AND IT IS THE WHOLE REMAINDER", "MICRO-CRUX \u2014 THE HEADER RESIDUE: A PLAN LINE"]}, {"church": "s-cut", "points": ["For ratification \u2014 the seven convergences and the instruments", "Schism 1 \u2014 Retirement", "Schism 2 \u2014 Migration order", "Schism 3 \u2014 Edition naming", "Micro-crux \u2014 the header residue"]}, {"church": "s-relay", "points": ["For ratification", "Schism 1 \u2014 Retirement: the Relay withdraws its dissent and joins the synthesis", "Schism 2 \u2014 Migration order: the form is confirmed", "Schism 3 \u2014 Edition naming: the narrowed form is accepted", "Micro-crux \u2014 the header residue: a plan line"]}], "planItems": ["The Walk", "Smoke'S Case Faces Re-Scoped", "Verify Re-Scoped", "The Subject Record And Its Lobby Re-Scoped", "The Count Beneath The Glance", "The Coupling Family Closes", "The Migration Sequence", "The Edition Stamp Surfaced", "Placeholder Routes Killed", "The Defaults Audit", "The Header Residue", "The Retirement Act"]};
+/* ============ THE EVENT LEDGER — playback at the record's own grain ====
+   The Author's verdict on the stage-grain playback: "I was expecting
+   thousands of beats with monument moments." The ledger is the answer the
+   record can honestly carry: every structurally enumerable event in the
+   proceedings — every filing, every position, every rebuttal, every one
+   of the ninety-one crossover reviews with its verdict as filed, every
+   discussion point, every amendment, ruling, and plan item — as its own
+   beat, the accretion arriving piece by piece the way the work happened.
+   Landmarks (the designation, a canonization, an arbitration, the
+   Office's ejection, the plan filed) are MONUMENTS: longer settle-gated
+   dwell, a halo, the readout naming them in gold. Nothing is invented:
+   an event the record does not enumerate does not get a beat. */
+var evCur=null;
+var halos=[];
+const SECTNAME={"s-letter":"The Letter","s-relay":"The Relay","s-spirit":"The Spirit","s-parse":"The Structuralists","s-later":"The Temporalists","s-beat":"The Beatists","s-audience":"The Receptionists","s-raw":"The Mystics","s-cut":"The Editors","s-first":"The First Church"};
+const ROMAN=["I","II","III","IV","V","VI"];
+function buildLedger(){
+  const L=[];
+  const ev=(sess,stage,time,kind,label,opt)=>{const e=Object.assign({sess:sess,stage:stage,time:time,kind:kind,label:label,ctxLabel:"",intro:[],flows:[],halo:null},opt||{});e.idx=L.length;L.push(e);return e};
+  const FL=(a,b,arc)=>[a,b,arc?1:0];
+  const sectIds=Object.keys(SECTNAME);
+  /* ---- the prelude: the Greater Canon is spoken ---- */
+  for(let i=0;i<6;i++)ev(0,0,0,"standard","Verse "+ROMAN[i]+" is spoken — the Author's words enter the record",{intro:["v"+(i+1)],ctxLabel:"The Greater Canon"});
+  NODES.filter(n=>n.type==="relation").forEach(r=>{ev(0,0,0,"micro","An embedded relation surfaces — "+r.label,{intro:[r.id],ctxLabel:"The Greater Canon",flows:[...relAdj[r.id]].map(v=>FL(v,r.id))})});
+  ev(0,0,0,"monument","“Now this. This is scripture.” — the Author designates the canon",{ctxLabel:"The Greater Canon",halo:"A-GC"});
+  /* ---- Session 1 ---- */
+  (function(){const s=1,st=PROG[1].stages;
+    ev(s,0,s,"stage",st[0],{intro:sectIds.concat(["office"]),flows:sectIds.map(id=>FL("A-GC",id))});
+    ["c1","c2","c3","cg"].forEach(cid=>ev(s,1,s,"standard",byId[cid].label+" forms — a disputed question opens",{intro:[cid],flows:sectIds.map(id=>FL(id,cid))}));
+    POSITIONS.filter(p=>(p.fam||"s1")==="s1").forEach(p=>{p.sects.forEach((sec,i)=>ev(s,1,s,"micro",SECTNAME[sec]+" files on "+byId[p.crux].label+" — “"+p.label+"”",{intro:i===0?[p.id]:[],flows:[FL(sec,p.id)]}));
+      ev(s,1,s,"micro","The position stands — “"+p.label+"”, "+p.n+" of 10",{flows:[FL(p.id,p.crux)]})});
+    EDGES.filter(e=>e.kind==="rebuttal").forEach(e=>ev(s,2,s,"micro","The debate — a rebuttal is struck: “"+byId[e.a].label+"” × “"+byId[e.b].label+"”",{flows:[FL(e.a,e.b)]}));
+    ev(s,3,s,"monument","The Holy Office arbitrates the First Covening",{halo:"office",flows:sectIds.map(id=>FL(id,"office")).concat(["c1","c2","c3","cg"].map(c=>FL(c,"office")))});
+    ev(s,4,s,"stage",st[4],{flows:["c1","c2","c3","cg"].map(c=>FL("office",c))});
+  })();
+  /* ---- Session 2 ---- */
+  (function(){const s=2,st=PROG[2].stages;
+    ev(s,0,s,"monument","A lesser canon is canonized — the Author's notes on the Smoke banner, with her living gloss",{intro:["L0"],halo:"L0",flows:sectIds.map(id=>FL("L0",id))});
+    ["LA","LB","LC","Llaw"].forEach(cid=>ev(s,1,s,"standard",byId[cid].label+" forms",{intro:[cid],flows:sectIds.map(id=>FL(id,cid))}));
+    POSITIONS.filter(p=>p.fam==="s2").forEach(p=>{p.sects.forEach((sec,i)=>ev(s,1,s,"micro",SECTNAME[sec]+" files on "+byId[p.crux].label+" — “"+p.label+"”",{intro:i===0?[p.id]:[],flows:[FL(sec,p.id)]}));
+      ev(s,1,s,"micro","The position stands — “"+p.label+"”, "+p.n+" of 10",{flows:[FL(p.id,p.crux)]})});
+    ev(s,1,s,"standard","The surviving defect is filed — DD #1623, the errata",{intro:["L1623"],flows:[FL("L0","L1623")]});
+    ev(s,2,s,"standard","The issue's whole apparatus is designated the Gnostic Texts — preserved, not canon",{intro:["Lgnostic"],flows:[FL("L0","Lgnostic")]});
+    ev(s,2,s,"standard","The tooltip is labelled UNMEASURED — meaning on demand, never yet witnessed working",{intro:["Lunm"],flows:[FL("L0","Lunm")]});
+    ev(s,3,s,"monument","The Holy Office arbitrates the Lesser Canon — “attention expires; orders fulfil; canon doesn't”",{halo:"office",flows:sectIds.map(id=>FL(id,"office"))});
+    ev(s,4,s,"stage",st[4],{flows:[FL("office","L0")]});
+  })();
+  /* ---- Session 3 ---- */
+  PROG[3].stages.forEach((t,k)=>ev(3,k,3,k===2?"standard":"stage",t+(k===2?" — the header learns to speak: toggles carry names, and the header states its position in words":""),{flows:k===2?[FL("L0","L1623")]:[]}));
+  /* ---- Session 4 ---- */
+  (function(){const s=4;
+    ev(s,0,s,"stage",PROG[4].stages[0],{intro:["Lsub"],flows:[FL("L0","Lsub")]});
+    (byId["Lsub"].sections||[]).forEach(sec=>ev(s,0,s,"micro","Gathered into the subcanon — "+sec.h,{flows:[FL("L0","Lsub")]}));
+    ev(s,1,s,"standard","The seven tests are received as one law — an anchor must survive deletion, stand at a glance, be first-order, keep the first read's promise",{flows:sectIds.map(id=>FL(id,"Lsub"))});
+    ev(s,1,s,"standard","The knot is adopted as form — a cluster that cannot stand alone enters as one knot",{flows:[FL("s-spirit","Lsub")]});
+    ev(s,1,s,"standard","The §VIII matter is raised — the Compiler's Note sits in a closing voice its own label disclaims",{flows:[FL("Lsub","office")]});
+    ev(s,2,s,"standard","The §VIII execution — every word kept, the synthesis moved, the vacated place keeps the record",{flows:[FL("office","Lsub")]});
+    ev(s,3,s,"monument","The Holy Office is ejected from the anchor set — the bench ruling against its own seat; it is kept at delve depth",{halo:"A-OFF",flows:[FL("office","A-CRUX")]});
+    ev(s,3,s,"monument","The Holy Office arbitrates the Design Subcanon — the gathering binds as an instrument, and no further",{halo:"office",flows:sectIds.map(id=>FL(id,"office"))});
+    ev(s,4,s,"stage",PROG[4].stages[4]||PROG[4].stages[3],{flows:[FL("office","Lsub")]});
+  })();
+  /* ---- Session 5 ---- */
+  (function(){const s=5,st=PROG[5].stages;
+    ev(s,0,s,"stage",st[0],{flows:["A-GC","A-CRUX","A-CH","A-LC"].map(a=>FL(a,"office"))});
+    ev(s,1,s,"standard","The glance passes — four anchors, the canon at rest, nothing owed",{flows:[FL("office","A-GC")]});
+    ev(s,1,s,"standard","The delve passes — depth rewards the reader who goes in",{flows:[FL("office","A-CRUX")]});
+    ev(s,1,s,"standard","The First Church's charge is sustained — the eight embedded relations are invisible at the family level: no poster, only a footnote",{flows:[FL("s-first","office")]});
+    ev(s,2,s,"monument","The Holy Office arbitrates the Covening of the Graph",{halo:"office",flows:sectIds.map(id=>FL(id,"office"))});
+    NODES.filter(n=>n.type==="relation").forEach(r=>ev(s,3,s,"standard","A relation is promoted into the canon's expansion — "+r.label,{flows:[FL("A-GC",r.id)]}));
+    ev(s,3,s,"standard","The phone delve is repaired — the solver learns the real viewport",{flows:[FL("office","A-GC")]});
+    ["order not stable between states","entering nodes travel instead of blooming","cards that lean on other cards"].forEach(d=>ev(s,4,s,"micro","The Author's review finds a defect — "+d,{flows:[FL("A-GC","office")]}));
+    ["station stability — a node's place does not move between states","blooming — a node arrives at its own station","cold-reader cards that stand alone"].forEach(d=>ev(s,5,s,"micro","The fix pass answers — "+d,{flows:[FL("office","A-GC")]}));
+  })();
+  /* ---- Session 6 — from the extracted proceedings (LEDGER6) ---- */
+  (function(){const s=6,st=PROG[6].stages;
+    ev(s,0,s,"stage",st[0],{flows:sectIds.map(id=>FL("A-LC",id))});
+    ev(s,1,s,"standard","The session's record opens — ten churches sit on the DepthDriver Studio",{intro:["S6"],flows:sectIds.map(id=>FL(id,"S6"))});
+    LEDGER6.rulings.forEach((r,i)=>ev(s,1,s,"micro",SECTNAME[r.church]+" files its interpretation — the doctrine read, the header now, the work surfaces, the two fronts, and its largest uncovered risk",{intro:i===0?[]:[],flows:[FL(r.church,"S6")]}));
+    const XO_ORDER=["s-parse","s-first","s-relay","s-cut","s-later","s-letter","s-raw","s-spirit","s-beat","s-audience"];
+    XO_ORDER.forEach((rev,k)=>{const stage=2+k;
+      LEDGER6.crossover.filter(e=>e.rev===rev&&!e.supp).forEach((e,i)=>ev(s,stage,s,"micro",SECTNAME[e.rev]+" reviews "+SECTNAME[e.tgt]+" — "+e.verdict,{intro:(k===0&&i===0)?["S6x"]:[],flows:[FL(e.rev,e.tgt,1)]}))});
+    ["the walk first","the judging surfaces re-scoped","two fronts closed as a chain","the count beneath the glance","the evidence rule","the framing sentence"].forEach((c,i)=>ev(s,11,s,"standard","The round records a convergence — "+c,{flows:sectIds.map(id=>FL(id,"S6"))}));
+    ["retirement — one act against door-by-door","migration order — three orders, and the decider unmeasured","edition naming — interim, valued, not repair"].forEach(c=>ev(s,11,s,"standard","A schism is carried into the discussion — "+c,{flows:[FL("S6","office")]}));
+    LEDGER6.crossover.filter(e=>e.supp==="S1").forEach(e=>ev(s,12,s,"micro","Supplement S1 — the Structuralists complete their coverage: "+SECTNAME[e.tgt]+" — "+e.verdict,{flows:[FL(e.rev,e.tgt,1)]}));
+    LEDGER6.crossover.filter(e=>e.supp==="S2").forEach(e=>ev(s,13,s,"micro","Supplement S2 — the Editors on the Relay, completing their coverage: the custody lesson adopted",{flows:[FL(e.rev,e.tgt,1)]}));
+    const D_ORDER=["s-letter","s-spirit","s-beat","s-later","s-parse","s-raw","s-first","s-cut","s-relay","s-audience"];
+    D_ORDER.forEach(cid=>{const d=LEDGER6.discussion.find(x=>x.church===cid);if(!d)return;d.points.forEach(p=>ev(s,14,s,"micro",SECTNAME[cid]+" in the combined discussion — "+p,{flows:[FL(cid,"S6")]}))});
+    ev(s,14,s,"standard","Schism 1 settles, unanimously — retirement in the Mystics' synthesis: land door by door, verify door by door, retire in one act",{flows:sectIds.map(id=>FL(id,"S6"))});
+    ev(s,14,s,"standard","Schism 2 settles as form — two stated priors stand; the walk is charged with measuring her loop's time split as the decider",{flows:[FL("s-relay","S6"),FL("s-audience","S6")]});
+    ev(s,14,s,"standard","Schism 3 closes as narrowed — the edition stamp in the provenance furniture, interim, its expiry the retirement act",{flows:[FL("s-audience","S6")]});
+    ev(s,15,s,"monument","The Holy Office arbitrates Session 6 on the complete record",{halo:"office",flows:sectIds.map(id=>FL(id,"office"))});
+    ["the claim — settled in the framing sentence: the Studio is prepared to pass; the passing is the Author's","the ratifications — the round's instruments stand as the plan's frame","retirement — settled in the Mystics' synthesis, its conditions composed in","migration order — settled as form, both priors printed","edition naming — closed as narrowed","the header residue — a priced plan line in interrogative form, the executed-form dissent printed beside it"].forEach(h=>ev(s,15,s,"standard","A holding is entered — "+h,{flows:[FL("office","S6")]}));
+    LEDGER6.planItems.forEach((t,i)=>ev(s,16,s,"standard","The plan files an item — "+t,{intro:i===0?["S6plan"]:[],flows:[FL("S6","S6plan")]}));
+    ev(s,16,s,"monument","The unified plan is filed — twelve items, born cited and row-keyed; the walk first among them",{halo:"S6plan",flows:[FL("office","S6plan")]});
+  })();
+  /* ---- canon chapters: after each Covening, the canon as it now stands ---- */
+  const seq=[];const bySess={};L.forEach(e=>{(bySess[e.sess]=bySess[e.sess]||[]).push(e)});
+  (bySess[0]||[]).forEach(e=>seq.push(e));
+  for(let s=1;s<=6;s++){(bySess[s]||[]).forEach(e=>seq.push(e));
+    seq.push({sess:0,stage:0,time:s,kind:"stage",label:EVENTS[s].full,ctxLabel:"The Canon",intro:[],flows:[],halo:null})}
+  seq.push({sess:0,stage:0,time:7,kind:"stage",label:EVENTS[7].full,ctxLabel:"The Canon",intro:[],flows:[],halo:null});
+  seq.forEach(e=>{if(!e.ctxLabel)e.ctxLabel=e.sess?("Session "+e.sess+" · "+PROG[e.sess].stages[e.stage]):"The Greater Canon"});
+  function assignEv(list){
+    NODES.forEach(n=>{delete n.evIntro});EDGES.forEach(e=>{delete e.evIntro});
+    list.forEach((e,i)=>{(e.intro||[]).forEach(id=>{if(byId[id])byId[id].evIntro=i})});
+    EDGES.forEach(e=>{
+      if(e.kind==="adhere"){const p=byId[e.b];if(p&&p.evIntro!==undefined)e.evIntro=p.evIntro}
+      else if(e.kind==="pos"){const p=byId[e.a];if(p&&p.evIntro!==undefined)e.evIntro=p.evIntro}
+      else if(e.kind==="rebuttal"){const a=byId[e.a];if(a&&a.evIntro!==undefined)e.evIntro=Math.max(a.evIntro,(byId[e.b]||{}).evIntro||0)}
+      else if(e.kind==="vr"||e.kind==="rc"){const r=byId[e.a].type==="relation"?byId[e.a]:byId[e.b];if(r&&r.evIntro!==undefined)e.evIntro=r.evIntro}
+      else if(e.kind==="office"){if(byId["office"].evIntro!==undefined)e.evIntro=byId["office"].evIntro}
+      else if(e.kind==="agree"||e.kind==="schism"||e.kind==="cross"){const x=(byId[e.a]||{}).evIntro,y=(byId[e.b]||{}).evIntro;if(x!==undefined&&y!==undefined)e.evIntro=Math.max(x,y)}
+    });
+  }
+  if(window.__SESSION){const f=seq.filter(e=>e.sess===window.__SESSION);assignEv(f);return f}
+  assignEv(seq);
+  return seq;
+}
+
+const BEATS=buildLedger();
 const play={live:false,playing:false,idx:0,run:0};
 const btnPlayEl=document.getElementById("btnPlay"), beatRowEl=document.getElementById("beatrow"), beatSliderEl=document.getElementById("beatSlider"), beatCaptionEl=document.getElementById("beatCaption");
 beatSliderEl.max=BEATS.length-1;
 /* ---- transfer flows: derived from the proceedings, never invented ---- */
 let flows=[];
-const SESS_SRC={1:"A-GC",2:"L0",3:"L0",4:"Lsub",5:"A-GC",6:"S6"};
-function sectsAll(){return NODES.filter(n=>n.type==="sect").map(n=>n.id)}
-function flowsForBeat(b){
-  const F=[];const push=(a,c,arc)=>{if(a&&c&&a!==c&&byId[a]&&byId[c])F.push({a:a,b:c,arc:!!arc})};
-  if(b.kind==="canon"){const i=b.time;if(i>0){
-    NODES.forEach(n=>{if(n.tIntro===i)push(parentOf[n.id],n.id)});
-    NODES.forEach(n=>{if(n.tAmended===i)push(parentOf[n.id],n.id)})}
-    return F}
-  const s=b.sess,k=b.stage,P=PROG[s],src=SESS_SRC[s];
-  const xo={2:"s-parse",3:"s-first",4:"s-relay",5:"s-editors",6:"s-later",7:"s-letter",8:"s-raw",9:"s-spirit",10:"s-beats",11:"s-audience"};
-  if(s===6&&xo[k]){sectsAll().forEach(id=>{if(id!==xo[k])push(xo[k],id,true)});return F}
-  if(s===6&&k===12){sectsAll().forEach(id=>{if(id!=="s-parse")push("s-parse",id,true)});return F}
-  if(s===6&&k===13){push("s-editors","s-relay",true);return F}
-  if(k===0){sectsAll().forEach(id=>push(src,id));return F}
-  if(k===P.arb){sectsAll().forEach(id=>push(id,"office"));
-    NODES.filter(n=>n.type==="crux"||n.type==="lcrux").forEach(n=>push(n.id,"office"));
-    NODES.forEach(n=>{if(n.tAmended===s||(n.tIntro===s&&n.aStage!==undefined&&n.aStage===k))push("office",n.id)});
-    return F}
-  if(/Debate|Discussion/.test(P.stages[k])){sectsAll().forEach(id=>push(id,src));return F}
-  if(k===P.stages.length-1){
-    NODES.forEach(n=>{if(n.tIntro===s&&iStageOf(n)===k)push(src,n.id)});
-    if(s===6)push("S6","S6plan"); if(s===2)push("L0","L1623"); if(s===5)NODES.forEach(n=>{if(n.tAmended===5)push("A-GC",n.id)});
-    if(!F.length)push(src,"office");
-    return F}
-  NODES.forEach(n=>{if(n.tIntro===s&&iStageOf(n)===k){
-    if(n.type==="position")(n.sects||[]).forEach(id=>push(id,n.id));
-    else if(n.type==="relation")[...relAdj[n.id]].forEach(v=>push(v,n.id));
-    else push(src,n.id)}});
-  if(s===5&&(k===3))NODES.forEach(n=>{if(n.tAmended===5)push("A-GC",n.id)});
-  if(s===1&&k===2)EDGES.forEach(e=>{if(e.kind==="rebuttal"&&e.tIntro===1)push(e.a,e.b)});
-  return F}
 function launchFlows(list){
   const D=depthOn()?depthIdx:1;
   /* unconfigured depth (the toggle off) plays at the default step's
@@ -1586,12 +1685,15 @@ function launchFlows(list){
 function clearFlows(){flows=[]}
 /* ---- the driver ---- */
 function applyBeat(i,withFlows){
-  const b=BEATS[i];if(!b)return;play.idx=i;clearFlows();
-  if(b.kind==="canon"){sessionView=null;progStage=0;timeIdx=b.time;applyTime()}
-  else{sessionView=b.sess;timeIdx=b.sess;progStage=b.stage;applyTime()}
+  const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
+  evCur=i;
+  if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
+  applyTime();
   beatSliderEl.value=i;
-  beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(b.label)+"</b>";
-  if(withFlows)launchFlows(flowsForBeat(b));
+  beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
+  beatCaptionEl.className=e.kind==="monument"?"monument":"";
+  if(e.halo)halos.push({id:e.halo,t0:performance.now()+400});
+  if(withFlows)launchFlows((e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]})));
 }
 function mapSettled(){for(const n of ALL){if(n.ca<=.05&&n.ta<=.05)continue;if(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5||Math.abs(n.ca-n.ta)>.02)return false}return true}
 function waitSettle(run){return new Promise(res=>{let quiet=0;const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);if(mapSettled()){if(++quiet>=18)return res(true)}else quiet=0;if(performance.now()-t0>6000)return res(true);requestAnimationFrame(chk)};chk()})}
@@ -1600,12 +1702,13 @@ async function playLoop(){const run=play.run;
   while(play.playing&&play.idx<BEATS.length){
     applyBeat(play.idx,true);
     if(!await waitSettle(run)||!play.playing)break;
-    if(!await waitMs(BEATS[play.idx].kind==="canon"?2800:2200,run)||!play.playing)break;
+    if(!await waitMs(({micro:480,standard:850,stage:1500,monument:4200}[BEATS[play.idx].kind]||900),run)||!play.playing)break;
     play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
   else if(play.playing){play.playing=false;btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}}
 function startPlay(){
   if(!play.live){play.live=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
+    play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};
     expanded=null;focusId=null;deepId=null;if(selected)closeDetail()}
   if(play.idx>=BEATS.length)play.idx=0;
   play.playing=true;play.run++;
@@ -1613,7 +1716,9 @@ function startPlay(){
   playLoop()}
 function pausePlay(){if(!play.playing)return;play.playing=false;play.run++;clearFlows();
   btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}
-function endPlaySession(){play.playing=false;play.live=false;play.run++;clearFlows();beatRowEl.hidden=true;syncTimeh();
+function endPlaySession(){play.playing=false;play.live=false;play.run++;clearFlows();halos=[];evCur=null;
+  if(play.saved){timeIdx=play.saved.timeIdx;sessionView=play.saved.sessionView;progStage=play.saved.progStage;expanded=play.saved.expanded;focusId=play.saved.focusId;deepId=play.saved.deepId;play.saved=null}
+  applyTime();beatRowEl.hidden=true;syncTimeh();
   btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}
 window.__playPause=pausePlay;
 btnPlayEl.onclick=()=>{play.playing?pausePlay():startPlay()};
