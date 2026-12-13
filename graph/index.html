@@ -491,7 +491,7 @@ function timeVis(id){const n=byId[id];if(!n)return false;
   /* in a session view, that session's own records are gated by the
      progression stage: a position is absent before the stage it was filed */
   if(sessionView!==null&&n.tIntro===sessionView&&n.tIntro===timeIdx&&effProg()<iStageOf(n))return false;
-  if(typeof evCur!=="undefined"&&evCur!==null&&n.evIntro!==undefined&&n.evIntro>evCur)return false;
+  if(typeof evCur!=="undefined"&&evCur!==null&&n.type!=="anchor"&&!evGate(n.evIntro,"n:"+n.id))return false; /* anchors are the map's furniture: canon time (tIntro) governs them, not event introduction */
   /* during playback the event ledger gates: a record exists only from
      the beat that introduced it — the accretion, piece by piece */
   return true}
@@ -1147,7 +1147,7 @@ function nodeColor(n){return n.type==="anchor"?n.color:n.type==="position"?(n.fa
 function edgeOn(e){
   if(e.tIntro!==undefined&&e.tIntro>timeIdx)return 0; /* a thread introduced after the selected stop does not exist yet at that stop */
   if(e.iStage!==undefined&&sessionView!==null&&e.tIntro===sessionView&&effProg()<e.iStage)return 0; /* nor before its stage in the session's progression */
-  if(typeof evCur!=="undefined"&&evCur!==null&&e.evIntro!==undefined&&e.evIntro>evCur)return 0; /* nor before its event in the ledger */
+  if(typeof evCur!=="undefined"&&evCur!==null&&!evGate(e.evIntro,"e:"+e.kind+":"+e.a+">"+e.b))return 0; /* nor before its event in the tour */
   const A=byId[e.a],B=byId[e.b]; if(!A||!B||A.ta<.05||B.ta<.05)return 0;
   const m=Math.min(A.ta,B.ta);
   switch(e.kind){
@@ -1600,7 +1600,7 @@ function updateDepthUI(){const val=depthHover!==null?depthHover:depthIdx;depthRe
 let depthFlyOpen=false;
 function setDepthFly(open){depthFlyOpen=open;depthFlyEl.hidden=!open;btnDepthEl.setAttribute("aria-expanded",String(open));if(open)updateDepthUI()}
 document.getElementById("depthRelease").onclick=function(){depthOnFlag=false;depthHover=null;btnDepthEl.setAttribute("aria-pressed","false");btnDepthEl.classList.remove("on");setDepthFly(false);if(window.__playDepthChanged)window.__playDepthChanged();updateDepthUI();solve()};
-function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";document.getElementById("timebar").style.display=timeRowEl.hidden?"none":"";syncTimeh()}
+function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";document.getElementById("timebar").style.display=(window.__playPlaying||timeRowEl.hidden)?"none":"";syncTimeh()}
 depthSliderEl.addEventListener("input",function(){depthHover=null;depthIdx=+depthSliderEl.value;updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()});
 depthSliderEl.addEventListener("pointermove",function(e){const r=depthSliderEl.getBoundingClientRect();if(r.height<10)return;const f=Math.max(0,Math.min(1,(e.clientY-r.top)/r.height));const v=Math.round(f*3);if(v!==depthHover){depthHover=v;updateDepthUI()}});
 depthSliderEl.addEventListener("pointerleave",function(){if(depthHover!==null){depthHover=null;updateDepthUI()}});
@@ -1633,6 +1633,7 @@ const LEDGER6={"rulings": [{"church": "s-letter"}, {"church": "s-later"}, {"chur
    dwell, a halo, the readout naming them in gold. Nothing is invented:
    an event the record does not enumerate does not get a beat. */
 var evCur=null;
+function evGate(stamp,key){if(stamp!==undefined)return stamp<=evCur;const f=key.charAt(0)==="n"?window.__fullIntro:window.__fullEdgeIntro;return !(f&&f[key.slice(2)]!==undefined)}
 var halos=[];
 const SECTNAME={"s-letter":"The Letter","s-relay":"The Relay","s-spirit":"The Spirit","s-parse":"The Structuralists","s-later":"The Temporalists","s-beat":"The Beatists","s-audience":"The Receptionists","s-raw":"The Mystics","s-cut":"The Editors","s-first":"The First Church"};
 const ROMAN=["I","II","III","IV","V","VI"];
@@ -1761,6 +1762,7 @@ function buildLedger(){
     });
   }
   explain(seq);
+  function captureIntro(){const FI={},FE={};NODES.forEach(n=>{if(n.evIntro!==undefined)FI[n.id]=n.evIntro});EDGES.forEach(e=>{if(e.evIntro!==undefined)FE[e.kind+":"+e.a+">"+e.b]=e.evIntro});window.__fullIntro=FI;window.__fullEdgeIntro=FE}
   function assignEv(list){
     NODES.forEach(n=>{delete n.evIntro});EDGES.forEach(e=>{delete e.evIntro});
     list.forEach((e,i)=>{(e.intro||[]).forEach(id=>{if(byId[id]&&byId[id].evIntro===undefined)byId[id].evIntro=i});(e.flows||[]).forEach(f=>{[f[0],f[1]].forEach(id=>{if(byId[id]&&byId[id].evIntro===undefined)byId[id].evIntro=i})})});
@@ -1773,8 +1775,10 @@ function buildLedger(){
       else if(e.kind==="agree"||e.kind==="schism"||e.kind==="cross"){const x=(byId[e.a]||{}).evIntro,y=(byId[e.b]||{}).evIntro;if(x!==undefined&&y!==undefined)e.evIntro=Math.max(x,y)}
     });
   }
-  if(window.__SESSION){const f=seq.filter(e=>e.sess===window.__SESSION);assignEv(f);return f}
+  window.__assignEv=assignEv;
+  if(window.__SESSION){const f=seq.filter(e=>e.sess===window.__SESSION);assignEv(f);captureIntro();return f}
   assignEv(seq);
+  captureIntro();
   return seq;
 }
 
@@ -1794,6 +1798,7 @@ function grainDepth(){return depthOnFlag?depthIdx:1}
 function refreshPlayList(){
   const shown=play.shown;
   BEATS=LEDGER.filter(e=>grainOf(e)<=grainDepth());
+  if(window.__assignEv)window.__assignEv(BEATS);
   beatSliderEl.max=Math.max(0,BEATS.length-1);
   if(!play.live||!shown)return;
   const i=BEATS.indexOf(shown);
@@ -1879,7 +1884,7 @@ function directCamera(e){
 }
 function applyBeat(i,withFlows){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
-  evCur=LEDGER.indexOf(e);play.shown=e;
+  evCur=i;play.shown=e;
   const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;window.__playFloor=sc.floor;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
   applyTime();
@@ -1905,7 +1910,7 @@ async function playLoop(){const run=play.run;
     if(play.skipAdvance)play.skipAdvance=false;else play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
   else if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}}
-function timeLock(){const locked=play.live&&play.playing;timeSliderEl.disabled=locked;document.getElementById("timerow").classList.toggle("locked",locked)}
+function timeLock(){const locked=play.live&&play.playing;timeSliderEl.disabled=locked;document.getElementById("timerow").classList.toggle("locked",locked);window.__playPlaying=play.playing;syncBarRows()}
 function startPlay(){
   refreshPlayList();
   if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
@@ -1917,7 +1922,7 @@ function startPlay(){
   playLoop()}
 function pausePlay(){if(!play.playing)return;play.playing=false;play.run++;clearFlows();
   setPlayIcon("resume");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}
-function endPlaySession(){play.playing=false;play.live=false;window.__playLive=false;window.__playFloor=0;play.run++;clearFlows();halos=[];evCur=null;
+function endPlaySession(){play.playing=false;play.live=false;window.__playLive=false;window.__playFloor=0;play.run++;clearFlows();halos=[];evCur=null;if(window.__assignEv)window.__assignEv(LEDGER);
   if(play.saved){timeIdx=play.saved.timeIdx;sessionView=play.saved.sessionView;progStage=play.saved.progStage;expanded=play.saved.expanded;focusId=play.saved.focusId;deepId=play.saved.deepId;play.saved=null}
   applyTime();beatRowEl.hidden=true;document.getElementById("storycard").hidden=true;syncTimeh();
   setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}
