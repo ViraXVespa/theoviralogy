@@ -663,7 +663,6 @@ function labelLines(n){
       if(n.sub)return[{t:n.label||"",f:FS.label}];
     }
   }
-  if(n.id==="A-OFF"&&n.demoted)return[{t:n.label,f:FS.al},{t:"at delve depth · since Session 4",f:FS.as}];
   if(n.type==="anchor")return n.receded?((VW<430&&panelTopY>0)?[]:[{t:n.label,f:VW<430?12:FS.al}]):(((regionBot()-regionTop())<430)?[{t:n.label,f:FS.al}]:[{t:n.label,f:FS.al},{t:n.sub,f:FS.as}]);
   if(n.type==="position")return[{t:n.label+" · "+n.n+"/10",f:FS.pos}];
   if(n.type==="relation")return[{t:n.label,f:FS.rel}];
@@ -711,14 +710,6 @@ let shedLevel=0;
 function layoutKey(){return [expanded||"",focusId||"",deepId||"",VW,VH,MODE,Math.round(panelTopY),timeIdx,sessionView||"",sessionView!==null?effProg():""].join("|")}
 function solve(){
   solveStamp++;
-  /* the demoted Office: Session 4 ejected it from the anchor set to delve
-     depth — a place, not an absence. At rest, from Session 4's stop on, its
-     station keeps a ghost: small, dashed, dimmed, named, pointing down.
-     The anchor set stays four; the ghost is not an anchor and expands
-     nothing of its own — tapping it delves to where the Office now lives,
-     inside the Cruxes it arbitrates. Set here, before any solving, so the
-     relaxation and the labels see the state the targets will carry. */
-  const _off=byId["A-OFF"]; if(_off)_off.demoted=(ANCHOR_SET==="four"&&!expanded&&officeEjected());
   shedLevel=0;
   const vis=visibleRoles(true), visT=visibleRoles(false); let P={};
   let ordPairs=[]; /* consecutive pairs of an ordered family, with the axis
@@ -738,7 +729,6 @@ function solve(){
         n.tx=p[0];n.ty=p[1];n.tr=p[2];n.ta=p[3];n.dir=p[4] }
       else n.ta=0;
     });
-    if(_off&&_off.demoted){_off.tr=13;_off.ta=.6}
     view.x=hit.view[0];view.y=hit.view[1];view.k=hit.view[2];
     return;
   }
@@ -958,7 +948,6 @@ function solve(){
       n.tx=p.x;n.ty=p.y;n.tr=p.r;n.ta=visT.has(n.id)?p.alpha:0;n.dir=p.dir }
     else n.ta=0;
   });
-  if(_off&&_off.demoted){_off.tr=13;_off.ta=.6}
   fitView(P);
   const rec={P:{},view:[view.x,view.y,view.k],shed:shedLevel};
   Object.keys(P).forEach(id=>{const p=P[id];rec.P[id]=[p.x,p.y,p.r,visT.has(id)?p.alpha:0,p.dir]});
@@ -1185,7 +1174,7 @@ function draw(){
       shape(n,n.cx,n.cy,n.cr+(isSel?3:0));
       ctx.fillStyle=n.type==="position"?col+"cc":n.type==="gnostic"?"rgba(16,14,10,.9)":col+"22";ctx.fill();
       ctx.strokeStyle=col;ctx.lineWidth=isSel?2:1.2;
-      if(n.type==="gnostic"||n.type==="lunmeasured"||n.demoted)ctx.setLineDash([3,3]);
+      if(n.type==="gnostic"||n.type==="lunmeasured")ctx.setLineDash([3,3]);
       ctx.stroke();ctx.setLineDash([]);ctx.shadowBlur=0;
     }
     if(deltaActive(n)&&n.ca>.1){ /* session-view delta emphasis: this session introduced or amended this node, at or before the current progression stage */
@@ -1299,7 +1288,6 @@ function tapNode(n){
      per tap for an intermediate state no frame ever renders */
   if(!n){focusId=null;deepId=null;closeDetail();return}
   if(n.type==="anchor"){
-    if(n.id==="A-OFF"&&officeEjected()){expanded="A-CRUX";focusId="office";deepId=null;openDetail(byId["office"]);return}
     if(expanded===n.id){expanded=(ANCHOR_SET==="one"&&n.id!=="A-CONV")?"A-CONV":null;focusId=null;deepId=null;closeDetail()}
     else{expanded=n.id;focusId=null;deepId=null;openDetail(n)}
     return;
