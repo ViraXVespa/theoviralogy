@@ -820,7 +820,7 @@ function solve(){
         n.tx=p[0];n.ty=p[1];n.tr=p[2];n.ta=p[3];n.dir=p[4] }
       else n.ta=0;
     });
-    view.x=hit.view[0];view.y=hit.view[1];view.k=hit.view[2];
+    viewT.x=hit.view[0];viewT.y=hit.view[1];viewT.k=hit.view[2];
     return;
   }
   const attempt=()=>{
@@ -1052,13 +1052,17 @@ function solve(){
     else n.ta=0;
   });
   fitView(P);
-  const rec={P:{},view:[view.x,view.y,view.k],shed:shedLevel};
+  const rec={P:{},view:[viewT.x,viewT.y,viewT.k],shed:shedLevel};
   Object.keys(P).forEach(id=>{const p=P[id];rec.P[id]=[p.x,p.y,p.r,visT.has(id)?p.alpha:0,p.dir]});
   layoutCache.set(key,rec);
   if(layoutCache.size>160)layoutCache.delete(layoutCache.keys().next().value);
 }
 /* ============ VIEW ============ */
 let view={x:0,y:0,k:1}, detailOpen=false;
+const viewT={x:0,y:0,k:1}; let viewInit=false;
+/* the camera has a target and glides to it under the page's own easing —
+   fitView and the playback director aim it; the hand's pan, pinch, and
+   wheel move it directly. Travel is glides, never snaps. */
 const W=()=>innerWidth, H=()=>innerHeight;
 function fitView(P){
   P=P||null; let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9,any=false;
@@ -1070,9 +1074,10 @@ function fitView(P){
      wordmark/controls band, never behind the detail panel */
   const RT=regionTop(),RB=regionBot(),AH=Math.max(RB-RT,80);
   const bw=Math.max(x1-x0,10), bh=Math.max(y1-y0,10);
-  view.k=Math.min(1,(W()-16)/bw,AH/bh);
-  view.x=(W()-bw*view.k)/2-x0*view.k;
-  view.y=RT+(AH-bh*view.k)/2-y0*view.k;
+  viewT.k=Math.min(1,(W()-16)/bw,AH/bh);
+  viewT.x=(W()-bw*viewT.k)/2-x0*viewT.k;
+  viewT.y=RT+(AH-bh*viewT.k)/2-y0*viewT.k;
+  if(!viewInit){view.x=viewT.x;view.y=viewT.y;view.k=viewT.k;viewInit=true}
 }
 function resize(){const d=Math.min(devicePixelRatio||1,2);cv.width=W()*d;cv.height=H()*d;ctx.setTransform(d,0,0,d,0,0);
   syncTimeh();
@@ -1203,6 +1208,8 @@ function draw(){
      time at 30fps as at 120fps, instead of stretching when frames drop */
   const nowT=performance.now(), dt=lastT?Math.min(100,nowT-lastT):16.7; lastT=nowT;
   const rate=REDUCED?1:1-Math.pow(0.845,dt/16.667);
+  view.x+=(viewT.x-view.x)*rate; view.y+=(viewT.y-view.y)*rate; view.k+=(viewT.k-view.k)*rate;
+  if(Math.abs(viewT.x-view.x)<.1)view.x=viewT.x; if(Math.abs(viewT.y-view.y)<.1)view.y=viewT.y; if(Math.abs(viewT.k-view.k)<.001)view.k=viewT.k;
   let arrived=true;
   ALL.forEach(n=>{ if(n.tx===undefined){n.cx=0;n.cy=0;n.cr=10;n.ca=0}
     if(n._hold>0){n._hold--;return} /* held at its station, invisible, while
@@ -1457,14 +1464,14 @@ cv.addEventListener("pointermove",e=>{
   const prev=pointers.get(e.pointerId);const dx=e.clientX-prev.x,dy=e.clientY-prev.y;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(downPos&&Math.hypot(e.clientX-downPos.x,e.clientY-downPos.y)>6)moved=true;
   if(pointers.size===2){const pts=[...pointers.values()];const d=Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y);
-    if(lastPinch){const mx=(pts[0].x+pts[1].x)/2,my=(pts[0].y+pts[1].y)/2;const f=d/lastPinch;const nk=Math.max(.3,Math.min(3,view.k*f));const s=nk/view.k;view.x=mx-(mx-view.x)*s;view.y=my-(my-view.y)*s;view.k=nk}
+    if(lastPinch){const mx=(pts[0].x+pts[1].x)/2,my=(pts[0].y+pts[1].y)/2;const f=d/lastPinch;const nk=Math.max(.3,Math.min(3,view.k*f));const s=nk/view.k;view.x=mx-(mx-view.x)*s;view.y=my-(my-view.y)*s;view.k=nk;viewT.x=view.x;viewT.y=view.y;viewT.k=view.k}
     lastPinch=d;return}
-  view.x+=dx;view.y+=dy;
+  view.x+=dx;view.y+=dy;viewT.x+=dx;viewT.y+=dy;
 });
 function endPointer(e){pointers.delete(e.pointerId);if(pointers.size<2)lastPinch=0;
   if(!moved)tapNode(hit(e.clientX,e.clientY))}
 cv.addEventListener("pointerup",endPointer);cv.addEventListener("pointercancel",endPointer);
-cv.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.08:.93;const nk=Math.max(.3,Math.min(3,view.k*f));const s=nk/view.k;view.x=e.clientX-(e.clientX-view.x)*s;view.y=e.clientY-(e.clientY-view.y)*s;view.k=nk},{passive:false});
+cv.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.08:.93;const nk=Math.max(.3,Math.min(3,view.k*f));const s=nk/view.k;view.x=e.clientX-(e.clientX-view.x)*s;view.y=e.clientY-(e.clientY-view.y)*s;view.k=nk;viewT.x=view.x;viewT.y=view.y;viewT.k=view.k},{passive:false});
 addEventListener("keydown",e=>{if(e.key==="Escape"){if(sessionView!==null){leaveSession()}else if(selected)closeDetail();focusId=null;deepId=null;solve()}});
 document.getElementById("btnLabels").onclick=()=>{showLabels=!showLabels};
 document.getElementById("btnReset").onclick=()=>{expanded=null;focusId=null;deepId=null;if(sessionView!==null)leaveSession();else closeDetail()};
@@ -1685,11 +1692,37 @@ function launchFlows(list){
 }
 function clearFlows(){flows=[]}
 /* ---- the driver ---- */
+/* the camera director: a beat's subjects are its introduced records and
+   its flows' endpoints. The camera frames them — out to a church as its
+   paper files, across the weave on a crossover arc, down into a crux as
+   its positions gather — while stage and monument beats hold the wide
+   fit: stillness is reserved for the landmarks. */
+function directCamera(e){
+  if(e.kind==="monument"||e.kind==="stage")return;
+  const ids=new Set();(e.intro||[]).forEach(id=>ids.add(id));(e.flows||[]).forEach(f=>{ids.add(f[0]);ids.add(f[1])});
+  /* the subject's family context rides along — a church is framed with
+     its fan, a position with its crux — so the camera visits
+     neighbourhoods, never points */
+  [...ids].forEach(id=>{const par=parentOf[id];if(par&&byId[par])ids.add(par)});
+  const pts=[];ids.forEach(id=>{const n=byId[id];if(n&&n.ta>.3)pts.push(n)});
+  if(!pts.length)return;
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+  pts.forEach(n=>{const r=n.tr*3+60;x0=Math.min(x0,n.tx-r);y0=Math.min(y0,n.ty-r);x1=Math.max(x1,n.tx+r);y1=Math.max(y1,n.ty+r)});
+  const RT=regionTop(),RB=regionBot(),AH=Math.max(RB-RT,80);
+  const bw=Math.max(x1-x0,340),bh=Math.max(y1-y0,240),fitK=viewT.k;
+  /* the push-in is gentle (at most 1.5x the fit): the label system is
+     tuned near the fit scale, and the journey — not the zoom — is what
+     carries the eye. Cross-map beats stay wide so the pulse's travel
+     itself is the motion. */
+  const k=Math.max(fitK*.85,Math.min(fitK*1.5,Math.min((W()-24)/bw,AH/bh)));
+  viewT.k=k;viewT.x=(W()-bw*k)/2-x0*k;viewT.y=RT+(AH-bh*k)/2-y0*k;
+}
 function applyBeat(i,withFlows){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
   evCur=i;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
   applyTime();
+  directCamera(e);
   beatSliderEl.value=i;
   beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
   beatCaptionEl.className=e.kind==="monument"?"monument":"";
@@ -1697,12 +1730,12 @@ function applyBeat(i,withFlows){
   if(withFlows)launchFlows((e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]})));
 }
 function mapSettled(){for(const n of ALL){if(n.ca<=.05&&n.ta<=.05)continue;if(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5||Math.abs(n.ca-n.ta)>.02)return false}return true}
-function waitSettle(run){return new Promise(res=>{let quiet=0;const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);if(mapSettled()){if(++quiet>=18)return res(true)}else quiet=0;if(performance.now()-t0>6000)return res(true);requestAnimationFrame(chk)};chk()})}
+function waitSettle(run,needCam){return new Promise(res=>{let quiet=0;const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);const camOk=!needCam||(Math.abs(view.x-viewT.x)<2&&Math.abs(view.y-viewT.y)<2&&Math.abs(view.k-viewT.k)<.01);if(mapSettled()&&camOk){if(++quiet>=18)return res(true)}else quiet=0;if(performance.now()-t0>6000)return res(true);requestAnimationFrame(chk)};chk()})}
 function waitMs(ms,run){return new Promise(res=>{const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);if(performance.now()-t0>=ms)return res(true);requestAnimationFrame(chk)};requestAnimationFrame(chk)})}
 async function playLoop(){const run=play.run;
   while(play.playing&&play.idx<BEATS.length){
     applyBeat(play.idx,true);
-    if(!await waitSettle(run)||!play.playing)break;
+    if(!await waitSettle(run,BEATS[play.idx].kind==="monument"||BEATS[play.idx].kind==="stage")||!play.playing)break;
     if(!await waitMs(({micro:480,standard:850,stage:1500,monument:4200}[BEATS[play.idx].kind]||900),run)||!play.playing)break;
     play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
