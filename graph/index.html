@@ -7,7 +7,7 @@
 <link rel="icon" href="data:,">
 <title>Theoviralogy — The Graph</title>
 <style>
-:root{--bg:#08080d;--ink:#e8e6df;--dim:#8a8798;--gold:#e8c874;--teal:#5eead4;--violet:#b8a6ff;--rose:#fb8aa5;--copper:#e8a35c;--copper-dim:#9a7a52;--line:rgba(255,255,255,.14)}
+:root{--bg:#08080d;--ink:#e8e6df;--dim:#8a8798;--gold:#e8c874;--teal:#5eead4;--violet:#b8a6ff;--rose:#fb8aa5;--copper:#e8a35c;--copper-dim:#9a7a52;--line:rgba(255,255,255,.14);--timeh:110px}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);overflow:hidden;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;-webkit-tap-highlight-color:transparent}
 #stage{position:fixed;inset:0}
@@ -21,12 +21,26 @@ canvas:active{cursor:grabbing}
 .controls button svg{width:14px;height:14px}
 .controls button:hover{border-color:rgba(232,200,116,.6);color:#fff}
 .controls button svg{width:16px;height:16px}
-.hint{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(232,230,223,.45);pointer-events:none;transition:opacity .6s;white-space:nowrap}
-.legend{position:fixed;left:16px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;display:flex;gap:12px;font-size:10px;letter-spacing:.08em;color:rgba(232,230,223,.5);pointer-events:none}
+.hint{position:fixed;right:16px;bottom:calc(var(--timeh) + 10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(232,230,223,.45);pointer-events:none;transition:opacity .6s;white-space:nowrap}
+.legend{position:fixed;left:16px;bottom:calc(var(--timeh) + 8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;display:flex;gap:12px;font-size:10px;letter-spacing:.08em;color:rgba(232,230,223,.5);pointer-events:none;flex-wrap:wrap;max-width:60vw}
+/* the bottom strip: session-view toggles + the time slider — one furniture
+   block at the bottom edge; the legend and hint ride above it, the detail
+   panel opens above it, and the solver's map region ends above it */
+#timebar{position:fixed;left:0;right:0;bottom:0;z-index:7;background:rgba(10,10,16,.82);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.10);padding:8px 14px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+#sessionbar{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:6px}
+#sessionbar button{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.06em;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);color:#c9c6bb;border-radius:999px;padding:5px 9px;cursor:pointer;white-space:nowrap}
+#sessionbar button:hover{border-color:rgba(232,200,116,.6);color:#fff}
+#sessionbar button.on{border-color:var(--gold);color:var(--gold);background:rgba(232,200,116,.10)}
+#timerow{display:flex;align-items:center;gap:12px;min-width:0}
+#timeReadout{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:nowrap;overflow:hidden;min-width:0;flex:1 1 auto}
+#timeReadout b{color:var(--gold);font-weight:400;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#timeSlider{flex:1;accent-color:var(--gold);height:22px;cursor:pointer;min-width:60px}
+.timeEnd{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(232,230,223,.45);white-space:nowrap}
+@media(max-width:600px){:root{--timeh:138px}.timeEnd{display:none}#timeReadout{font-size:10.5px}#sessionbar button{font-size:9.5px;padding:4px 7px}}
 .legend span{display:flex;align-items:center;gap:5px}
 .dot{width:7px;height:7px;border-radius:50%;display:inline-block}
 /* single detail surface */
-#detail{position:fixed;left:50%;transform:translate(-50%,16px);bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:min(680px,calc(100vw - 20px));max-height:44vh;overflow:auto;background:rgba(12,12,20,.92);border:1px solid rgba(255,255,255,.14);border-radius:16px;backdrop-filter:blur(14px);padding:18px 20px 20px;z-index:10;opacity:0;pointer-events:none;transition:.25s}
+#detail{position:fixed;left:50%;transform:translate(-50%,16px);bottom:calc(var(--timeh) + 10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:min(680px,calc(100vw - 20px));max-height:44vh;overflow:auto;background:rgba(12,12,20,.92);border:1px solid rgba(255,255,255,.14);border-radius:16px;backdrop-filter:blur(14px);padding:18px 20px 20px;z-index:10;opacity:0;pointer-events:none;transition:.25s}
 #detail.open{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
 #detail .kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:6px}
 #detail h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:24px;line-height:1.1;margin:0 28px 8px 0}
@@ -67,6 +81,24 @@ canvas:active{cursor:grabbing}
   <span><i class="dot" style="background:#6b6355"></i>GNOSTIC</span>
 </div>
 <div class="hint" id="hint">tap an anchor to expand — the map remaps · tap a node to delve</div>
+
+<div id="timebar">
+  <div id="sessionbar" role="group" aria-label="Session views — one per Covening">
+    <button type="button" data-session="1">S1 · First Covening</button>
+    <button type="button" data-session="2">S2 · Lesser Canon</button>
+    <button type="button" data-session="3">S3 · Implementation</button>
+    <button type="button" data-session="4">S4 · Design Subcanon</button>
+    <button type="button" data-session="5">S5 · The Graph</button>
+    <button type="button" data-session="6">S6 · DD UI · in flight</button>
+    <button type="button" id="btnFreeTime">Free time · Complete</button>
+  </div>
+  <div id="timerow">
+    <span class="timeEnd">The Greater Canon</span>
+    <input id="timeSlider" type="range" min="0" max="6" step="1" value="6" aria-label="Canon time — from the Greater Canon to the Complete Canon">
+    <span id="timeReadout" aria-live="polite"></span>
+    <span class="timeEnd">The Complete Canon</span>
+  </div>
+</div>
 
 <aside id="detail" aria-live="polite" hidden><div id="detailBody"></div></aside>
 
@@ -178,6 +210,14 @@ const POSITIONS=[
  {id:"pl-migrates",crux:"Llaw",fam:"s2",label:"Authority migrates — dissent",n:1,sects:["s-later"],text:"DISSENT PRESERVED — the Temporalists: authority MIGRATES to the latest faithful reading; “Forever died in the same breath that created it.” Arbitration credited the premise and corrected the verb: authority was EXERCISED by the Author, not migrated."}
 ];
 POSITIONS.forEach(p=>NODES.push({id:p.id,type:"position",fam:p.fam||"s1",crux:p.crux,n:p.n,sects:p.sects,glyph:String(p.n),label:p.label,title:p.label,text:p.text}));
+/* SESSION 6 — the Covening of the DD UI, IN FLIGHT. These nodes exist only
+   from the timeline's sixth stop on; their cards carry the in-flight status
+   on their faces and never present the session as settled. */
+NODES.push(
+ {id:"S6",type:"s6",glyph:"◐",label:"Session 6 · In Flight",sub:"the DD UI · rulings collated · plan not filed",title:"Session 6 — The Covening of the DD UI (in flight)",inflight:true,text:"The sixth Covening, still in session. Its specimen is the DepthDriver Studio UI as it stands — the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild side by side). Its question: does the Studio conform to the Author's UX doctrine — as much space as possible for what she is looking at, controls and panels as furniture over content — and does it serve her actual making, judging, and review work? Ten churches have filed rulings and the Holy Office has collated them into the session packet. The crossover round — every church reviewing every other church's ruling — is in progress. Arbitration has NOT been held and the unified plan for the work has NOT been filed. Nothing from this session is settled."},
+ {id:"S6x",type:"s6",glyph:"⇄",label:"Crossover Round",sub:"in progress · reviews on the record",title:"Session 6 — The Crossover Round (in progress)",inflight:true,text:"Under the Author's amended procedure, every church reviews every other church's interpretation before any combined discussion. Nine of the ten crossover sets are on the record; the convergences they record — the whole-Studio walk comes first, the judging surfaces re-scoped, the two fronts closed as a chain, the count beneath the glance, the evidence rule — still need the combined discussion's ratification, and three schisms stand unresolved (below, at the plan node). This round is IN PROGRESS: the Receptionists' set and two supplements are still owed, and the Office will not arbitrate a partial round."},
+ {id:"S6plan",type:"s6plan",glyph:"○",label:"Unified Plan · Not Yet Filed",sub:"awaiting discussion + arbitration",title:"Session 6 — The Unified Plan (not yet filed)",inflight:true,text:"The session's output — a unified, cross-reviewed plan for the Studio work (the SPA plan) — does NOT yet exist. It waits on the completed crossover round, the combined discussion, and the Holy Office's arbitration. Three schisms stand open for that discussion: (i) retirement shape — retire the legacy tree door by door with verifiable retirements, or land door by door and delete in one act once every door has landed and the coupling family is closed (the Mystics' synthesis); (ii) migration order — three orders, one principle (her work loop), its decider — her hours, making against judging — unmeasured; (iii) edition naming — narrowed to one condition: the running build's stamp surfaced in the provenance line surfaces already carry, legible at a glance. A small live crux rides with them: whether Filters and Settings, as word-buttons, are a defect or a question for the Author's glance. When the plan files, it joins the timeline as stamped data — this node's state is the honest one until then."}
+);
 const EDGES=[];
 function E(a,b,kind,label,depth,about){EDGES.push({a,b,kind,label:label||"",depth:depth||0,about:about||null,_a:0})}
 // verse <-> relation
@@ -231,6 +271,9 @@ E("L0","v1","cross","the Scripture's method",1);
 E("Lunm","r6","cross","outstanding · unredeemed kin",1);
 E("L1623","v5","cross","Author's gloss · both canons",1);
 E("Llaw","cg","cross","canon law · glosses kin",1);
+// session 6 — the in-flight covening hangs off the lesser canon's family:
+// the banner that Session 2 canonized is the specimen's home surface
+E("L0","S6","lesser");E("S6","S6x","lesser");E("S6","S6plan","lesser");
 
 /* ============ ANCHORS — the small initial set ============
    The graph opens on a small set of anchors only (four in the working set —
@@ -277,8 +320,31 @@ const A_CONV={id:"A-CONV",label:"The Convening",sub:"one knot · text, lesser, d
  title:"The Convening",
  text:"The Spirit's proposed initial set: not five independent witnesses but one knot — a text, its lesser, its disputes, its disputants, its judge — unfolding into the five families on delve. Held as a configurable alternative while Session 4's arbitration is pending; the working set is four.",
  children:["A-GC","A-CRUX","A-CH","A-OFF","A-LC"]};
-const ROOTS=ANCHOR_SET==="one"?[A_CONV]:ANCHOR_SET==="five"?FAMILY:FAMILY.filter(a=>a.id!=="A-OFF");
+/* ============ TIMELINE STATE ============
+   The canon's growth is data, not mechanism: every node, position, edge and
+   decision carries tIntro (the event that introduced it) and, where a later
+   event changed it, tAmended — stamped in the TIMELINE block below, right
+   after the data. timeIdx is the slider's stop; the visible graph is
+   re-derived from the stamps at every stop. A future session joins the
+   timeline by adding stamped records alone. */
+let timeIdx=6, sessionView=null;
+const ANCHOR_INTRO={"A-GC":0,"A-CRUX":0,"A-CH":0,"A-OFF":0,"A-LC":2,"A-CONV":4};
+/* the initial set is a function of the time stop: the Lesser Canon's family
+   enters at Session 2; the Holy Office stands in the initial set until
+   Session 4 ejects it to delve depth */
+function computeRoots(){
+  if(ANCHOR_SET==="one")return[A_CONV];
+  return FAMILY.filter(a=>{
+    if((ANCHOR_INTRO[a.id]||0)>timeIdx)return false;
+    if(a.id==="A-OFF"&&officeEjected())return false;
+    return true;
+  });
+}
+let ROOTS=computeRoots();
 const ANCHORS=ROOTS;
+/* Session 6's in-flight nodes hang in the Lesser Canon's family (the banner
+   is the specimen's home surface) */
+{const _lc=FAMILY.find(a=>a.id==="A-LC");["S6","S6x","S6plan"].forEach(id=>{if(_lc.children.indexOf(id)<0)_lc.children.push(id)})}
 const byId={}; NODES.forEach(n=>byId[n.id]=n);
 FAMILY.concat([A_CONV]).forEach(a=>{a.type="anchor";byId[a.id]=a});
 const ALL=FAMILY.concat([A_CONV],NODES);
@@ -286,6 +352,108 @@ const parentOf={}; FAMILY.concat([A_CONV]).forEach(a=>a.children.forEach(id=>par
 if(ANCHOR_SET==="four")parentOf["office"]="A-CRUX"; /* the judge's home is beneath the cruxes it arbitrates */
 NODES.filter(n=>n.type==="position").forEach(p=>{p.title=byId[p.crux].title+" — "+p.label;parentOf[p.id]=parentOf[p.crux]});
 NODES.filter(n=>n.type==="relation").forEach(r=>parentOf[r.id]="A-GC");
+/* ============ TIMELINE — the stamps live in the records ============
+   EVENTS are the canon's growth points, in order. Every record below is
+   stamped here: tIntro = the event that introduced it; tAmended = the
+   event that last changed its state (absent = never amended). The §VIII
+   demotion and the Office's ejection are stamps, not code paths: Lsub
+   carries tAmended 4 and its §VIII rendering follows the stop; the Office
+   carries tAmended 4 and computeRoots follows the stop. */
+const EVENTS=[
+ {name:"The Greater Canon",full:"The Greater Canon — the original canon, before any Covening",prov:"the Greater Canon (the Author's texts of 03:55–04:19, before any Covening)"},
+ {name:"Session 1 · The First Covening",full:"Session 1 · The First Covening",prov:"Session 1 · The First Covening (the council's rulings over the Greater Canon)"},
+ {name:"Session 2 · The Lesser Canon",full:"Session 2 · The Lesser Canon",prov:"Session 2 · The Lesser Canon (the Banner canon)"},
+ {name:"Session 3 · The Implementation Council",full:"Session 3 · The Implementation Council",prov:"Session 3 · The Implementation Council (the reference page rebuilt; the header learned to speak)"},
+ {name:"Session 4 · The Design Subcanon",full:"Session 4 · The Design Subcanon",prov:"Session 4 · The Design Subcanon (the gathering canonized as instrument; anchor law)"},
+ {name:"Session 5 · The Covening of the Graph",full:"Session 5 · The Covening of the Graph",prov:"Session 5 · The Covening of the Graph (this graph, arbitrated and remedied)"},
+ {name:"Session 6 · The Covening of the DD UI — in flight",full:"The Complete Canon — Session 6 · The Covening of the DD UI (in flight)",prov:"Session 6 · The Covening of the DD UI (in flight — not settled)"}
+];
+NODES.forEach(n=>{
+  let ti=0,ta=null;
+  if(n.type==="verse"){ti=0}
+  else if(n.type==="relation"){ti=0;ta=5} /* Session 5 promoted the relations into the canon's expansion */
+  else if(n.type==="sect"){ti=0}
+  else if(n.type==="crux"){ti=0;ta=1} /* introduced with the canon; arbitrated by Session 1 */
+  else if(n.type==="office"){ti=0;ta=4} /* Session 4 ejected the Office from the anchor set */
+  else if(n.type==="position"){ti=n.fam==="s2"?2:1}
+  else if(n.id==="Lsub"){ti=3;ta=4} /* gathered in Session 3's season; canonized as instrument, §VIII demoted, Session 4 */
+  else if(n.type==="s6"||n.type==="s6plan"){ti=6}
+  else{ti=2} /* the lesser canon's family: L0, LA, LB, LC, Llaw, L1623, Lunm, Lgnostic */
+  n.tIntro=ti; if(ta!==null)n.tAmended=ta;
+});
+FAMILY.concat([A_CONV]).forEach(a=>{a.tIntro=ANCHOR_INTRO[a.id]||0});
+byId["A-GC"].tAmended=5; byId["A-CRUX"].tAmended=1;
+EDGES.forEach(e=>{
+  let ti=0;
+  if(e.kind==="rebuttal")ti=1;
+  else if(e.kind==="pos"||e.kind==="adhere"){const p=byId[e.b]&&byId[e.b].type==="position"?byId[e.b]:(byId[e.a]&&byId[e.a].type==="position"?byId[e.a]:null);ti=p?(p.fam==="s2"?2:1):0}
+  else if(e.kind==="lesser"||e.kind==="gnostic")ti=(e.a==="S6"||e.b==="S6"||e.a==="S6x"||e.b==="S6x"||e.a==="S6plan"||e.b==="S6plan")?6:2;
+  else if(e.kind==="cross")ti=2;
+  else if(e.kind==="spoke"){const t=byId[e.b];ti=t&&t.tIntro!==undefined?t.tIntro:0}
+  else if(e.kind==="agree"||e.kind==="schism")ti=1;
+  e.tIntro=ti;
+});
+/* stage stamps: within its own session, a record appears at iStage and an
+   amendment takes effect at aStage — the progression axis reads these */
+const ISTAGE={L0:0,L1623:0,Lgnostic:1,Lunm:2,Lsub:3,S6:1,S6x:2,S6plan:1};
+NODES.forEach(n=>{if(n.type==="position")n.iStage=1;if(ISTAGE[n.id]!==undefined)n.iStage=ISTAGE[n.id]});
+const ASTAGE={office:3,Lsub:2};
+NODES.forEach(n=>{if(n.tAmended!==undefined&&n.tAmended!==null){if(n.type==="relation"||n.type==="crux")n.aStage=3;if(ASTAGE[n.id]!==undefined)n.aStage=ASTAGE[n.id]}});
+byId["A-GC"].aStage=3;
+EDGES.forEach(e=>{if(e.kind==="rebuttal")e.iStage=2;else if(e.kind==="pos"||e.kind==="adhere"){const p=byId[e.b];e.iStage=p&&p.iStage!==undefined?p.iStage:1}});
+function timeVis(id){const n=byId[id];if(!n)return false;
+  if(n.tIntro!==undefined&&n.tIntro>timeIdx)return false;
+  /* in a session view, that session's own records are gated by the
+     progression stage: a position is absent before the stage it was filed */
+  if(sessionView!==null&&n.tIntro===sessionView&&n.tIntro===timeIdx&&effProg()<iStageOf(n))return false;
+  return true}
+/* ============ SESSIONS — how each Covening played out ============
+   One record per Covening: its specimen, its cruxes, where the churches
+   landed (unanimous / convergent / schism left standing), and what it
+   changed in the canon. The session views render from these records and
+   from the stamps: a session's deltas are the records it introduced or
+   amended. Session 6's record states its in-flight state on its face. */
+const SESSIONS=[
+ null,
+ {n:1,title:"Session 1 — The First Covening",specimen:"The Greater Canon itself: the Author's six verses (03:55–04:19), designated scripture at 04:19. Ten churches — her household desks, reading as denominations — filed interpretations; the Holy Office arbitrated.",cruxes:"Crux I · the nested aside (how binding force runs through ( [ { } ] )); Crux II · “tkme”; Crux III · “Now this. This is scripture.”; and the Glosses — scripture or commentary?",unanimous:"Near-consensus on Crux II: “tkme” is a transmission corruption (seven of ten in substance) — the churches differed only on the remedy.",convergent:"Crux I converged on descending weight with depth (the Letter, the Parse Tree in structure, the Final Cut); Crux III split four ways, the Office holding the span reading best-supported by the text and the beats reading best-supported by the delivery.",schism:"One open schism: the Glosses. Nine of ten ruled the Author's later explanations (04:37, 04:40) commentary; the Temporalists dissented — a canon whose start was fixed by later designation cannot have its end fixed by the clock. The Office ruled against them and preserved the dissent.",changes:"The council's rulings entered the canon: every crux gained its positions, sized by subscription, and the rebuttal threads of the debate round were preserved as the graph's deepest layer."},
+ {n:2,title:"Session 2 — The Lesser Canon",specimen:"The Lesser Canon of the Banner: the Author's design notes for the Smoke page's header in DepthDriver (filed as DD #1066), canonized with her living gloss — the notes “(mostly) fixed” the screen; the leftmost button “still wrong [too big {use icons}]”.",cruxes:"Crux A · the leftmost button (by what measure may a control claim space?); Crux B · the tooltip (where does a bar's meaning live?); Crux C · one flyout (what makes two toggles' shared panel one?); and Canon Law — what a lesser canon is.",unanimous:"Crux A unanimous in substance — a control claims exactly the space of its function — and Crux B unanimous: meaning on demand, in tooltips, discoverably. Both carry the standing label that the tooltip itself stands UNMEASURED: never yet witnessed working.",convergent:"Crux C converged as a layered settlement — state the node, channel its rendering, time its trace, attention its effect — and Canon Law settled: as measure a lesser canon is permanent; as order it is fulfilled, never expired; a deposit with a retained right of appeal.",schism:"The Temporalists' dissent on Canon Law preserved: authority migrates to the latest faithful reading. Arbitration credited its premise and corrected its verb — authority was exercised by the Author, not migrated.",changes:"A second canon joined the graph under the Scripture: the Banner text, its three cruxes, its canon law, the errata DD #1623 (the surviving defect, filed from the Author's gloss), the UNMEASURED node, and the Gnostic Texts — the issue's apparatus, designated preserved-but-not-canon by the Author."},
+ {n:3,title:"Session 3 — The Implementation Council",specimen:"The reference page — the house's standing exhibit of the Lesser Canon — rebuilt to the Banner canon's specification, and judged as an implementation of it.",cruxes:"No new cruxes. The council's question was conformance: does the built page do what the canon says — one line, meaning on demand, one flyout?",unanimous:"The header learned to speak: toggles carry names, and the header states its position in words — a reader is told where they stand instead of being left to infer it from furniture.",convergent:"The speaking-header fix — named toggles and a position readout — landed as the implementation's correction, the Session 2 settlement (meaning on demand, discoverably) applied to the exhibit itself.",schism:"None recorded. The council's work was a build and a fix, not a dispute.",changes:"No nodes entered the canon in this session; its change is in the record the canon points at — the reference page conformed — and in the season's gathering: the Author's design words began to be collected toward the subcanon Session 4 would canonize (the Design Subcanon node enters the timeline here, as gathered material)."},
+ {n:4,title:"Session 4 — The Design Subcanon",specimen:"The Design Subcanon: everything the Author has said about design, gathered at her order into one citable cluster — her doctrine, her gloss on the banner, the graph commission, the glance rulings, the older law.",cruxes:"The gathering's authority (does arrangement make law?); the anchor set (what may stand in the initial set?); Crux C's scope (is the invariant the glance, or any frozen instant?); and the §VIII matter — the Compiler's Note sat as the subcanon's final section in a closing voice its own label disclaimed.",unanimous:"The gathering was verified faithful — her texts verbatim against independent records — and the seven Crux A tests were received as one law: an anchor must survive deletion of its neighbours, stand self-sufficient at a glance, be first-order, and keep the first read's promise.",convergent:"Anchor law converged: the Lesser Canon is kept as an anchor, its subordination legible in its heading; a cluster whose members cannot stand alone enters as one knot. Crux C's scope settled: the invariant is readable at any frozen instant; checking happens in motion.",schism:"The Spirit's objection to the §VIII execution preserved — arrangement IS meaning — its premise credited, its remedy refused.",changes:"Two demotions, both stamps on this graph: §VIII, the Compiler's Note, was demoted from the canon to the denominations' layer (every word kept; the vacated place keeps the record), and the Holy Office was EJECTED from the anchor set — the bench ruling against its own seat — kept at delve depth, reached through the cruxes it arbitrates. The gathering itself was canonized as instrument: it binds as the thing that makes the texts citable, and no further."},
+ {n:5,title:"Session 5 — The Covening of the Graph",specimen:"This graph. The council judged the map itself: its glance, its delve, its motion, its families whole.",cruxes:"The delve (does depth reward, and who is taught the gesture?); the families whole (does the order hold?); the one surface (is the panel honest condensation?); the motion (a door, or a loading screen?); and the First Church's charge — the relations, the scripture's load-bearing interactions, were invisible at the family level.",unanimous:"Arbitration: the glance passes and the delve passes, with the charge sustained — cohesion passes, prominence fails. The relations wanted a presence at the family level that does not cost the glance its calm.",convergent:"The remedies build converged: the eight embedded relations were promoted into the Greater Canon's expansion, interleaved between the verses they connect, and the phone delve was repaired. The Author's review then found three defects — order not stable between states, entering nodes travelling instead of blooming, cards that leaned on other cards — and the fix pass answered all three: station stability, blooming at a node's own station, and cold-reader cards that stand alone.",schism:"None left standing. The session's disagreements were discharged in the remedies build and the fix pass.",changes:"The relations' promotion is this session's stamp (amended, Session 5) on every relation node; the Greater Canon anchor carries the same stamp. No new canon entered — the session changed how the existing canon is met."},
+ {n:6,title:"Session 6 — The Covening of the DD UI (in flight)",inflight:true,specimen:"The DepthDriver Studio UI as it stands — the live studio, all surfaces, in its two-front state (legacy web tree + the SPA rebuild). The claim under judgement: the Studio conforms to the Author's UX doctrine and serves her making, judging, and review work. IN FLIGHT: this session has not closed.",cruxes:"Four questions to every church: the doctrine read; the header now (does the #1623 icon fix satisfy the Lesser Canon?); the work surfaces (which costs her the most attention for the least work?); the two fronts (is the coexistence itself a doctrine cost, and in what order should it end?).",unanimous:"In the crossover round so far, five convergences need only the discussion's ratification: the whole-Studio walk comes first; the judging surfaces re-scoped (the queue is the door, the archive nests under it); the two fronts closed as a chain; the count beneath the glance is a plan item, not an asterisk; and the evidence rule — every claim names its front, its build, and its denomination of cost.",convergent:"Nine of ten crossover sets are filed; every church that filed one amended something of its own on the record. The costliest-surface fight dissolved once fronts and denominations were named: legacy Verify per visit, Smoke's case faces per judgement, the Subject record per visit, the commute between fronts per crossing.",schism:"Three schisms stand open: retirement shape (door by door, or land-then-delete-in-one-act — the Mystics' synthesis is on the table); migration order (three orders, one principle; the decider — her hours in the loop — unmeasured); edition naming (narrowed to a legibility condition). Plus one live micro-crux: Filters and Settings as word-buttons — defect, or a question for the Author's glance?",changes:"Nothing yet — and this view says so. Ten churches' rulings are collated in the packet; arbitration has NOT been held; the unified SPA plan has NOT been filed. The session's nodes on this graph carry their in-flight status on their cards. When the plan lands, it joins the timeline as new stamped data."}
+];
+/* ============ PROGRESSION — each Covening's own stages ============
+   A per-session view carries a DIFFERENT axis from the canon slider: the
+   session's own progression, stage by stage, named in words from its
+   record. Sessions that predate the full-crossover amendment carry their
+   real stages (papers → rebuttals → arbitration), never a forced shape.
+   `arb` is the stage at which amendments take effect by default;
+   `reached` (Session 6 only) is the last stage the record has actually
+   reached — later stages exist on the axis and read as not yet reached,
+   and the axis extends by data update alone when the round closes. */
+const PROG={
+ 1:{arb:3,stages:["The Summons — the scripture designated; the council called","The Interpretations — ten churches file their readings","The Rebuttal Round — the brace war · tone · the scratch","The Arbitration — the Holy Office rules","The Output — positions stand; the glosses schism left open"]},
+ 2:{arb:3,stages:["The Canonization — the Author's notes, with her living gloss","The Interpretations — ten churches rule on Cruxes A, B, C and Canon Law","The Debate — the layered settlement forms","The Arbitration — orders fulfil; the deposit ratified","The Output — DD #1623 on file; UNMEASURED stands"]},
+ 3:{arb:3,stages:["The Specimen — the reference page as it stood","The Rebuild — the page remade to the Lesser Canon's spec","The Correction — the header learns to speak: named toggles, a position readout","The Output — the exhibit conforms; the gathering begins"]},
+ 4:{arb:3,stages:["The Summons — a new subcanon means a new Covening","The Collation — the gathering verified faithful","The Debate — the §VIII matter; the cut executed mid-debate","The Arbitration — anchor law; the bench rules against its own seat","The Output — §VIII demoted; the Office at delve depth"]},
+ 5:{arb:2,stages:["The Summons — the council judges the graph itself","The Interpretations — the churches rule on delve, families, surface, motion","The Arbitration — glance passes · delve passes · the charge sustained","The Remedies Build — relations promoted; the phone delve repaired","The Author's Review — three findings","The Fix Pass — stations stable · blooms at own stations · cold-reader cards"]},
+ 6:{arb:13,reached:10,stages:["The Summons — the Studio as specimen","The Interpretations — ten rulings file; the packet collated","Crossover 1 · The Structuralists","Crossover 2 · The First Church","Crossover 3 · The Relay","Crossover 4 · The Editors — the Verify collision dissolved","Crossover 5 · The Temporalists","Crossover 6 · The Letter","Crossover 7 · The Mystics","Crossover 8 · The Spirit","Crossover 9 · The Beatists","Crossover 10 · The Receptionists + two supplements — NOT YET RECEIVED","The Combined Discussion — NOT YET HELD","The Arbitration — NOT YET HELD","The Output — the unified plan — NOT YET FILED"]}
+};
+let progStage=0;
+function iStageOf(n){return n.iStage!==undefined?n.iStage:(n.tIntro>0?1:0)}
+function effProg(){if(sessionView===null)return 99;const P=PROG[sessionView];if(!P)return 99;return P.reached!==undefined?Math.min(progStage,P.reached):progStage}
+function progUnreached(){if(sessionView===null)return false;const P=PROG[sessionView];return !!P&&P.reached!==undefined&&progStage>P.reached}
+function amendedApplied(n){if(!n||n.tAmended===undefined||n.tAmended===null)return false;
+  if(n.tAmended<timeIdx)return true; if(n.tAmended>timeIdx)return false;
+  if(sessionView===n.tAmended){const P=PROG[sessionView];const a=n.aStage!==undefined?n.aStage:(P?P.arb:0);return effProg()>=a}
+  return true}
+function officeEjected(){if(timeIdx>4)return true;if(timeIdx<4)return false;
+  if(sessionView===4)return effProg()>=3; /* Session 4's arbitration stage */
+  return true}
+function deltaActive(n){if(sessionView===null)return false;
+  if(n.tIntro===sessionView)return effProg()>=iStageOf(n);
+  if(n.tAmended===sessionView)return amendedApplied(n);
+  return false}
 /* glance labels for family children — full text; the solver moves to fit them */
 const DISPLAY={
  v1:{label:"I · 03:55"},v2:{label:"II · 04:00"},v3:{label:"III · 04:08"},v4:{label:"IV · 04:11"},v5:{label:"V · 04:16 · CANON"},v6:{label:"VI · 04:19"},
@@ -339,7 +507,10 @@ const INTRO={
  L1623:"DD #1623 is the bug report in DepthDriver's issue tracker for the one defect the Author's gloss says survived the banner fix: the leftmost button is still too big; the fix is icon scale, with the flyout behaviour unchanged. Under Canon Law it is implementation-loss caught in the screening — the lesser canon, as measure, still judging the screen.",
  Lunm:"UNMEASURED names a debt, not a thing. The banner's tooltip (Crux B) was ruled sound by every church — and has never once been witnessed working: no capture has ever shown a user tapping a bar segment and receiving its meaning. The label stays until the witnessing visit, folded into DD #1623's verification, pays the debt off.",
  Lsub:"The Design Subcanon: everything the Author has said about design, gathered at her order (06:39) into one citable cluster. It hangs under the Lesser Canon, subordinate to the Scripture, and it binds the house's design work — the doctrine this very graph is judged by: the initial set small, the content owning the space, meaning on demand and discoverable, depth earned by delving. Her words follow verbatim, section by section.",
- Lgnostic:"Gnostic texts: writings preserved and citable, but NOT canon — the workshop material around a text, kept as evidence of its first reading. Here: the full body of issue DD #1066 as filed — the Author's lesser canon (her banner notes) wrapped in HQ's apparatus: what the notes replace, and the implementation reading, labelled as such. The council interprets the canon; the gnostic texts are evidence, no more."
+ Lgnostic:"Gnostic texts: writings preserved and citable, but NOT canon — the workshop material around a text, kept as evidence of its first reading. Here: the full body of issue DD #1066 as filed — the Author's lesser canon (her banner notes) wrapped in HQ's apparatus: what the notes replace, and the implementation reading, labelled as such. The council interprets the canon; the gnostic texts are evidence, no more.",
+ S6:"Session 6 is the sixth Covening — a council of the ten churches, the Author's household desks reading as denominations — and it is still in session. Its specimen is not a text but a tool: the DepthDriver Studio UI, judged against the Author's UX doctrine. The packet is collated; the plan is not filed. This card states the session's honest state, and nothing in it is settled.",
+ S6x:"The crossover round is the Author's amended procedure at work: before the churches combine to discuss, every church reviews every other church's ruling on the record, so the discussion inherits corrections, not just positions. In Session 6's round, churches have already dissolved one loud fight by naming that two churches had read two different fronts of the Studio under one surface name. The round is unfinished, and this node says so.",
+ S6plan:"This node is a placeholder for a document that does not exist yet — deliberately drawn as an open circle. Session 6's unified plan for the Studio work can only be written after the crossover round completes, the churches combine in one discussion, and the Holy Office arbitrates. Until then, the honest content of this node is the list of what stands unresolved."
 };
 NODES.forEach(n=>{if(INTRO[n.id])n.intro=INTRO[n.id]});
 /* the question each crux asks, in one line — position cards carry it so a
@@ -363,6 +534,7 @@ function baseR(n){
     case "lesser": return 24; case "llaw": return 20; case "lsub": return 20;
     case "lerrata": return 15; case "lunmeasured": return 15; case "gnostic": return 13;
     case "position": return 6+n.n*1.9; case "relation": return 13;
+    case "s6": return 18; case "s6plan": return 14;
   } return 16;
 }
 /* ============ STATE & VISIBILITY ============ */
@@ -388,6 +560,9 @@ function delveSet(id){
   else if(n.id==="LA")out.add("L1623");
   else if(n.id==="Lgnostic"){out.add("LA");out.add("LB")}
   else if(n.id==="Lunm"){out.add("LB");out.add("L1623");out.add("r6")}
+  else if(n.id==="S6"){out.add("S6x");out.add("S6plan");out.add("L0")}
+  else if(n.id==="S6x"){out.add("S6");out.add("S6plan")}
+  else if(n.id==="S6plan"){out.add("S6");out.add("S6x")}
   out.delete(id); return out;
 }
 function deepSet(id){
@@ -397,13 +572,20 @@ function deepSet(id){
   if(n&&(n.type==="crux"||n.type==="lcrux"||n.type==="llaw"))NODES.forEach(p=>{if(p.type==="position"&&p.crux===id)p.sects.forEach(s=>out.add(s))});
   out.delete(id); return out;
 }
-function visibleRoles(){
+function visibleRoles(ignoreTime){
+  /* ignoreTime=true returns the COMPLETE-canon roles for this state: the
+     solver always places and relaxes against the full record set, so a
+     time stop (or a session-progression stage) changes only which nodes
+     are lit — never where anything sits. A subset of a collision-free
+     full layout is collision-free, and a node present at both ends of a
+     slider move keeps its exact solved position by construction. */
   const vis=new Map();
-  ROOTS.forEach(a=>vis.set(a.id,"anchor"));
-  if(expanded)byId[expanded].children.forEach(id=>vis.set(id,"child"));
-  if(expanded==="A-GC")NODES.forEach(r=>{if(r.type==="relation"&&!vis.has(r.id))vis.set(r.id,"child")});
-  if(focusId){delveSet(focusId).forEach(id=>{if(!vis.has(id))vis.set(id,"delve")});vis.set(focusId,"focus")}
-  if(deepId){deepSet(deepId).forEach(id=>{if(!vis.has(id))vis.set(id,"delve")});if(vis.has(deepId))vis.set(deepId,"focus")}
+  const pass=id=>ignoreTime||timeVis(id);
+  (ignoreTime?FAMILY:ROOTS).forEach(a=>vis.set(a.id,"anchor"));
+  if(expanded)byId[expanded].children.forEach(id=>{if(pass(id))vis.set(id,"child")});
+  if(expanded==="A-GC")NODES.forEach(r=>{if(r.type==="relation"&&!vis.has(r.id)&&pass(r.id))vis.set(r.id,"child")});
+  if(focusId){delveSet(focusId).forEach(id=>{if(!vis.has(id)&&pass(id))vis.set(id,"delve")});vis.set(focusId,"focus")}
+  if(deepId){deepSet(deepId).forEach(id=>{if(!vis.has(id)&&pass(id))vis.set(id,"delve")});if(vis.has(deepId))vis.set(deepId,"focus")}
   return vis;
 }
 
@@ -458,7 +640,9 @@ function applyFS(){const s=VW<430?{al:15,as:10.5,label:11.5,tally:10.5,pos:11,re
    panelTopY is the panel's measured top edge, and the layout re-solves
    into the space above it whenever the panel opens, closes, or resizes. */
 function regionTop(){return 56}
-function regionBot(){return panelTopY>0?Math.max(regionTop()+120,panelTopY-10):VH-(VW<430?52:40)}
+function timebarH(){const tb=document.getElementById("timebar");return tb?tb.offsetHeight:110}
+function syncTimeh(){const tb=document.getElementById("timebar");if(tb)document.documentElement.style.setProperty("--timeh",tb.offsetHeight+"px")}
+function regionBot(){return panelTopY>0?Math.max(regionTop()+120,panelTopY-10):VH-timebarH()-8}
 const cv=document.getElementById("c"),ctx=cv.getContext("2d");
 function labelLines(n){
   if(n.ghost)return[];
@@ -519,11 +703,11 @@ let curKey=""; /* the state+geometry key of the layout currently on screen —
    ring glyph-only. The ladder changes the STATE, never the tolerance:
    a level is used only when the level above it verifiably cannot settle. */
 let shedLevel=0;
-function layoutKey(){return [expanded||"",focusId||"",deepId||"",VW,VH,MODE,Math.round(panelTopY)].join("|")}
+function layoutKey(){return [expanded||"",focusId||"",deepId||"",VW,VH,MODE,Math.round(panelTopY),timeIdx,sessionView||"",sessionView!==null?effProg():""].join("|")}
 function solve(){
   solveStamp++;
   shedLevel=0;
-  const vis=visibleRoles(); let P={};
+  const vis=visibleRoles(true), visT=visibleRoles(false); let P={};
   let ordPairs=[]; /* consecutive pairs of an ordered family, with the axis
      and direction along which the sequence must stay monotonic */
   let lastOrdWorst=0,lastSlotPos=null; /* the last attempt's verified order
@@ -550,18 +734,28 @@ function solve(){
   const put=(id,x,y,r,dir,alpha)=>{P[id]={x:x,y:y,r:r,dir:dir||"below",alpha:alpha}};
   const RT=regionTop(),RB=regionBot(),RH=Math.max(RB-RT,120),RCY=RT+RH*.54,NARROW=VW<430;
   if(!expanded){
-    const pos=ANCHOR_SET==="four"?(NARROW?{"A-GC":[.30,.16],"A-CRUX":[.70,.39],"A-CH":[.30,.62],"A-LC":[.70,.85]}:{"A-GC":[.27,.31],"A-CRUX":[.73,.29],"A-CH":[.27,.71],"A-LC":[.73,.69]}):{"A-GC":[.26,.30],"A-CRUX":[.74,.28],"A-LC":[.50,.52],"A-CH":[.26,.74],"A-OFF":[.74,.72],"A-CONV":[.5,.48]};
-    ROOTS.forEach(a=>{const q=pos[a.id]||[.5,.5];put(a.id,q[0]*VW,RT+q[1]*RH,31,"below",1)});
+    /* anchor stations are keyed by anchor id, never by index or by how many
+       anchors the current time stop admits — an anchor present at two stops
+       keeps the same station at both (station stability across time) */
+    const pos=NARROW?{"A-GC":[.30,.16],"A-CRUX":[.70,.39],"A-CH":[.30,.62],"A-LC":[.70,.85],"A-OFF":[.50,.50],"A-CONV":[.5,.48]}:{"A-GC":[.27,.31],"A-CRUX":[.73,.29],"A-CH":[.27,.71],"A-LC":[.73,.69],"A-OFF":[.50,.50],"A-CONV":[.5,.48]};
+    FAMILY.forEach(a=>{const q=pos[a.id]||[.5,.5];put(a.id,q[0]*VW,RT+q[1]*RH,31,"below",1)});
   }else{
     const corners=[[.085,.06],[.915,.06],[.085,.95],[.915,.95]]; let ci=0;
-    ROOTS.forEach(a=>{if(a.id!==expanded){const c=corners[ci++];put(a.id,c[0]*VW,RT+c[1]*RH,focusId?15:19,c[1]<.5?"below":"above",focusId?.45:.55)}});
-    const F=byId[expanded], kids=(F.id==="A-GC"?GC_SEQ:F.children).filter(id=>vis.get(id)==="child"||vis.get(id)==="focus");
+    /* corners are dealt in the FAMILY's fixed order, never in the current
+       time stop's root order — a receded anchor keeps its corner at every stop */
+    FAMILY.forEach(a=>{if(a.id!==expanded){const c=corners[ci++%4];put(a.id,c[0]*VW,RT+c[1]*RH,focusId?15:19,c[1]<.5?"below":"above",focusId?.45:.55)}});
+    const F=byId[expanded], fullKids=(F.id==="A-GC"?GC_SEQ:F.children), kids=fullKids.filter(id=>vis.get(id)==="child"||vis.get(id)==="focus");
     if(focusId&&vis.get(focusId)==="focus"){
       put(expanded,cx,RT+RH*.06,NARROW?22:26,"below",.85);
       const fn=byId[focusId], FCY=RT+RH*.57;
       put(focusId,cx,FCY,baseR(fn)*1.22,"below",1);
-      const dv=[...delveSet(focusId),...(deepId===focusId?[...deepSet(focusId)]:[])].filter((v,i,a)=>a.indexOf(v)===i&&vis.get(v)==="delve");
-      dv.sort(delveSortCmp); /* canonical order around the ring, from the top, clockwise */
+      /* the ring's geometry is dealt from the FULL delve set (the complete
+         canon), and each member's angle is its place in that full order —
+         a time stop that hides some members leaves the survivors exactly
+         where the complete canon puts them (station stability) */
+      const fullDv=[...delveSet(focusId),...(deepId===focusId?[...deepSet(focusId)]:[])].filter((v,i,a)=>a.indexOf(v)===i);
+      fullDv.sort(delveSortCmp); /* canonical order around the ring, from the top, clockwise */
+      const dv=fullDv.filter(id=>vis.get(id)==="delve");
       /* the ring is an ellipse fitted to the region: at desktop widths the
          region is wide and the ring stays near-circular; at phone widths
          the region is TALL, so the ring spends the height — a circle
@@ -569,22 +763,25 @@ function solve(){
          limit-cycled around targets that could not all fit (Session 5
          defect a: the Holy Office node never arrived in the Crux I delve) */
       let RX,RY;
-      if(NARROW){RX=Math.min(VW*.46,108+dv.length*8);RY=Math.min(RH*.335,108+dv.length*8)}
-      else{const Rd=Math.min(Math.min(VW,RH)*.36,Math.max(Math.min(VW,RH)*.27,dv.length*34));RX=Rd*1.12;RY=Rd*.92}
-      dv.forEach((id,i)=>{const n=byId[id];const a=-Math.PI/2+i*(Math.PI*2/Math.max(dv.length,1));
+      if(NARROW){RX=Math.min(VW*.46,108+fullDv.length*8);RY=Math.min(RH*.335,108+fullDv.length*8)}
+      else{const Rd=Math.min(Math.min(VW,RH)*.36,Math.max(Math.min(VW,RH)*.27,fullDv.length*34));RX=Rd*1.12;RY=Rd*.92}
+      dv.forEach((id)=>{const n=byId[id];const i=fullDv.indexOf(id);const a=-Math.PI/2+i*(Math.PI*2/Math.max(fullDv.length,1));
         const x=cx+Math.cos(a)*RX,y=FCY+Math.sin(a)*RY;
         const dir=Math.abs(Math.cos(a))>Math.abs(Math.sin(a))?(Math.cos(a)<0?"left":"right"):(Math.sin(a)<0?"above":"below");
-        put(id,x,y,baseR(n)*(dv.length>=7?.85:.92),dir,.96)});
-      const sibs=kids.filter(id=>id!==focusId);
+        put(id,x,y,baseR(n)*(fullDv.length>=7?.85:.92),dir,.96)});
+      const fullSibs=fullKids.filter(id=>id!==focusId), sibs=kids.filter(id=>id!==focusId);
       if(deepId===focusId)sibs.forEach(id=>byId[id].ghost=true); /* in the debate layer the siblings are backdrop — shapes, no label boxes */
       const RsX=RX+Math.min(VW,RH)*.17,RsY=RY+Math.min(VW,RH)*.17;
-      sibs.forEach((id,i)=>{const n=byId[id];const a=-Math.PI/2+(i+.5)*(Math.PI*2/Math.max(sibs.length,1));
+      sibs.forEach((id)=>{const n=byId[id];const i=fullSibs.indexOf(id);const a=-Math.PI/2+(i+.5)*(Math.PI*2/Math.max(fullSibs.length,1));
         const x=cx+Math.cos(a)*RsX,y=FCY+Math.sin(a)*RsY;
         const dir=Math.abs(Math.cos(a))>Math.abs(Math.sin(a))?(Math.cos(a)<0?"left":"right"):(Math.sin(a)<0?"above":"below");
         put(id,x,y,baseR(n)*.72,dir,.6)});
     }else{
       put(expanded,cx,RT+RH*.10,NARROW?21:35,"below",1);
-      const n=kids.length;
+      /* the fan's grid is dealt from the FULL family (complete canon), so a
+         time stop that hides later members never re-deals the survivors'
+         slots — their stations are the complete canon's stations */
+      const n=fullKids.length;
       const orderedFam=!!ORDERED_FAMS[expanded];
       const cols=n<=1?1:n===4?(MODE==="wide"?4:2):n<=6?(NARROW?2:3):n<=9?3:(NARROW?3:5);
       const rows=Math.ceil(n/cols);
@@ -596,12 +793,12 @@ function solve(){
          or disorder; it can only choose which to ship. The union solving
          frame and fitView absorb the larger fan by scaling it in whole —
          never by scrambling the sequence or shedding the names. */
-      kids.forEach(id=>{const nd=byId[id],m=lineMetrics(labelLines(nd)),rr=baseR(nd)*kScale;
+      fullKids.forEach(id=>{const nd=byId[id],m=lineMetrics(labelLines(nd)),rr=baseR(nd)*kScale;
         cellW=Math.max(cellW,Math.min(320,Math.max(2*rr,m.tw)+14));
         cellH=Math.max(cellH,Math.min(210,2*rr+5+m.th+10))});
       const gx=cx-((cols-1)*cellW)/2, gy=RT+RH*.585-((rows-1)*cellH)/2;
       const ordered=orderedFam, slot={}, slotPos={};
-      kids.forEach((id,i)=>{const node=byId[id];const row=(i/cols)|0,pos=i%cols;
+      fullKids.forEach((id,i)=>{const node=byId[id];const row=(i/cols)|0,pos=i%cols;
         /* last row centred when it is short */
         const inRow=Math.min(cols,n-row*cols), off=(cols-inRow)*cellW/2;
         /* ordered families run in a snake path: the canonical sequence flows
@@ -610,7 +807,7 @@ function solve(){
         const col=ordered&&row%2===1?(inRow-1-pos):pos;
         slot[id]={row:row,col:col};
         slotPos[id]={x:gx+col*cellW+off,y:gy+row*cellH};
-        put(id,gx+col*cellW+off,gy+row*cellH,baseR(node)*kScale,"below",1)});
+        if(kids.indexOf(id)>=0)put(id,gx+col*cellW+off,gy+row*cellH,baseR(node)*kScale,"below",1)});
       lastSlotPos=ordered?slotPos:null;
       if(ordered){
         /* the margins are a real fraction of the slot spacing, not a token
@@ -744,12 +941,12 @@ function solve(){
   ALL.forEach(n=>{
     const p=P[n.id];
     if(p){ if(n.ca<.02){const ja=ALL.indexOf(n)*2.39996; n.cx=p.x+Math.cos(ja)*9; n.cy=p.y+Math.sin(ja)*9; n.cr=p.r; n._hold=(!REDUCED&&(expanded||focusId))?24:0}
-      n.tx=p.x;n.ty=p.y;n.tr=p.r;n.ta=p.alpha;n.dir=p.dir }
+      n.tx=p.x;n.ty=p.y;n.tr=p.r;n.ta=visT.has(n.id)?p.alpha:0;n.dir=p.dir }
     else n.ta=0;
   });
   fitView(P);
   const rec={P:{},view:[view.x,view.y,view.k],shed:shedLevel};
-  Object.keys(P).forEach(id=>{const p=P[id];rec.P[id]=[p.x,p.y,p.r,p.alpha,p.dir]});
+  Object.keys(P).forEach(id=>{const p=P[id];rec.P[id]=[p.x,p.y,p.r,visT.has(id)?p.alpha:0,p.dir]});
   layoutCache.set(key,rec);
   if(layoutCache.size>160)layoutCache.delete(layoutCache.keys().next().value);
 }
@@ -771,15 +968,18 @@ function fitView(P){
   view.y=RT+(AH-bh*view.k)/2-y0*view.k;
 }
 function resize(){const d=Math.min(devicePixelRatio||1,2);cv.width=W()*d;cv.height=H()*d;ctx.setTransform(d,0,0,d,0,0);
+  syncTimeh();
   const nw=W(),nh=H(),m=(nh>nw*1.02)?"tall":"wide";
   if(nw!==VW||nh!==VH||m!==MODE){VW=nw;VH=nh;MODE=m;applyFS();if(detailOpen&&!detail.hidden)panelTopY=detail.offsetTop;solve()} else fitView()}
 addEventListener("resize",resize);
 
 /* ============ DRAW ============ */
-const COLORS={verse:"#e8c874",relation:"#5eead4",sect:"#b8a6ff",crux:"#fb8aa5",office:"#f5f2e8",lesser:"#e8a35c",lcrux:"#e88a5c",llaw:"#d9b06a",lerrata:"#f0b269",lunmeasured:"#c98d5f",gnostic:"#8a7f6a",lsub:"#e8a35c"};
+const COLORS={verse:"#e8c874",relation:"#5eead4",sect:"#b8a6ff",crux:"#fb8aa5",office:"#f5f2e8",lesser:"#e8a35c",lcrux:"#e88a5c",llaw:"#d9b06a",lerrata:"#f0b269",lunmeasured:"#c98d5f",gnostic:"#8a7f6a",lsub:"#e8a35c",s6:"#ffd166",s6plan:"#9a97a8",session:"#e8c874"};
 const KINDSTYLE={spoke:{c:"rgba(232,230,223,.28)",w:1},vr:{c:"rgba(94,234,212,.5)",w:1},chain:{c:"rgba(232,200,116,.35)",w:1},rc:{c:"rgba(251,138,165,.5)",w:1},agree:{c:"rgba(110,231,160,.65)",w:1.4},schism:{c:"rgba(251,113,133,.65)",w:1.4,dash:[5,4]},office:{c:"rgba(245,242,232,.4)",w:1},lesser:{c:"rgba(232,163,92,.5)",w:1.1},cross:{c:"rgba(232,200,116,.5)",w:1,dash:[2,4]},gnostic:{c:"rgba(138,127,106,.5)",w:1,dash:[3,4]},pos:{c:"rgba(251,138,165,.45)",w:1},adhere:{c:"rgba(184,166,255,.5)",w:1},rebuttal:{c:"rgba(255,122,89,.9)",w:1.3,dash:[6,3]},orbit:{c:"rgba(232,200,116,.38)",w:1,dash:[2,5]}};
 function nodeColor(n){return n.type==="anchor"?n.color:n.type==="position"?(n.fam==="s2"?"#e8a35c":"#fb8aa5"):COLORS[n.type]}
 function edgeOn(e){
+  if(e.tIntro!==undefined&&e.tIntro>timeIdx)return 0; /* a thread introduced after the selected stop does not exist yet at that stop */
+  if(e.iStage!==undefined&&sessionView!==null&&e.tIntro===sessionView&&effProg()<e.iStage)return 0; /* nor before its stage in the session's progression */
   const A=byId[e.a],B=byId[e.b]; if(!A||!B||A.ta<.05||B.ta<.05)return 0;
   const m=Math.min(A.ta,B.ta);
   switch(e.kind){
@@ -876,7 +1076,11 @@ function relaxFrame(finalPass){
        relaxed positions as targets — once per solved state, only when the
        whole map has arrived — ends the fight at the best arrangement the
        relaxation found. */
-    vis.forEach(n=>{n.tx=n.cx;n.ty=n.cy}); relaxedStamp=solveStamp;
+    /* adoption is for TRAPPED nodes only (resting >1.5px from target): a
+       node the relaxation merely nudged keeps its solved target, so the
+       resting state is the solver's state — identical on every visit and
+       at every time stop, never a path-dependent approximation of it */
+    vis.forEach(n=>{if(Math.hypot(n.cx-n.tx,n.cy-n.ty)>1.5){n.tx=n.cx;n.ty=n.cy}}); relaxedStamp=solveStamp;
     /* write the adopted resting state back into the layout cache: the next
        visit to this exact state restores THESE positions, so navigation is
        a restoration, exact, never a fresh approximation of the same state */
@@ -969,6 +1173,10 @@ function draw(){
       if(n.type==="gnostic"||n.type==="lunmeasured")ctx.setLineDash([3,3]);
       ctx.stroke();ctx.setLineDash([]);ctx.shadowBlur=0;
     }
+    if(deltaActive(n)&&n.ca>.1){ /* session-view delta emphasis: this session introduced or amended this node, at or before the current progression stage */
+      ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+6,0,7);ctx.strokeStyle="rgba(232,200,116,.95)";ctx.lineWidth=1.6;ctx.stroke();
+      ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+10.5,0,7);ctx.strokeStyle="rgba(232,200,116,.35)";ctx.lineWidth=1;ctx.stroke()}
+    if(n.inflight){ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+3.5,0,7);ctx.strokeStyle="rgba(245,242,232,.55)";ctx.lineWidth=1;ctx.setLineDash([3,4]);ctx.stroke();ctx.setLineDash([])}
     ctx.fillStyle=n.type==="position"?"#0b0b10":col;
     let gf=n.type==="position"?n.cr*.85:(n.glyph&&n.glyph.length>2?Math.min(10,n.cr*.55):n.cr*.5);
     /* a glyph may claim only the width its shape actually offers at the
@@ -1016,12 +1224,27 @@ function hit(px,py){const p=toWorld(px,py);let best=null,bd=1e9,bestBox=null,bxd
   if(p.x>=b.x0-3&&p.x<=b.x1+3&&p.y>=b.y0-3&&p.y<=b.y1+3&&d<bxd){bxd=d;bestBox=n}
 });return best||bestBox}
 const detail=document.getElementById("detail"),body=document.getElementById("detailBody"),hint=document.getElementById("hint");
-const KINDNAME={anchor:"ANCHOR · THE INITIAL SET",verse:"VERSE · SCRIPTURE VERBATIM",relation:"EMBEDDED RELATION",sect:"SECT · DENOMINATION",crux:"CRUX · DISPUTED QUESTION",office:"THE HOLY OFFICE · ARBITRATION",lesser:"LESSER CANON · THE BANNER · VERBATIM",lcrux:"LESSER CANON · CRUX · SESSION 2",llaw:"LESSER CANON · CANON LAW",lerrata:"LESSER CANON · ERRATA · LIVING GLOSS",lunmeasured:"LESSER CANON · UNMEASURED",gnostic:"GNOSTIC TEXTS · PRESERVED · NOT CANON",lsub:"DESIGN SUBCANON · HER WORDS ON DESIGN",position:"POSITION · BY SUBSCRIPTION"};
+const KINDNAME={anchor:"ANCHOR · THE INITIAL SET",verse:"VERSE · SCRIPTURE VERBATIM",relation:"EMBEDDED RELATION",sect:"SECT · DENOMINATION",crux:"CRUX · DISPUTED QUESTION",office:"THE HOLY OFFICE · ARBITRATION",lesser:"LESSER CANON · THE BANNER · VERBATIM",lcrux:"LESSER CANON · CRUX · SESSION 2",llaw:"LESSER CANON · CANON LAW",lerrata:"LESSER CANON · ERRATA · LIVING GLOSS",lunmeasured:"LESSER CANON · UNMEASURED",gnostic:"GNOSTIC TEXTS · PRESERVED · NOT CANON",lsub:"DESIGN SUBCANON · HER WORDS ON DESIGN",position:"POSITION · BY SUBSCRIPTION",s6:"SESSION 6 · IN FLIGHT · NOT SETTLED",s6plan:"SESSION 6 · IN FLIGHT · NOT YET FILED",session:"COVENING · SESSION VIEW"};
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function openDetail(n){
   selected=n;hint.style.opacity=0;detail.hidden=false;detailOpen=true;
   let h='<button id="closeBtn" aria-label="Close detail">×</button><div class="kicker" style="color:'+nodeColor(n)+'">'+KINDNAME[n.type]+'</div><h2>'+esc(n.title)+'</h2>';
   if(n.intro)h+='<p>'+esc(n.intro)+'</p>';
+  if(n.tIntro!==undefined)h+='<p class="meta">PROVENANCE — INTRODUCED IN '+esc(EVENTS[n.tIntro].prov.toUpperCase())+(n.tAmended!==undefined&&n.tAmended!==null?' · LAST AMENDED IN '+esc(EVENTS[n.tAmended].prov.toUpperCase()):' · NEVER AMENDED SINCE')+'</p>';
+  if(n.inflight)h+='<p class="meta">STATUS — IN FLIGHT · THIS SESSION HAS NOT CLOSED · NOTHING HERE IS SETTLED</p>';
+  if(n.id==="office")h+='<p class="meta">'+(!officeEjected()?'AT THIS POINT the Holy Office stands in the initial set, as an anchor — Session 4’s arbitration has not yet ejected it.':'The Holy Office stood in the initial set until Session 4’s arbitration ejected it to delve depth — the state this stop shows.')+'</p>';
+  if(n.type==="session"){const S=SESSIONS[n.sess];
+    h+='<p class="meta">THE SPECIMEN — WHAT THIS COVENING TOOK AS ITS QUESTION</p><p>'+esc(S.specimen)+'</p>'
+      +'<p class="meta">ITS CRUXES</p><p>'+esc(S.cruxes)+'</p>'
+      +'<p class="meta">UNANIMOUS</p><p>'+esc(S.unanimous)+'</p>'
+      +'<p class="meta">CONVERGENT</p><p>'+esc(S.convergent)+'</p>'
+      +'<p class="meta">LEFT STANDING AS SCHISM</p><p>'+esc(S.schism)+'</p>'
+      +'<p class="meta">WHAT IT CHANGED IN THE CANON</p><p>'+esc(S.changes)+'</p>';
+    const P=PROG[n.sess];
+    if(P)h+='<p class="meta">PROGRESSION — STAGE '+(Math.min(progStage,P.stages.length-1)+1)+' OF '+P.stages.length+': '+esc(P.stages[Math.min(progStage,P.stages.length-1)])+(progUnreached()?' · NOT YET REACHED — THE MAP STAYS AT THE LAST REACHED STAGE':'')+'</p><p>The slider at the bottom edge is now this session’s own progression axis: move it to replay the Covening stage by stage. Positions appear at the stage they were filed and take their amended state at the stage the record says the amendment landed.</p>';
+    const deltas=NODES.filter(function(x){return x.tIntro===n.sess||x.tAmended===n.sess});
+    if(deltas.length)h+='<p class="meta">THIS SESSION’S DELTAS ON THE MAP — RINGED IN GOLD WHEN THEIR STAGE IS REACHED · TAP TO GO</p>'+deltas.map(function(x){const isIntro=x.tIntro===n.sess;const st=isIntro?iStageOf(x):(x.aStage!==undefined?x.aStage:P.arb);const live=isIntro?effProg()>=st:amendedApplied(x);const why=(isIntro?'introduced here · appears at “':'amended here · takes effect at “')+(P.stages[st]||'')+'”'+(live?'':' · not yet at the current stage');return '<button type="button" class="famrow" data-tap="'+x.id+'"><span>'+esc(x.label||x.title)+' <small>— '+esc(why)+'</small></span><span class="chev">›</span></button>'}).join('');
+    h+='<p class="meta">The map behind this card is the graph as of this session’s close. The bottom slider replays the session; the “Free time · Complete Canon” toggle restores the canon-growth slider.</p>'}
   if(n.type==="anchor"){h+='<p>'+esc(n.text)+'</p><p class="meta">IN THIS FAMILY — TAP A ROW TO GO TO IT</p>'+n.children.map(id=>{const c=byId[id];return '<button type="button" class="famrow" data-tap="'+id+'"><span>'+esc(c.label||c.title)+(c.sub?' <small>— '+esc(c.sub)+'</small>':'')+'</span><span class="chev">›</span></button>'}).join('')+'<p class="meta">Tap the anchor again to collapse the family back into the small set.</p>'}
   else if(n.type==="verse"){h+='<blockquote>“'+esc(n.text)+'”</blockquote>';
     const rels=NODES.filter(r=>r.type==="relation"&&relAdj[r.id].has(n.id));
@@ -1030,11 +1253,11 @@ function openDetail(n){
     const held=NODES.filter(x=>x.type==="position"&&x.sects.indexOf(n.id)>=0).sort((a,b)=>((CRUX_RANK[a.crux]!==undefined?CRUX_RANK[a.crux]:9)-(CRUX_RANK[b.crux]!==undefined?CRUX_RANK[b.crux]:9))||(b.n-a.n));
     if(held.length)h+='<p class="meta">POSITIONS HELD — SURFACED AROUND THE CHURCH ON THE MAP · TAP TO GO</p>'+held.map(p=>'<button type="button" class="famrow" data-tap="'+p.id+'"><span>'+esc(p.label)+' <small>— '+p.n+' of 10 · '+esc(byId[p.crux].label||byId[p.crux].title)+'</small></span><span class="chev">›</span></button>').join('')}
   else if(n.type==="lesser")h+='<blockquote>“'+esc(n.text)+'”</blockquote><p>'+esc(n.gloss)+'</p><p><em>'+esc(n.doctrine)+'</em></p><p class="meta">'+esc(n.source)+'</p>';
-  else if(n.type==="lsub"){h+='<p>'+esc(n.text)+'</p>'+n.sections.map(function(s){let o='<p class="meta">'+esc(s.h)+'</p>';if(s.q)o+='<blockquote>“'+esc(s.q)+'”</blockquote>';if(s.list)o+=s.list.map(function(li){return '<p>'+esc(li)+'</p>'}).join('');if(s.note)o+='<p>'+esc(s.note)+'</p>';return o}).join('')}
+  else if(n.type==="lsub"){const demoted=amendedApplied(byId["Lsub"]);h+='<p>'+esc(n.text)+'</p>'+n.sections.map(function(s,si){let hh=s.h;if(si===7)hh=!demoted?"VIII · THE COMPILER'S NOTE — IN THE CANON, AS GATHERED (Session 4 has not yet moved it)":"VIII · THE COMPILER'S NOTE — commentary, not canon · demoted by Session 4 to the denominations' layer";let o='<p class="meta">'+esc(hh)+'</p>';if(s.q)o+='<blockquote>“'+esc(s.q)+'”</blockquote>';if(s.list)o+=s.list.map(function(li){return '<p>'+esc(li)+'</p>'}).join('');if(s.note)o+='<p>'+esc(si===7&&!demoted?"The Compiler's Note, standing in the canon as this subcanon's closing section: “"+s.note+"”":s.note)+'</p>';return o}).join('')}
   else if(n.type==="gnostic"){h+='<p>'+esc(n.text)+'</p><p>'+esc(n.replaces)+'</p><p class="meta">READING (implementation, labelled as such; her words govern where they speak):</p>'+n.reading.map(function(r){return '<p>'+esc(r)+'</p>'}).join('')+'<p class="meta">'+esc(n.filed)+'</p>'}
   else if(n.type==="position"){const q=CRUX_Q[n.crux];h+='<p class="meta">'+n.n+' OF 10 SECTS SUBSCRIBE</p>'+(q?'<p class="meta">ON '+esc(byId[n.crux].label||byId[n.crux].title)+' — '+esc(q)+'</p>':'')+'<p>'+esc(n.text)+'</p><p class="meta">ADHERENTS — '+n.sects.map(function(sid){return esc(byId[sid].label)}).join(' · ')+'</p>'}
   else if(n.type==="relation")h+='<p class="meta">CONNECTS — '+[...relAdj[n.id]].map(function(x){const t=byId[x];return esc(t.title||t.label)}).join(' · ')+'</p><p>'+esc(n.text)+'</p>';
-  else h+='<p>'+esc(n.text)+'</p>';
+  else if(n.type!=="session")h+='<p>'+esc(n.text)+'</p>';
   if(n.verdict)h+='<p class="meta">HOLY OFFICE · SESSION 2 —</p><p>“'+esc(n.verdict)+'”</p>';
   const subs=NODES.filter(function(x){return x.type==="position"&&x.crux===n.id}).sort(function(a,b){return b.n-a.n});
   if(subs.length)h+='<p class="meta">POSITIONS BY SUBSCRIPTION — SURFACED AROUND THE FOCUSED NODE · TAP TO GO</p>'+subs.map(function(p){return '<button type="button" class="famrow" data-tap="'+p.id+'"><span>'+esc(p.label)+' <small>— '+p.n+' of 10</small></span><span class="chev">›</span></button>'}).join('');
@@ -1089,6 +1312,54 @@ addEventListener("keydown",e=>{if(e.key==="Escape"){if(selected)closeDetail();fo
 document.getElementById("btnLabels").onclick=()=>{showLabels=!showLabels};
 document.getElementById("btnReset").onclick=()=>{expanded=null;focusId=null;deepId=null;closeDetail()};
 document.getElementById("btnAll").onclick=()=>{fitView()};
+/* ============ TIME CONTROLS — two instruments, one slider ============
+   The bottom slider is ONE control with two axes, never two sliders.
+   Free time: the canon-growth axis (Greater Canon → Complete Canon);
+   moving it by hand is free time navigation. In a session view the same
+   slider is swapped to that Covening's progression axis (its own stages,
+   named in words from its record); leaving the session view restores the
+   canon axis. applyTime re-derives the initial set from the stamps — the
+   Office's ejection and the Lesser Canon's arrival are the stamps' doing,
+   not a code path per stop — and re-renders an open card so its as-of
+   state (the §VIII layer, the Office's seat) follows the stop. */
+const timeSliderEl=document.getElementById("timeSlider"), timeReadoutEl=document.getElementById("timeReadout");
+function sessionNode(s){return{id:"session-"+s,type:"session",sess:s,title:SESSIONS[s].title}}
+function syncSliderMode(){
+  if(sessionView!==null){const P=PROG[sessionView];timeSliderEl.min=0;timeSliderEl.max=P.stages.length-1;timeSliderEl.step=1;timeSliderEl.value=progStage;timeSliderEl.setAttribute("aria-label","Session progression — the stages of this Covening, in order")}
+  else{timeSliderEl.min=0;timeSliderEl.max=6;timeSliderEl.step=1;timeSliderEl.value=timeIdx;timeSliderEl.setAttribute("aria-label","Canon time — from the Greater Canon to the Complete Canon")}
+}
+function updateTimeUI(){
+  syncSliderMode(); syncTimeh();
+  if(sessionView!==null){const P=PROG[sessionView];const st=P.stages[Math.min(progStage,P.stages.length-1)];
+    timeReadoutEl.innerHTML="<b>Session "+sessionView+" · "+esc(st)+"</b>"+(progUnreached()?" · NOT YET REACHED":"")}
+  else timeReadoutEl.innerHTML="<b>"+esc(EVENTS[timeIdx].full)+"</b>";
+  const ends=document.querySelectorAll(".timeEnd");
+  if(ends.length===2){ends[0].textContent=sessionView!==null?"Session "+sessionView+" · first stage":"The Greater Canon";ends[1].textContent=sessionView!==null?"Session "+sessionView+" · last stage":"The Complete Canon"}
+  document.querySelectorAll("#sessionbar [data-session]").forEach(function(b){b.classList.toggle("on",sessionView===+b.getAttribute("data-session"))});
+  document.getElementById("btnFreeTime").classList.toggle("on",sessionView===null);
+}
+function applyTime(){
+  ROOTS=computeRoots();
+  parentOf["office"]=officeEjected()?"A-CRUX":"A-OFF";
+  if(expanded&&!timeVis(expanded))expanded=null;
+  if(focusId&&!timeVis(focusId)){focusId=null;deepId=null}
+  if(deepId&&!timeVis(deepId))deepId=null;
+  if(selected&&selected.type!=="session"&&!timeVis(selected.id)){closeDetail();updateTimeUI();return}
+  updateTimeUI();
+  if(selected&&selected.type!=="session"){openDetail(selected);return}
+  solve();
+}
+function enterSession(s){sessionView=s;timeIdx=s;const P=PROG[s];progStage=P.reached!==undefined?P.reached:P.stages.length-1;applyTime();openDetail(sessionNode(s))}
+function leaveSession(){sessionView=null;progStage=0;if(selected&&selected.type==="session")closeDetail();applyTime()}
+function selectSession(s){enterSession(s)}
+timeSliderEl.addEventListener("input",function(){
+  if(sessionView!==null){progStage=+timeSliderEl.value;applyTime();if(selected&&selected.type==="session")openDetail(sessionNode(sessionView))}
+  else{timeIdx=+timeSliderEl.value;applyTime()}
+});
+document.querySelectorAll("#sessionbar [data-session]").forEach(function(b){b.onclick=function(){enterSession(+b.getAttribute("data-session"))}});
+document.getElementById("btnFreeTime").onclick=function(){timeIdx=6;leaveSession()};
+updateTimeUI();
+
 /* ============ INIT & PROBE API ============
    __graph exists so the page can be verified the way it is used: every
    interactive state driven and captured, not just the at-rest map. */
@@ -1102,7 +1373,15 @@ window.__graph={
   settle:function(){ALL.forEach(n=>{n.cx=n.tx;n.cy=n.ty;n.cr=n.tr;n.ca=n.ta});EDGES.forEach(e=>{e._a=edgeOn(e)})},
   tick:function(n){for(let i=0;i<(n||1);i++)draw()},
   frameBoxes:function(){return ALL.filter(n=>n.ca>(n.type==="anchor"?.4:.72)).map(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})},
-  state:function(){return{expanded:expanded,focusId:focusId,deepId:deepId,view:{x:view.x,y:view.y,k:view.k},
+  setTime:function(i){sessionView=null;progStage=0;timeIdx=Math.max(0,Math.min(6,i|0));applyTime()},
+  session:function(s){if(s===null||s===undefined){leaveSession()}else enterSession(s)},
+  setProg:function(i){if(sessionView===null)return;progStage=Math.max(0,i|0);applyTime();if(selected&&selected.type==="session")openDetail(sessionNode(sessionView))},
+  progState:function(){if(sessionView===null)return null;const P=PROG[sessionView];return{session:sessionView,progStage:progStage,effProg:effProg(),unreached:progUnreached(),stage:P.stages[Math.min(progStage,P.stages.length-1)],stages:P.stages,sliderMax:+timeSliderEl.max,sliderValue:+timeSliderEl.value}},
+  timeState:function(){return{timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,roots:ROOTS.map(a=>a.id),
+    targets:ALL.filter(n=>n.ta>.05).map(n=>({id:n.id,x:Math.round(n.tx*10)/10,y:Math.round(n.ty*10)/10})),
+    allTargets:ALL.map(n=>({id:n.id,x:Math.round(n.tx*10)/10,y:Math.round(n.ty*10)/10,ta:Math.round(n.ta*100)/100})),
+    stamps:NODES.map(n=>({id:n.id,tIntro:n.tIntro,tAmended:n.tAmended===undefined?null:n.tAmended,iStage:n.iStage===undefined?null:n.iStage,aStage:n.aStage===undefined?null:n.aStage}))}},
+  state:function(){return{expanded:expanded,focusId:focusId,deepId:deepId,timeIdx:timeIdx,sessionView:sessionView,view:{x:view.x,y:view.y,k:view.k},
     visible:ALL.filter(n=>n.ta>.05).map(n=>n.id),
     boxes:ALL.filter(n=>n.ta>.05).map(n=>{const b=labelBox(n,n.tx,n.ty,n.tr,n.dir);return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})}}
 };
