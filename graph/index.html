@@ -55,7 +55,8 @@ a.famrow{text-decoration:none}
 #detail dt{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;color:var(--dim);padding-top:3px}
 #detail dd{margin:0;font-family:Georgia,serif;font-size:14.5px;line-height:1.55}
 #closeBtn{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:transparent;color:#fff;cursor:pointer;font-size:18px;line-height:1}
-#btnPlay{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;background:transparent;border:1px solid rgba(183,166,232,.5);color:#cfc4f5;border-radius:999px;padding:9px 14px;cursor:pointer;white-space:nowrap;flex:none;width:auto;height:36px}
+#btnPlay{border-color:rgba(183,166,232,.55);color:#cfc4f5;background:rgba(24,20,38,.45)}
+#btnPlay:hover{border-color:rgba(183,166,232,.9);color:#e6defc;background:rgba(183,166,232,.14)}
 #btnPlay:hover{background:rgba(183,166,232,.12)}
 #beatrow{position:fixed;left:0;right:0;bottom:var(--timeh,0px);z-index:8;display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:rgba(10,10,16,.85);backdrop-filter:blur(12px);border-top:1px solid rgba(183,166,232,.25);margin-bottom:0}
 #beatrow[hidden]{display:none}
@@ -100,10 +101,10 @@ a.famrow{text-decoration:none}
   <button id="btnLabels" title="Toggle labels" aria-label="Toggle labels"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></svg></button>
   <button id="btnReset" title="Reset view" aria-label="Reset view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
   <button id="btnAll" title="Show everything" aria-label="Fit all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-  <button id="btnTime" class="txt on" aria-pressed="true" title="Show or hide the time slider">TIME</button>
-  <button id="btnDepth" class="txt" aria-pressed="false" title="Show or hide the depth slider — how far in you are looking">DEPTH</button>
-  <button id="btnCov" class="txt" title="The Covenings — each one has its own graph" aria-label="The Covenings — each one has its own graph">COVENINGS</button>
-  <button id="btnPlay" type="button" aria-pressed="false" title="Play the whole evolution, beat by beat — its own system: it steps the time, the depth, the scope, and the camera">▶ PLAY</button>
+  <button id="btnTime" class="on" aria-pressed="true" title="Time — show or hide the time slider" aria-label="Time — show or hide the time slider"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6V12l2.8 1.9"/></svg></button>
+  <button id="btnDepth" aria-pressed="false" title="Depth — show or hide the depth slider, how far in you are looking" aria-label="Depth — show or hide the depth slider"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.2 20 8.6 12 13 4 8.6Z"/><path d="M4.6 12.4 12 16.4l7.4-4"/><path d="M4.6 16 12 20l7.4-4"/></svg></button>
+  <button id="btnCov" title="The Covenings — each one has its own graph" aria-label="The Covenings — each one has its own graph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6.2h10.2M9 12h10.2M9 17.8h10.2"/><circle cx="4.8" cy="6.2" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.8" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.8" cy="17.8" r="1.15" fill="currentColor" stroke="none"/></svg></button>
+  <button id="btnPlay" type="button" aria-pressed="false" title="Play the whole evolution, beat by beat — its own system: it steps the time, the depth, the scope, and the camera" aria-label="Play the evolution"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
 </div>
 <nav id="crumbs" aria-label="Ancestry — go back up to a prior node" hidden></nav>
 <div class="legend" aria-hidden="true">
@@ -1709,6 +1710,8 @@ function refreshPlayList(){
 window.__playDepthChanged=function(){if(play.live)refreshPlayList()};
 const btnPlayEl=document.getElementById("btnPlay"), beatRowEl=document.getElementById("beatrow"), beatSliderEl=document.getElementById("beatSlider"), beatCaptionEl=document.getElementById("beatCaption");
 beatSliderEl.max=BEATS.length-1;
+const PLAY_SVG='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>', PAUSE_SVG='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 5h3.2v14H7.5zM13.3 5h3.2v14h-3.2z"/></svg>';
+function setPlayIcon(state){btnPlayEl.innerHTML=state==="pause"?PAUSE_SVG:PLAY_SVG;btnPlayEl.setAttribute("aria-label",state==="pause"?"Pause the play":(state==="resume"?"Resume the play":"Play the evolution"))}
 /* ---- transfer flows: derived from the proceedings, never invented ---- */
 let flows=[];
 function launchFlows(list){
@@ -1803,7 +1806,7 @@ async function playLoop(){const run=play.run;
     if(!await waitMs(({micro:480,standard:850,stage:1500,monument:4200}[BEATS[play.idx].kind]||900),run)||!play.playing)break;
     if(play.skipAdvance)play.skipAdvance=false;else play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
-  else if(play.playing){play.playing=false;btnPlayEl.textContent="▶ Play";btnPlayEl.setAttribute("aria-pressed","false")}}
+  else if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false")}}
 function startPlay(){
   refreshPlayList();
   if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
@@ -1811,14 +1814,14 @@ function startPlay(){
     expanded=null;focusId=null;deepId=null;if(selected)closeDetail()}
   if(play.idx>=BEATS.length)play.idx=0;
   play.playing=true;play.run++;
-  btnPlayEl.textContent="⏸ Pause";btnPlayEl.setAttribute("aria-pressed","true");
+  setPlayIcon("pause");btnPlayEl.setAttribute("aria-pressed","true");
   playLoop()}
 function pausePlay(){if(!play.playing)return;play.playing=false;play.run++;clearFlows();
-  btnPlayEl.textContent="▶ Resume";btnPlayEl.setAttribute("aria-pressed","false")}
+  setPlayIcon("resume");btnPlayEl.setAttribute("aria-pressed","false")}
 function endPlaySession(){play.playing=false;play.live=false;window.__playLive=false;window.__playFloor=0;play.run++;clearFlows();halos=[];evCur=null;
   if(play.saved){timeIdx=play.saved.timeIdx;sessionView=play.saved.sessionView;progStage=play.saved.progStage;expanded=play.saved.expanded;focusId=play.saved.focusId;deepId=play.saved.deepId;play.saved=null}
   applyTime();beatRowEl.hidden=true;syncTimeh();
-  btnPlayEl.textContent="▶ Play";btnPlayEl.setAttribute("aria-pressed","false")}
+  setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false")}
 window.__playPause=pausePlay;
 btnPlayEl.onclick=()=>{play.playing?pausePlay():startPlay()};
 document.getElementById("btnBeatClose").onclick=()=>{endPlaySession()};
@@ -1829,7 +1832,7 @@ beatSliderEl.addEventListener("change",function(){applyBeat(+beatSliderEl.value,
 cv.addEventListener("pointerdown",()=>{if(play.playing)pausePlay()});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&play.playing)pausePlay()});
 const btnCovEl=document.getElementById("btnCov");
-if(window.__SESSION){btnCovEl.textContent="SESSION "+window.__SESSION;btnCovEl.setAttribute("aria-label","This Covening — its record");btnCovEl.onclick=function(){openDetail(sessionNode(window.__SESSION))}}
+if(window.__SESSION){btnCovEl.title="This Covening — its record";btnCovEl.setAttribute("aria-label","This Covening — its record");btnCovEl.onclick=function(){openDetail(sessionNode(window.__SESSION))}}
 else btnCovEl.onclick=function(){openDetail({id:"covindex",type:"covindex",title:"The Covenings — Six Graphs"})};
 if(window.__SESSION){document.body.classList.add("sessionpage");document.querySelector(".mark").innerHTML="<b>Θ</b> &nbsp;THEOVIRALOGY<span class=\"marksub\"> — SESSION "+window.__SESSION+" · ITS OWN GRAPH</span>";const _P=PROG[window.__SESSION];sessionView=window.__SESSION;timeIdx=window.__SESSION;progStage=_P.reached!==undefined?_P.reached:_P.stages.length-1;applyTime()}
 
