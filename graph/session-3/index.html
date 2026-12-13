@@ -582,7 +582,13 @@ function visibleRoles(ignoreTime){
   const pass=id=>ignoreTime||timeVis(id);
   (ignoreTime?FAMILY:ROOTS).forEach(a=>vis.set(a.id,"anchor"));
   if(expanded)byId[expanded].children.forEach(id=>{if(pass(id))vis.set(id,"child")});
-  if(expanded==="A-GC")NODES.forEach(r=>{if(r.type==="relation"&&!vis.has(r.id)&&pass(r.id))vis.set(r.id,"child")});
+  if(expanded==="A-GC")NODES.forEach(r=>{if(r.type==="relation"&&!vis.has(r.id)&&pass(r.id)&&(ignoreTime||amendedApplied(r)))vis.set(r.id,"child")});
+  /* the relations stand in the canon's expansion only from Session 5's
+     stop on: Session 5 promoted them one layer (their tAmended stamp).
+     Before that stop they are delve depth only — present in the text,
+     surfaced by focusing a verse, never drawn in the expansion before
+     their time. Placement (ignoreTime) always uses the complete canon,
+     so a verse keeps its station whether or not its relations are lit. */
   if(focusId){delveSet(focusId).forEach(id=>{if(!vis.has(id)&&pass(id))vis.set(id,"delve")});vis.set(focusId,"focus")}
   if(deepId){deepSet(deepId).forEach(id=>{if(!vis.has(id)&&pass(id))vis.set(id,"delve")});if(vis.has(deepId))vis.set(deepId,"focus")}
   return vis;
