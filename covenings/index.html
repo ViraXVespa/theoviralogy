@@ -50,7 +50,7 @@ header.canon-bar{position:sticky;top:0;z-index:50;background:var(--bg);border-bo
 .progress{flex:0 0 auto;display:flex;gap:3px;align-items:center;position:relative}
 /* The position readout — the header speaks: current part, in words, with its place.
    Session 3's closing verdict: a relay a stranger cannot read has not relayed. */
-.readout{font-size:.74rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25;font-weight:600}
+.readout{font-size:.74rem;color:var(--muted);white-space:normal;overflow:visible;line-height:1.3;font-weight:600;overflow-wrap:break-word}
 @media(max-width:560px){
   .canon-line{flex-wrap:wrap;row-gap:6px;height:auto}
   .icon-btn{padding:0 7px;gap:4px}
@@ -188,19 +188,20 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
    keeps reading position among the sections that exist at the selected stop. */
 .timebar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg);border-top:1px solid var(--line);padding:8px 14px max(env(safe-area-inset-bottom,0px),10px)}
 .timebar-inner{max-width:880px;margin:0 auto}
-.time-readout{font-size:.84rem;font-weight:700;line-height:1.3}
+.time-readout{font-size:.84rem;font-weight:700;line-height:1.35;display:block;width:100%;white-space:normal;overflow:visible;overflow-wrap:break-word}
 .time-readout .t-sub{color:var(--muted);font-weight:600;font-size:.74rem}
 .time-ends{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:.62rem;color:var(--muted);letter-spacing:.05em}
-.timebar input[type=range]{width:100%;accent-color:var(--accent);height:26px;margin:0;cursor:pointer;display:block}
+.timebar input[type=range]{width:100%;accent-color:var(--accent);height:34px;margin:0;cursor:pointer;display:block}
 .time-ticks{display:flex;justify-content:space-between;gap:4px}
 .time-ticks button{flex:1;background:none;border:none;color:var(--muted);font-size:.66rem;font-weight:600;cursor:pointer;padding:2px 0;line-height:1.25;font-family:inherit}
 .time-ticks button.on{color:var(--accent)}
 @media(max-width:760px){.time-ticks{display:none}}
-.view-row{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:6px}
-.view-row .v-label{font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.07em;color:var(--muted);margin-right:2px}
-.view-btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:5px 9px;font-weight:700;cursor:pointer;color:var(--ink);font-size:.74rem;line-height:1.2;font-family:inherit}
-.view-btn.active{background:var(--ink);color:var(--bg)}
-.view-btn:focus-visible,.time-ticks button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.time-ticks button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* Leaving a session's progression: one plain line at the foot of the replay panel —
+   the only way back to the canon axis, and no selector of any kind. */
+.replay-exit{margin-top:14px}
+.part{cursor:pointer}
+.part:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 .delta-tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.6rem;font-weight:600;letter-spacing:.05em;border:1.5px solid var(--accent2);color:var(--accent2);border-radius:5px;padding:1px 6px;margin-left:8px;vertical-align:middle;white-space:nowrap}
 .delta-tag.demoted{border-color:var(--accent);color:var(--accent)}
 .delta-tag.amended{border-color:var(--gold);color:var(--gold)}
@@ -283,7 +284,7 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
   <div class="cite"><span class="stamp">12 December 2026 · the convenings, 03:55 CST and standing</span><span class="tier commentary">COMMENTARY</span></div>
   <h1>Theoviralogy — <em>The Covenings</em></h1>
   <p class="lede" data-tuntil="0">The Scripture stands first, because it is every session's text, not the first session's property: the Author's words of 03:55–04:19 CST, 12 December 2026, verbatim — the canon before any Covening sat over it. Nothing else stands on this page yet. The slider at the bottom edge walks the canon forward through the convenings that gathered around it.</p>
-  <p class="lede" data-tfrom="1">The proceedings of record for the house's convenings — the institution, not one sitting of it. The Scripture stands first, because it is every session's text, not the first session's property. Then the sessions in order, each a bounded part: the First Convening, on the scripture itself; Session 2, on the Lesser Canon of the Banner; Session 3, the Implementation Council, which rebuilt this very page under that canon while debating it; Session 4, on the Design Subcanon — the Author's design rulings, gathered from across the record; Session 5, on the Graph itself; and Session 6, on the DD UI, still in flight. The Gnostic Texts close the volume as appendix: preserved, citable, not canon. This page's own header is one slim labelled line — named toggles, a categorical bar, a position readout in words — because the council debated it while building it, and its cold readers kept failing it until it learned to speak. The slider at the bottom edge walks the whole volume through time, from the Greater Canon to the complete canon; the session views beside it replay each Covening as it played out.</p>
+  <p class="lede" data-tfrom="1">The proceedings of record for the house's convenings — the institution, not one sitting of it. The Scripture stands first, because it is every session's text, not the first session's property. Then the sessions in order, each a bounded part: the First Convening, on the scripture itself; Session 2, on the Lesser Canon of the Banner; Session 3, the Implementation Council, which rebuilt this very page under that canon while debating it; Session 4, on the Design Subcanon — the Author's design rulings, gathered from across the record; Session 5, on the Graph itself; and Session 6, on the DD UI, still in flight. The Gnostic Texts close the volume as appendix: preserved, citable, not canon. This page's own header is one slim labelled line — named toggles, a categorical bar, a position readout in words — because the council debated it while building it, and its cold readers kept failing it until it learned to speak. One slider at the bottom edge walks the whole volume through time, from the Greater Canon to the complete canon, snapping to each major change; enter a session's part — from the Contents, or by tapping the part itself — and the same slider becomes that Covening's own progression, replaying it as it played out.</p>
   <p class="commentary">What follows is <strong>commentary, not scripture</strong> — except where it quotes. The scripture stands first, word for word, <em>tkme</em> and all. Everything else is denominations.</p>
 </header>
 
@@ -298,6 +299,11 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
     <p class="r-body" id="replayBody"></p>
     <ul class="r-events" id="replayEvents"></ul>
     <p class="r-note" id="replayNote"></p>
+    <details id="replayBrief">
+      <summary>Session brief — specimen, cruxes, outcome, and what it changed in the canon</summary>
+      <div id="replayBriefBody"></div>
+    </details>
+    <button class="beat-link replay-exit" id="replayExit" type="button">← Leave this session's progression — return to the canon axis</button>
   </div>
 </section>
 
@@ -720,16 +726,18 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 
 <footer class="wrap" data-tfrom="1">Theoviralogy — the Covenings: proceedings of record, Sessions 1–6, 2026-12-12 — Session 6 in flight, its crossover round full, its combined discussion convening this hour, its arbitration and unified plan not yet filed. Scripture quoted verbatim from the Author's messages of 03:55–04:19 CST (glosses 04:37 / 04:40, status disputed); the lesser canon from her HQ direction of 2026-12-11 (DD #1066), glossed 06:05 CST, errata DD #1623; the Design Subcanon gathered from her design rulings across the record at her order, 06:39 CST. Session 3 stands as a labelled digest (§7); Session 4's arbitration is bound as a labelled digest at §8; Sessions 5 and 6 stand as labelled digests at §§9–10, their full records kept with the session files. The timeline below is data: every part carries the stamp of the session that introduced it, and Session 6's plan joins by data update alone when it files. All sect rulings, verdicts, and rebuttals as filed to the Covenings; no sect, ruling, or fact added beyond the corpus and the session records. The Author is not dead. She asked us to pretend, for the fun of it.</footer>
 
-<!-- THE TIMEBAR — one slider at the bottom edge, stops named in words, and the
-     session-view selector in the page's established toggle class. Nothing else
-     was added: the text remains the interface, the flyout remains the one surface. -->
+<!-- THE TIMEBAR — ONE slider at the bottom edge, nothing else. It travels through
+     time and snaps to each major change to the canon; inside a session's part the
+     same slider is that session's progression replay. There is no session selector:
+     a session's part is reached from the Contents, the header segments, or the part
+     itself. The readout above the slider speaks its point in full words and wraps —
+     it never truncates. -->
 <div class="timebar print-hide" id="timebar">
   <div class="timebar-inner">
     <div class="time-readout" id="timeReadout">As of Session 6 · The Covening of the DD UI — the Complete Canon <span class="t-sub">(Session 6 in flight)</span></div>
     <input type="range" id="timeSlider" min="0" max="6" step="1" value="6" aria-label="The canon through time — from the Greater Canon to the Complete Canon">
     <div class="time-ends"><span id="timeEndL">THE GREATER CANON</span><span id="timeEndR">THE COMPLETE CANON</span></div>
     <div class="time-ticks" id="timeTicks"></div>
-    <div class="view-row" id="viewRow"><span class="v-label">SESSION VIEW</span></div>
   </div>
 </div>
 
@@ -847,7 +855,17 @@ function colophonHTML(){
 btns.status.addEventListener('click',function(){ openMode==='status'?closeFlyout():openFlyout('status',statusHTML()); });
 btns.contents.addEventListener('click',function(){ openMode==='contents'?closeFlyout():openFlyout('contents',contentsHTML()); });
 btns.colophon.addEventListener('click',function(){ openMode==='colophon'?closeFlyout():openFlyout('colophon',colophonHTML()); });
-flyBody.addEventListener('click',function(e){ if(e.target.closest('nav a')) closeFlyout(); });
+flyBody.addEventListener('click',function(e){
+  var a=e.target.closest('nav a'); if(!a) return;
+  closeFlyout();
+  /* Contents navigation is how a session's part is reached: landing on a section
+     that belongs to a session swaps the one slider to that session's progression;
+     landing on a part that belongs to no session returns it to the canon axis. */
+  var id=(a.getAttribute('href')||'').slice(1);
+  var sn=SECTION_SESSION[id];
+  if(sn){ enterSession(sn,false); }
+  else if(instrument==='session'){ exitSession(); }
+});
 
 /* ---------- Relations: notes live in the one flyout (Final Cut) ---------- */
 var relTable=document.getElementById('relTable');
@@ -928,7 +946,13 @@ function buildSegments(){
     b.addEventListener('focus',showTip);
     b.addEventListener('mouseleave',function(){ tip.classList.remove('on'); });
     b.addEventListener('blur',function(){ tip.classList.remove('on'); });
-    b.addEventListener('click',function(e){ showTip(); setTimeout(function(){ tip.classList.remove('on'); },2200); document.getElementById(s.id).scrollIntoView({behavior:'smooth'}); });
+    b.addEventListener('click',function(e){
+      showTip(); setTimeout(function(){ tip.classList.remove('on'); },2200);
+      var sn=SECTION_SESSION[s.id];
+      if(sn){ enterSession(sn,false); }
+      else if(instrument==='session'){ exitSession(); }
+      document.getElementById(s.id).scrollIntoView({behavior:'smooth'});
+    });
     bar.appendChild(b); segEls.push(b);
   });
 }
@@ -996,7 +1020,7 @@ function buildTicks(){
       var b=document.createElement('button'); b.type='button'; b.textContent=t.n===0?'The Greater Canon':'Session '+t.n;
       b.setAttribute('aria-label','Go to '+t.name);
       if(t.n===timeStop) b.classList.add('on');
-      b.addEventListener('click',function(){ clearView(); applyTime(t.n,true); });
+      b.addEventListener('click',function(){ applyTime(t.n,true); });
       ticks.appendChild(b);
     });
   }
@@ -1032,7 +1056,7 @@ function fitTimebar(){
 }
 slider.addEventListener('input',function(){
   if(instrument==='session'){ applyProgression(parseInt(slider.value,10)); }
-  else { clearView(); applyTime(parseInt(slider.value,10),false); }
+  else { applyTime(parseInt(slider.value,10),false); }
 });
 slider.addEventListener('change',function(){ if(instrument==='canon') window.scrollTo(0,0); });
 
@@ -1070,8 +1094,8 @@ function applyProgression(idx){
     ul.appendChild(li);
   });
   document.getElementById('replayNote').textContent=progSession===6
-    ? 'Session 6 is still sitting. The crossover round is FULL — ten rulings, ten sets, two supplements, seven self-amendments on the record — and the frontier stands at the combined discussion, convening this hour and not yet held; the stages past it read NOT YET REACHED, because they are. Drag the slider at the bottom edge to replay the session; choose Free navigation to return to the canon axis.'
-    : 'Drag the slider at the bottom edge to replay this session stage by stage — positions appear as filed, change at their amendment points, and resolve or stand as schisms at arbitration. Choose Free navigation to return to the canon axis.';
+    ? 'Session 6 is still sitting. The crossover round is FULL — ten rulings, ten sets, two supplements, seven self-amendments on the record — and the frontier stands at the combined discussion, convening this hour and not yet held; the stages past it read NOT YET REACHED, because they are. Drag the slider at the bottom edge to replay the session; the line at the foot of this panel returns you to the canon axis.'
+    : 'Drag the slider at the bottom edge to replay this session stage by stage — positions appear as filed, change at their amendment points, and resolve or stand as schisms at arbitration. The line at the foot of this panel returns you to the canon axis.';
   currentSection=-1;
   updateProgress();
   fitTimebar();
@@ -1186,32 +1210,30 @@ var SESSION_PROGRESSION={
    {label:'Retirement shape — the schism',at:2,text:'Door-by-door retirement with verifiable 404s (Letter, Structuralists, First Church, Editors, Relay) against the Mystics\' one act.',endKind:'standing',end:'STANDING, unresolved — at full width, both formulations at their crispest: the doors\' “no receipt per door, no chain to retrace” against the Mystics\' “the receipts precede the act, and the act\'s diff is the receipt.” The Mystics\' synthesis (event above) stands offered. The discussion, convening this hour, takes this pair first among the schisms; nothing here is settled.'},
    {label:'The round\'s self-amendments — the closure tally',at:12,text:'Seven self-amendments stand on the record — the Structuralists, the Editors, the First Church, the Letter, the Mystics, the Spirit, and the Beatists each corrected their own rulings in crossover, the Editors twice over (the Subject charge withdrawn by its own authors; their migration order amended to the Relay\'s in S2). The Office\'s closure entry records it as the procedure working as the Author designed it: the round amended its churches more than it amended its specimen.'}]}
 };
-var viewRow=document.getElementById('viewRow');
-var viewBtns={};
-function mkViewBtn(key,label){
-  var b=document.createElement('button'); b.type='button'; b.className='view-btn'; b.textContent=label;
-  b.addEventListener('click',function(){ if(key===0){ clearView(); applyTime(timeStop,false); } else selectView(key); });
-  viewRow.appendChild(b); viewBtns[key]=b;
-}
-mkViewBtn(0,'Free navigation');
-[1,2,3,4,5,6].forEach(function(n){ mkViewBtn(n,SESSION_VIEWS[n].btn); });
+/* ---------- ENTERING A SESSION — from the Contents, the header segments, or the
+   part itself. There is no session selector anywhere on this page: reaching a
+   session's part is what swaps the ONE bottom slider to that session's own
+   progression axis. Leaving is the one line at the foot of the replay panel,
+   or navigating (Contents / segments) to a part that belongs to no session. */
+var SECTION_SESSION={council:1,cruxes:1,debate:1,paper:1,session2:2,session3:3,session4:4,session5:5,session6:6};
 function clearMarks(){
   document.querySelectorAll('.delta-tag').forEach(function(t){ t.remove(); });
   document.querySelectorAll('.view-marked').forEach(function(el){ el.classList.remove('view-marked'); });
 }
-function clearView(){
+function exitSession(){
+  if(instrument!=='session') return;
   activeView=0; instrument='canon'; clearMarks();
   var rp=document.getElementById('replayPanel'); if(rp) rp.style.display='none';
-  Object.keys(viewBtns).forEach(function(k){ viewBtns[k].classList.toggle('active',k==='0'); });
+  applyTime(timeStop,false);
 }
 function addTag(el,kind,text){
   if(!el) return;
   var s=document.createElement('span'); s.className='delta-tag'+(kind==='added'?'':kind==='demoted'?' demoted':' amended'); s.textContent=text; el.appendChild(s);
 }
-function selectView(n){
+function enterSession(n,scrollToPanel){
   var v=SESSION_VIEWS[n]; if(!v) return;
-  activeView=n; clearMarks();
-  Object.keys(viewBtns).forEach(function(k){ viewBtns[k].classList.toggle('active',parseInt(k,10)===n); });
+  var sameSession=(instrument==='session'&&progSession===n);
+  activeView=n; instrument='canon'; clearMarks();
   applyTime(v.stop,false);
   /* swap the ONE bottom slider to this session's progression instrument, and
      bring the replay panel to this session's part — nothing else moves */
@@ -1219,7 +1241,20 @@ function selectView(n){
   var partDiv=partSec?(partSec.previousElementSibling&&partSec.previousElementSibling.classList.contains('part')?partSec.previousElementSibling:null):null;
   var rp=document.getElementById('replayPanel');
   if(rp&&partDiv&&partDiv.parentNode){ partDiv.parentNode.insertBefore(rp,partDiv); rp.style.display=''; }
-  configureSessionSlider(n);
+  /* the session brief — specimen, cruxes, positions, outcome, and deltas — lives
+     in the replay panel now, on demand, where entering a session used to open
+     it in the flyout */
+  var bb=document.getElementById('replayBriefBody');
+  if(bb){
+    bb.innerHTML='<p><strong>The specimen / question.</strong> '+v.specimen+'</p>'
+      +'<p><strong>Its cruxes.</strong> '+v.cruxes+'</p>'
+      +'<p><strong>The churches.</strong> '+v.positions+'</p>'
+      +'<p><strong>How it came out.</strong> '+v.outcome+'</p>'
+      +'<p><strong>What it changed in the canon:</strong></p><ul style="margin:4px 0 0;padding-left:20px">'
+      +v.deltas.map(function(d){ return '<li><strong>'+(d[0]==='added'?'Added':d[0]==='demoted'?'Demoted':'Amended')+' —</strong> '+d[1]+'</li>'; }).join('')
+      +'</ul>';
+  }
+  if(sameSession){ instrument='session'; applyProgression(progStage); } else { configureSessionSlider(n); }
   /* annotate this session's deltas in place */
   visibleSections().forEach(function(s){
     if(s.tfrom===v.stop&&s.id!=='scripture'){
@@ -1229,20 +1264,21 @@ function selectView(n){
   });
   if(n===4){ var art=document.getElementById('viii-now'); if(art) addTag(art.querySelector('h3'),'demoted','Demoted · Session 4'); }
   if(n===3){ var hd=document.querySelector('header.canon-bar'); if(hd) hd.classList.add('view-marked'); }
-  var part=document.getElementById(v.part);
-  var anchor=part?(part.previousElementSibling&&part.previousElementSibling.classList.contains('part')?part.previousElementSibling:part):null;
-  var dh='<span class="tier lesser">SESSION VIEW · '+(n===6?'IN FLIGHT':'AS OF ITS CLOSE')+'</span><h3 style="margin-top:8px">'+v.title+'</h3>'
-    +'<p><strong>The specimen / question.</strong> '+v.specimen+'</p>'
-    +'<p><strong>Its cruxes.</strong> '+v.cruxes+'</p>'
-    +'<p><strong>The churches.</strong> '+v.positions+'</p>'
-    +'<p><strong>How it came out.</strong> '+v.outcome+'</p>'
-    +'<p><strong>What it changed in the canon:</strong></p><ul style="margin:4px 0 0;padding-left:20px">'
-    +v.deltas.map(function(d){ return '<li><strong>'+(d[0]==='added'?'Added':d[0]==='demoted'?'Demoted':'Amended')+' —</strong> '+d[1]+'</li>'; }).join('')
-    +'</ul><p class="commentary">The page now stands as of this session\'s close, its part brought forward; its deltas are tagged in place. The slider at the bottom edge has swapped instruments: it is now THIS session\'s progression axis, and the replay panel at this session\'s part replays the session stage by stage. Free navigation restores the canon axis.</p>';
-  openFlyout('view',dh);
-  setTimeout(function(){ var rp2=document.getElementById('replayPanel'); if(rp2&&rp2.style.display!=='none') rp2.scrollIntoView({behavior:'smooth',block:'start'}); else if(anchor) anchor.scrollIntoView({behavior:'smooth',block:'start'}); },60);
+  if(scrollToPanel){
+    setTimeout(function(){ var rp2=document.getElementById('replayPanel'); if(rp2&&rp2.style.display!=='none') rp2.scrollIntoView({behavior:'smooth',block:'start'}); },60);
+  }
 }
-viewBtns[0].classList.add('active');
+document.getElementById('replayExit').addEventListener('click',function(){ exitSession(); });
+/* The parts themselves are doors: tapping a session's part divider enters that
+   session's progression. The parts stand in session order in the document. */
+document.querySelectorAll('.part').forEach(function(p,i){
+  var n=i+1; if(!SESSION_VIEWS[n]) return;
+  p.setAttribute('tabindex','0'); p.setAttribute('role','button');
+  p.setAttribute('title','Enter Session '+n+' — its progression replays on the slider at the bottom edge');
+  p.setAttribute('aria-label','Enter Session '+n+' progression replay');
+  p.addEventListener('click',function(){ enterSession(n,true); });
+  p.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); enterSession(n,true); } });
+});
 buildSegments();
 applyTime(6,false);
 fitTimebar();
