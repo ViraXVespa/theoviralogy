@@ -69,11 +69,19 @@ a.famrow{text-decoration:none}
 #btnBeatClose{background:transparent;border:1px solid rgba(255,255,255,.18);color:var(--dim);width:30px;height:30px;border-radius:50%;cursor:pointer;flex:none;font-size:13px}
 @media(max-width:600px){#beatCaption{font-size:11px;flex:1 1 100%;order:2}#beatSlider{flex:1 1 100%;order:1;height:36px;min-width:0}}
 #depthrow{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;margin-bottom:8px}
-#depthrow[hidden],#timerow[hidden]{display:none}
-#depthReadout{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.5;overflow-wrap:break-word}
+#timerow[hidden]{display:none}
+#depthFly{position:fixed;top:96px;right:12px;z-index:7;display:flex;gap:12px;align-items:stretch;background:rgba(10,10,16,.88);backdrop-filter:blur(12px);border:1px solid rgba(94,234,212,.28);border-radius:14px;padding:12px 12px 12px 14px;max-width:min(320px,calc(100vw - 24px))}
+#depthFly[hidden]{display:none}
+#depthTip{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:6px}
+#depthReadout{font-size:11.5px;letter-spacing:.04em;color:var(--ink);line-height:1.5;overflow-wrap:break-word}
 #depthReadout b{color:var(--teal);font-weight:400;display:block;line-height:1.5;overflow-wrap:break-word}
-#depthSlider{flex:2 1 200px;accent-color:var(--teal);height:34px;cursor:pointer;min-width:120px}
-@media(max-width:600px){#depthReadout{font-size:11px;flex:1 1 100%;order:2}#depthSlider{flex:1 1 100%;order:1;height:36px;min-width:0}}
+#depthTipText{margin:0;font-size:11.5px;line-height:1.55;color:var(--ink)}
+#depthTipBeats{margin:0;font-size:11px;line-height:1.5;color:var(--dim)}
+#depthRelease{margin-top:auto;align-self:flex-start;background:transparent;border:1px solid rgba(255,255,255,.16);color:var(--dim);border-radius:999px;padding:5px 10px;font-size:10.5px;letter-spacing:.04em;cursor:pointer}
+#depthRelease:hover{color:var(--ink);border-color:rgba(94,234,212,.5)}
+#depthFly .dcol{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}
+#depthFly .dlab{font-size:9.5px;color:var(--dim);letter-spacing:.08em}
+#depthSlider{writing-mode:vertical-lr;direction:ltr;width:26px;height:172px;accent-color:var(--teal);cursor:pointer;margin:0}
 .controls button.on{color:var(--gold);border-color:rgba(232,200,116,.65)}
 #crumbs{position:fixed;top:54px;left:50%;transform:translateX(-50%);z-index:8;display:flex;align-items:center;gap:2px;background:rgba(10,10,16,.82);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:4px 8px;backdrop-filter:blur(12px);max-width:calc(100vw - 24px);flex-wrap:wrap;justify-content:center}
 #crumbs[hidden]{display:none}
@@ -106,6 +114,19 @@ a.famrow{text-decoration:none}
   <button id="btnCov" title="The Covenings — each one has its own graph" aria-label="The Covenings — each one has its own graph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6.2h10.2M9 12h10.2M9 17.8h10.2"/><circle cx="4.8" cy="6.2" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.8" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.8" cy="17.8" r="1.15" fill="currentColor" stroke="none"/></svg></button>
   <button id="btnPlay" type="button" aria-pressed="false" title="Play the whole evolution, beat by beat — its own system: it steps the time, the depth, the scope, and the camera" aria-label="Play the evolution"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
 </div>
+<div id="depthFly" hidden role="group" aria-label="Depth — how far into the canon you are looking">
+  <div id="depthTip">
+    <span id="depthReadout" aria-live="polite"></span>
+    <p id="depthTipText"></p>
+    <p id="depthTipBeats"></p>
+    <button id="depthRelease" type="button">Release the axis — the map unconfigured</button>
+  </div>
+  <div class="dcol">
+    <span class="dlab">0</span>
+    <input id="depthSlider" type="range" min="0" max="3" step="1" value="1" aria-label="Depth — how far into the canon you are looking, from the glance to the record">
+    <span class="dlab">3</span>
+  </div>
+</div>
 <nav id="crumbs" aria-label="Ancestry — go back up to a prior node" hidden></nav>
 <div class="legend" aria-hidden="true">
   <span><i class="dot" style="background:var(--gold)"></i>VERSE</span>
@@ -126,12 +147,6 @@ a.famrow{text-decoration:none}
     <span id="beatCaption" aria-live="polite"></span>
     <button id="btnBeatClose" type="button" aria-label="End the play session">✕</button>
     <span class="timeEnd">Last beat</span>
-  </div>
-  <div id="depthrow" hidden>
-    <span class="timeEnd">The Glance</span>
-    <input id="depthSlider" type="range" min="0" max="3" step="1" value="1" aria-label="Depth — how far into the canon you are looking, from the glance to the record">
-    <span id="depthReadout" aria-live="polite"></span>
-    <span class="timeEnd">The Record</span>
   </div>
   <div id="timerow">
     <span class="timeEnd">The Greater Canon</span>
@@ -1471,7 +1486,7 @@ function tapNode(n){
   openDetail(n);
 }
 let pointers=new Map(),downPos=null,moved=false,lastPinch=0;
-cv.addEventListener("pointerdown",e=>{cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});downPos={x:e.clientX,y:e.clientY};moved=false});
+cv.addEventListener("pointerdown",e=>{if(depthFlyOpen)setDepthFly(false);cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});downPos={x:e.clientX,y:e.clientY};moved=false});
 cv.addEventListener("pointermove",e=>{
   if(!pointers.has(e.pointerId)){if(e.pointerType==="mouse"){hovered=hit(e.clientX,e.clientY);cv.style.cursor=hovered?"pointer":"grab"}return}
   const prev=pointers.get(e.pointerId);const dx=e.clientX-prev.x,dy=e.clientY-prev.y;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
@@ -1485,7 +1500,7 @@ function endPointer(e){pointers.delete(e.pointerId);if(pointers.size<2)lastPinch
   if(!moved)tapNode(hit(e.clientX,e.clientY))}
 cv.addEventListener("pointerup",endPointer);cv.addEventListener("pointercancel",endPointer);
 cv.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.08:.93;const nk=Math.max(.3,Math.min(3,view.k*f));const s=nk/view.k;view.x=e.clientX-(e.clientX-view.x)*s;view.y=e.clientY-(e.clientY-view.y)*s;view.k=nk;viewT.x=view.x;viewT.y=view.y;viewT.k=view.k},{passive:false});
-addEventListener("keydown",e=>{if(e.key==="Escape"){if(sessionView!==null){leaveSession()}else if(selected)closeDetail();focusId=null;deepId=null;solve()}});
+addEventListener("keydown",e=>{if(e.key==="Escape"){if(depthFlyOpen){setDepthFly(false);return}if(sessionView!==null){leaveSession()}else if(selected)closeDetail();focusId=null;deepId=null;solve()}});
 document.getElementById("btnLabels").onclick=()=>{showLabels=!showLabels};
 document.getElementById("btnReset").onclick=()=>{expanded=null;focusId=null;deepId=null;if(sessionView!==null)leaveSession();else closeDetail()};
 document.getElementById("btnAll").onclick=()=>{fitView()};
@@ -1546,13 +1561,24 @@ updateTimeUI();
    carries: TIME starts checked, DEPTH unchecked — the footer begins
    minimal, and depth is a control the visitor opts into. Enabling DEPTH
    lands the slider at its default step, 1 · The Families. */
-const depthSliderEl=document.getElementById("depthSlider"), depthReadoutEl=document.getElementById("depthReadout"), depthRowEl=document.getElementById("depthrow"), timeRowEl=document.getElementById("timerow");
+const depthSliderEl=document.getElementById("depthSlider"), depthReadoutEl=document.getElementById("depthReadout"), depthFlyEl=document.getElementById("depthFly"), timeRowEl=document.getElementById("timerow");
 const btnTimeEl=document.getElementById("btnTime"), btnDepthEl=document.getElementById("btnDepth");
-function updateDepthUI(){depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[depthIdx].full)+"</b>";syncTimeh()}
-function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";depthRowEl.hidden=!depthOnFlag;document.getElementById("timebar").style.display=(timeRowEl.hidden&&depthRowEl.hidden)?"none":"";syncTimeh()}
-depthSliderEl.addEventListener("input",function(){depthIdx=+depthSliderEl.value;updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()});
+const DEPTH_TIPS=[
+ "The anchors alone — the canon's shape at a look. Families open only by your tap, and what lives at delve depth stays there.",
+ "Every family stands open on the map. Positions, relations, and the apparatus wait at delve depth — tap a crux to descend to them.",
+ "Positions ring their cruxes, the relations stand between their verses, and the threads show — the argument's full weave, at tally scale.",
+ "Everything, at full record: complete headings, tallies, provenance lines, and the apparatus riding along."];
+let depthHover=null;
+function updateDepthUI(){const val=depthHover!==null?depthHover:depthIdx;depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[val].full)+"</b>";const tt=document.getElementById("depthTipText");if(tt)tt.textContent=DEPTH_TIPS[val];const tb=document.getElementById("depthTipBeats");if(tb)tb.textContent=window.__ledgerReady?("The playback at this depth runs "+LEDGER.filter(e=>grainOf(e)<=val).length+" of "+LEDGER.length+" beats."):"";syncTimeh()}
+let depthFlyOpen=false;
+function setDepthFly(open){depthFlyOpen=open;depthFlyEl.hidden=!open;btnDepthEl.setAttribute("aria-expanded",String(open));if(open)updateDepthUI()}
+document.getElementById("depthRelease").onclick=function(){depthOnFlag=false;depthHover=null;btnDepthEl.setAttribute("aria-pressed","false");btnDepthEl.classList.remove("on");setDepthFly(false);if(window.__playDepthChanged)window.__playDepthChanged();updateDepthUI();solve()};
+function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";document.getElementById("timebar").style.display=timeRowEl.hidden?"none":"";syncTimeh()}
+depthSliderEl.addEventListener("input",function(){depthHover=null;depthIdx=+depthSliderEl.value;updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()});
+depthSliderEl.addEventListener("pointermove",function(e){const r=depthSliderEl.getBoundingClientRect();if(r.height<10)return;const f=Math.max(0,Math.min(1,(e.clientY-r.top)/r.height));const v=Math.round(f*3);if(v!==depthHover){depthHover=v;updateDepthUI()}});
+depthSliderEl.addEventListener("pointerleave",function(){if(depthHover!==null){depthHover=null;updateDepthUI()}});
 btnTimeEl.onclick=function(){const on=btnTimeEl.getAttribute("aria-pressed")!=="true";btnTimeEl.setAttribute("aria-pressed",String(on));btnTimeEl.classList.toggle("on",on);syncBarRows();solve()};
-btnDepthEl.onclick=function(){depthOnFlag=!depthOnFlag;btnDepthEl.setAttribute("aria-pressed",String(depthOnFlag));btnDepthEl.classList.toggle("on",depthOnFlag);syncBarRows();updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()};
+btnDepthEl.onclick=function(){if(!depthOnFlag){depthOnFlag=true;btnDepthEl.setAttribute("aria-pressed","true");btnDepthEl.classList.add("on");if(window.__playDepthChanged)window.__playDepthChanged()}setDepthFly(!depthFlyOpen);updateDepthUI();solve()};
 updateDepthUI();
 
 /* ============ PLAY — the evolution, beat by beat =====================
@@ -1687,6 +1713,7 @@ function buildLedger(){
 }
 
 const LEDGER=buildLedger();
+window.__ledgerReady=true;
 let BEATS=LEDGER;
 const play={live:false,playing:false,idx:0,run:0,shown:null,skipAdvance:false};
 /* depth's third job (the Author's addition): in playback, depth gates
