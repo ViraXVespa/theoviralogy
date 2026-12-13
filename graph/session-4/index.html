@@ -15,7 +15,8 @@ canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
 canvas:active{cursor:grabbing}
 /* minimal chrome */
 .mark{position:fixed;top:14px;left:58px;z-index:5;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:rgba(232,230,223,.72);pointer-events:none;line-height:1}
-.mark b{color:var(--gold);font-weight:400}
+.mark b{position:relative;display:inline-block;width:11px;height:13px;border:1.6px solid var(--gold);border-radius:50%;vertical-align:-2px;color:transparent;font-size:0;font-weight:400}
+.mark b::after{content:"";position:absolute;left:1.5px;right:1.5px;top:50%;height:1.6px;margin-top:-.8px;background:var(--gold)}
 .controls{position:fixed;top:10px;right:12px;z-index:6;display:flex;gap:6px}
 .controls button{width:36px;height:36px;min-height:36px;border-radius:999px;border:1px solid rgba(255,255,255,.10);background:rgba(10,10,16,.45);backdrop-filter:blur(8px);color:#d6d3c8;display:grid;place-items:center;cursor:pointer;padding:0}
 .controls button svg{width:14px;height:14px}
@@ -75,7 +76,6 @@ a.famrow{text-decoration:none}
 #beatCaption.monument b{color:var(--gold)}
 #beatCaption.monument span{color:var(--ink)}
 #beatSlider{flex:2 1 200px;accent-color:#b7a6e8;height:34px;cursor:pointer;min-width:120px}
-#btnBeatClose{background:transparent;border:1px solid rgba(255,255,255,.18);color:var(--dim);width:30px;height:30px;border-radius:50%;cursor:pointer;flex:none;font-size:13px}
 @media(max-width:600px){#beatCaption{font-size:11px;flex:1 1 100%;order:2}#beatSlider{flex:1 1 100%;order:1;height:36px;min-width:0}}
 #depthrow{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;margin-bottom:8px}
 #timerow[hidden]{display:none}
@@ -136,6 +136,7 @@ a.famrow{text-decoration:none}
   <button id="btnDepth" aria-pressed="false" title="Depth — show or hide the depth slider, how far in you are looking" aria-label="Depth — show or hide the depth slider"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.2 20 8.6 12 13 4 8.6Z"/><path d="M4.6 12.4 12 16.4l7.4-4"/><path d="M4.6 16 12 20l7.4-4"/></svg></button>
   <button id="btnCov" title="Navigation — the exhibit's pages" aria-label="Navigation — the exhibit's pages" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <button id="btnPlay" type="button" aria-pressed="false" title="Play the whole evolution, beat by beat — its own system: it steps the time, the depth, the scope, and the camera" aria-label="Play the evolution"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+  <button id="btnStop" type="button" title="Stop the play — end the tour and take the map back" aria-label="Stop the play" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/></svg></button>
 </div>
 <div id="depthFly" hidden role="group" aria-label="Depth — how far into the canon you are looking">
   <div id="depthTip">
@@ -179,7 +180,6 @@ a.famrow{text-decoration:none}
     <span class="timeEnd">First beat</span>
     <input id="beatSlider" type="range" min="0" max="49" step="1" value="0" aria-label="Playhead — move back and forth along the beats of the evolution">
     <span id="beatCaption" aria-live="polite"></span>
-    <button id="btnBeatClose" type="button" aria-label="End the play session">✕</button>
     <span class="timeEnd">Last beat</span>
   </div>
 <div id="storycard" hidden><div id="storyKicker"></div><p id="storyText"></p><div id="storyAttr"></div></div>
@@ -1601,7 +1601,7 @@ function updateDepthUI(){const val=depthHover!==null?depthHover:depthIdx;depthRe
 let depthFlyOpen=false;
 function setDepthFly(open){depthFlyOpen=open;depthFlyEl.hidden=!open;btnDepthEl.setAttribute("aria-expanded",String(open));if(open)updateDepthUI()}
 document.getElementById("depthRelease").onclick=function(){depthOnFlag=false;depthHover=null;btnDepthEl.setAttribute("aria-pressed","false");btnDepthEl.classList.remove("on");setDepthFly(false);if(window.__playDepthChanged)window.__playDepthChanged();updateDepthUI();solve()};
-function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";document.getElementById("timebar").style.display=(window.__playPlaying||timeRowEl.hidden)?"none":"";syncTimeh()}
+function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";document.getElementById("timebar").style.display=(window.__playLive||timeRowEl.hidden)?"none":"";syncTimeh()}
 depthSliderEl.addEventListener("input",function(){depthHover=null;depthIdx=+depthSliderEl.value;updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()});
 depthSliderEl.addEventListener("pointermove",function(e){const r=depthSliderEl.getBoundingClientRect();if(r.height<10)return;const f=Math.max(0,Math.min(1,(e.clientY-r.top)/r.height));const v=Math.round(f*3);if(v!==depthHover){depthHover=v;updateDepthUI()}});
 depthSliderEl.addEventListener("pointerleave",function(){if(depthHover!==null){depthHover=null;updateDepthUI()}});
@@ -1886,6 +1886,7 @@ function directCamera(e){
 function applyBeat(i,withFlows){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
   evCur=i;play.shown=e;
+  {const bs=document.getElementById("btnStop");if(bs)bs.hidden=false;syncBarRows()}
   const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;window.__playFloor=sc.floor;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
   applyTime();
@@ -1911,7 +1912,7 @@ async function playLoop(){const run=play.run;
     if(play.skipAdvance)play.skipAdvance=false;else play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
   else if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}}
-function timeLock(){const locked=play.live&&play.playing;timeSliderEl.disabled=locked;document.getElementById("timerow").classList.toggle("locked",locked);window.__playPlaying=play.playing;syncBarRows()}
+function timeLock(){const locked=play.live&&play.playing;timeSliderEl.disabled=locked;document.getElementById("timerow").classList.toggle("locked",locked);syncBarRows()}
 function startPlay(){
   refreshPlayList();
   if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
@@ -1925,11 +1926,11 @@ function pausePlay(){if(!play.playing)return;play.playing=false;play.run++;clear
   setPlayIcon("resume");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}
 function endPlaySession(){play.playing=false;play.live=false;window.__playLive=false;window.__playFloor=0;play.run++;clearFlows();halos=[];evCur=null;if(window.__assignEv)window.__assignEv(LEDGER);
   if(play.saved){timeIdx=play.saved.timeIdx;sessionView=play.saved.sessionView;progStage=play.saved.progStage;expanded=play.saved.expanded;focusId=play.saved.focusId;deepId=play.saved.deepId;play.saved=null}
-  applyTime();beatRowEl.hidden=true;document.getElementById("storycard").hidden=true;syncTimeh();
+  applyTime();beatRowEl.hidden=true;document.getElementById("storycard").hidden=true;document.getElementById("btnStop").hidden=true;syncTimeh();
   setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}
 window.__playPause=pausePlay;
 btnPlayEl.onclick=()=>{play.playing?pausePlay():startPlay()};
-document.getElementById("btnBeatClose").onclick=()=>{endPlaySession()};
+document.getElementById("btnStop").onclick=()=>{endPlaySession()};
 beatSliderEl.addEventListener("input",function(){if(play.playing)pausePlay();
   if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};refreshPlayList();beatRowEl.hidden=false;syncTimeh()}
   applyBeat(+beatSliderEl.value,false)});
