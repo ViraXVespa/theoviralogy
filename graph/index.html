@@ -64,7 +64,7 @@ a.famrow{text-decoration:none}
 #beatrow{position:fixed;left:0;right:0;bottom:var(--barh,59px);z-index:8;display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;padding:8px 14px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:rgba(10,10,16,.85);backdrop-filter:blur(12px);border-top:1px solid rgba(183,166,232,.25);margin-bottom:0}
 #beatrow[hidden]{display:none}
 #beatCaption{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.38;overflow-wrap:break-word}
-#storycard{flex:1 1 100%;order:5;border-top:1px solid rgba(255,255,255,.10);border-left:3px solid var(--gold);padding:9px 2px 1px 11px;pointer-events:none}
+#storycard{position:fixed;left:12px;bottom:calc(var(--footh,59px) + 14px);width:min(520px,calc(100vw - 24px));z-index:8;background:rgba(10,10,16,.88);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.13);border-left:3px solid var(--gold);border-radius:12px;padding:11px 14px 12px;pointer-events:none}
 #storycard[hidden]{display:none}
 #storycard.record{border-left-color:var(--teal)}
 #storycard.filing{border-left-color:#b7a6e8}
@@ -182,8 +182,8 @@ a.famrow{text-decoration:none}
     <input id="beatSlider" type="range" min="0" max="49" step="1" value="0" aria-label="Playhead — move back and forth along the beats of the evolution">
     <span id="beatCaption" aria-live="polite"></span>
     <span class="timeEnd">Last beat</span>
-    <div id="storycard" hidden><div id="storyKicker"></div><p id="storyText"></p><div id="storyAttr"></div></div>
   </div>
+<div id="storycard" hidden><div id="storyKicker"></div><p id="storyText"></p><div id="storyAttr"></div></div>
 
 <aside id="detail" aria-live="polite" hidden><div id="detailBody"></div></aside>
 
@@ -784,8 +784,9 @@ function applyFS(){const s=VW<430?{al:15,as:10.5,label:11.5,tally:10.5,pos:11,re
    panelTopY is the panel's measured top edge, and the layout re-solves
    into the space above it whenever the panel opens, closes, or resizes. */
 function regionTop(){return 56}
-function timebarH(){const tb=document.getElementById("timebar");let h=tb?tb.offsetHeight:110;const br=document.getElementById("beatrow");if(br&&!br.hidden)h+=br.offsetHeight;return h}
-function syncTimeh(){const tb=document.getElementById("timebar");if(tb){document.documentElement.style.setProperty("--barh",tb.offsetHeight+"px");document.documentElement.style.setProperty("--timeh",timebarH()+"px")}}
+function timebarH(){const tb=document.getElementById("timebar");let h=tb?tb.offsetHeight:110;const br=document.getElementById("beatrow");if(br&&!br.hidden)h+=br.offsetHeight;const sc=document.getElementById("storycard");if(sc&&!sc.hidden)h+=sc.offsetHeight+14;return h}
+function footH(){const tb=document.getElementById("timebar");let h=tb?tb.offsetHeight:110;const br=document.getElementById("beatrow");if(br&&!br.hidden)h+=br.offsetHeight;return h}
+function syncTimeh(){const tb=document.getElementById("timebar");if(tb){document.documentElement.style.setProperty("--barh",tb.offsetHeight+"px");document.documentElement.style.setProperty("--footh",footH()+"px");document.documentElement.style.setProperty("--timeh",timebarH()+"px")}}
 function regionBot(){return panelTopY>0?Math.max(regionTop()+120,panelTopY-10):VH-timebarH()-8}
 const cv=document.getElementById("c"),ctx=cv.getContext("2d");
 function labelLines(n){
@@ -1913,6 +1914,7 @@ function applyBeat(i,withFlows){
   beatSliderEl.value=i;
   beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
   beatCaptionEl.className=e.kind==="monument"?"monument":"";
+  syncTimeh(); /* re-measure now the caption has landed — the story card's seat and the camera's region both read this measure */
   if(e.halo)halos.push({id:e.halo,t0:performance.now()+400});
   if(withFlows)launchFlows((e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]})));
 }
