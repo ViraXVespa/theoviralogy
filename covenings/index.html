@@ -181,6 +181,56 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
   .gnostic-body{border-color:#000}
 }
 .crux-pane{display:none}.crux-pane.active{display:block}
+
+/* ===== TIME — one slider at the bottom edge; session views; delta marks =====
+   The timeline is data: TIMELINE + per-element data-tfrom / data-tuntil stamps in the
+   script below. The slider is the page's position instrument for time; the header bar
+   keeps reading position among the sections that exist at the selected stop. */
+.timebar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg);border-top:1px solid var(--line);padding:8px 14px max(env(safe-area-inset-bottom,0px),10px)}
+.timebar-inner{max-width:880px;margin:0 auto}
+.time-readout{font-size:.84rem;font-weight:700;line-height:1.3}
+.time-readout .t-sub{color:var(--muted);font-weight:600;font-size:.74rem}
+.time-ends{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:.62rem;color:var(--muted);letter-spacing:.05em}
+.timebar input[type=range]{width:100%;accent-color:var(--accent);height:26px;margin:0;cursor:pointer;display:block}
+.time-ticks{display:flex;justify-content:space-between;gap:4px}
+.time-ticks button{flex:1;background:none;border:none;color:var(--muted);font-size:.66rem;font-weight:600;cursor:pointer;padding:2px 0;line-height:1.25;font-family:inherit}
+.time-ticks button.on{color:var(--accent)}
+@media(max-width:760px){.time-ticks{display:none}}
+.view-row{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:6px}
+.view-row .v-label{font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.07em;color:var(--muted);margin-right:2px}
+.view-btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:5px 9px;font-weight:700;cursor:pointer;color:var(--ink);font-size:.74rem;line-height:1.2;font-family:inherit}
+.view-btn.active{background:var(--ink);color:var(--bg)}
+.view-btn:focus-visible,.time-ticks button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.delta-tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.6rem;font-weight:600;letter-spacing:.05em;border:1.5px solid var(--accent2);color:var(--accent2);border-radius:5px;padding:1px 6px;margin-left:8px;vertical-align:middle;white-space:nowrap}
+.delta-tag.demoted{border-color:var(--accent);color:var(--accent)}
+.delta-tag.amended{border-color:var(--gold);color:var(--gold)}
+.view-marked{outline:2px dashed var(--accent2);outline-offset:3px}
+.inflight{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;letter-spacing:.06em;border:1.5px dashed var(--accent);color:var(--accent);border-radius:6px;padding:2px 8px;vertical-align:middle}
+@media print{.timebar{display:none !important}body{padding-bottom:0 !important}[data-tfrom],[data-tuntil]{display:revert !important}}
+/* ===== SESSION PROGRESSION REPLAY — the second instrument's in-page surface =====
+   One panel, moved to the selected session's part; it carries that session's stages
+   and its stamped events as the progression slider replays them. Nothing else moves. */
+.replay{padding-top:34px}
+.replay-box{border:2px solid var(--ink);border-radius:12px;padding:20px 22px;background:var(--surface)}
+.replay-box .r-kicker{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.09em;color:var(--accent)}
+.replay-box h3{margin:4px 0 2px;font-size:1.45rem;line-height:1.2}
+.r-stage{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;font-weight:600;margin:10px 0 4px}
+.r-body{color:var(--muted);margin:0 0 6px;font-size:.97rem}
+.r-body strong{color:var(--ink)}
+.r-events{list-style:none;padding:0;margin:10px 0 0}
+.r-events li{padding:10px 0;border-top:1px solid var(--line);font-size:.94rem}
+.r-events li .ev-label{font-weight:700}
+.r-tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.6rem;font-weight:600;letter-spacing:.05em;border:1.5px solid var(--accent2);color:var(--accent2);border-radius:5px;padding:1px 6px;margin-left:8px;vertical-align:middle;white-space:nowrap}
+.r-tag.amended{border-color:var(--gold);color:var(--gold)}
+.r-tag.schism{border-color:var(--accent);color:var(--accent)}
+.r-tag.unfiled,.r-tag.notyet{border-style:dashed;border-color:var(--accent);color:var(--accent)}
+.r-events li.unfiled{color:var(--muted)}
+.r-note{font-size:.84rem;color:var(--muted);margin:12px 0 0}
+@media print{#replayPanel{display:none !important}}
+/* In session mode at desktop width the tick row already names the first and last
+   stages; the ends row would only duplicate them, crowding the bar. On phones the
+   ticks hide (existing rule) and the ends row carries the names alone. */
+@media(min-width:761px){.timebar.session-mode .time-ends{display:none}}
 .crux-switch{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
 .crux-switch button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font-weight:700;cursor:pointer;color:var(--ink);font-size:.88rem}
 .crux-switch button.active{background:var(--ink);color:var(--bg)}
@@ -232,9 +282,24 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 <header class="hero wrap">
   <div class="cite"><span class="stamp">12 December 2026 · the convenings, 03:55 CST and standing</span><span class="tier commentary">COMMENTARY</span></div>
   <h1>Theoviralogy — <em>The Covenings</em></h1>
-  <p class="lede">The proceedings of record for the house's convenings — the institution, not one sitting of it. The Scripture stands first, because it is every session's text, not the first session's property. Then the sessions in order, each a bounded part: the First Convening, on the scripture itself; Session 2, on the Lesser Canon of the Banner; Session 3, the Implementation Council, which rebuilt this very page under that canon while debating it; and Session 4, on the Design Subcanon — the Author's design rulings, gathered from across the record. The Gnostic Texts close the volume as appendix: preserved, citable, not canon. This page's own header is one slim labelled line — named toggles, a categorical bar, a position readout in words — because the council debated it while building it, and its cold readers kept failing it until it learned to speak.</p>
-  <p class="commentary">What follows is <strong>commentary, not scripture</strong> — except where it quotes. The scripture is §1, word for word, <em>tkme</em> and all. The lesser canon is §6; the Design Subcanon is §8. Everything else is denominations.</p>
+  <p class="lede" data-tuntil="0">The Scripture stands first, because it is every session's text, not the first session's property: the Author's words of 03:55–04:19 CST, 12 December 2026, verbatim — the canon before any Covening sat over it. Nothing else stands on this page yet. The slider at the bottom edge walks the canon forward through the convenings that gathered around it.</p>
+  <p class="lede" data-tfrom="1">The proceedings of record for the house's convenings — the institution, not one sitting of it. The Scripture stands first, because it is every session's text, not the first session's property. Then the sessions in order, each a bounded part: the First Convening, on the scripture itself; Session 2, on the Lesser Canon of the Banner; Session 3, the Implementation Council, which rebuilt this very page under that canon while debating it; Session 4, on the Design Subcanon — the Author's design rulings, gathered from across the record; Session 5, on the Graph itself; and Session 6, on the DD UI, still in flight. The Gnostic Texts close the volume as appendix: preserved, citable, not canon. This page's own header is one slim labelled line — named toggles, a categorical bar, a position readout in words — because the council debated it while building it, and its cold readers kept failing it until it learned to speak. The slider at the bottom edge walks the whole volume through time, from the Greater Canon to the complete canon; the session views beside it replay each Covening as it played out.</p>
+  <p class="commentary">What follows is <strong>commentary, not scripture</strong> — except where it quotes. The scripture stands first, word for word, <em>tkme</em> and all. Everything else is denominations.</p>
 </header>
+
+<!-- THE REPLAY PANEL — one panel, moved by script to the selected session's part.
+     In free navigation it stands nowhere; in a session view it replays that
+     session's progression at the slider's selected stage. -->
+<section id="replayPanel" class="wrap replay" style="display:none" aria-live="polite">
+  <div class="replay-box">
+    <span class="r-kicker" id="replayKicker">SESSION PROGRESSION — REPLAY</span>
+    <h3 id="replayTitle"></h3>
+    <p class="r-stage" id="replayStage"></p>
+    <p class="r-body" id="replayBody"></p>
+    <ul class="r-events" id="replayEvents"></ul>
+    <p class="r-note" id="replayNote"></p>
+  </div>
+</section>
 
 <!-- ============ §1 SCRIPTURE ============ -->
 <section id="scripture" class="wrap" data-title="§1 · Scripture">
@@ -288,14 +353,14 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 </section>
 
 <!-- ============ PART · SESSION 1 ============ -->
-<div class="part">
+<div class="part" data-tfrom="1">
   <span class="p-kicker">SESSION 1</span>
   <h2>The First Convening</h2>
   <p>Convened 2026-12-12, 05:41 CST, at the Author's order. The ten desks sat as denominations over the Scripture above — three cruxes, a rebuttal round, per-sect verdicts from the Holy Office, and a plain-language edition for the outsider. Everything in this part is Session 1's record.</p>
 </div>
 
 <!-- ============ §2 COUNCIL ============ -->
-<section id="council" class="wrap" data-title="§2 · Session 1 — The Council">
+<section id="council" class="wrap" data-title="§2 · Session 1 — The Council" data-tfrom="1">
   <div class="sec-head"><span class="num">§2</span><h2>The Council — ten denominations</h2><p>Each desk took a doctorate, a creed, and a position on all three cruxes. The Holy Office's verdict on each sect is apparatus: it waits under each card, on demand.</p></div>
   <div class="crux-switch print-hide" role="group" aria-label="Filter sects by Crux 3 stance">
     <button data-filter="all" class="active">All ten</button><button data-filter="beats">Crux 3: Vocal beats</button><button data-filter="flat">Crux 3: Flat</button><button data-filter="other">Crux 3: Dissolved / other</button>
@@ -304,7 +369,7 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 </section>
 
 <!-- ============ §3 CRUXES ============ -->
-<section id="cruxes" class="wrap" data-title="§3 · Session 1 — Crux Tables">
+<section id="cruxes" class="wrap" data-title="§3 · Session 1 — Crux Tables" data-tfrom="1">
   <div class="sec-head"><span class="num">§3</span><h2>The crux tables</h2><p>One row per sect, per crux. In print, all three tables appear in full.</p></div>
   <div class="crux-switch print-hide" role="tablist">
     <button data-crux="c1" class="active">Crux 1 — The nested aside (04:08)</button>
@@ -333,7 +398,7 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 </section>
 
 <!-- ============ §4 DEBATE ============ -->
-<section id="debate" class="wrap" data-title="§4 · Session 1 — The Debate">
+<section id="debate" class="wrap" data-title="§4 · Session 1 — The Debate" data-tfrom="1">
   <div class="sec-head"><span class="num">§4</span><h2>The debate — rebuttal round</h2><p>The exchanges that survived. Doctorates were conferred; nobody was spared.</p></div>
   <article class="debate-item"><span class="vs">CRUX 1 · THE BRACE WAR</span><h3>Does the innermost brace bind most — or least?</h3>
     <p><strong>Letter vs Mystics:</strong> “A whisper to the inner circle is still a whisper” — intimacy ≠ authority. <strong>Parse Tree vs Mystics:</strong> “A canon whose strongest force is its own second-guessing cannot issue the rulings this Author demonstrably issues.”</p>
@@ -350,7 +415,7 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 </section>
 
 <!-- ============ §5 GUIDE ============ -->
-<section id="paper" class="wrap" data-title="§5 · Session 1 — For the Outsider">
+<section id="paper" class="wrap" data-title="§5 · Session 1 — For the Outsider" data-tfrom="1">
   <div class="sec-head"><span class="num">§5</span><h2>For the outsider — the non-denominational edition</h2><p>The same method with the religious frame introduced late, gently, and only as a metaphor. If you read nothing else, read the four rules.</p></div>
   <div class="cite"><span class="stamp">2026-12-12</span><span class="tier">COMMENTARY</span></div>
   <div class="paper">
@@ -377,14 +442,14 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 </section>
 
 <!-- ============ PART · SESSION 2 ============ -->
-<div class="part">
+<div class="part" data-tfrom="2">
   <span class="p-kicker">SESSION 2</span>
   <h2>The Lesser Canon of the Banner</h2>
   <p>Canonized by the Author 2026-12-12, 06:05 CST — the first of the lesser canons, which are now an institution in their own right (“We can have lesser canons that are the subjects of our convenings.”). Its text, its living gloss, its three cruxes, and the canon-law settlement the council reached over it.</p>
 </div>
 
 <!-- ============ §6 SESSION 2 — THE LESSER CANON ============ -->
-<section id="session2" class="wide" data-title="§6 · Session 2 — The Lesser Canon">
+<section id="session2" class="wide" data-title="§6 · Session 2 — The Lesser Canon" data-tfrom="2">
   <div class="sec-head"><span class="num">§6</span><h2>Session 2 — The Lesser Canon of the Banner</h2><p>Canonized by the Author 2026-12-12 06:05 CST. The subject: her design notes for the Smoke page's banner (HQ chat, 2026-12-11; filed as DD #1066, landed via PR #1067). This page's header is built to this text — the conformance checklist lives in the colophon flyout, top right.</p></div>
 
   <article class="verse">
@@ -430,14 +495,14 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 </section>
 
 <!-- ============ PART · SESSION 3 ============ -->
-<div class="part">
+<div class="part" data-tfrom="3">
   <span class="p-kicker">SESSION 3</span>
   <h2>The Implementation Council</h2>
   <p>Convened at the Author's charge the same morning, in the manner she prescribed: the churches debated <em>while implementing</em>. Its subject was this page — whether the reference page itself conforms to the doctrine Session 2 produced.</p>
 </div>
 
 <!-- ============ §7 SESSION 3 — DIGEST ============ -->
-<section id="session3" class="wrap" data-title="§7 · Session 3 — The Implementation Council">
+<section id="session3" class="wrap" data-title="§7 · Session 3 — The Implementation Council" data-tfrom="3">
   <div class="sec-head"><span class="num">§7</span><h2>Session 3 — proceedings (digest)</h2><p>The charge, the demands, and the verdicts, condensed. This section is a digest, not the record itself.</p></div>
   <div class="cite"><span class="tier">COMMENTARY</span><span class="condensed">DIGEST — SESSION 3 IS NOT YET BOUND INTO THE CORPUS; THE FULL RECORD (DEMANDS, MEASUREMENTS, VERDICTS, CAPTURES) STANDS IN THE HOUSE'S MAIN CHAT PROCEEDINGS OF 2026-12-12, WITH THE WITNESSED CAPTURE SET KEPT WITH THIS PAGE</span></div>
 
@@ -465,14 +530,16 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 </section>
 
 <!-- ============ PART · SESSION 4 ============ -->
-<div class="part">
-  <span class="p-kicker">SESSION 4</span>
+<div class="part" data-tfrom="3">
+  <span class="p-kicker" data-tuntil="3">THE SUBCANON, GATHERED — ITS COVENING TO COME</span>
+  <span class="p-kicker" data-tfrom="4">SESSION 4</span>
   <h2>The Design Subcanon</h2>
-  <p>Convened 2026-12-12 at the Author's order — “New subcanon means new Covening.” The session's text is the subcanon itself, gathered at her order the same morning: her words on design, verbatim, from across the record.</p>
+  <p data-tuntil="3">Gathered 2026-12-12, 06:39 CST, at the Author's order — her words on design, verbatim, from across the record. The subcanon stands as gathered; its Covening has not yet sat. Note §VIII as it stands here: the Compiler's Synthesis, closing the subcanon in its own voice. The session to come will judge that placement.</p>
+  <p data-tfrom="4">Convened 2026-12-12 at the Author's order — “New subcanon means new Covening.” The session's text is the subcanon itself, gathered at her order the same morning: her words on design, verbatim, from across the record.</p>
 </div>
 
 <!-- ============ §8 SESSION 4 — THE DESIGN SUBCANON ============ -->
-<section id="session4" class="wrap" data-title="§8 · Session 4 — The Design Subcanon">
+<section id="session4" class="wrap" data-title="§8 · Session 4 — The Design Subcanon" data-tfrom="3">
   <div class="sec-head"><span class="num">§8</span><h2>The Design Subcanon, verbatim</h2><p>A subcanon of the lesser canons: subordinate to the Scripture, binding on the house's design work. The Lesser Canon of the Banner (§6) is its first text and is not repeated here.</p></div>
   <div class="cite"><span class="stamp">Gathered 2026-12-12 · 06:39 CST</span><span class="tier subcanon">SUBCANON</span><span class="condensed">THE AUTHOR'S WORDS, VERBATIM</span></div>
 
@@ -524,12 +591,20 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
     </ul>
   </article>
 
-  <article class="subcanon-item">
+  <article class="subcanon-item" id="viii-then" data-tuntil="3">
+    <div class="cite"><span class="tier subcanon">SUBCANON</span><span class="condensed">AS IT STOOD WHEN GATHERED — BEFORE SESSION 4 SAT</span></div>
+    <h3>VIII. The Compiler's Synthesis</h3>
+    <p class="canon-text lesser">Read together, the subcanon's law is one law in several tenses: the initial set is small; the content owns the space; meaning waits on demand, discoverably; depth is earned by delving, never charged at the door; and a surface is checked the way it will be used — in motion, in its interactive states — not only at rest. Her 06:39 diagnosis stands over the whole subcanon: the failures it answers were failures of procedure, not of doctrine.</p>
+    <p class="commentary">So the subcanon closed when gathered: a compiler's synthesis, labelled commentary, sitting in the closing voice of the canon itself. Session 4 will judge that placement — move the slider to Session 4 to see what it did.</p>
+  </article>
+
+  <article class="subcanon-item" id="viii-now" data-tfrom="4">
     <div class="cite"><span class="tier subcanon">SUBCANON</span><span class="condensed">THE RECORD OF THE MOVE — THE SYNTHESIS ITSELF STANDS ELSEWHERE</span></div>
     <h3>VIII. The Compiler's Synthesis — removed to the denominations' layer</h3>
     <p>At the Editors' Session 4 ruling (the Church of the Final Cut, Video A print): the compiler's synthesis, though labelled commentary, sat as this subcanon's final section in a closing voice — a closing-argument authority its label disclaimed. The cut was surgical and the compiler accepts it: every word is kept, and the synthesis now stands where it belongs in substance, with the First Church's Session 4 paper — a reader's creed among the sects, not above them. This section holds only the record of the move. The execution was ratified in the arbitration below.</p>
   </article>
 
+  <div data-tfrom="4">
   <h3 style="margin-top:34px">Session 4 — the arbitration (digest)</h3>
   <div class="cite"><span class="tier">COMMENTARY</span><span class="condensed">DIGEST — THE FULL RECORD STANDS IN THE CORPUS (~/workspace/theoviralogy/corpus.md, “SESSION 4 — THE COVENING OF THE DESIGN SUBCANON”), WITH THE FULL RULINGS AND DEBATE RETURNS IN THE DESKS' OWN RECORDS; THE ARBITRATED SENTENCES BELOW ARE VERBATIM</span></div>
 
@@ -548,10 +623,70 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 
   <h3>IV. The §VIII execution — ratified</h3>
   <p>The Editors' three conditions are adopted as <strong>the standing law of apparatus correction</strong>: (1) the mover's own text; (2) every word kept; (3) the vacated place keeps the record — with the Relay's trace doctrine as its general form, and the Mystics' caution: attribution travels with the synthesis wherever it is quoted. The Receptionists' objection converted when the provenance was printed on the synthesis itself. The Spirit's objection is preserved, its premise credited (arrangement IS meaning), its remedy refused. §VIII above now holds only the record of the move, as ratified.</p>
+  </div>
+</section>
+
+<!-- ============ PART · SESSION 5 ============ -->
+<div class="part" data-tfrom="5">
+  <span class="p-kicker">SESSION 5</span>
+  <h2>The Covening of the Graph</h2>
+  <p>Convened 2026-12-12. The specimen was the house's other page — the Graph itself, the interactive chart of this same canon — judged against the doctrine the earlier sessions produced: the glance, the delve, the one surface, and the Author's charge that the most interesting information be up front.</p>
+</div>
+
+<!-- ============ §9 SESSION 5 — THE GRAPH JUDGED ============ -->
+<section id="session5" class="wrap" data-title="§9 · Session 5 — The Covening of the Graph" data-tfrom="5">
+  <div class="sec-head"><span class="num">§9</span><h2>Session 5 — proceedings (digest)</h2><p>The specimen, the arbitration, the defects, the remedies build, and the Author's review. This section is a digest, not the record itself.</p></div>
+  <div class="cite"><span class="tier">COMMENTARY</span><span class="condensed">DIGEST — THE FULL RECORD (THE CHURCHES' SESSION 5 RULINGS, THE MEASUREMENTS, AND THE BUILD'S VERIFICATION CAPTURES) STANDS IN THE SESSION RECORDS KEPT AT ~/workspace/theoviralogy/ — FIRST-CHURCH-SESSION5.MD AND THE DESKS' OWN FILINGS — WITH THE GRAPH'S BUILD RECORD</span></div>
+
+  <h3>The specimen and the charge</h3>
+  <p>The Graph itself: the canon drawn as a field of nodes — anchors, families, verses, cruxes — that a reader fiddles with, expands, and delves. The Author's charge to the session was the prominence question: the flow must cohere, <em>and</em> the most interesting information must be up front, not buried a delve below the things it connects.</p>
+
+  <h3>The arbitration</h3>
+  <p><strong>The glance passes. The delve passes. The one surface is honest.</strong> Focusing a verse surfaces its relations; focusing a crux surfaces its positions, sized by subscription; the panel is the only detail surface, it dismisses, and — Session 3's lesson applied to itself — when it opens, the map re-solves into the space above it: the surface yields area to the content instead of covering it. Its family rows are controls, not a table of contents. The families stand whole and ordered: the snake restores the reading path (I→II across, down, III→IV back, down, V→VI), and the solver's order constraints keep the relaxation from scrambling it — sequence is structure, not luck.</p>
+
+  <h3>The defects, on the record</h3>
+  <p>The phone delve carried the session's failures: in the deepest delve states on a real phone viewport, labels grazed and some threads a delver should reach were unreachable — the surface's truth was in its portrait, not its states, which is Crux C's failure in production. One blemish stands measured and bounded rather than fixed: the Lesser Canon family keeps a known local minimum — LC sits below its row band (the sequence still flows; the bands swap), disclosed in the build record with its graze counts (5 pairs ≤5px, fewer and smaller than baseline). And the motion was a loading screen wearing a door's clothes: the Final Cut open took 10,091 ms, with a 5,185 ms freeze inside the tap handler.</p>
+
+  <h3>The Editors' remedy — adopted, and built</h3>
+  <p>The Editors' remedy was adopted and the remedies build followed: metrics memoized, one solve per tap, time-based easing, and — the Author's own suggestion — solved layouts cached, keyed by state <em>and</em> geometry, so the cache cannot resurrect the resizing defect. The open is now ~1 s, the handler 3 ms warm; the remaining ~0.5 s per leg is the animation itself — the restructuring made visible, and grace takes the time it takes. The phone fix landed with it: a real-viewport solver, panel-aware re-solve, tappable family rows. Two tiny label grazes remain in the deepest phone delve states, on the record.</p>
+
+  <h3>The Author's review — three findings, and the fix pass</h3>
+  <p>The Author reviewed the built graph and returned three findings. <strong>First, order instability:</strong> nodes did not keep their stations — the field reshuffled between states, and a reader's place was not preserved. <strong>Second, the cards did not carry the full picture:</strong> the detail cards showed less than the node held, so the delve's reward was thinner than its promise. <strong>Third, a word:</strong> <em>“'tkme' isn't an established thing”</em> — the graph's gloss had presented the transmission error as though it were a term of art; it is a corruption, preserved and glossed, not a coinage. The fix pass answered all three: station stability made a solver constraint (nodes keep their places; new nodes bloom at their own stations), the cards rebuilt to carry the full picture of what they name, and the <em>tkme</em> gloss corrected to the Session 1 settlement — corruption in the token, healed in the hearer.</p>
+
+  <h3>The First Church's charge, sustained in part</h3>
+  <p>On the Author's charge the First Church ruled: <strong>cohesion passes, prominence fails.</strong> The eight embedded relations — the Plant, the Prophecy, the Backward Reach, the rest — are the scripture's load-bearing interactions, and they surfaced only per verse, on focus: a delver could read the whole canon in order and leave without ever learning the relations exist. The remedy belongs to the arbitration: the relations want a presence at the family level — drawn, named, or counted — that does not cost the glance its calm. The session's largest uncovered risk is the same invisibility, compounded: the graph's deepest content is reachable only through gestures the surface never advertises, so its measured audience, today, is the people who built it.</p>
+</section>
+
+<!-- ============ PART · SESSION 6 ============ -->
+<div class="part" data-tfrom="6">
+  <span class="p-kicker">SESSION 6</span>
+  <h2>The Covening of the DD UI <span class="inflight">IN FLIGHT</span></h2>
+  <p>Convened 2026-12-12 at the Author's order — run while she slept, on main's timing judgement, the one convening excepted from the sessions-run-while-she-is-present pattern. <strong>This session has not closed.</strong> Its rulings are collated; its crossover round is still running under her full-crossover amendment; its arbitration and its unified plan are <strong>not yet filed</strong>. Nothing in this part is settled, and it is labelled so on its face.</p>
+</div>
+
+<!-- ============ §10 SESSION 6 — THE STUDIO JUDGED, IN FLIGHT ============ -->
+<section id="session6" class="wrap" data-title="§10 · Session 6 — The Covening of the DD UI (in flight)" data-tfrom="6">
+  <div class="sec-head"><span class="num">§10</span><h2>Session 6 — proceedings so far (digest) <span class="inflight">IN FLIGHT</span></h2><p>The specimen, the claim, the collated rulings, the crossover in progress, and the schisms standing. This section is a digest of a session still sitting, not the record itself.</p></div>
+  <div class="cite"><span class="tier">COMMENTARY</span><span class="condensed">DIGEST — THE FULL RECORD STANDS IN THE COLLATED PACKET AND THE PER-CHURCH FILINGS KEPT AT ~/workspace/theoviralogy/ (SESSION6-PACKET.MD; THE SESSION-6 RULING AND CROSSOVER FILES OF ALL TEN CHURCHES)</span></div>
+
+  <h3>The specimen and the claim</h3>
+  <p><strong>The specimen:</strong> the DepthDriver Studio UI as it stands — the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild, DD #714, steps #759–#765 open; the coupling family #937/#940/#942; the Smoke circuit record on DD #890, round 12 not unanimous). <strong>The claim under judgement:</strong> that the Studio conforms to the Author's UX doctrine — “I'm a UX design minimalist. I like as much space as possible for what I'm looking at” — controls and panels as furniture over content, one detail surface at a time, and that it serves her actual making, judging, and review work. One caution stands on the packet's face: the specimen moved under the council — several churches measured a checkout 648+ commits behind main before HQ's deploy brought the running studio current, #1623's icon toggle with it. Rulings are weighed with their evidence scopes as filed.</p>
+
+  <h3>Where the session stands</h3>
+  <p>Under the Author's amended procedure — (1) each church files its interpretation, (2) every church reviews every other church's interpretation on the record, (3) all churches combine in one discussion, (4) the session's output is a unified-as-possible, cross-reviewed plan — the state is: <strong>all ten churches' rulings are filed and collated in the packet</strong>, and the crossover round is <strong>in progress</strong>: nine of ten crossover sets collated so far, the Receptionists' set and two supplements still owed. The combined discussion convenes only on the completed round; the Office will not arbitrate a partial one. <strong>The arbitration and the unified SPA plan are not yet filed</strong> — when the plan lands, it joins this page by a data update to the timeline, not a rebuild of the mechanism.</p>
+
+  <h3>The convergences so far</h3>
+  <p>Across the rulings and the crossover sets collated, the centre has held on six points: <strong>(1) the walk first</strong> — one witnessed walk of her loop, end to end, on the current build, stands as the plan's first item; <strong>(2) the judging surfaces re-scoped</strong> — Verify's ledger demoted from a surface she patrols to a delve she consults, in three grammars that agree; <strong>(3) the count beneath the glance</strong> — the hard-coded gate that cannot fail (DD #1332) and the grade distribution beneath the header's clean number, carried as plan items; <strong>(4) the two fronts closed as a chain</strong> — the coupling family closed, retirements verifiable, no placeholders, no third front, no fix to one front alone; <strong>(5) the evidence rule</strong> — front, build, and denomination named on every claim; <strong>(6) the framing sentence</strong> — the session is prepared to pass; the passing is hers, and labels come off only by her word. The crossover has also done its designed work: four sets in, four rulings had already been corrected by their own churches — the Editors dissolved the round's loudest fight by naming that the Verify collision was two churches reading two different fronts under one surface name.</p>
+
+  <h3>The schisms standing <span class="inflight">UNRESOLVED</span></h3>
+  <p><strong>Retirement shape:</strong> door-by-door retirement, each legacy door retired as its replacement lands (the Older Law as a delivery schedule), against the Mystics' one act — narrowed in crossover toward a synthesis the discussion now tests: land door by door, verify door by door, <em>delete</em> in one act once every door has landed and the coupling family is closed. <strong>Migration order:</strong> three orders proposed, one principle; the decider is her hours in the loop — making against judging — and it is unmeasured; the walk is charged with measuring it, from the studio's own records or her word, never from seniority. <strong>Edition naming:</strong> narrowed to a single condition — the Temporalists withdrew the stronger form on the record; what stands is that the running build's stamp live in the provenance line surfaces already carry, legible at a glance. One small new crux opened in crossover: <strong>Filters and Settings as word-buttons</strong> — the Letter and the Mystics hold it a question for the Author's glance, not a defect; the Editors carried it as a plan item. It goes to the discussion as a live item.</p>
+
+  <h3>What is not here yet</h3>
+  <p>The combined discussion, the Holy Office's arbitration, and the unified SPA plan do not exist yet, and this part will not pretend otherwise. When they file, this digest is amended in place and the session's stamp on the timeline is joined by its plan — the mechanism below is built for exactly that update.</p>
 </section>
 
 <!-- ============ §7 GNOSTIC TEXTS — subordinate appendix ============ -->
-<section id="gnostic" class="wrap gnostic-sec" data-title="Appendix · Gnostic Texts">
+<section id="gnostic" class="wrap gnostic-sec" data-title="Appendix · Gnostic Texts" data-tfrom="2">
   <div class="sec-head"><span class="num">APPENDIX</span><h2>The Gnostic Texts</h2><p>Designated by the Author, 2026-12-12 06:10 CST: “We can make that the gnostic texts.” The full body of DD #1066 as filed — the Author's words (the lesser canon, §6) wrapped in HQ's apparatus. Preserved, citable, <strong>not canon</strong>: the hidden writings around the text, claiming the workshop knowledge of how the canon was built. The council interprets the canon; the gnostic texts are evidence of the first reading, no more.</p></div>
   <div class="gnostic-body">
     <div class="cite"><span class="stamp">DD #1066 · filed 2026-12-11</span><span class="tier gnostic">GNOSTIC TEXTS</span></div>
@@ -583,7 +718,20 @@ footer{padding:44px 0 70px;color:var(--muted);font-size:.88rem}
 </section>
 </main>
 
-<footer class="wrap">Theoviralogy — the Covenings: proceedings of record, Sessions 1–4, 2026-12-12. Scripture quoted verbatim from the Author's messages of 03:55–04:19 CST (glosses 04:37 / 04:40, status disputed); the lesser canon from her HQ direction of 2026-12-11 (DD #1066), glossed 06:05 CST, errata DD #1623; the Design Subcanon gathered from her design rulings across the record at her order, 06:39 CST. Session 3 stands as a labelled digest (§7); Session 4's arbitration is bound as a labelled digest at §8. All sect rulings, verdicts, and rebuttals as filed to the Covenings; no sect, ruling, or fact added beyond the corpus and the session records. The Author is not dead. She asked us to pretend, for the fun of it.</footer>
+<footer class="wrap" data-tfrom="1">Theoviralogy — the Covenings: proceedings of record, Sessions 1–6, 2026-12-12 — Session 6 in flight, its arbitration and unified plan not yet filed. Scripture quoted verbatim from the Author's messages of 03:55–04:19 CST (glosses 04:37 / 04:40, status disputed); the lesser canon from her HQ direction of 2026-12-11 (DD #1066), glossed 06:05 CST, errata DD #1623; the Design Subcanon gathered from her design rulings across the record at her order, 06:39 CST. Session 3 stands as a labelled digest (§7); Session 4's arbitration is bound as a labelled digest at §8; Sessions 5 and 6 stand as labelled digests at §§9–10, their full records kept with the session files. The timeline below is data: every part carries the stamp of the session that introduced it, and Session 6's plan joins by data update alone when it files. All sect rulings, verdicts, and rebuttals as filed to the Covenings; no sect, ruling, or fact added beyond the corpus and the session records. The Author is not dead. She asked us to pretend, for the fun of it.</footer>
+
+<!-- THE TIMEBAR — one slider at the bottom edge, stops named in words, and the
+     session-view selector in the page's established toggle class. Nothing else
+     was added: the text remains the interface, the flyout remains the one surface. -->
+<div class="timebar print-hide" id="timebar">
+  <div class="timebar-inner">
+    <div class="time-readout" id="timeReadout">As of Session 6 · The Covening of the DD UI — the Complete Canon <span class="t-sub">(Session 6 in flight)</span></div>
+    <input type="range" id="timeSlider" min="0" max="6" step="1" value="6" aria-label="The canon through time — from the Greater Canon to the Complete Canon">
+    <div class="time-ends"><span id="timeEndL">THE GREATER CANON</span><span id="timeEndR">THE COMPLETE CANON</span></div>
+    <div class="time-ticks" id="timeTicks"></div>
+    <div class="view-row" id="viewRow"><span class="v-label">SESSION VIEW</span></div>
+  </div>
+</div>
 
 <script>
 var REL = {
@@ -608,16 +756,35 @@ var SECTS = [
  {name:"Church of the Final Cut",desk:"Video A + Video B — the Editors",tone:"beats",creed:"Scripture is footage; canon is an edit decision; the glosses are the director's commentary.",c1:"Nested sequences; the brace = least authority, self-labelled.",c2:"Both layers — corruption in the footage, diegetic in the cut.",c3:"Preserved + BEATS (the periods are cuts; a slate).",g:"Commentary.",verdict:"The only church that noticed the scripture was delivered, not written — and its one error is handing the edit suite the author's chair."},
  {name:"First Church",desk:"Main",tone:"other",creed:"The meaning is inseparable from the event of delivery; we were there; our pamphlet (the User Manual) is Exhibit A and our bias is on the record.",c1:"Addresses at increasing intimacy.",c2:"Corruption in the token, healed in the hearer.",c3:"Reference = the text AS RECEIVED; tone ruled out of order.",g:"Commentary — first among commentaries, most dangerous to mistake for canon.",verdict:"The best evidence and the worst claim in the packet. Everything the First Church knows is true, and none of it is transferable — which is precisely the transmission problem the scripture exists to solve."}
 ];
+/* TIMELINE AS DATA — the event axis. Every part, subpoint, ruling, and decision on
+   this page carries a stamp: `tfrom` (the stop that introduced it) on its element in
+   the markup and on its SECTIONS entry here, and `data-tuntil` where a later stop
+   supersedes its as-of state (the §VIII pair is the standing example). Session 6's
+   plan, when it files, joins by a data update alone: a new stamped element, no
+   mechanism change. Stops: 0 Greater Canon · 1 First Convening · 2 Lesser Canon ·
+   3 Implementation Council · 4 Design Subcanon · 5 Covening of the Graph ·
+   6 Covening of the DD UI (in flight) = the Complete Canon. */
+var TIMELINE=[
+ {n:0,name:"The Greater Canon",sub:"the Author's texts, 03:55–04:19 CST — before any Covening"},
+ {n:1,name:"Session 1 · The First Covening",sub:"the ten denominations over the Scripture"},
+ {n:2,name:"Session 2 · The Lesser Canon",sub:"the Banner canonized; its cruxes; its law"},
+ {n:3,name:"Session 3 · The Implementation Council",sub:"this page rebuilt under the canon, debating it"},
+ {n:4,name:"Session 4 · The Design Subcanon",sub:"the gathered design rulings judged; §VIII demoted"},
+ {n:5,name:"Session 5 · The Covening of the Graph",sub:"the Graph judged; the Author's three findings"},
+ {n:6,name:"Session 6 · The Covening of the DD UI",sub:"the Studio judged — in flight"}
+];
 var SECTIONS=[
- {id:"scripture",short:"§1 · Scripture",part:"The Text",label:"§1 · Scripture — the six verses, verbatim, 03:55–04:19"},
- {id:"council",short:"§2 · The Council",part:"Session 1 · The First Convening",label:"§2 · The Council — ten denominations, their creeds and crux rulings"},
- {id:"cruxes",short:"§3 · Crux Tables",part:"Session 1 · The First Convening",label:"§3 · Crux Tables — one row per sect, per crux, plus the tallies"},
- {id:"debate",short:"§4 · The Debate",part:"Session 1 · The First Convening",label:"§4 · The Debate — the rebuttal round's surviving exchanges"},
- {id:"paper",short:"§5 · For the Outsider",part:"Session 1 · The First Convening",label:"§5 · For the Outsider — the plain-language guide, four rules first"},
- {id:"session2",short:"§6 · The Lesser Canon",part:"Session 2 · The Lesser Canon",label:"§6 · The Lesser Canon — the banner text, its cruxes, its law"},
- {id:"session3",short:"§7 · Implementation Council",part:"Session 3 · The Implementation Council",label:"§7 · The Implementation Council — charge, nine demands, verdicts (digest)"},
- {id:"session4",short:"§8 · The Design Subcanon",part:"Session 4 · The Design Subcanon",label:"§8 · The Design Subcanon — her design words verbatim; the arbitration bound"},
- {id:"gnostic",short:"Appendix · Gnostic Texts",part:"Appendix",label:"Appendix · Gnostic Texts — DD #1066 as filed; preserved, not canon"}
+ {id:"scripture",tfrom:0,short:"§1 · Scripture",part:"The Text",label:"§1 · Scripture — the six verses, verbatim, 03:55–04:19"},
+ {id:"council",tfrom:1,short:"§2 · The Council",part:"Session 1 · The First Convening",label:"§2 · The Council — ten denominations, their creeds and crux rulings"},
+ {id:"cruxes",tfrom:1,short:"§3 · Crux Tables",part:"Session 1 · The First Convening",label:"§3 · Crux Tables — one row per sect, per crux, plus the tallies"},
+ {id:"debate",tfrom:1,short:"§4 · The Debate",part:"Session 1 · The First Convening",label:"§4 · The Debate — the rebuttal round's surviving exchanges"},
+ {id:"paper",tfrom:1,short:"§5 · For the Outsider",part:"Session 1 · The First Convening",label:"§5 · For the Outsider — the plain-language guide, four rules first"},
+ {id:"session2",tfrom:2,short:"§6 · The Lesser Canon",part:"Session 2 · The Lesser Canon",label:"§6 · The Lesser Canon — the banner text, its cruxes, its law"},
+ {id:"session3",tfrom:3,short:"§7 · Implementation Council",part:"Session 3 · The Implementation Council",label:"§7 · The Implementation Council — charge, nine demands, verdicts (digest)"},
+ {id:"session4",tfrom:3,short:"§8 · The Design Subcanon",part:"Session 4 · The Design Subcanon",label:"§8 · The Design Subcanon — gathered 06:39; its Covening (Session 4) arbitrated within"},
+ {id:"session5",tfrom:5,short:"§9 · The Covening of the Graph",part:"Session 5 · The Covening of the Graph",label:"§9 · Session 5 — The Covening of the Graph: the Graph judged (digest)"},
+ {id:"session6",tfrom:6,short:"§10 · The Covening of the DD UI",part:"Session 6 · The Covening of the DD UI (in flight)",label:"§10 · Session 6 — The Covening of the DD UI: the Studio judged — IN FLIGHT (digest)"},
+ {id:"gnostic",tfrom:2,short:"Appendix · Gnostic Texts",part:"Appendix",label:"Appendix · Gnostic Texts — DD #1066 as filed; preserved, not canon"}
 ];
 var GLYPHS={
  scripture:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
@@ -628,6 +795,8 @@ var GLYPHS={
  session2:'<rect x="3" y="5" width="18" height="4" rx="2"/><path d="M3 15h7M14 15h7M3 19h4"/>',
  session3:'<path d="M14.5 6.5a4.2 4.2 0 0 0-5.8 5.5L3 17.7V21h3.3l5.7-5.7a4.2 4.2 0 0 0 5.5-5.8l-2.8 2.8-2.4-.7-.7-2.4 2.9-2.7z"/>',
  session4:'<path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/>',
+ session5:'<circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="8" r="2.4"/><circle cx="10" cy="18" r="2.4"/><path d="M8.2 7l7.4.6M7 8.2l2 7.4M16.8 10l-4.6 5.8"/>',
+ session6:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/>',
  gnostic:'<path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/>',
  top:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>'
 };
@@ -641,20 +810,20 @@ function closeFlyout(){ openMode=null; flyout.classList.remove('open'); setExpan
 function openFlyout(mode,html){ openMode=mode; flyBody.innerHTML=html; flyout.classList.add('open'); setExpanded(); var t=document.getElementById('segTip'); if(t) t.classList.remove('on'); }
 document.getElementById('flyClose').addEventListener('click',closeFlyout);
 document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeFlyout(); });
-document.addEventListener('click',function(e){ if(flyout.classList.contains('open') && !flyout.contains(e.target) && !e.target.closest('.canon-bar') && !e.target.closest('button.hl') && !e.target.closest('#relTable')) closeFlyout(); });
+document.addEventListener('click',function(e){ if(flyout.classList.contains('open') && !flyout.contains(e.target) && !e.target.closest('.canon-bar') && !e.target.closest('#timebar') && !e.target.closest('button.hl') && !e.target.closest('#relTable')) closeFlyout(); });
 
 function statusHTML(){
-  var cur=SECTIONS[currentSection]||SECTIONS[0];
+  var cur=visibleSections()[currentSection]||SECTIONS[0];
   var pct=Math.round(overallProgress*100);
   return '<span class="tier lesser">LESSER CANON · STATUS</span><h3 style="margin-top:8px">Where you are</h3>'
     +'<p><strong>'+cur.label+'</strong></p>'
     +'<p class="commentary">Reading progress: '+pct+'%. The line above now speaks, per Session 3\'s closing verdict: the toggles carry their names (Status / Contents / Colophon), the readout under the bar names the part you are in and its place, and the bar\'s categorical fills — solid teal behind you, solid accent where you stand, outline ahead — are disambiguated by those words. The pin on the Status toggle never changes; the small badge in its corner changes with the section you are in.</p>'
-    +'<p class="commentary">Four sessions are bound here, after the Scripture that is every session\'s text: Session 1, the First Convening (§§2–5); Session 2, the Lesser Canon of the Banner (§6); Session 3, the Implementation Council (§7, digest); Session 4, the Design Subcanon (§8). The Gnostic Texts are appendix, not canon. The tooltip at the lesser canon\'s centre remains <span class="unmeasured">UNMEASURED</span> in the world; its witnessing rides DD #1623.</p>';
+    +'<p class="commentary">Six sessions are bound here, after the Scripture that is every session\'s text: Session 1, the First Convening (§§2–5); Session 2, the Lesser Canon of the Banner (§6); Session 3, the Implementation Council (§7, digest); Session 4, the Design Subcanon (§8); Session 5, the Covening of the Graph (§9, digest); Session 6, the Covening of the DD UI (§10, digest — in flight). The Gnostic Texts are appendix, not canon. The bar at the bottom edge is one slider with two instruments: in free navigation it is the canon through time; in a session view it swaps to that session\'s own progression, replaying the session stage by stage. Its readout names which instrument is active and where on it you stand, and the header bar above counts only the sections that exist at that stop — one position system, in instruments that agree. '+(instrument==='session'&&SESSION_PROGRESSION[progSession]?'<strong>Right now the progression instrument is active: '+SESSION_PROGRESSION[progSession].title+', stage '+(progStage+1)+' of '+SESSION_PROGRESSION[progSession].stages.length+' — '+SESSION_PROGRESSION[progSession].stages[progStage].name+'.</strong> ':'<strong>Right now the canon axis is active.</strong> ')+' The tooltip at the lesser canon\'s centre remains <span class="unmeasured">UNMEASURED</span> in the world; its witnessing rides DD #1623.</p>';
 }
 function contentsHTML(){
   var h='<span class="tier">COMMENTARY</span><h3 style="margin-top:8px">Contents — the proceedings, by session</h3><nav>';
   var lastPart=null;
-  SECTIONS.forEach(function(s){
+  visibleSections().forEach(function(s){
     if(s.part!==lastPart){ lastPart=s.part; h+='<div class="stamp" style="padding:12px 4px 2px;letter-spacing:.08em">'+s.part.toUpperCase()+'</div>'; }
     h+='<a href="#'+s.id+'"><span>§</span>'+s.label+'</a>';
   });
@@ -662,13 +831,13 @@ function contentsHTML(){
 }
 function colophonHTML(){
   return '<span class="tier">COMMENTARY</span><h3 style="margin-top:8px">Colophon &amp; conformance</h3>'
-  +'<p class="commentary">Theoviralogy — the Covenings: Sessions 1–4, 2026-12-12. Scripture verbatim from the Author\'s messages; lesser canon from DD #1066; errata DD #1623; the Design Subcanon gathered at the Author\'s order, 06:39 CST. This page\'s chrome was rebuilt under the lesser canon, debated by the council while it was built (Session 3; its demands and verdicts are digested at §7), and the volume was widened to the whole institution when the Author ruled the First Convening too narrow a frame. Print with Ctrl / Cmd + P — the paper edition expands everything.</p>'
+  +'<p class="commentary">Theoviralogy — the Covenings: Sessions 1–6, 2026-12-12 (Session 6 in flight). Scripture verbatim from the Author\'s messages; lesser canon from DD #1066; errata DD #1623; the Design Subcanon gathered at the Author\'s order, 06:39 CST. This page\'s chrome was rebuilt under the lesser canon, debated by the council while it was built (Session 3; its demands and verdicts are digested at §7), and the volume was widened to the whole institution when the Author ruled the First Convening too narrow a frame. Print with Ctrl / Cmd + P — the paper edition expands everything.</p>'
   +'<h3 style="font-size:1.05rem;margin-top:18px">Conformance checklist — the Letter\'s demand</h3>'
   +'<p class="commentary">Each clause of the lesser canon, quoted exactly, ruled against this built page. No clause unruled.</p>'
   +'<ul class="check-list">'
   +'<li><span class="pass">PASS</span> <strong>Clause 1</strong><blockquote>“should present as a single line”</blockquote>Checked against: the header above — collapsed, it is one line: three icon boxes and the bar, 44px total. Nothing else stands in it.</li>'
   +'<li><span class="pass">PASS</span> <strong>Clause 2</strong><blockquote>“Far left - Dynamic status toggle button”</blockquote>Checked against: the leftmost header button — a dynamic status toggle whose identity is a constant location pin (where you are), with a small badge that changes with the section being read, rendered at 32×32px icon scale per the Author\'s living gloss and DD #1623: square, no wider than twice its height, no taller than its line.</li>'
-  +'<li><span class="pass">PASS</span> <strong>Clause 3</strong><blockquote>“Middle - Progress bar that displays a tool tip for the hovered/tapped section”</blockquote>Checked against: the header bar — '+SECTIONS.length+' segments, one per part of the proceedings; hovering or tapping a segment shows a tooltip naming that section, rendered as a fixed overlay that moves nothing. (On the Smoke screen itself, the tooltip claim remains UNMEASURED — see §6, Crux B. This page\'s tooltips are its own, and they work.)</li>'
+  +'<li><span class="pass">PASS</span> <strong>Clause 3</strong><blockquote>“Middle - Progress bar that displays a tool tip for the hovered/tapped section”</blockquote>Checked against: the header bar — '+visibleSections().length+' segments, one per part of the proceedings standing at the selected point in time; hovering or tapping a segment shows a tooltip naming that section, rendered as a fixed overlay that moves nothing. (On the Smoke screen itself, the tooltip claim remains UNMEASURED — see §6, Crux B. This page\'s tooltips are its own, and they work.)</li>'
   +'<li><span class="pass">PASS</span> <strong>Clause 4</strong><blockquote>“Far right - Two dependent buttons/toggles. One can be open at a time and both expand into the same flyout panel”</blockquote>Checked against: the two rightmost header buttons (Contents, Colophon) — dependent toggles; opening one closes the other; both render into this one flyout element, as do the status toggle and every scripture annotation.</li>'
   +'<li><span class="pass">PASS · ANALOGUE</span> <strong>Clause 5</strong><blockquote>“Watcher indicator/info migrated out of this view”</blockquote>Ruled as its analogue, as the Letter permits: this reference page has no watcher; the analogue is that no foreign status furniture stands in the header — the only status present is the page\'s own reading state, carried by the status toggle itself. No watcher line, no imported indicators.</li>'
   +'<li><span class="pass">PASS · ANALOGUE</span> <strong>Clause 6</strong><blockquote>“Settings menu contains the other buttons in the expanded view.”</blockquote>Ruled as its analogue: this page\'s second right toggle (Colophon) is its settings-equivalent — its flyout view contains the page\'s other apparatus: this checklist, the provenance note, and the print instruction. No control lives anywhere else; the header holds no other buttons.</li>'
@@ -736,42 +905,62 @@ document.querySelectorAll('[data-crux]').forEach(function(btn){
   });
 });
 
-/* ---------- Progress bar: proportion + glyph; tooltips overlay, reflow nothing ---------- */
+/* ---------- Progress bar: rebuilt per time stop from the sections that exist then;
+   tooltips overlay, reflow nothing ---------- */
 var bar=document.getElementById('progressBar'), tip=document.getElementById('segTip');
 var segEls=[];
-SECTIONS.forEach(function(s,i){
-  var b=document.createElement('button'); b.className='seg'; b.setAttribute('aria-label',s.label);
-  b.innerHTML='<span class="fill"></span>';
-  function showTip(){
-    if(flyout.classList.contains('open')) return; /* one overlay at a time: no tooltip over an open flyout (Session 3, Final Cut) */
-    tip.textContent=s.label;
-    var r=b.getBoundingClientRect();
-    tip.style.left=Math.max(8,Math.min(window.innerWidth-268,r.left+r.width/2-130))+'px';
-    tip.style.top=(r.bottom+10)+'px';
-    tip.classList.add('on');
-  }
-  b.addEventListener('mouseenter',showTip);
-  b.addEventListener('focus',showTip);
-  b.addEventListener('mouseleave',function(){ tip.classList.remove('on'); });
-  b.addEventListener('blur',function(){ tip.classList.remove('on'); });
-  b.addEventListener('click',function(e){ showTip(); setTimeout(function(){ tip.classList.remove('on'); },2200); document.getElementById(s.id).scrollIntoView({behavior:'smooth'}); });
-  bar.appendChild(b); segEls.push(b);
-});
+var timeStop=6, activeView=0;
+function visibleSections(){ return SECTIONS.filter(function(s){ return timeStop>=s.tfrom; }); }
+function buildSegments(){
+  bar.innerHTML=''; segEls=[];
+  visibleSections().forEach(function(s){
+    var b=document.createElement('button'); b.className='seg'; b.setAttribute('aria-label',s.label);
+    b.innerHTML='<span class="fill"></span>';
+    function showTip(){
+      if(flyout.classList.contains('open')) return; /* one overlay at a time: no tooltip over an open flyout (Session 3, Final Cut) */
+      tip.textContent=s.label;
+      var r=b.getBoundingClientRect();
+      tip.style.left=Math.max(8,Math.min(window.innerWidth-268,r.left+r.width/2-130))+'px';
+      tip.style.top=(r.bottom+10)+'px';
+      tip.classList.add('on');
+    }
+    b.addEventListener('mouseenter',showTip);
+    b.addEventListener('focus',showTip);
+    b.addEventListener('mouseleave',function(){ tip.classList.remove('on'); });
+    b.addEventListener('blur',function(){ tip.classList.remove('on'); });
+    b.addEventListener('click',function(e){ showTip(); setTimeout(function(){ tip.classList.remove('on'); },2200); document.getElementById(s.id).scrollIntoView({behavior:'smooth'}); });
+    bar.appendChild(b); segEls.push(b);
+  });
+}
 var currentSection=0, overallProgress=0;
+var instrument='canon', progSession=0, progStage=0;
 var glyph=document.getElementById('statusGlyph');
+function timePhrase(){
+  if(timeStop===0) return 'As of the Greater Canon — before any Covening';
+  if(timeStop===6) return 'As of Session 6 · The Covening of the DD UI — the Complete Canon';
+  return 'As of '+TIMELINE[timeStop].name;
+}
 function updateProgress(){
   var doc=document.documentElement;
   var max=doc.scrollHeight-window.innerHeight;
   overallProgress=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;
+  var vis=visibleSections(); if(!vis.length) return;
   var idx=0;
-  SECTIONS.forEach(function(s,i){
+  vis.forEach(function(s,i){
     var el=document.getElementById(s.id); if(!el) return;
     var r=el.getBoundingClientRect();
     if(r.top<window.innerHeight*0.5) idx=i;
   });
-  if(idx!==currentSection){ currentSection=idx; glyph.innerHTML=GLYPHS[SECTIONS[idx].id]||GLYPHS.top; }
+  if(idx!==currentSection){ currentSection=idx; glyph.innerHTML=GLYPHS[vis[idx].id]||GLYPHS.top; }
   var ro=document.getElementById('readout');
-  if(ro) ro.textContent=SECTIONS[idx].short+' — '+(idx+1)+' of '+SECTIONS.length;
+  if(ro){
+    if(instrument==='session'&&SESSION_PROGRESSION[progSession]){
+      var sp=SESSION_PROGRESSION[progSession], st=sp.stages[progStage];
+      ro.textContent='Session '+progSession+' progression · stage '+(progStage+1)+' of '+sp.stages.length+': '+st.short;
+    } else {
+      ro.textContent=vis[idx].short+' — '+(idx+1)+' of '+vis.length+' · '+(timeStop===0?'the Greater Canon':'Session '+timeStop+' of 6');
+    }
+  }
   /* Categorical at-rest state: done = solid teal (100%), current = solid accent (100%),
      ahead = outline only (0%). No partial width on the current segment — a cold eye
      reads fill vs outline, never a proportion. The pin stays constant; only its badge glyph changes. */
@@ -782,8 +971,281 @@ function updateProgress(){
   });
 }
 window.addEventListener('scroll',updateProgress,{passive:true});
-window.addEventListener('resize',updateProgress);
-updateProgress();
+window.addEventListener('resize',function(){ updateProgress(); fitTimebar(); });
+
+/* ---------- TIME — ONE slider at the bottom edge, TWO instruments ----------
+   In free navigation the slider is the canon-growth axis (TIMELINE stops 0–6).
+   In a session view the SAME slider swaps to that session's progression axis
+   (SESSION_PROGRESSION): its stages, named in words, replaying the session.
+   The instrument swaps; it never doubles. Both readouts — the timebar's and
+   the header's — name whichever instrument is active. */
+var slider=document.getElementById('timeSlider'), timeReadout=document.getElementById('timeReadout');
+var ticks=document.getElementById('timeTicks');
+function buildTicks(){
+  ticks.innerHTML='';
+  if(instrument==='session'&&SESSION_PROGRESSION[progSession]){
+    SESSION_PROGRESSION[progSession].stages.forEach(function(st,i){
+      var b=document.createElement('button'); b.type='button'; b.textContent=st.short;
+      b.setAttribute('aria-label','Go to stage '+(i+1)+': '+st.name+(st.reached===false?' (not yet reached)':''));
+      if(i===progStage) b.classList.add('on');
+      b.addEventListener('click',function(){ applyProgression(i); });
+      ticks.appendChild(b);
+    });
+  } else {
+    TIMELINE.forEach(function(t){
+      var b=document.createElement('button'); b.type='button'; b.textContent=t.n===0?'The Greater Canon':'Session '+t.n;
+      b.setAttribute('aria-label','Go to '+t.name);
+      if(t.n===timeStop) b.classList.add('on');
+      b.addEventListener('click',function(){ clearView(); applyTime(t.n,true); });
+      ticks.appendChild(b);
+    });
+  }
+}
+function configureCanonSlider(){
+  document.getElementById('timebar').classList.remove('session-mode');
+  slider.min='0'; slider.max='6'; slider.step='1'; slider.value=String(timeStop);
+  slider.setAttribute('aria-label','The canon through time — from the Greater Canon to the Complete Canon');
+  document.getElementById('timeEndL').textContent='THE GREATER CANON';
+  document.getElementById('timeEndR').textContent='THE COMPLETE CANON';
+  buildTicks();
+}
+function applyTime(stop,scrollTop){
+  timeStop=stop;
+  document.querySelectorAll('[data-tfrom],[data-tuntil]').forEach(function(el){
+    var f=el.getAttribute('data-tfrom'), u=el.getAttribute('data-tuntil');
+    var show=(f===null||stop>=parseInt(f,10))&&(u===null||stop<=parseInt(u,10));
+    el.style.display=show?'':'none';
+  });
+  var t=TIMELINE[stop];
+  timeReadout.innerHTML=(stop===0?'As of the Greater Canon':stop===6?'As of Session 6 · The Covening of the DD UI — the Complete Canon':'As of '+t.name)+' <span class="t-sub">(the canon axis — '+t.sub+')</span>';
+  slider.setAttribute('aria-valuetext',timePhrase());
+  if(instrument==='canon') configureCanonSlider();
+  buildSegments();
+  currentSection=-1;
+  if(scrollTop) window.scrollTo(0,0);
+  updateProgress();
+  fitTimebar();
+}
+function fitTimebar(){
+  var tb=document.getElementById('timebar'); if(!tb) return;
+  document.body.style.paddingBottom=(tb.offsetHeight+18)+'px';
+}
+slider.addEventListener('input',function(){
+  if(instrument==='session'){ applyProgression(parseInt(slider.value,10)); }
+  else { clearView(); applyTime(parseInt(slider.value,10),false); }
+});
+slider.addEventListener('change',function(){ if(instrument==='canon') window.scrollTo(0,0); });
+
+/* ---------- THE PROGRESSION INSTRUMENT — replaying one session ---------- */
+function evState(ev,stage){
+  if(stage<ev.at) return {tag:'NOT YET FILED',cls:'unfiled',text:ev.text,unfiled:true};
+  if(ev.endAt!==undefined&&stage>=ev.endAt) return {tag:ev.endKind==='schism'?'STANDS AS SCHISM':'RESOLVED AT ARBITRATION',cls:ev.endKind==='schism'?'schism':'',text:ev.end};
+  if(ev.amendAt!==undefined&&stage>=ev.amendAt) return {tag:stage===ev.amendAt?'AMENDED AT THIS STAGE':'AS AMENDED',cls:'amended',text:ev.amended};
+  if(ev.endKind==='standing') return {tag:'STANDING — UNRESOLVED',cls:'schism',text:ev.text};
+  return {tag:'AS FILED',cls:'',text:ev.text};
+}
+function applyProgression(idx){
+  var sp=SESSION_PROGRESSION[progSession]; if(!sp) return;
+  progStage=Math.max(0,Math.min(sp.stages.length-1,idx));
+  document.getElementById('timebar').classList.add('session-mode');
+  var st=sp.stages[progStage], notYet=st.reached===false;
+  slider.min='0'; slider.max=String(sp.stages.length-1); slider.step='1'; slider.value=String(progStage);
+  slider.setAttribute('aria-label',sp.title+' — progression through the session');
+  slider.setAttribute('aria-valuetext','Stage '+(progStage+1)+' of '+sp.stages.length+': '+st.name+(notYet?' — not yet reached':''));
+  document.getElementById('timeEndL').textContent=sp.stages[0].short.toUpperCase();
+  document.getElementById('timeEndR').textContent=sp.stages[sp.stages.length-1].short.toUpperCase()+(progSession===6?' · NOT YET REACHED':'');
+  timeReadout.innerHTML='Session '+progSession+' progression <span class="t-sub">(this session\'s own axis — not the canon axis)</span><br>Stage '+(progStage+1)+' of '+sp.stages.length+' · '+st.name+(notYet?' <span class="t-sub">— NOT YET REACHED</span>':'');
+  buildTicks();
+  /* the replay panel, at this session's part */
+  document.getElementById('replayTitle').textContent=sp.title;
+  document.getElementById('replayStage').textContent='Stage '+(progStage+1)+' of '+sp.stages.length+' — '+st.name+(notYet?' · NOT YET REACHED':'');
+  document.getElementById('replayBody').innerHTML=st.body;
+  var ul=document.getElementById('replayEvents'); ul.innerHTML='';
+  var evStage=notYet?sp.lastReached:progStage; /* past the frontier, positions freeze as they stand */
+  sp.events.forEach(function(ev){
+    var s=evState(ev,evStage);
+    if(ev.endKind==='standing'&&evStage>=ev.at){ s={tag:'STANDING — UNRESOLVED',cls:'schism',text:(evStage>=sp.lastReached&&ev.end)?ev.end:ev.text}; }
+    var li=document.createElement('li'); if(s.unfiled) li.className='unfiled';
+    li.innerHTML='<span class="ev-label">'+ev.label+'</span><span class="r-tag '+s.cls+'">'+s.tag+'</span><br>'+s.text;
+    ul.appendChild(li);
+  });
+  document.getElementById('replayNote').textContent=progSession===6
+    ? 'Session 6 is still sitting. Its round stands at the Beatists\' crossover set — nine of ten collated; the stages past it are on this axis and read NOT YET REACHED, because they are. Drag the slider at the bottom edge to replay the session; choose Free navigation to return to the canon axis.'
+    : 'Drag the slider at the bottom edge to replay this session stage by stage — positions appear as filed, change at their amendment points, and resolve or stand as schisms at arbitration. Choose Free navigation to return to the canon axis.';
+  currentSection=-1;
+  updateProgress();
+  fitTimebar();
+}
+function configureSessionSlider(n){
+  progSession=n; instrument='session';
+  var sp=SESSION_PROGRESSION[n];
+  applyProgression(sp.lastReached);
+}
+
+/* ---------- SESSION VIEWS — each Covening as it played out ---------- */
+var SESSION_VIEWS={
+ 1:{stop:1,part:'council',btn:'1 · First Convening',title:'Session 1 — The First Covening',specimen:'The Scripture itself — the Author\'s texts of 03:55–04:19 CST, designated scripture at 04:19, the glosses of 04:37 / 04:40 disputed.',cruxes:'Three: the nested aside at 04:08 (how binding force runs with depth); “tkme” at 04:16 (corruption, kept feature, or something else); “Now this. This is scripture.” at 04:19 (its reference, and its tone — flat or vocal beats).',positions:'Ten denominations, each ruling all three cruxes from its own doctorate — the full table stands at §§2–3, the rebuttal round at §4.',outcome:'Crux 1 convergent (descending weight with depth; the brace enthronements outliers). Crux 2 near-consensus: corruption in substance, seven of ten, differing only on remedy. Crux 3 unresolved by design — mutually exclusive answers; the Office records the span reading as best-supported by the text, the beats reading by the delivery. The glosses: commentary, nine to one — the Temporalists\' dissent (a lower canon, retroactively designated) stands as the council\'s one open schism.',deltas:[['added','§§2–5 — the Council, the Crux Tables, the Debate, and the Outsider\'s plain-language guide']]},
+ 2:{stop:2,part:'session2',btn:'2 · Lesser Canon',title:'Session 2 — The Lesser Canon of the Banner',specimen:'The Author\'s design notes for the Smoke page\'s banner (HQ chat, 2026-12-11; DD #1066, landed via PR #1067), canonized by her at 06:05 CST with its living gloss: “(mostly) fixed”; the leftmost button still wrong — [too big {use icons}] — filed as DD #1623.',cruxes:'Three: Crux A, the leftmost button (what space a control may claim); Crux B, the tooltip (meaning on demand, and whether it exists in the world); Crux C, the one flyout (what the oneness binds). Plus the canon-law question: how a lesser canon persists.',positions:'Ten churches, condensed at §6 with the Holy Office\'s verdict under each crux.',outcome:'Crux A unanimous in substance; the Parse Tree\'s form binds: “size is scope made visible.” Crux B unanimous as doctrine, its artefact UNMEASURED in the world. Crux C convergent, layered: STATE is the node. Canon law settled: “Attention expires; orders fulfil; canon doesn\'t — unless the Author retires it.” The Temporalists\' migration dissent preserved.',deltas:[['added','§6 — the Lesser Canon: its text, its three cruxes, its canon-law settlement'],['added','DD #1623 — the errata, filed against the artefact the canon judges']]},
+ 3:{stop:3,part:'session3',btn:'3 · Implementation',title:'Session 3 — The Implementation Council',specimen:'This page — whether the house\'s own reference page conforms to the doctrine Session 2 produced, with the lesser canon as its literal spec. The churches debated while implementing.',cruxes:'No cruxes of text; nine implementation demands, one per church, each concrete and checkable — the digest stands at §7.',positions:'Nine churches ruled CONFORMS on their own demands, each by its own method. The tenth — the Receptionists, through the Street\'s cold reads — ruled VIOLATES, three times.',outcome:'The Receptionists\' closing argument was adopted: the no-prose rule was the Temporalists\' crux, never the Author\'s; a relay a stranger cannot read has not relayed. The Author struck the conformance freeze herself (“Nah no constraint”), and the header learned to speak — named toggles, a categorical bar, a position readout in words. The Holy Office\'s final pass: PASS.',deltas:[['added','§7 — the Council\'s digest: charge, nine demands, verdicts'],['amended','This page\'s header — given language: named toggles and a position readout in words'],['added','The Gnostic Texts placed as the volume\'s appendix — preserved, citable, not canon']]},
+ 4:{stop:4,part:'session4',btn:'4 · Design Subcanon',title:'Session 4 — The Design Subcanon',specimen:'The Design Subcanon itself — the Author\'s design words gathered at her order, 06:39 CST, from across the record. Before this session the gathering stood as gathered, the Compiler\'s Synthesis closing it at §VIII; this view opens at that state\'s end — the slider set to the session\'s close.',cruxes:'Crux A, the initial set (what may stand at first presentation); Crux B, glance vs delve (what the glance owes); Crux C, checking in motion (a surface\'s truth is in its states); and the subcanon-law question (how a gathered canon binds).',positions:'The churches\' rulings and the Holy Office\'s arbitration stand at §8; the collation of the gathering itself was ruled FAITHFUL.',outcome:'The anchor law settled: an anchor must survive deletion of its neighbours, stand self-sufficient at a five-second read, be first-order, and keep the first read\'s promise; the Spirit\'s knot adopted as form. The gathering binds as instrument, not author. Crux C: the invariant is the claim; checking happens in motion, the record witnessed states at the stress points.',deltas:[['added','§8 — the Design Subcanon bound with its arbitration'],['demoted','§VIII — the Compiler\'s Synthesis removed from the subcanon to the denominations\' layer; the vacated place keeps the record of the move'],['demoted','The Holy Office — ejected from the Graph\'s anchor set by its own bench ruling, kept at delve depth'],['amended','The anchor set — the Lesser Canon kept as anchor, its subordination legible at a glance; the churches entered as one knot']]},
+ 5:{stop:5,part:'session5',btn:'5 · The Graph',title:'Session 5 — The Covening of the Graph',specimen:'The Graph itself — the house\'s other page, the canon drawn as a field to fiddle with and delve. The Author\'s charge: cohesion, and the most interesting information up front.',cruxes:'The glance; the delve; the one surface; the families whole and ordered; the motion; and the charge itself — prominence.',positions:'The churches\' rulings and the build\'s verification record; the First Church\'s ruling stands digested at §9.',outcome:'Arbitration: the glance passes, the delve passes, the one surface is honest. The phone delve defects and unreachable threads were found and the Editors\' remedy adopted; the remedies build landed (the Final Cut open: 10,091 ms → ~1 s). The Author\'s review returned three findings — order instability; cards that don\'t carry the full picture; “\'tkme\' isn\'t an established thing” — and the fix pass answered all three. On the charge: cohesion passes, prominence fails — the eight relations surfaced only per verse; their family-level presence is the standing remedy.',deltas:[['added','§9 — the Covening of the Graph, digested'],['amended','The Graph — station stability as a solver constraint; cards carrying the full picture; the tkme gloss corrected; relations owed a family-level presence']]},
+ 6:{stop:6,part:'session6',btn:'6 · The DD UI — in flight',title:'Session 6 — The Covening of the DD UI · IN FLIGHT',specimen:'The live DepthDriver Studio UI, all surfaces, in its two-front state. The claim: conformance to the Author\'s UX doctrine, and service to her actual making, judging, and review work.',cruxes:'Four questions to every church: the doctrine read; the header now; the work surfaces; the two fronts — plus each church\'s largest uncovered risk.',positions:'All ten churches\' rulings are filed and collated in the packet (§10 names its location). The crossover round under the Author\'s full-crossover amendment is in progress: nine of ten sets collated so far.',outcome:'NOT SETTLED — this session has not closed. Convergences so far: the walk first; the judging surfaces re-scoped; the count beneath the glance; the two fronts closed as a chain; the evidence rule; the framing sentence. Schisms standing: retirement shape (narrowed toward land door-by-door, delete in one act); migration order (its decider — her hours, making against judging — unmeasured); edition naming (narrowed to one legibility condition). The combined discussion, the arbitration, and the unified SPA plan are NOT YET FILED.',deltas:[['added','§10 — this session\'s proceedings so far, labelled in flight on their face'],['amended','Nothing in the canon — yet. The plan, when it files, joins by data update alone']]}
+};
+/* ---------- SESSION PROGRESSIONS — the second instrument's data ----------
+   Each session carries its OWN stamped event list here: its stages in the order
+   the record gives them (never forced into a shape the session did not have),
+   and its positions as events — filed at a stage, amended at a stage where the
+   record says the amendment was made, resolved or left standing at a stage.
+   Event fields: at (stage filed) · text (as filed) · amendAt + amended (the
+   position after its amendment point) · endAt + end + endKind ('resolved' or
+   'schism'). Session 6's stages past its frontier carry reached:false — they
+   render as NOT YET REACHED, and the axis extends by data update alone when
+   the round closes: flip reached, add the events, nothing else changes. */
+var SESSION_PROGRESSION={
+ 1:{title:'Session 1 — The First Covening',lastReached:4,stages:[
+  {short:'The summons',name:'The summons — the Scripture designated',body:'The Author\'s texts of 03:55–04:19 CST stand as the session\'s text, designated scripture at 04:19 itself (“Now this. This is scripture.”). The ten desks are summoned to sit as denominations over it — argue over it like Catholics and Protestants, as the founding verse ordered.'},
+  {short:'The papers',name:'The papers — ten denominations file their interpretations',body:'Each sect takes a doctorate and a creed, and rules all three cruxes: the nested aside at 04:08, “tkme” at 04:16, and “Now this. This is scripture.” at 04:19 — plus the status of the 04:37 / 04:40 glosses. The full table stands at §§2–3.'},
+  {short:'The rebuttal round',name:'The rebuttal round — the exchanges that survived',body:'The churches answer each other on the record (§4): the brace war on Crux 1; Relay vs Spirit on whether tone is the payload; Editors vs the corruption bloc on the scratch; the Temporalists against the freeze on the glosses; and the burn-down charge, Spirit vs Letter.'},
+  {short:'The arbitration',name:'The Holy Office\'s arbitration — closing notes and verdicts',body:'The Office collates and rules: Crux 1 convergent, Crux 2 corruption in substance, Crux 3 left with both doors open — the span reading best-supported by the text, the beats reading by the delivery. The glosses are ruled commentary, nine to one; the one dissent is recorded, not erased.'},
+  {short:'The output',name:'The output — the plain-language guide for the outsider',body:'The session\'s outward fruit: the Receptionists\' non-denominational edition (§5) — the same method with the religious frame introduced late and gently, four rules first. The council\'s one open schism — the Temporalists on the glosses — stands on the record beside it.'}],
+  events:[
+   {label:'Crux 1 — the nested aside',at:1,text:'Ten rulings filed, running from descending weight with depth (Letter, Parse Tree, Final Cut) to the brace enthroned as most binding (Spirit, Raw Note).',endAt:3,endKind:'resolved',end:'Convergent at arbitration: descending weight with depth is where independent readings land; the two enthronements of the brace are recorded as the outliers, supported by neither the text nor its hedge.'},
+   {label:'Crux 2 — “tkme”',at:1,text:'Readings filed from corruption (seven of ten in substance) to a found beat, kept (the Beatists), to sacred-as-artifact (the Raw Note).',endAt:3,endKind:'resolved',end:'Corruption in substance, near-consensus; the sects differ only on the remedy — gloss it, parse it, preserve it, cut around it. Nobody\'s “private lexicon” reading survived contact with the parallel structure.'},
+   {label:'Crux 3 — “Now this. This is scripture.”',at:1,text:'Mutually exclusive readings filed: preserved reference, flat (Letter, Parse Tree); preserved, with vocal beats (Relay, Later Reading, Planted Beat, Final Cut); dissolved as tone-invariant (the Spirit); the whole span (the Raw Note).',endAt:3,endKind:'schism',end:'Not unified, by the text\'s own design: the Office records the span reading as best-supported by the text and the beats reading as best-supported by the delivery — and notes the Author left both doors open in the same two sentences.'},
+   {label:'The glosses (04:37 / 04:40) — canon or commentary?',at:1,text:'Nine sects rule commentary. The Temporalists dissent: commentary when spoken, canonized retroactively by the later designation — a LOWER canon.',endAt:3,endKind:'schism',end:'The Office rules against the dissent on the evidence — a canonization cannot reach forward to texts not yet spoken — and records it as the council\'s one open schism. It stands.'}]},
+ 2:{title:'Session 2 — The Lesser Canon of the Banner',lastReached:4,stages:[
+  {short:'The canonization',name:'The canonization — the Banner notes become a lesser canon',body:'06:05 CST, 2026-12-12: the Author canonizes her design notes for the Smoke banner (HQ chat, 2026-12-11; DD #1066) as the first lesser canon, with its living gloss in the same breath: “(mostly) fixed”; the leftmost button still wrong — [too big {use icons}] — filed as DD #1623. Lesser canons become an institution: “We can have lesser canons that are the subjects of our convenings.”'},
+  {short:'The rulings',name:'The rulings — Cruxes A, B and C land',body:'Ten churches rule the canon\'s three cruxes (§6): A, the leftmost button — what space a control may claim; B, the tooltip — meaning on demand, and whether the thing exists in the world; C, the one flyout — what its oneness binds.'},
+  {short:'Canon law argued',name:'Canon law argued — how a lesser canon persists',body:'The session\'s second question, argued across the papers: as MEASURE a canon is permanent (Letter, Parse Tree, Mystics); as ORDER its force is spent as the artefact conforms (the Relay: expires; the Receptionists: a deposit with a retained right of appeal; the Spirit: fulfilled, not expired; the Editors: it falls to a screening, never to a calendar). The Temporalists dissent from the root: authority migrates to the latest faithful reading.'},
+  {short:'The arbitration',name:'The Holy Office\'s arbitration — the settlement',body:'The Office settles it: Crux A lands nearly whole in the Parse Tree\'s form; Crux B lands as doctrine, its artefact UNPROVEN; Crux C lands — STATE is the node. On canon law, the Receptionists\' form is adopted with the Spirit\'s verb: orders FULFIL; they do not expire. The chart\'s summary line is adopted: “Attention expires; orders fulfil; canon doesn\'t.”'},
+  {short:'The supplementary ruling',name:'The supplementary ruling — the lock test, and the UNMEASURED boundary',body:'The Editors\' LOCK TEST is adopted as the settlement\'s final clause: a canon\'s order-side force ends by conformance, but the canon itself can be ended only by the Author\'s act. The summary line is amended in place (see the event below). And a boundary is set on the outstanding note: the commissioned tooltip capture measures; only the Author\'s verdict certifies — the UNMEASURED label comes off by her word, not by the capture alone.'}],
+  events:[
+   {label:'Crux A — the leftmost button',at:1,text:'Ten forms of one ruling filed: a control may claim exactly the space of its function, datum, act, parse, NOW, promise, reported state, packet, affordance, or event.',endAt:3,endKind:'resolved',end:'Unanimous in substance; the Parse Tree\'s form binds: “size is scope made visible; too big is a false claim about scope.” The icon is the canon\'s own correction.'},
+   {label:'Crux B — the tooltip',at:1,text:'Unanimous: meaning on demand — citation, footnote, commentary track — with the discoverability caveats (the doorbell must exist; hover AND tap, never desktop-only).',endAt:3,endKind:'resolved',end:'Lands as doctrine; the artefact is UNPROVEN. The Office corroborates UNMEASURED from its own round-12 record: no capture ever displayed a tooltip. “A tooltip no one has seen is a gloss no one has read.” The witnessing is commissioned into DD #1623\'s verification visit.'},
+   {label:'The settlement\'s summary line',at:2,text:'As argued: “Attention expires; orders fulfil; canon doesn\'t.” — adopted at arbitration in that form.',amendAt:4,amended:'Amended by the supplementary ruling, in place: “Attention expires; orders fulfil; canon doesn\'t — unless the Author retires it, which is hers alone to do.” Expiry is real, and never automatic.'},
+   {label:'The Temporalists on canon law',at:2,text:'Dissent filed: authority MIGRATES to the latest faithful reading; “Forever died in the same breath that created it.”',endAt:3,endKind:'schism',end:'Preserved, not adopted. Its premise is credited — the 06:05 gloss DID amend the canon inside its canonization — its verb corrected: authority was EXERCISED by the Author, not migrated; what died in that breath was the artefact\'s claim to be finished, not the canon\'s claim to bind.'}]},
+ 3:{title:'Session 3 — The Implementation Council',lastReached:5,stages:[
+  {short:'The charge',name:'The charge — this page as specimen, the lesser canon as literal spec',body:'Session 2 produced the doctrine; its first subject is the house\'s own page. The council is charged to rebuild this reference page with the lesser canon as its literal spec — not inspired-by, built-to — debating while implementing, in the manner the Author prescribed.'},
+  {short:'The nine demands',name:'The nine demands — one per church, concrete and checkable',body:'Each church files one implementation demand from its own doctrine (§7): the Letter\'s open PASS/FAIL checklist; the Relay\'s provenance chips; the Temporalists\' no-prose collapsed line; the Parse Tree\'s measurement over attestation; the Spirit\'s identical 32×32 geometry; the Final Cut\'s one flyout; the Planted Beat\'s wired landing; the Raw Note\'s byte-identical canon texts; the Receptionists\' five-second cold read.'},
+  {short:'Nine verdicts: CONFORMS',name:'The verdicts — nine churches rule CONFORMS',body:'Nine churches rule on their own demands, each by its own method: the Mystics by mechanical diff (empty), the Parse Tree by pixel measurement (52 bounding boxes, zero displacement), the Spirit and the Editors by rendered geometry, the Beatists by the wired landing, the Relay by collation. The tenth church measures something else.'},
+  {short:'The cold reads',name:'The cold reads — the Street rules VIOLATES, three times',body:'The Receptionists run their cold read through the Street, and the Street fails the header three times. First: the header reads as decoration — blank segments, toggles a stranger must tap blind (fix: state at rest, an “opens” mark). Second: the ringed current segment is a code taken on faith; the left toggle\'s changing glyph means nothing nameable (fix: the categorical bar; the constant location pin). Third: every version has refused language entirely — and that refusal is the failure.'},
+  {short:'The header learns to speak',name:'The closing argument adopted — the header learns to speak',body:'The Receptionists\' closing argument is adopted: the no-prose rule was the Temporalists\' crux, never the Author\'s — her canon demands a toggle that “relays the progress to the user,” and a relay a stranger cannot read has not relayed. The Author strikes the conformance freeze herself — “Nah no constraint” — and the header is given language: named toggles, and a position readout in words under the bar. That is the header above you now.'},
+  {short:'The final pass',name:'The Holy Office\'s final pass — PASS',body:'The Office rules: the artefact does what the text says. The one open audit finding (a checklist it could not find) is settled — the checklist lives in the colophon flyout, summoned on demand, which under this doctrine is not a missing checklist but the doctrine itself. The capture set is produced and kept with this page.'}],
+  events:[
+   {label:'The Temporalists\' no-prose demand',at:1,text:'As filed: no prose in the collapsed line — the header\'s resting state carries glyph and proportion only. The first two builds obey it.',amendAt:4,amended:'Struck at the closing-argument stage: the no-prose rule was this church\'s crux, never the Author\'s. The header now carries words — named toggles and a position readout — and Session 3\'s measurements stand as history, not as a freeze.'},
+   {label:'The header\'s resting state',at:2,text:'As first built and twice repaired: wordless — identical pale segments, a ringed current segment, a left toggle whose glyph changed with the section.',amendAt:4,amended:'After the third cold read: categorical fills (solid teal behind, solid accent where you stand, outline ahead), a constant location pin with the section glyph demoted to a badge — and language: the toggles carry their names, the readout names the part and its place.'},
+   {label:'The Receptionists\' cold read',at:3,text:'VIOLATES — ruled three times in succession, each ruling narrower than the last, each fix answering the ruling before it.',endAt:5,endKind:'resolved',end:'Discharged at the final pass, on the speaking header: the Office rules PASS — the artefact does what the text says.'}]},
+ 4:{title:'Session 4 — The Design Subcanon',lastReached:4,stages:[
+  {short:'The gathering',name:'The gathering — the subcanon collected at the Author\'s order',body:'06:39 CST: “You should gather up everything I\'ve said about design and add it to the subcanon.” The gathering stands as gathered (§8, §§I–VII) — and closes with §VIII, the Compiler\'s Synthesis, sitting in the subcanon\'s closing voice though labelled commentary. “New subcanon means new Covening”: the session is summoned to judge the instrument itself.'},
+  {short:'The collation',name:'The collation — the Office rules the gathering FAITHFUL',body:'Before arbitration, the Holy Office collates the gathering itself: §I and §VII verified verbatim/exact against independent records (§VII against AGENTS.md, all three clauses); §II verified; §§III–VI consistent in substance, wording compiler-held. One transmission note: the Smaller-Set Ruling dated 06:39 in the corpus, 06:40 in main\'s packet — one minute, no substance.'},
+  {short:'The rulings',name:'The rulings — the anchor law, the knot, and the §VIII matter raised',body:'The churches rule Crux A (the initial set), Crux B (glance vs delve), Crux C (checking in motion), and the subcanon-law question. The seven Crux A tests converge toward one law. And during the debate the Editors (the Final Cut, Video A print) raise the §VIII matter: the Compiler\'s Synthesis, though labelled commentary, sits as the subcanon\'s final section in a closing voice — a closing-argument authority its label disclaims.'},
+  {short:'The cut',name:'The cut executed mid-debate — §VIII removed to the denominations\' layer',body:'The compiler executes the Editors\' cut while the debate is still sitting: every word kept, the synthesis moved to stand with the First Church\'s Session 4 paper — a reader\'s creed among the sects, not above them — and §VIII left holding only the record of the move. The Receptionists\' objection converts when the provenance is printed on the synthesis itself; the Spirit\'s objection is preserved.'},
+  {short:'The arbitration',name:'The arbitration — the four settlements',body:'The Office arbitrates (§8): I, the gathering\'s authority — it binds as instrument, not author, and is void as a set the day its collation fails. II, the anchor set — one law; the Lesser Canon kept; the churches entered as one knot; the Office ejected from the anchor set by its own bench ruling. III, Crux C\'s scope — the invariant is the claim; checking in motion, witnessed at the stress points. IV, the §VIII execution — ratified, its three conditions adopted as the standing law of apparatus correction.'}],
+  events:[
+   {label:'§VIII — the Compiler\'s Synthesis',at:0,text:'As gathered: the synthesis closes the subcanon at §VIII, in its closing voice, labelled commentary — “the initial set is small; the content owns the space; meaning waits on demand, discoverably…”',amendAt:3,amended:'Removed mid-debate, on the Editors\' ruling: every word kept, the synthesis now stands with the First Church\'s Session 4 paper, among the denominations. §VIII holds only the record of the move. Ratified at arbitration under the three conditions — the mover\'s own text; every word kept; the vacated place keeps the record.'},
+   {label:'The anchor set',at:2,text:'As proposed to the session: anchors, families and the Office\'s own seat among them, as the graph build then stood.',endAt:4,endKind:'resolved',end:'Settled at arbitration: an anchor must survive deletion of its neighbours, stand self-sufficient at a five-second read, be first-order, and keep the first read\'s promise. The Lesser Canon is kept, its subordination legible at a glance; the churches enter as ONE knot; the Office is ejected from the set, kept at delve depth — “An office that exempted itself from the tests it arbitrates would void its own arbitration.”'},
+   {label:'The Spirit on the §VIII cut',at:3,text:'Objection filed at the cut: arrangement IS meaning — moving the synthesis changes what the subcanon says, whatever the labels claim.',endAt:4,endKind:'schism',end:'Preserved at arbitration, its premise credited, its remedy refused. It stands on the record.'}]},
+ 5:{title:'Session 5 — The Covening of the Graph',lastReached:5,stages:[
+  {short:'The specimen',name:'The specimen — the Graph itself, and the Author\'s charge',body:'The specimen is the house\'s other page: the canon drawn as a field of nodes — anchors, families, verses, cruxes — to fiddle with, expand, and delve. The Author\'s charge is the prominence question: the flow must cohere, AND the most interesting information must be up front, not buried a delve below the things it connects.'},
+  {short:'The rulings',name:'The rulings — the churches judge the Graph',body:'The churches rule the glance, the delve, the one surface, the families whole and ordered, and the motion — and the First Church rules on the charge itself: cohesion passes, prominence fails — the eight embedded relations surface only per verse, on focus, so a delver could read the whole canon in order and never learn they exist.'},
+  {short:'The arbitration',name:'The arbitration — the glance passes; the defects on the record',body:'The Office arbitrates (§9): the glance passes, the delve passes, the one surface is honest — the panel yields area to the content instead of covering it. The defects are entered on the record: the phone delve\'s grazes and unreachable threads in the deepest states; the Lesser Canon family\'s known local minimum, disclosed with its graze counts; and the motion — the Final Cut open at 10,091 ms, with a 5,185 ms freeze inside the tap handler. The Editors\' remedy is adopted.'},
+  {short:'The remedies build',name:'The remedies build — the Editors\' remedy, built',body:'Metrics memoized, one solve per tap, time-based easing — and, at the Author\'s own suggestion, solved layouts cached, keyed by state AND geometry, so the cache cannot resurrect the resizing defect. The open is now ~1 s, the handler 3 ms warm. The phone fix lands with it: a real-viewport solver, panel-aware re-solve, tappable family rows. Two tiny label grazes remain in the deepest phone delve states, on the record.'},
+  {short:'The Author\'s review',name:'The Author\'s review — three findings',body:'The Author reviews the built graph and returns three findings. First, order instability: nodes do not keep their stations — the field reshuffles between states. Second, the cards do not carry the full picture: the delve\'s reward is thinner than its promise. Third, a word: “\'tkme\' isn\'t an established thing” — the graph\'s gloss had presented the transmission error as though it were a term of art.'},
+  {short:'The fix pass',name:'The fix pass — all three findings answered',body:'Station stability made a solver constraint — nodes keep their places; new nodes bloom at their own stations. The cards rebuilt to carry the full picture of what they name. And the tkme gloss corrected to the Session 1 settlement: corruption in the token, healed in the hearer — preserved and glossed, not a coinage.'}],
+  events:[
+   {label:'The First Church\'s charge — prominence',at:1,text:'As filed: cohesion passes, prominence FAILS — the eight relations, the scripture\'s load-bearing interactions, surface only per verse, on focus; the graph\'s deepest content is reachable only through gestures the surface never advertises.',endAt:2,endKind:'schism',end:'Sustained in part at arbitration: the remedy belongs to the arbitration — the relations want a presence at the family level, drawn, named, or counted, that does not cost the glance its calm. It stands as the session\'s standing remedy, owed to the graph.'},
+   {label:'The Final Cut open',at:2,text:'As measured at arbitration: 10,091 ms to open, with a 5,185 ms freeze inside the tap handler — a loading screen wearing a door\'s clothes.',amendAt:3,amended:'After the remedies build: ~1 s to open, the handler 3 ms warm; the remaining ~0.5 s per leg is the animation itself — the restructuring made visible.'},
+   {label:'The “tkme” gloss',at:0,text:'As the graph stood at the specimen stage: its gloss presented “tkme” as though it were an established term of the canon.',amendAt:5,amended:'Corrected in the fix pass, on the Author\'s third finding: “tkme” is a transmission corruption — preserved in the text, glossed “time,” healed in the hearer (the Session 1 settlement). Not a coinage, not a term of art.'},
+   {label:'Node stations',at:4,text:'As found at the Author\'s review: nodes did not keep their stations — the field reshuffled between states, and a reader\'s place was not preserved.',amendAt:5,amended:'Answered in the fix pass: station stability is now a solver constraint — nodes keep their places as states change; new nodes bloom at their own stations.'}]},
+ 6:{title:'Session 6 — The Covening of the DD UI · IN FLIGHT',lastReached:10,stages:[
+  {short:'The summons',name:'The summons — run while she slept',body:'Convened 2026-12-12 at the Author\'s order — run on main\'s timing judgement while she slept, the one convening excepted from the sessions-run-while-she-is-present pattern. The procedure is her amended one (2026-12-13 01:50 CST): interpretations, then full crossover — every church reviewing every other — then one combined discussion, then a unified-as-possible, cross-reviewed plan, with surviving dissents kept as schisms.'},
+  {short:'The interpretations',name:'The interpretations — all ten churches file; the packet collated',body:'The specimen: the live DepthDriver Studio UI, all surfaces, in its two-front state — and it moved under the council: several churches measured a checkout 648+ commits behind main before HQ\'s deploy brought the running studio current, #1623\'s icon toggle with it. All ten rulings are filed and collated in the packet (§10). Four questions to every church — the doctrine read; the header now; the work surfaces; the two fronts — plus each church\'s largest uncovered risk.'},
+  {short:'Structuralists',name:'Crossover — the Structuralists\' set lands',reached:true,body:'The first crossover set collated: reviews of the six rulings first collated. The Verify collision begins to resolve by depth — Verify\'s HEADER conforms (the Beatists\' read), its LEDGER violates (this church\'s census) — hold both. The dishonest gate (#1332) and the #849 three-ways rule adopted; the specimen-moved convergence recorded: evidence scopes on every ruling.'},
+  {short:'First Church',name:'Crossover — the First Church\'s set lands',reached:true,body:'Reviews of the packet as collated, ten of ten. This church accepts the Structuralists\' correction against itself (see the event below), denominates the costliest question rather than averaging it — Verify costliest as witnessed live, Smoke costliest on the record — and adopts the Beatists\' sharpest sentence as the plan\'s first item: the specimen IN HER HANDS stands UNMEASURED — one live-shaped walk, captured, before the word “conforms” is spent on the whole.'},
+  {short:'Relay',name:'Crossover — the Relay\'s set lands',reached:true,body:'Reviews in the grammar of custody: a claim is worth what its chain of custody is worth. The Editors\' grid adopted whole, with the Relay\'s own denomination added — the commute between fronts, per crossing — and the costliest fight dissolves without averaging. The framing sentence seconded: prepared to pass; the passing hers; labels off only by her word.'},
+  {short:'Editors',name:'Crossover — the Editors\' set lands',reached:true,body:'The set that dissolved the round\'s loudest fight: the Verify collision was two churches reading two different FRONTS under one surface name — the Beatists read Verify\'s lean SPA face, the others its legacy 368-row ledger; no contradiction once each ruling\'s front is named. Proposed as a plan law: every surface claim names its front. The Relay\'s text was outstanding when this set was written — recorded UNREVIEWED on its face; the supplement is owed (a stage below, not yet reached).'},
+  {short:'Temporalists',name:'Crossover — the Temporalists\' set lands',reached:true,body:'Reviews in the grammar of tense. The edition-naming schism is narrowed here (see the event below): the Editors\' cut accepted as the remedy\'s better FORM — the stamp inside furniture that already exists — with one condition held: legible where she stands, at the glance\'s own scale. Subject to that condition, the stronger form is withdrawn.'},
+  {short:'Letter',name:'Crossover — the Letter\'s set lands',reached:true,body:'Reviews in the grammar of the text and its scope. This set carries the round\'s clearest self-correction (see the event below): this church amends its OWN ruling, in the ruling, at the Relay\'s sharpening — the correction rides in the text, not beside it. On the header residue (Filters and Settings as word-buttons), this church rules against the Editors\' plan-item framing: a question for the Author\'s glance, not a defect — a new micro-crux opens for the discussion.'},
+  {short:'Mystics',name:'Crossover — the Mystics\' set lands, with the defence of the one act',reached:true,body:'Reviews, and the defence of this church\'s one-act retirement against the churches at the doors: the Older Law governs how UX LANDS, not the deletion of an old text after the new one already carries the whole loop. The schism, examined, is about the shape of the last step only — and a synthesis is offered to the combined discussion (see the event below).'},
+  {short:'Spirit',name:'Crossover — the Spirit\'s set lands',reached:true,body:'Reviews in the grammar of intent. This church amends its own ruling in place (see the event below) and accepts the Structuralists\' scope caution verbatim, exceptions appended by name. On migration order it LEANS making-loop-first — the Relay\'s order — on intent grounds, and the lean is declared reversible on the walk\'s measurement.'},
+  {short:'Beatists',name:'Crossover — the Beatists\' set lands',reached:true,body:'The ninth set collated. Reviews in the grammar of the beat: the Letter\'s dishonest gate named the anti-beat — a payoff counterfeited, a verdict claiming a landing whose setup never occurred. The Spirit\'s print resolves this church\'s Verify collision from the other side, in both grammars: the Beatists read Verify\'s FACE (conforms); the Spirit and Structuralists measured its DEPTH (violates); the cut is the same — demote the ledger to a delve. THE ROUND STANDS HERE: nine of ten sets collated.'},
+  {short:'Receptionists',name:'Crossover — the Receptionists\' set',reached:false,body:'NOT YET REACHED. The Receptionists\' crossover set is still owed at last collation. When it files, this stage fills by data update alone — the axis does not move, the stage\'s text lands here.'},
+  {short:'The supplements',name:'The outstanding supplements — two still owed',reached:false,body:'NOT YET REACHED. Two supplements stand owed on the record: the Editors\' supplement on the Relay (undertaken when the Relay\'s text landed after their set was written), and one more carried as outstanding in the Office\'s collation. Neither is silently absent; neither is treated as filed.'},
+  {short:'The combined discussion',name:'The combined discussion — all churches, one discussion of everything',reached:false,body:'NOT YET REACHED. Under the Author\'s amendment, the combined discussion convenes only on the completed round — the Office will not arbitrate a partial one. Its agenda is already set: the convergences need only ratification; migration order is its first question, its decider — her hours in the loop, making against judging — unmeasured and charged to the walk.'},
+  {short:'The arbitration',name:'The Holy Office\'s arbitration',reached:false,body:'NOT YET REACHED. No arbitration exists for this session, and this page will not pretend otherwise.'},
+  {short:'The output',name:'The output — the unified SPA plan',reached:false,body:'NOT YET REACHED. The session\'s output — a unified-as-possible, cross-reviewed plan for the Studio, its surviving dissents kept as schisms — has not been filed. When it lands, it joins the canon axis by data update alone.'}],
+  events:[
+   {label:'The Letter on the banner — “reads at a glance”',at:1,text:'As filed in the Letter\'s interpretation: the #1623 fix satisfies the canon\'s intent, and “the banner reads at a glance.”',amendAt:7,amended:'AMENDED in the Letter\'s own crossover set, in the ruling itself: button-size conformance is not banner glance-legibility — the sentence claimed wider than its evidence and is amended to UNMEASURED until the Author\'s word, matching its own ruling\'s second half. The Relay\'s sharpening (the correction rides in the ruling, not beside it) accepted on the same entry.'},
+   {label:'“Repair is not conformance” — the First Church\'s prior',at:1,text:'As filed: the Studio\'s conformance is repair, surface by surface — “Repair is not conformance.”',amendAt:3,amended:'Restated at this church\'s crossover stage, the Structuralists\' correction accepted: a suspicion with a test — a surface never re-read against her words since landing is presumed furnished until re-read. Falsifiable, surface by surface.'},
+   {label:'The costliest-surface fight',at:1,text:'As filed across the interpretations: competing single answers — Smoke (on the record), Verify (as witnessed live), the Subject lobby, the commute between fronts — each church\'s grammar naming a different surface costliest.',amendAt:5,amended:'Dissolved at the Editors\' crossover stage: the claims were denominated, not competing — legacy Verify per visit, Smoke\'s case faces per judgement, the Subject record per visit, the commute per crossing — and the Verify collision itself was two fronts under one surface name. The plan can cut all of them; every surface claim henceforth names its front.'},
+   {label:'Edition naming — the Temporalists\' remedy',at:1,text:'As filed: the served page should name its edition somewhere she can see it — the stronger form, a named-edition remedy against the old tree silently presenting itself as the current text.',amendAt:6,amended:'Narrowed at the Temporalists\' crossover stage: the stamp surfaced in the provenance line surfaces already carry (the Editors\' cut of the remedy), legible at a glance\'s distance, interim for the migration\'s duration, never counted as closing the coupling family. Subject to the legibility condition, the stronger form is withdrawn. What survives of the schism is the legibility condition alone.'},
+   {label:'Retirement shape — the Mystics\' one act',at:1,text:'As filed: finish the SPA until it carries her loop end-to-end, then retire the legacy tree in ONE ACT — not surface by surface. The churches at the doors dissent, on the Older Law.',amendAt:8,amended:'Defended and narrowed at the Mystics\' crossover stage, a synthesis offered to the combined discussion: land door by door (the Older Law), verify door by door (the majority\'s receipts), DELETE in one act once every door has landed and the coupling family (#937/#940/#942) is closed. Not settled — the discussion tests it.'},
+   {label:'The Spirit on the banner — its §2',at:1,text:'As filed: this seat\'s §2 spoke of the header\'s mechanism — the toggle measured, the postscript re-measurement after the deploy.',amendAt:9,amended:'Amended in this church\'s crossover set, IN the ruling: §2 spoke of mechanism; the banner\'s glance-legibility stands UNMEASURED until her review. Its “the words conform almost everywhere” also stands corrected, its exceptions appended by name (the bare “id” field, the Benchmarks headers, the textless segments).'},
+   {label:'Filters and Settings as word-buttons — the micro-crux',at:5,text:'Opened at the Editors\' crossover stage: carried by the Editors as a plan item — the header\'s last text, in a header that just learned to be an icon and a bar (59 and 71px wide at the same 40 height; the canon\'s letter noted on the filing itself).',amendAt:7,amended:'Contested from the Letter\'s stage, then the Mystics\' and the Spirit\'s: her notes NAMED those buttons; a control whose word is its function claims the space of its function under Crux A. Three churches now hold it a question for the Author\'s glance and her walk — not a defect, not a settled plan item. It goes to the discussion as a live item.'},
+   {label:'Migration order',at:2,text:'Three orders stand proposed across the sets — the Relay\'s Subject → Picture/Verify → steps; the Beatists\' and Editors\' making → judging → utility; the Structuralists\' and Receptionists\' judging-first — under one principle: her loop.',endKind:'standing',end:'STANDING, unresolved: the decider is her hours in the loop — making against judging — and it is unmeasured. The walk is charged with measuring it, from the studio\'s records or her word, never from seniority. The combined discussion takes it as its first question — a stage not yet reached.'},
+   {label:'Retirement shape — the schism',at:2,text:'Door-by-door retirement with verifiable 404s (Letter, Structuralists, First Church, Editors, Relay) against the Mystics\' one act.',endKind:'standing',end:'STANDING, unresolved — narrowed by the Mystics\' synthesis (event above) toward land door by door, verify door by door, delete in one act. The discussion tests the synthesis; nothing here is settled.'}]}
+};
+var viewRow=document.getElementById('viewRow');
+var viewBtns={};
+function mkViewBtn(key,label){
+  var b=document.createElement('button'); b.type='button'; b.className='view-btn'; b.textContent=label;
+  b.addEventListener('click',function(){ if(key===0){ clearView(); applyTime(timeStop,false); } else selectView(key); });
+  viewRow.appendChild(b); viewBtns[key]=b;
+}
+mkViewBtn(0,'Free navigation');
+[1,2,3,4,5,6].forEach(function(n){ mkViewBtn(n,SESSION_VIEWS[n].btn); });
+function clearMarks(){
+  document.querySelectorAll('.delta-tag').forEach(function(t){ t.remove(); });
+  document.querySelectorAll('.view-marked').forEach(function(el){ el.classList.remove('view-marked'); });
+}
+function clearView(){
+  activeView=0; instrument='canon'; clearMarks();
+  var rp=document.getElementById('replayPanel'); if(rp) rp.style.display='none';
+  Object.keys(viewBtns).forEach(function(k){ viewBtns[k].classList.toggle('active',k==='0'); });
+}
+function addTag(el,kind,text){
+  if(!el) return;
+  var s=document.createElement('span'); s.className='delta-tag'+(kind==='added'?'':kind==='demoted'?' demoted':' amended'); s.textContent=text; el.appendChild(s);
+}
+function selectView(n){
+  var v=SESSION_VIEWS[n]; if(!v) return;
+  activeView=n; clearMarks();
+  Object.keys(viewBtns).forEach(function(k){ viewBtns[k].classList.toggle('active',parseInt(k,10)===n); });
+  applyTime(v.stop,false);
+  /* swap the ONE bottom slider to this session's progression instrument, and
+     bring the replay panel to this session's part — nothing else moves */
+  var partSec=document.getElementById(v.part);
+  var partDiv=partSec?(partSec.previousElementSibling&&partSec.previousElementSibling.classList.contains('part')?partSec.previousElementSibling:null):null;
+  var rp=document.getElementById('replayPanel');
+  if(rp&&partDiv&&partDiv.parentNode){ partDiv.parentNode.insertBefore(rp,partDiv); rp.style.display=''; }
+  configureSessionSlider(n);
+  /* annotate this session's deltas in place */
+  visibleSections().forEach(function(s){
+    if(s.tfrom===v.stop&&s.id!=='scripture'){
+      var sec=document.getElementById(s.id); var h=sec?sec.querySelector('.sec-head h2'):null;
+      addTag(h,'added','Added · Session '+n);
+    }
+  });
+  if(n===4){ var art=document.getElementById('viii-now'); if(art) addTag(art.querySelector('h3'),'demoted','Demoted · Session 4'); }
+  if(n===3){ var hd=document.querySelector('header.canon-bar'); if(hd) hd.classList.add('view-marked'); }
+  var part=document.getElementById(v.part);
+  var anchor=part?(part.previousElementSibling&&part.previousElementSibling.classList.contains('part')?part.previousElementSibling:part):null;
+  var dh='<span class="tier lesser">SESSION VIEW · '+(n===6?'IN FLIGHT':'AS OF ITS CLOSE')+'</span><h3 style="margin-top:8px">'+v.title+'</h3>'
+    +'<p><strong>The specimen / question.</strong> '+v.specimen+'</p>'
+    +'<p><strong>Its cruxes.</strong> '+v.cruxes+'</p>'
+    +'<p><strong>The churches.</strong> '+v.positions+'</p>'
+    +'<p><strong>How it came out.</strong> '+v.outcome+'</p>'
+    +'<p><strong>What it changed in the canon:</strong></p><ul style="margin:4px 0 0;padding-left:20px">'
+    +v.deltas.map(function(d){ return '<li><strong>'+(d[0]==='added'?'Added':d[0]==='demoted'?'Demoted':'Amended')+' —</strong> '+d[1]+'</li>'; }).join('')
+    +'</ul><p class="commentary">The page now stands as of this session\'s close, its part brought forward; its deltas are tagged in place. The slider at the bottom edge has swapped instruments: it is now THIS session\'s progression axis, and the replay panel at this session\'s part replays the session stage by stage. Free navigation restores the canon axis.</p>';
+  openFlyout('view',dh);
+  setTimeout(function(){ var rp2=document.getElementById('replayPanel'); if(rp2&&rp2.style.display!=='none') rp2.scrollIntoView({behavior:'smooth',block:'start'}); else if(anchor) anchor.scrollIntoView({behavior:'smooth',block:'start'}); },60);
+}
+viewBtns[0].classList.add('active');
+buildSegments();
+applyTime(6,false);
+fitTimebar();
+window.addEventListener('load',fitTimebar);
 </script>
 </body>
 </html>
