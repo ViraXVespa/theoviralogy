@@ -1597,7 +1597,7 @@ const DEPTH_TIPS=[
  "Positions ring their cruxes, the relations stand between their verses, and the threads show — the argument's full weave, at tally scale.",
  "Everything, at full record: complete headings, tallies, provenance lines, and the apparatus riding along."];
 let depthHover=null;
-function updateDepthUI(){const val=depthHover!==null?depthHover:depthIdx;depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[val].full)+"</b>";const tt=document.getElementById("depthTipText");if(tt)tt.textContent=DEPTH_TIPS[val];const tb=document.getElementById("depthTipBeats");if(tb)tb.textContent=window.__ledgerReady?("The playback at this depth runs "+LEDGER.filter(e=>grainOf(e)<=val).length+" of "+LEDGER.length+" beats."):"";syncTimeh()}
+function updateDepthUI(){const val=depthHover!==null?depthHover:depthIdx;depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[val].full)+"</b>";const tt=document.getElementById("depthTipText");if(tt)tt.textContent=DEPTH_TIPS[val];const tb=document.getElementById("depthTipBeats");if(tb)tb.textContent=window.__ledgerReady?("The playback always runs all "+LEDGER.length+" beats — the work takes the time it took. This depth shows "+LEDGER.filter(e=>grainOf(e)<=val).length+" of them."):"";syncTimeh()}
 let depthFlyOpen=false;
 function setDepthFly(open){depthFlyOpen=open;depthFlyEl.hidden=!open;btnDepthEl.setAttribute("aria-expanded",String(open));if(open)updateDepthUI()}
 document.getElementById("depthRelease").onclick=function(){depthOnFlag=false;depthHover=null;btnDepthEl.setAttribute("aria-pressed","false");btnDepthEl.classList.remove("on");setDepthFly(false);if(window.__playDepthChanged)window.__playDepthChanged();updateDepthUI();solve()};
@@ -1798,15 +1798,15 @@ const play={live:false,playing:false,idx:0,run:0,shown:null,skipAdvance:false};
 function grainOf(e){if(e.kind==="monument")return 0;if(e.kind==="stage")return e.ctxLabel==="The Canon"?0:1;if(e.kind==="standard")return 2;return 3}
 function grainDepth(){return depthOnFlag?depthIdx:1}
 function refreshPlayList(){
-  const shown=play.shown;
-  BEATS=LEDGER.filter(e=>grainOf(e)<=grainDepth());
+  /* the beat list is the full ledger at every depth — depth gates
+     presentation and narration (applyBeat, dwellFor), never the
+     performance's clock */
+  BEATS=LEDGER;
   if(window.__assignEv)window.__assignEv(BEATS);
   beatSliderEl.max=Math.max(0,BEATS.length-1);
-  if(!play.live||!shown)return;
-  const i=BEATS.indexOf(shown);
-  if(play.playing){play.idx=i>=0?i:Math.min(play.idx,Math.max(0,BEATS.length-1));play.skipAdvance=true}
-  else if(i>=0){play.idx=i;applyBeat(i,false)}
-  else{const li=LEDGER.indexOf(shown);let j=BEATS.findIndex(e=>LEDGER.indexOf(e)>li);if(j<0)j=BEATS.length-1;play.idx=Math.max(0,j);if(BEATS[play.idx])applyBeat(play.idx,false)}
+  if(!play.live)return;
+  const e=BEATS[play.idx];
+  if(e&&grainOf(e)<=grainDepth())applyBeat(play.idx,false);
 }
 window.__playDepthChanged=function(){if(play.live)refreshPlayList()};
 const btnPlayEl=document.getElementById("btnPlay"), beatRowEl=document.getElementById("beatrow"), beatSliderEl=document.getElementById("beatSlider"), beatCaptionEl=document.getElementById("beatCaption");
@@ -1896,30 +1896,43 @@ function directCamera(e){
   const k=Math.min(kFit,restK*1.35);
   viewT.k=k;viewT.x=(W()-bw*k)/2-x0*k;viewT.y=RT+(AH-bh*k)/2-y0*k;
 }
-function applyBeat(i,withFlows){
+function applyBeat(i,withFlows,auto){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
-  evCur=i;play.shown=e;
+  evCur=i;
   {const bs=document.getElementById("btnStop");if(bs)bs.hidden=false;const ht=document.querySelector(".hint");if(ht)ht.style.opacity="0";syncBarRows()}
-  const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;window.__playFloor=sc.floor;
+  /* the timing model (the Author's amendment): the performance's
+     clock is the full ledger at every depth. A beat below the
+     configured grain is a TIMING beat — its moment elapses and the
+     state accretes, but it is not shown: no presentation, no
+     camera, no flows, no narration, and its scope does not lift
+     the depth ceiling. Depth gates what is shown, never how long
+     the work took. */
+  const present=!auto||grainOf(e)<=grainDepth();
+  const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;window.__playFloor=present?sc.floor:0;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
-  const scEl=document.getElementById("storycard");
-  if(e.x){scEl.hidden=false;const g=grainOf(e);scEl.className=g<=1?"story":(g===2?"record":"filing");document.getElementById("storyKicker").textContent=g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING");document.getElementById("storyText").textContent=e.x;document.getElementById("storyAttr").textContent=(g>=2&&e.xa)?e.xa:""}else scEl.hidden=true;
-  syncTimeh();
+  if(present){
+    play.shown=e;
+    const scEl=document.getElementById("storycard");
+    if(e.x){scEl.hidden=false;const g=grainOf(e);scEl.className=g<=1?"story":(g===2?"record":"filing");document.getElementById("storyKicker").textContent=g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING");document.getElementById("storyText").textContent=e.x;document.getElementById("storyAttr").textContent=(g>=2&&e.xa)?e.xa:""}else scEl.hidden=true;
+    syncTimeh();
+  }
   applyTime();
-  directCamera(e);
+  if(present)directCamera(e);
   beatSliderEl.value=i;
-  beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
-  beatCaptionEl.className=e.kind==="monument"?"monument":"";
-  if(e.halo)halos.push({id:e.halo,t0:performance.now()+400});
-  if(withFlows)launchFlows((e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]})));
+  if(present){
+    beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
+    beatCaptionEl.className=e.kind==="monument"?"monument":"";
+    if(e.halo)halos.push({id:e.halo,t0:performance.now()+400});
+    if(withFlows)launchFlows((e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]})));
+  }
 }
 function mapSettled(){for(const n of ALL){if(n.ca<=.05&&n.ta<=.05)continue;if(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5||Math.abs(n.ca-n.ta)>.02)return false}return true}
 function waitSettle(run,needCam){return new Promise(res=>{let quiet=0;const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);const camOk=!needCam||(Math.abs(view.x-viewT.x)<2&&Math.abs(view.y-viewT.y)<2&&Math.abs(view.k-viewT.k)<.01);if(mapSettled()&&camOk){if(++quiet>=18)return res(true)}else quiet=0;if(performance.now()-t0>6000)return res(true);requestAnimationFrame(chk)};chk()})}
 function waitMs(ms,run){return new Promise(res=>{const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);if(performance.now()-t0>=ms)return res(true);requestAnimationFrame(chk)};requestAnimationFrame(chk)})}
-function dwellFor(e){const base={micro:480,standard:850,stage:1500,monument:4200}[e.kind]||900;if(!e.x)return base;const read=450+e.x.split(/\s+/).length*205;return Math.max(base,Math.min(read,6200))}
+function dwellFor(e){const base={micro:480,standard:850,stage:1500,monument:4200}[e.kind]||900;if(grainOf(e)>grainDepth())return base;if(!e.x)return base;const read=450+e.x.split(/\s+/).length*205;return Math.max(base,Math.min(read,6200))}
 async function playLoop(){const run=play.run;
   while(play.playing&&play.idx<BEATS.length){
-    applyBeat(play.idx,true);
+    applyBeat(play.idx,true,true);
     if(!await waitSettle(run,BEATS[play.idx].kind==="monument"||BEATS[play.idx].kind==="stage")||!play.playing)break;
     if(!await waitMs(dwellFor(BEATS[play.idx]),run)||!play.playing)break;
     if(play.skipAdvance)play.skipAdvance=false;else play.idx++}
