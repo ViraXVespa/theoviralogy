@@ -7,7 +7,7 @@
 <link rel="icon" href="data:,">
 <title>Theoviralogy — The Graph</title>
 <style>
-:root{--bg:#08080d;--ink:#e8e6df;--dim:#8a8798;--gold:#e8c874;--teal:#5eead4;--violet:#b8a6ff;--rose:#fb8aa5;--copper:#e8a35c;--copper-dim:#9a7a52;--line:rgba(255,255,255,.14);--timeh:110px}
+:root{--bg:#08080d;--ink:#e8e6df;--dim:#8a8798;--gold:#e8c874;--teal:#5eead4;--violet:#b8a6ff;--rose:#fb8aa5;--copper:#e8a35c;--copper-dim:#9a7a52;--line:rgba(255,255,255,.14);--timeh:96px}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);overflow:hidden;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;-webkit-tap-highlight-color:transparent}
 #stage{position:fixed;inset:0}
@@ -23,20 +23,18 @@ canvas:active{cursor:grabbing}
 .controls button svg{width:16px;height:16px}
 .hint{position:fixed;right:16px;bottom:calc(var(--timeh) + 10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(232,230,223,.45);pointer-events:none;transition:opacity .6s;white-space:nowrap}
 .legend{position:fixed;left:16px;bottom:calc(var(--timeh) + 8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;display:flex;gap:12px;font-size:10px;letter-spacing:.08em;color:rgba(232,230,223,.5);pointer-events:none;flex-wrap:wrap;max-width:60vw}
-/* the bottom strip: session-view toggles + the time slider — one furniture
-   block at the bottom edge; the legend and hint ride above it, the detail
-   panel opens above it, and the solver's map region ends above it */
-#timebar{position:fixed;left:0;right:0;bottom:0;z-index:7;background:rgba(10,10,16,.82);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.10);padding:8px 14px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-#sessionbar{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:6px}
-#sessionbar button{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.06em;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);color:#c9c6bb;border-radius:999px;padding:5px 9px;cursor:pointer;white-space:nowrap}
-#sessionbar button:hover{border-color:rgba(232,200,116,.6);color:#fff}
-#sessionbar button.on{border-color:var(--gold);color:var(--gold);background:rgba(232,200,116,.10)}
-#timerow{display:flex;align-items:center;gap:12px;min-width:0}
-#timeReadout{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:nowrap;overflow:hidden;min-width:0;flex:1 1 auto}
-#timeReadout b{color:var(--gold);font-weight:400;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#timeSlider{flex:1;accent-color:var(--gold);height:22px;cursor:pointer;min-width:60px}
+/* the bottom strip: ONE slider at the bottom edge — it travels through
+   time and snaps to each major change to the canon; in a session view the
+   same slider replays that session's progression. The legend and hint ride
+   above it, the detail panel opens above it, and the solver's map region
+   ends above it */
+#timebar{position:fixed;left:0;right:0;bottom:0;z-index:7;background:rgba(10,10,16,.82);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.10);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+#timerow{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap}
+#timeReadout{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.5;overflow-wrap:break-word}
+#timeReadout b{color:var(--gold);font-weight:400;display:block;overflow:visible;white-space:normal;line-height:1.5;overflow-wrap:break-word}
+#timeSlider{flex:2 1 200px;accent-color:var(--gold);height:34px;cursor:pointer;min-width:120px}
 .timeEnd{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(232,230,223,.45);white-space:nowrap}
-@media(max-width:600px){:root{--timeh:138px}.timeEnd{display:none}#timeReadout{font-size:10.5px}#sessionbar button{font-size:9.5px;padding:4px 7px}}
+@media(max-width:600px){:root{--timeh:118px}.timeEnd{display:none}#timeReadout{font-size:11px;flex:1 1 100%;order:2}#timeSlider{flex:1 1 100%;order:1;height:36px;min-width:0}}
 .legend span{display:flex;align-items:center;gap:5px}
 .dot{width:7px;height:7px;border-radius:50%;display:inline-block}
 /* single detail surface */
@@ -83,18 +81,9 @@ canvas:active{cursor:grabbing}
 <div class="hint" id="hint">tap an anchor to expand — the map remaps · tap a node to delve</div>
 
 <div id="timebar">
-  <div id="sessionbar" role="group" aria-label="Session views — one per Covening">
-    <button type="button" data-session="1">S1 · First Covening</button>
-    <button type="button" data-session="2">S2 · Lesser Canon</button>
-    <button type="button" data-session="3">S3 · Implementation</button>
-    <button type="button" data-session="4">S4 · Design Subcanon</button>
-    <button type="button" data-session="5">S5 · The Graph</button>
-    <button type="button" data-session="6">S6 · DD UI · in flight</button>
-    <button type="button" id="btnFreeTime">Free time · Complete</button>
-  </div>
   <div id="timerow">
     <span class="timeEnd">The Greater Canon</span>
-    <input id="timeSlider" type="range" min="0" max="6" step="1" value="6" aria-label="Canon time — from the Greater Canon to the Complete Canon">
+    <input id="timeSlider" type="range" min="0" max="7" step="1" value="7" aria-label="Canon time — from the Greater Canon to the Complete Canon">
     <span id="timeReadout" aria-live="polite"></span>
     <span class="timeEnd">The Complete Canon</span>
   </div>
@@ -327,7 +316,7 @@ const A_CONV={id:"A-CONV",label:"The Convening",sub:"one knot · text, lesser, d
    after the data. timeIdx is the slider's stop; the visible graph is
    re-derived from the stamps at every stop. A future session joins the
    timeline by adding stamped records alone. */
-let timeIdx=6, sessionView=null;
+let timeIdx=7, sessionView=null;
 const ANCHOR_INTRO={"A-GC":0,"A-CRUX":0,"A-CH":0,"A-OFF":0,"A-LC":2,"A-CONV":4};
 /* the initial set is a function of the time stop: the Lesser Canon's family
    enters at Session 2; the Holy Office stands in the initial set until
@@ -366,7 +355,8 @@ const EVENTS=[
  {name:"Session 3 · The Implementation Council",full:"Session 3 · The Implementation Council",prov:"Session 3 · The Implementation Council (the reference page rebuilt; the header learned to speak)"},
  {name:"Session 4 · The Design Subcanon",full:"Session 4 · The Design Subcanon",prov:"Session 4 · The Design Subcanon (the gathering canonized as instrument; anchor law)"},
  {name:"Session 5 · The Covening of the Graph",full:"Session 5 · The Covening of the Graph",prov:"Session 5 · The Covening of the Graph (this graph, arbitrated and remedied)"},
- {name:"Session 6 · The Covening of the DD UI — in flight",full:"The Complete Canon — Session 6 · The Covening of the DD UI (in flight)",prov:"Session 6 · The Covening of the DD UI (in flight — not settled)"}
+ {name:"Session 6 · The Covening of the DD UI — in flight",full:"Session 6 · The Covening of the DD UI — in flight",prov:"Session 6 · The Covening of the DD UI (in flight — not settled)"},
+ {name:"The Complete Canon",full:"The Complete Canon — the current complete canon, with Session 6 in flight",prov:"the Complete Canon (the current complete canon)"}
 ];
 NODES.forEach(n=>{
   let ti=0,ta=null;
@@ -1244,7 +1234,7 @@ function openDetail(n){
     if(P)h+='<p class="meta">PROGRESSION — STAGE '+(Math.min(progStage,P.stages.length-1)+1)+' OF '+P.stages.length+': '+esc(P.stages[Math.min(progStage,P.stages.length-1)])+(progUnreached()?' · NOT YET REACHED — THE MAP STAYS AT THE LAST REACHED STAGE':'')+'</p><p>The slider at the bottom edge is now this session’s own progression axis: move it to replay the Covening stage by stage. Positions appear at the stage they were filed and take their amended state at the stage the record says the amendment landed.</p>';
     const deltas=NODES.filter(function(x){return x.tIntro===n.sess||x.tAmended===n.sess});
     if(deltas.length)h+='<p class="meta">THIS SESSION’S DELTAS ON THE MAP — RINGED IN GOLD WHEN THEIR STAGE IS REACHED · TAP TO GO</p>'+deltas.map(function(x){const isIntro=x.tIntro===n.sess;const st=isIntro?iStageOf(x):(x.aStage!==undefined?x.aStage:P.arb);const live=isIntro?effProg()>=st:amendedApplied(x);const why=(isIntro?'introduced here · appears at “':'amended here · takes effect at “')+(P.stages[st]||'')+'”'+(live?'':' · not yet at the current stage');return '<button type="button" class="famrow" data-tap="'+x.id+'"><span>'+esc(x.label||x.title)+' <small>— '+esc(why)+'</small></span><span class="chev">›</span></button>'}).join('');
-    h+='<p class="meta">The map behind this card is the graph as of this session’s close. The bottom slider replays the session; the “Free time · Complete Canon” toggle restores the canon-growth slider.</p>'}
+    h+='<p class="meta">The map behind this card is the graph as of this session’s close. The bottom slider replays the session; closing this card restores the canon-growth slider.</p>'}
   if(n.type==="anchor"){h+='<p>'+esc(n.text)+'</p><p class="meta">IN THIS FAMILY — TAP A ROW TO GO TO IT</p>'+n.children.map(id=>{const c=byId[id];return '<button type="button" class="famrow" data-tap="'+id+'"><span>'+esc(c.label||c.title)+(c.sub?' <small>— '+esc(c.sub)+'</small>':'')+'</span><span class="chev">›</span></button>'}).join('')+'<p class="meta">Tap the anchor again to collapse the family back into the small set.</p>'}
   else if(n.type==="verse"){h+='<blockquote>“'+esc(n.text)+'”</blockquote>';
     const rels=NODES.filter(r=>r.type==="relation"&&relAdj[r.id].has(n.id));
@@ -1271,7 +1261,7 @@ function openDetail(n){
      above it — an expanded family fans out over the panel's ground no more */
   solve();
   requestAnimationFrame(()=>detail.classList.add("open"));
-  document.getElementById("closeBtn").onclick=closeDetail;
+  document.getElementById("closeBtn").onclick=function(){if(n.type==="session"&&typeof leaveSession==="function"){leaveSession()}else if(sessionView!==null&&typeof sessionNode==="function"){closeDetail();openDetail(sessionNode(sessionView))}else{closeDetail()}};
   body.querySelectorAll("[data-tap]").forEach(function(b){b.onclick=function(){const t=byId[b.getAttribute("data-tap")];if(t)tapNode(t)}});
   const db=document.getElementById("delveBtn");if(db)db.onclick=function(){deepId=deepId===n.id?null:n.id;openDetail(n)};
 }
@@ -1308,25 +1298,29 @@ function endPointer(e){pointers.delete(e.pointerId);if(pointers.size<2)lastPinch
   if(!moved)tapNode(hit(e.clientX,e.clientY))}
 cv.addEventListener("pointerup",endPointer);cv.addEventListener("pointercancel",endPointer);
 cv.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.08:.93;const nk=Math.max(.3,Math.min(3,view.k*f));const s=nk/view.k;view.x=e.clientX-(e.clientX-view.x)*s;view.y=e.clientY-(e.clientY-view.y)*s;view.k=nk},{passive:false});
-addEventListener("keydown",e=>{if(e.key==="Escape"){if(selected)closeDetail();focusId=null;deepId=null;solve()}});
+addEventListener("keydown",e=>{if(e.key==="Escape"){if(sessionView!==null){leaveSession()}else if(selected)closeDetail();focusId=null;deepId=null;solve()}});
 document.getElementById("btnLabels").onclick=()=>{showLabels=!showLabels};
-document.getElementById("btnReset").onclick=()=>{expanded=null;focusId=null;deepId=null;closeDetail()};
+document.getElementById("btnReset").onclick=()=>{expanded=null;focusId=null;deepId=null;if(sessionView!==null)leaveSession();else closeDetail()};
 document.getElementById("btnAll").onclick=()=>{fitView()};
 /* ============ TIME CONTROLS — two instruments, one slider ============
-   The bottom slider is ONE control with two axes, never two sliders.
-   Free time: the canon-growth axis (Greater Canon → Complete Canon);
-   moving it by hand is free time navigation. In a session view the same
-   slider is swapped to that Covening's progression axis (its own stages,
-   named in words from its record); leaving the session view restores the
-   canon axis. applyTime re-derives the initial set from the stamps — the
-   Office's ejection and the Lesser Canon's arrival are the stamps' doing,
-   not a code path per stop — and re-renders an open card so its as-of
-   state (the §VIII layer, the Office's seat) follows the stop. */
+   The bottom strip carries ONE slider and no other selector. On the
+   canon axis it travels through time and snaps to each major change to
+   the canon (step=1 over the EVENTS stops: the Greater Canon as filed,
+   Sessions 1–6, and the current Complete Canon). Arriving at a session's
+   snap point (stops 1–6) presents that session's view in the single
+   detail surface, and the same slider is swapped to that Covening's
+   progression axis (its own stages, named in words from its record).
+   Closing the session card leaves the session view and restores the
+   canon axis at that session's stop. applyTime re-derives the initial
+   set from the stamps — the Office's ejection and the Lesser Canon's
+   arrival are the stamps' doing, not a code path per stop — and
+   re-renders an open card so its as-of state (the §VIII layer, the
+   Office's seat) follows the stop. */
 const timeSliderEl=document.getElementById("timeSlider"), timeReadoutEl=document.getElementById("timeReadout");
 function sessionNode(s){return{id:"session-"+s,type:"session",sess:s,title:SESSIONS[s].title}}
 function syncSliderMode(){
   if(sessionView!==null){const P=PROG[sessionView];timeSliderEl.min=0;timeSliderEl.max=P.stages.length-1;timeSliderEl.step=1;timeSliderEl.value=progStage;timeSliderEl.setAttribute("aria-label","Session progression — the stages of this Covening, in order")}
-  else{timeSliderEl.min=0;timeSliderEl.max=6;timeSliderEl.step=1;timeSliderEl.value=timeIdx;timeSliderEl.setAttribute("aria-label","Canon time — from the Greater Canon to the Complete Canon")}
+  else{timeSliderEl.min=0;timeSliderEl.max=EVENTS.length-1;timeSliderEl.step=1;timeSliderEl.value=timeIdx;timeSliderEl.setAttribute("aria-label","Canon time — from the Greater Canon to the Complete Canon")}
 }
 function updateTimeUI(){
   syncSliderMode(); syncTimeh();
@@ -1335,8 +1329,6 @@ function updateTimeUI(){
   else timeReadoutEl.innerHTML="<b>"+esc(EVENTS[timeIdx].full)+"</b>";
   const ends=document.querySelectorAll(".timeEnd");
   if(ends.length===2){ends[0].textContent=sessionView!==null?"Session "+sessionView+" · first stage":"The Greater Canon";ends[1].textContent=sessionView!==null?"Session "+sessionView+" · last stage":"The Complete Canon"}
-  document.querySelectorAll("#sessionbar [data-session]").forEach(function(b){b.classList.toggle("on",sessionView===+b.getAttribute("data-session"))});
-  document.getElementById("btnFreeTime").classList.toggle("on",sessionView===null);
 }
 function applyTime(){
   ROOTS=computeRoots();
@@ -1354,10 +1346,13 @@ function leaveSession(){sessionView=null;progStage=0;if(selected&&selected.type=
 function selectSession(s){enterSession(s)}
 timeSliderEl.addEventListener("input",function(){
   if(sessionView!==null){progStage=+timeSliderEl.value;applyTime();if(selected&&selected.type==="session")openDetail(sessionNode(sessionView))}
-  else{timeIdx=+timeSliderEl.value;applyTime()}
+  else{const v=+timeSliderEl.value;
+    /* arriving at a session's snap point presents that session's view;
+       the two ends of the axis — the Greater Canon as filed and the
+       current Complete Canon — are canon stops with no session view */
+    if(v>=1&&v<=6){enterSession(v)}
+    else{timeIdx=v;applyTime()}}
 });
-document.querySelectorAll("#sessionbar [data-session]").forEach(function(b){b.onclick=function(){enterSession(+b.getAttribute("data-session"))}});
-document.getElementById("btnFreeTime").onclick=function(){timeIdx=6;leaveSession()};
 updateTimeUI();
 
 /* ============ INIT & PROBE API ============
@@ -1373,7 +1368,7 @@ window.__graph={
   settle:function(){ALL.forEach(n=>{n.cx=n.tx;n.cy=n.ty;n.cr=n.tr;n.ca=n.ta});EDGES.forEach(e=>{e._a=edgeOn(e)})},
   tick:function(n){for(let i=0;i<(n||1);i++)draw()},
   frameBoxes:function(){return ALL.filter(n=>n.ca>(n.type==="anchor"?.4:.72)).map(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})},
-  setTime:function(i){sessionView=null;progStage=0;timeIdx=Math.max(0,Math.min(6,i|0));applyTime()},
+  setTime:function(i){sessionView=null;progStage=0;timeIdx=Math.max(0,Math.min(EVENTS.length-1,i|0));applyTime()},
   session:function(s){if(s===null||s===undefined){leaveSession()}else enterSession(s)},
   setProg:function(i){if(sessionView===null)return;progStage=Math.max(0,i|0);applyTime();if(selected&&selected.type==="session")openDetail(sessionNode(sessionView))},
   progState:function(){if(sessionView===null)return null;const P=PROG[sessionView];return{session:sessionView,progStage:progStage,effProg:effProg(),unreached:progUnreached(),stage:P.stages[Math.min(progStage,P.stages.length-1)],stages:P.stages,sliderMax:+timeSliderEl.max,sliderValue:+timeSliderEl.value}},
