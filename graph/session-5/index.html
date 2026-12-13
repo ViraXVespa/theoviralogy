@@ -25,7 +25,7 @@ canvas:active{cursor:grabbing}
 #homeLink{position:fixed;top:36px;left:16px;z-index:5;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-decoration:none;display:none}
 body.sessionpage #homeLink{display:block}
 a.famrow{text-decoration:none}
-.controls{flex-wrap:wrap;justify-content:flex-end;max-width:196px}
+.controls{flex-wrap:nowrap;justify-content:flex-end}
 @media(max-width:600px){.mark .marksub{display:none}}
 .hint{position:fixed;right:16px;bottom:calc(var(--timeh) + 10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(232,230,223,.45);pointer-events:none;transition:opacity .6s;white-space:nowrap}
 .legend{position:fixed;left:16px;bottom:calc(var(--timeh) + 8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;display:flex;gap:12px;font-size:10px;letter-spacing:.08em;color:rgba(232,230,223,.5);pointer-events:none;flex-wrap:wrap;max-width:60vw}
@@ -70,7 +70,21 @@ a.famrow{text-decoration:none}
 @media(max-width:600px){#beatCaption{font-size:11px;flex:1 1 100%;order:2}#beatSlider{flex:1 1 100%;order:1;height:36px;min-width:0}}
 #depthrow{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;margin-bottom:8px}
 #timerow[hidden]{display:none}
-#depthFly{position:fixed;top:96px;right:12px;z-index:7;display:flex;gap:12px;align-items:stretch;background:rgba(10,10,16,.88);backdrop-filter:blur(12px);border:1px solid rgba(94,234,212,.28);border-radius:14px;padding:12px 12px 12px 14px;max-width:min(320px,calc(100vw - 24px))}
+#sidenav{position:fixed;top:0;left:0;bottom:0;width:min(300px,84vw);z-index:11;background:rgba(10,10,16,.94);backdrop-filter:blur(14px);border-right:1px solid rgba(255,255,255,.13);padding:16px 14px 20px;overflow:auto;animation:snin .22s ease-out}
+#sidenav[hidden]{display:none}
+@keyframes snin{from{transform:translateX(-16px);opacity:0}to{transform:none;opacity:1}}
+.snhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sntitle{font-size:10.5px;letter-spacing:.22em;color:var(--dim)}
+#snClose{background:transparent;border:1px solid rgba(255,255,255,.18);color:var(--dim);width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:14px;line-height:1}
+#snLinks{display:flex;flex-direction:column;gap:2px}
+#snLinks a,#snLinks .sncur,#snLinks button.snrow{display:block;width:100%;text-align:left;padding:9px 10px;border-radius:9px;color:var(--ink);text-decoration:none;font-size:12.5px;line-height:1.45;background:transparent;border:none;cursor:pointer;font-family:inherit;box-sizing:border-box}
+#snLinks a:hover,#snLinks button.snrow:hover{background:rgba(255,255,255,.06)}
+#snLinks .snsub{display:block;font-size:11px;color:var(--dim);margin-top:1px}
+#snLinks .sncur{background:rgba(232,200,116,.1);color:var(--gold);cursor:default}
+#snLinks .snsep{border-top:1px solid rgba(255,255,255,.09);margin:8px 2px}
+#timerow.locked{opacity:.55}
+#timeSlider:disabled{cursor:default}
+#depthFly{position:fixed;top:64px;right:12px;z-index:7;display:flex;gap:12px;align-items:stretch;background:rgba(10,10,16,.88);backdrop-filter:blur(12px);border:1px solid rgba(94,234,212,.28);border-radius:14px;padding:12px 12px 12px 14px;max-width:min(320px,calc(100vw - 24px))}
 #depthFly[hidden]{display:none}
 #depthTip{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:6px}
 #depthReadout{font-size:11.5px;letter-spacing:.04em;color:var(--ink);line-height:1.5;overflow-wrap:break-word}
@@ -97,13 +111,13 @@ a.famrow{text-decoration:none}
 .famrow .chev{color:var(--gold);font-family:ui-monospace,monospace;font-size:16px;flex:none}
 .famrow:hover,.famrow:active{border-color:rgba(232,200,116,.55);background:rgba(232,200,116,.07)}
 #detail::-webkit-scrollbar{width:4px}#detail::-webkit-scrollbar-thumb{background:#333;border-radius:4px}
-@media(max-width:600px){.legend{display:none}#detail{max-height:36vh} .mark{font-size:9.5px;letter-spacing:.16em;white-space:nowrap} .hint{left:16px;white-space:normal;text-align:right;line-height:1.55}}
+@media(max-width:600px){.legend{display:none}.mark .mname{display:none}#detail{max-height:36vh} .mark{font-size:9.5px;letter-spacing:.16em;white-space:nowrap} .hint{left:16px;white-space:normal;text-align:right;line-height:1.55}}
 @media(prefers-reduced-motion:reduce){#detail{transition:none}}
 </style>
 </head>
 <body>
 <div id="stage"><canvas id="c" aria-label="Interactive graph of Theoviralogy — verses, relations, sects, cruxes and the lesser canon of the banner. Tap a node to expand it."></canvas></div>
-<div class="mark"><b>Θ</b> &nbsp;THEOVIRALOGY<span class="marksub"> — THE GRAPH</span></div>
+<div class="mark"><b>Θ</b> &nbsp;<span class="mname">THEOVIRALOGY</span><span class="marksub"> — THE GRAPH</span></div>
 <a id="homeLink" href="../">← The main graph</a>
 <div class="controls">
   <button id="btnLabels" title="Toggle labels" aria-label="Toggle labels"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></svg></button>
@@ -111,7 +125,7 @@ a.famrow{text-decoration:none}
   <button id="btnAll" title="Show everything" aria-label="Fit all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   <button id="btnTime" class="on" aria-pressed="true" title="Time — show or hide the time slider" aria-label="Time — show or hide the time slider"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6V12l2.8 1.9"/></svg></button>
   <button id="btnDepth" aria-pressed="false" title="Depth — show or hide the depth slider, how far in you are looking" aria-label="Depth — show or hide the depth slider"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.2 20 8.6 12 13 4 8.6Z"/><path d="M4.6 12.4 12 16.4l7.4-4"/><path d="M4.6 16 12 20l7.4-4"/></svg></button>
-  <button id="btnCov" title="The Covenings — each one has its own graph" aria-label="The Covenings — each one has its own graph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6.2h10.2M9 12h10.2M9 17.8h10.2"/><circle cx="4.8" cy="6.2" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.8" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.8" cy="17.8" r="1.15" fill="currentColor" stroke="none"/></svg></button>
+  <button id="btnCov" title="Navigation — the exhibit's pages" aria-label="Navigation — the exhibit's pages" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <button id="btnPlay" type="button" aria-pressed="false" title="Play the whole evolution, beat by beat — its own system: it steps the time, the depth, the scope, and the camera" aria-label="Play the evolution"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
 </div>
 <div id="depthFly" hidden role="group" aria-label="Depth — how far into the canon you are looking">
@@ -127,6 +141,10 @@ a.famrow{text-decoration:none}
     <span class="dlab">3</span>
   </div>
 </div>
+<aside id="sidenav" hidden aria-label="Navigation">
+  <div class="snhead"><span class="sntitle">NAVIGATION</span><button id="snClose" type="button" aria-label="Close navigation">×</button></div>
+  <nav id="snLinks"></nav>
+</aside>
 <nav id="crumbs" aria-label="Ancestry — go back up to a prior node" hidden></nav>
 <div class="legend" aria-hidden="true">
   <span><i class="dot" style="background:var(--gold)"></i>VERSE</span>
@@ -141,13 +159,6 @@ a.famrow{text-decoration:none}
 <div class="hint" id="hint">tap an anchor to expand — the map remaps · tap a node to delve</div>
 
 <div id="timebar">
-  <div id="beatrow" hidden>
-    <span class="timeEnd">First beat</span>
-    <input id="beatSlider" type="range" min="0" max="49" step="1" value="0" aria-label="Playhead — move back and forth along the beats of the evolution">
-    <span id="beatCaption" aria-live="polite"></span>
-    <button id="btnBeatClose" type="button" aria-label="End the play session">✕</button>
-    <span class="timeEnd">Last beat</span>
-  </div>
   <div id="timerow">
     <span class="timeEnd">The Greater Canon</span>
     <input id="timeSlider" type="range" min="0" max="7" step="1" value="7" aria-label="Canon time — from the Greater Canon to the Complete Canon">
@@ -155,6 +166,13 @@ a.famrow{text-decoration:none}
     <span class="timeEnd">The Complete Canon</span>
   </div>
 </div>
+  <div id="beatrow" hidden>
+    <span class="timeEnd">First beat</span>
+    <input id="beatSlider" type="range" min="0" max="49" step="1" value="0" aria-label="Playhead — move back and forth along the beats of the evolution">
+    <span id="beatCaption" aria-live="polite"></span>
+    <button id="btnBeatClose" type="button" aria-label="End the play session">✕</button>
+    <span class="timeEnd">Last beat</span>
+  </div>
 
 <aside id="detail" aria-live="polite" hidden><div id="detailBody"></div></aside>
 
@@ -1486,7 +1504,7 @@ function tapNode(n){
   openDetail(n);
 }
 let pointers=new Map(),downPos=null,moved=false,lastPinch=0;
-cv.addEventListener("pointerdown",e=>{if(depthFlyOpen)setDepthFly(false);cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});downPos={x:e.clientX,y:e.clientY};moved=false});
+cv.addEventListener("pointerdown",e=>{if(navOpen)setNav(false);if(depthFlyOpen)setDepthFly(false);cv.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});downPos={x:e.clientX,y:e.clientY};moved=false});
 cv.addEventListener("pointermove",e=>{
   if(!pointers.has(e.pointerId)){if(e.pointerType==="mouse"){hovered=hit(e.clientX,e.clientY);cv.style.cursor=hovered?"pointer":"grab"}return}
   const prev=pointers.get(e.pointerId);const dx=e.clientX-prev.x,dy=e.clientY-prev.y;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
@@ -1500,7 +1518,7 @@ function endPointer(e){pointers.delete(e.pointerId);if(pointers.size<2)lastPinch
   if(!moved)tapNode(hit(e.clientX,e.clientY))}
 cv.addEventListener("pointerup",endPointer);cv.addEventListener("pointercancel",endPointer);
 cv.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.08:.93;const nk=Math.max(.3,Math.min(3,view.k*f));const s=nk/view.k;view.x=e.clientX-(e.clientX-view.x)*s;view.y=e.clientY-(e.clientY-view.y)*s;view.k=nk;viewT.x=view.x;viewT.y=view.y;viewT.k=view.k},{passive:false});
-addEventListener("keydown",e=>{if(e.key==="Escape"){if(depthFlyOpen){setDepthFly(false);return}if(sessionView!==null){leaveSession()}else if(selected)closeDetail();focusId=null;deepId=null;solve()}});
+addEventListener("keydown",e=>{if(e.key==="Escape"){if(navOpen){setNav(false);return}if(depthFlyOpen){setDepthFly(false);return}if(sessionView!==null){leaveSession()}else if(selected)closeDetail();focusId=null;deepId=null;solve()}});
 document.getElementById("btnLabels").onclick=()=>{showLabels=!showLabels};
 document.getElementById("btnReset").onclick=()=>{expanded=null;focusId=null;deepId=null;if(sessionView!==null)leaveSession();else closeDetail()};
 document.getElementById("btnAll").onclick=()=>{fitView()};
@@ -1834,7 +1852,8 @@ async function playLoop(){const run=play.run;
     if(!await waitMs(({micro:480,standard:850,stage:1500,monument:4200}[BEATS[play.idx].kind]||900),run)||!play.playing)break;
     if(play.skipAdvance)play.skipAdvance=false;else play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
-  else if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false")}}
+  else if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}}
+function timeLock(){const locked=play.live&&play.playing;timeSliderEl.disabled=locked;document.getElementById("timerow").classList.toggle("locked",locked)}
 function startPlay(){
   refreshPlayList();
   if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
@@ -1842,14 +1861,14 @@ function startPlay(){
     expanded=null;focusId=null;deepId=null;if(selected)closeDetail()}
   if(play.idx>=BEATS.length)play.idx=0;
   play.playing=true;play.run++;
-  setPlayIcon("pause");btnPlayEl.setAttribute("aria-pressed","true");
+  setPlayIcon("pause");btnPlayEl.setAttribute("aria-pressed","true");timeLock();
   playLoop()}
 function pausePlay(){if(!play.playing)return;play.playing=false;play.run++;clearFlows();
-  setPlayIcon("resume");btnPlayEl.setAttribute("aria-pressed","false")}
+  setPlayIcon("resume");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}
 function endPlaySession(){play.playing=false;play.live=false;window.__playLive=false;window.__playFloor=0;play.run++;clearFlows();halos=[];evCur=null;
   if(play.saved){timeIdx=play.saved.timeIdx;sessionView=play.saved.sessionView;progStage=play.saved.progStage;expanded=play.saved.expanded;focusId=play.saved.focusId;deepId=play.saved.deepId;play.saved=null}
   applyTime();beatRowEl.hidden=true;syncTimeh();
-  setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false")}
+  setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}
 window.__playPause=pausePlay;
 btnPlayEl.onclick=()=>{play.playing?pausePlay():startPlay()};
 document.getElementById("btnBeatClose").onclick=()=>{endPlaySession()};
@@ -1860,9 +1879,24 @@ beatSliderEl.addEventListener("change",function(){applyBeat(+beatSliderEl.value,
 cv.addEventListener("pointerdown",()=>{if(play.playing)pausePlay()});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&play.playing)pausePlay()});
 const btnCovEl=document.getElementById("btnCov");
-if(window.__SESSION){btnCovEl.title="This Covening — its record";btnCovEl.setAttribute("aria-label","This Covening — its record");btnCovEl.onclick=function(){openDetail(sessionNode(window.__SESSION))}}
-else btnCovEl.onclick=function(){openDetail({id:"covindex",type:"covindex",title:"The Covenings — Six Graphs"})};
-if(window.__SESSION){document.body.classList.add("sessionpage");document.querySelector(".mark").innerHTML="<b>Θ</b> &nbsp;THEOVIRALOGY<span class=\"marksub\"> — SESSION "+window.__SESSION+" · ITS OWN GRAPH</span>";const _P=PROG[window.__SESSION];sessionView=window.__SESSION;timeIdx=window.__SESSION;progStage=_P.reached!==undefined?_P.reached:_P.stages.length-1;applyTime()}
+const snEl=document.getElementById("sidenav");
+function buildNav(){const base=window.__SESSION?"../":"";const subs={1:"the Scripture, read ten ways",2:"the Banner notes, debated",3:"the reference page, rebuilt to the Lesser Canon's spec",4:"her design words, gathered into law",5:"this graph, judged by its own council",6:"the Studio, judged — the unified plan filed"};let h="";
+  const row=(href,label,sub,cur)=>cur?'<span class="sncur" aria-current="page">'+label+(sub?'<span class="snsub">'+sub+'</span>':"")+"</span>":'<a href="'+href+'">'+label+(sub?'<span class="snsub">'+sub+'</span>':"")+"</a>";
+  h+=row(base+"../","The exhibit's front page","the reference page — the First Convening, bound",false);
+  h+=row(base+"./","The main graph","the whole canon, growing through time",!window.__SESSION);
+  h+='<div class="snsep"></div>';
+  for(let s=1;s<=6;s++)h+=row(base+"session-"+s+"/","Session "+s+" — its own graph",subs[s],window.__SESSION===s);
+  h+='<div class="snsep"></div>';
+  h+=row(base+"../covenings/","The proceedings","every Covening's record, in full",false);
+  if(window.__SESSION)h+='<button type="button" class="snrow" id="snRecord">This Covening’s record<span class="snsub">the session card — its stages and its output</span></button>';
+  document.getElementById("snLinks").innerHTML=h;
+  const rec=document.getElementById("snRecord");if(rec)rec.onclick=function(){setNav(false);openDetail(sessionNode(window.__SESSION))}}
+let navOpen=false;
+function setNav(open){navOpen=open;snEl.hidden=!open;btnCovEl.setAttribute("aria-expanded",String(open))}
+buildNav();
+btnCovEl.onclick=function(){setNav(!navOpen)};
+document.getElementById("snClose").onclick=function(){setNav(false)};
+if(window.__SESSION){document.body.classList.add("sessionpage");document.querySelector(".mark").innerHTML="<b>Θ</b> &nbsp;<span class=\"mname\">THEOVIRALOGY</span><span class=\"marksub\"> — SESSION "+window.__SESSION+" · ITS OWN GRAPH</span>";const _P=PROG[window.__SESSION];sessionView=window.__SESSION;timeIdx=window.__SESSION;progStage=_P.reached!==undefined?_P.reached:_P.stages.length-1;applyTime()}
 
 /* ============ INIT & PROBE API ============
    __graph exists so the page can be verified the way it is used: every
