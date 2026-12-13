@@ -55,6 +55,15 @@ a.famrow{text-decoration:none}
 #detail dt{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;color:var(--dim);padding-top:3px}
 #detail dd{margin:0;font-family:Georgia,serif;font-size:14.5px;line-height:1.55}
 #closeBtn{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:transparent;color:#fff;cursor:pointer;font-size:18px;line-height:1}
+#btnPlay{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;background:transparent;border:1px solid rgba(183,166,232,.5);color:#cfc4f5;border-radius:999px;padding:9px 14px;cursor:pointer;white-space:nowrap;flex:none}
+#btnPlay:hover{background:rgba(183,166,232,.12)}
+#beatrow{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;margin-bottom:8px}
+#beatrow[hidden]{display:none}
+#beatCaption{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.5;overflow-wrap:break-word}
+#beatCaption b{color:#cfc4f5;font-weight:400;display:block;line-height:1.5;overflow-wrap:break-word}
+#beatSlider{flex:2 1 200px;accent-color:#b7a6e8;height:34px;cursor:pointer;min-width:120px}
+#btnBeatClose{background:transparent;border:1px solid rgba(255,255,255,.18);color:var(--dim);width:30px;height:30px;border-radius:50%;cursor:pointer;flex:none;font-size:13px}
+@media(max-width:600px){#beatCaption{font-size:11px;flex:1 1 100%;order:2}#beatSlider{flex:1 1 100%;order:1;height:36px;min-width:0}}
 #depthrow{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;margin-bottom:8px}
 #depthrow[hidden],#timerow[hidden]{display:none}
 #depthReadout{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.5;overflow-wrap:break-word}
@@ -106,6 +115,13 @@ a.famrow{text-decoration:none}
 <div class="hint" id="hint">tap an anchor to expand — the map remaps · tap a node to delve</div>
 
 <div id="timebar">
+  <div id="beatrow" hidden>
+    <span class="timeEnd">First beat</span>
+    <input id="beatSlider" type="range" min="0" max="49" step="1" value="0" aria-label="Playhead — move back and forth along the beats of the evolution">
+    <span id="beatCaption" aria-live="polite"></span>
+    <button id="btnBeatClose" type="button" aria-label="End the play session">✕</button>
+    <span class="timeEnd">Last beat</span>
+  </div>
   <div id="depthrow" hidden>
     <span class="timeEnd">The Glance</span>
     <input id="depthSlider" type="range" min="0" max="3" step="1" value="1" aria-label="Depth — how far into the canon you are looking, from the glance to the record">
@@ -114,6 +130,7 @@ a.famrow{text-decoration:none}
   </div>
   <div id="timerow">
     <span class="timeEnd">The Greater Canon</span>
+    <button id="btnPlay" type="button" aria-pressed="false" title="Play the whole evolution, beat by beat">▶ Play the evolution</button>
     <input id="timeSlider" type="range" min="0" max="7" step="1" value="7" aria-label="Canon time — from the Greater Canon to the Complete Canon">
     <span id="timeReadout" aria-live="polite"></span>
     <span class="timeEnd">The Complete Canon</span>
@@ -625,6 +642,11 @@ function visibleRoles(ignoreTime){
   const pass=id=>ignoreTime||timeVis(id);
   (ignoreTime?FAMILY:ROOTS).forEach(a=>vis.set(a.id,"anchor"));
   if(expanded)byId[expanded].children.forEach(id=>{if(pass(id))vis.set(id,"child")});
+  if(expanded&&depthOn()&&depthIdx>=2)NODES.forEach(p=>{if(p.type==="position"&&byId[expanded].children.indexOf(p.crux)>=0&&pass(p.id)&&!vis.has(p.id))vis.set(p.id,"delve")});
+  /* the depth ceiling inside a selected scope: at depth 2 the family's
+     delve content — each crux's positions — stands in the family map,
+     ringing its crux at scoped size; below depth 2 it stays at delve
+     depth, reached by focusing the crux itself. */
   if(expanded==="A-GC")NODES.forEach(r=>{if(r.type==="relation"&&!vis.has(r.id)&&pass(r.id)&&(ignoreTime||amendedApplied(r)))vis.set(r.id,"child")});
   /* the relations stand in the canon's expansion only from Session 5's
      stop on: Session 5 promoted them one layer (their tAmended stamp).
@@ -726,6 +748,7 @@ function labelLines(n){
     return[{t:n.label||"",f:FS.label}];
   }
   if(n.type==="anchor")return n.receded?((VW<430&&panelTopY>0)?[]:[{t:n.label,f:VW<430?12:FS.al}]):(((regionBot()-regionTop())<430)?[{t:n.label,f:FS.al}]:[{t:n.label,f:FS.al},{t:n.sub,f:FS.as}]);
+  if(n.type==="position"&&expanded&&!focusId&&depthOn()&&depthIdx===2)return[{t:n.n+"/10",f:FS.pos}];
   if(n.type==="position"){if(depthOn()&&depthIdx>=3)return[{t:n.label,f:FS.pos},{t:n.n+"/10 · "+(byId[n.crux].title||"").split(" — ")[0],f:FS.as}];return[{t:n.label+" · "+n.n+"/10",f:FS.pos}]}
   if(n.type==="relation"){const L=[{t:n.label,f:FS.rel}];if(depthOn()&&depthIdx>=3){const sp=[...relAdj[n.id]].filter(x=>byId[x]&&byId[x].type==="verse").map(x=>byId[x].glyph);if(sp.length)L.push({t:sp.join(" · "),f:FS.as})}return L}
   const L=[{t:n.label||"",f:FS.label}]; if(n.sub&&!(VW<430&&panelTopY>0))L.push({t:n.sub,f:FS.tally}); return L;
@@ -785,7 +808,6 @@ function solve(){
   curKey=key;
   if(hit){
     shedLevel=hit.shed||0;
-    if(expanded&&focusId&&deepId===focusId){const F=byId[expanded];if(F)F.children.forEach(id=>{if(id!==focusId)byId[id].ghost=true})}
     ALL.forEach(n=>{
       const p=hit.P[n.id];
       if(p){ if(n.ca<.02){const ja=ALL.indexOf(n)*2.39996; n.cx=p[0]+Math.cos(ja)*9; n.cy=p[1]+Math.sin(ja)*9; n.cr=p[2]; n._hold=(!REDUCED&&(expanded||focusId))?24:0}
@@ -817,10 +839,11 @@ function solve(){
       Object.keys(byCrux).forEach(cid=>{const c=P[cid];if(c)ringOf(c.x,c.y,byCrux[cid],42,10)});
     }
   }else{
-    const corners=[[.085,.06],[.915,.06],[.085,.95],[.915,.95]]; let ci=0;
-    /* corners are dealt in the FAMILY's fixed order, never in the current
-       time stop's root order — a receded anchor keeps its corner at every stop */
-    FAMILY.forEach(a=>{if(a.id!==expanded){const c=corners[ci++%4];put(a.id,c[0]*VW,RT+c[1]*RH,focusId?15:19,c[1]<.5?"below":"above",focusId?.45:.55)}});
+    /* the rescope (the Author's correction): in a selected scope the other
+       anchors are NOT receded to corners — previous areas fall away, and
+       the ancestors that remain are the selection's own (the expanded
+       anchor at the fan's head, the focused node's family anchor above
+       its ring) plus the ancestry navbar. Nothing else is placed. */
     const F=byId[expanded], fullKids=(F.id==="A-GC"?GC_SEQ:F.children), kids=fullKids.filter(id=>vis.get(id)==="child"||vis.get(id)==="focus");
     if(focusId&&vis.get(focusId)==="focus"){
       put(expanded,cx,RT+RH*.06,NARROW?22:26,"below",.85);
@@ -846,13 +869,9 @@ function solve(){
         const x=cx+Math.cos(a)*RX,y=FCY+Math.sin(a)*RY;
         const dir=Math.abs(Math.cos(a))>Math.abs(Math.sin(a))?(Math.cos(a)<0?"left":"right"):(Math.sin(a)<0?"above":"below");
         put(id,x,y,baseR(n)*(fullDv.length>=7?.85:.92),dir,.96)});
-      const fullSibs=fullKids.filter(id=>id!==focusId), sibs=kids.filter(id=>id!==focusId);
-      if(deepId===focusId)sibs.forEach(id=>byId[id].ghost=true); /* in the debate layer the siblings are backdrop — shapes, no label boxes */
-      const RsX=RX+Math.min(VW,RH)*.17,RsY=RY+Math.min(VW,RH)*.17;
-      sibs.forEach((id)=>{const n=byId[id];const i=fullSibs.indexOf(id);const a=-Math.PI/2+(i+.5)*(Math.PI*2/Math.max(fullSibs.length,1));
-        const x=cx+Math.cos(a)*RsX,y=FCY+Math.sin(a)*RsY;
-        const dir=Math.abs(Math.cos(a))>Math.abs(Math.sin(a))?(Math.cos(a)<0?"left":"right"):(Math.sin(a)<0?"above":"below");
-        put(id,x,y,baseR(n)*.72,dir,.6)});
+      /* the selection's siblings fall away with the rest of the previous
+         area (the rescope): the ring is the map; the family is reached
+         through the navbar, not kept as a backdrop. */
     }else{
       put(expanded,cx,RT+RH*.10,NARROW?21:35,"below",1);
       /* the fan's grid is dealt from the FULL family (complete canon), so a
@@ -904,6 +923,11 @@ function solve(){
         }
       }
     }
+  }
+  if(expanded&&!focusId&&depthOn()&&depthIdx>=2){
+    const byCruxP={};NODES.forEach(p=>{if(p.type==="position"&&vis.get(p.id)==="delve")(byCruxP[p.crux]=byCruxP[p.crux]||[]).push(p.id)});
+    Object.keys(byCruxP).forEach(cid=>{const c=P[cid];if(!c)return;const mem=byCruxP[cid];const R=Math.max(42,mem.length*9.5);
+      mem.forEach((id,i)=>{const n=byId[id];const ang=-Math.PI/2+i*(Math.PI*2/mem.length);put(id,c.x+Math.cos(ang)*R,c.y+Math.sin(ang)*R,baseR(n)*sizeF(n),"below",.96)})});
   }
   /* relaxation — label boxes are obstacles; deterministic order & count.
      Label metrics are measured ONCE per solve (text measurement was the
@@ -1233,6 +1257,27 @@ function draw(){
       ctx.fillText(e.label,(a.cx+b.cx)/2,(a.cy+b.cy)/2-6);ctx.shadowBlur=0}
   });
   ctx.globalAlpha=1;
+  /* transfer flows — weather, not geography: during playback, pulses ride
+     the record's transfers and leave nothing behind: no edge is added, no
+     alpha changed, no node moved. A pulse fades in at its source, travels
+     under an ease, and lands with a bloom that decays — flows, not
+     flashes; its whole life is longer than a second. */
+  if(typeof flows!=="undefined"&&flows.length){const nowP=performance.now();
+    for(const f of flows){const A=byId[f.a],B=byId[f.b];if(!A||!B||A.ca<.05||B.ca<.05)continue;
+      const p=(nowP-f.t0)/f.dur;if(p<0||p>1)continue;
+      const e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+      const mx=(A.cx+B.cx)/2,my=(A.cy+B.cy)/2;let cxp=mx,cyp=my;
+      if(f.arc){const dx=B.cx-A.cx,dy=B.cy-A.cy,L=Math.hypot(dx,dy)||1;cxp=mx-dy/L*L*.14;cyp=my+dx/L*L*.14}
+      const q=t=>{const u=1-t;return[u*u*A.cx+2*u*t*cxp+t*t*B.cx,u*u*A.cy+2*u*t*cyp+t*t*B.cy]};
+      const env=Math.sin(Math.PI*p), h=q(e), t1=q(Math.max(0,e-.13)), t2=q(Math.max(0,e-.27));
+      ctx.globalAlpha=.16*env;ctx.strokeStyle=f.col;ctx.lineWidth=9/view.k;ctx.beginPath();ctx.moveTo(t2[0],t2[1]);ctx.lineTo(h[0],h[1]);ctx.stroke();
+      ctx.globalAlpha=.38*env;ctx.lineWidth=4.5/view.k;ctx.beginPath();ctx.moveTo(t2[0],t2[1]);ctx.lineTo(t1[0],t1[1]);ctx.stroke();
+      ctx.globalAlpha=.92*env;ctx.lineWidth=2.2/view.k;ctx.beginPath();ctx.moveTo(t1[0],t1[1]);ctx.lineTo(h[0],h[1]);ctx.stroke();
+      ctx.globalAlpha=.98*env;ctx.fillStyle=f.col;ctx.beginPath();ctx.arc(h[0],h[1],3.8/view.k,0,7);ctx.fill();
+      if(p<.18){ctx.globalAlpha=(1-p/.18)*.5;ctx.beginPath();ctx.arc(A.cx,A.cy,A.cr+3,0,7);ctx.strokeStyle=f.col;ctx.lineWidth=1.4/view.k;ctx.stroke()}
+      if(p>.85){ctx.globalAlpha=(p-.85)/.15*.45;ctx.beginPath();ctx.arc(B.cx,B.cy,B.cr+4,0,7);ctx.strokeStyle=f.col;ctx.lineWidth=1.4/view.k;ctx.stroke()}
+    }
+    ctx.globalAlpha=1}
   ALL.forEach(n=>{
     if(n.ca<.02)return;
     const isSel=selected&&selected.id===n.id, isHov=hovered&&hovered.id===n.id;
@@ -1452,6 +1497,7 @@ function enterSession(s){sessionView=s;timeIdx=s;const P=PROG[s];progStage=P.rea
 function leaveSession(){if(window.__SESSION){location.href="../";return}sessionView=null;progStage=0;if(selected&&selected.type==="session")closeDetail();applyTime()}
 function selectSession(s){enterSession(s)}
 timeSliderEl.addEventListener("input",function(){
+  if(window.__playPause)window.__playPause(); /* grabbing the time axis pauses the driver — the visitor's hand always wins */
   if(sessionView!==null){progStage=+timeSliderEl.value;applyTime();if(selected&&selected.type==="session")openDetail(sessionNode(sessionView))}
   else{timeIdx=+timeSliderEl.value;applyTime()} /* the canon axis is pure
        time travel: each stop shows the graph as that Covening left it.
@@ -1470,9 +1516,115 @@ const btnTimeEl=document.getElementById("btnTime"), btnDepthEl=document.getEleme
 function updateDepthUI(){depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[depthIdx].full)+"</b>";syncTimeh()}
 function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";depthRowEl.hidden=!depthOnFlag;document.getElementById("timebar").style.display=(timeRowEl.hidden&&depthRowEl.hidden)?"none":"";syncTimeh()}
 depthSliderEl.addEventListener("input",function(){depthIdx=+depthSliderEl.value;updateDepthUI();solve()});
-btnTimeEl.onclick=function(){const on=btnTimeEl.getAttribute("aria-pressed")!=="true";btnTimeEl.setAttribute("aria-pressed",String(on));btnTimeEl.classList.toggle("on",on);syncBarRows();solve()};
+btnTimeEl.onclick=function(){if(window.__playPause)window.__playPause();const on=btnTimeEl.getAttribute("aria-pressed")!=="true";btnTimeEl.setAttribute("aria-pressed",String(on));btnTimeEl.classList.toggle("on",on);syncBarRows();solve()};
 btnDepthEl.onclick=function(){depthOnFlag=!depthOnFlag;btnDepthEl.setAttribute("aria-pressed",String(depthOnFlag));btnDepthEl.classList.toggle("on",depthOnFlag);syncBarRows();updateDepthUI();solve()};
 updateDepthUI();
+
+/* ============ PLAY — the evolution, beat by beat =====================
+   A driver over the same state machine the hand uses: the beat list is
+   generated from the record (canon stops; at each Covening's stop, that
+   Covening's stages in their own order; unreached stages excluded — they
+   didn't happen). Dwell is SETTLE-GATED: a beat's clock opens only when
+   the map has actually arrived (every visible node within the page's own
+   arrival tolerance, sustained), with a hard cap — fixed-interval
+   stepping would cut transitions mid-flight. Any manual input on the
+   time axis or the map pauses instantly; the depth axis is configuration
+   and stays live. The playhead scrubs both ways: every beat's state is
+   recomputable, so a scrub lands its beat fully rendered. */
+const BEATS=[];
+if(window.__SESSION){const P=PROG[window.__SESSION];const last=P.reached!==undefined?P.reached:P.stages.length-1;
+  for(let s=0;s<=last;s++)BEATS.push({kind:"stage",sess:window.__SESSION,stage:s,label:"Session "+window.__SESSION+" · "+P.stages[s]})}
+else{for(let i=0;i<EVENTS.length;i++){BEATS.push({kind:"canon",time:i,label:EVENTS[i].full});
+  if(i>=1&&i<=6){const P=PROG[i];const last=P.reached!==undefined?P.reached:P.stages.length-1;
+    for(let s=0;s<=last;s++)BEATS.push({kind:"stage",sess:i,stage:s,label:"Session "+i+" · "+P.stages[s]})}}}
+const play={live:false,playing:false,idx:0,run:0};
+const btnPlayEl=document.getElementById("btnPlay"), beatRowEl=document.getElementById("beatrow"), beatSliderEl=document.getElementById("beatSlider"), beatCaptionEl=document.getElementById("beatCaption");
+beatSliderEl.max=BEATS.length-1;
+/* ---- transfer flows: derived from the proceedings, never invented ---- */
+let flows=[];
+const SESS_SRC={1:"A-GC",2:"L0",3:"L0",4:"Lsub",5:"A-GC",6:"S6"};
+function sectsAll(){return NODES.filter(n=>n.type==="sect").map(n=>n.id)}
+function flowsForBeat(b){
+  const F=[];const push=(a,c,arc)=>{if(a&&c&&a!==c&&byId[a]&&byId[c])F.push({a:a,b:c,arc:!!arc})};
+  if(b.kind==="canon"){const i=b.time;if(i>0){
+    NODES.forEach(n=>{if(n.tIntro===i)push(parentOf[n.id],n.id)});
+    NODES.forEach(n=>{if(n.tAmended===i)push(parentOf[n.id],n.id)})}
+    return F}
+  const s=b.sess,k=b.stage,P=PROG[s],src=SESS_SRC[s];
+  const xo={2:"s-parse",3:"s-first",4:"s-relay",5:"s-editors",6:"s-later",7:"s-letter",8:"s-raw",9:"s-spirit",10:"s-beats",11:"s-audience"};
+  if(s===6&&xo[k]){sectsAll().forEach(id=>{if(id!==xo[k])push(xo[k],id,true)});return F}
+  if(s===6&&k===12){sectsAll().forEach(id=>{if(id!=="s-parse")push("s-parse",id,true)});return F}
+  if(s===6&&k===13){push("s-editors","s-relay",true);return F}
+  if(k===0){sectsAll().forEach(id=>push(src,id));return F}
+  if(k===P.arb){sectsAll().forEach(id=>push(id,"office"));
+    NODES.filter(n=>n.type==="crux"||n.type==="lcrux").forEach(n=>push(n.id,"office"));
+    NODES.forEach(n=>{if(n.tAmended===s||(n.tIntro===s&&n.aStage!==undefined&&n.aStage===k))push("office",n.id)});
+    return F}
+  if(/Debate|Discussion/.test(P.stages[k])){sectsAll().forEach(id=>push(id,src));return F}
+  if(k===P.stages.length-1){
+    NODES.forEach(n=>{if(n.tIntro===s&&iStageOf(n)===k)push(src,n.id)});
+    if(s===6)push("S6","S6plan"); if(s===2)push("L0","L1623"); if(s===5)NODES.forEach(n=>{if(n.tAmended===5)push("A-GC",n.id)});
+    if(!F.length)push(src,"office");
+    return F}
+  NODES.forEach(n=>{if(n.tIntro===s&&iStageOf(n)===k){
+    if(n.type==="position")(n.sects||[]).forEach(id=>push(id,n.id));
+    else if(n.type==="relation")[...relAdj[n.id]].forEach(v=>push(v,n.id));
+    else push(src,n.id)}});
+  if(s===5&&(k===3))NODES.forEach(n=>{if(n.tAmended===5)push("A-GC",n.id)});
+  if(s===1&&k===2)EDGES.forEach(e=>{if(e.kind==="rebuttal"&&e.tIntro===1)push(e.a,e.b)});
+  return F}
+function launchFlows(list){
+  const D=depthOn()?depthIdx:1;
+  /* unconfigured depth (the toggle off) plays at the default step's
+     detail — families and headline flows; depth 0 configured (toggle on,
+     slider at The Glance) plays the map alone, no flows. */
+  if(D===0||!list.length){flows=[];return}
+  const now=performance.now();
+  flows=list.filter(f=>D>=2||(depthClass(byId[f.a])<=1&&depthClass(byId[f.b])<=1))
+    .map((f,i)=>{const A=byId[f.a],B=byId[f.b];const d=Math.hypot((B.tx||0)-(A.tx||0),(B.ty||0)-(A.ty||0));
+      return{a:f.a,b:f.b,arc:f.arc,t0:now+i*110,dur:Math.max(950,Math.min(1750,d*2.4)),col:nodeColor(A)}});
+}
+function clearFlows(){flows=[]}
+/* ---- the driver ---- */
+function applyBeat(i,withFlows){
+  const b=BEATS[i];if(!b)return;play.idx=i;clearFlows();
+  if(b.kind==="canon"){sessionView=null;progStage=0;timeIdx=b.time;applyTime()}
+  else{sessionView=b.sess;timeIdx=b.sess;progStage=b.stage;applyTime()}
+  beatSliderEl.value=i;
+  beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(b.label)+"</b>";
+  if(withFlows)launchFlows(flowsForBeat(b));
+}
+function mapSettled(){for(const n of ALL){if(n.ca<=.05&&n.ta<=.05)continue;if(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5||Math.abs(n.ca-n.ta)>.02)return false}return true}
+function waitSettle(run){return new Promise(res=>{let quiet=0;const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);if(mapSettled()){if(++quiet>=18)return res(true)}else quiet=0;if(performance.now()-t0>6000)return res(true);requestAnimationFrame(chk)};chk()})}
+function waitMs(ms,run){return new Promise(res=>{const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);if(performance.now()-t0>=ms)return res(true);requestAnimationFrame(chk)};requestAnimationFrame(chk)})}
+async function playLoop(){const run=play.run;
+  while(play.playing&&play.idx<BEATS.length){
+    applyBeat(play.idx,true);
+    if(!await waitSettle(run)||!play.playing)break;
+    if(!await waitMs(BEATS[play.idx].kind==="canon"?2800:2200,run)||!play.playing)break;
+    play.idx++}
+  if(play.playing&&play.idx>=BEATS.length)endPlaySession();
+  else if(play.playing){play.playing=false;btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}}
+function startPlay(){
+  if(!play.live){play.live=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
+    expanded=null;focusId=null;deepId=null;if(selected)closeDetail()}
+  if(play.idx>=BEATS.length)play.idx=0;
+  play.playing=true;play.run++;
+  btnPlayEl.textContent="⏸ Pause";btnPlayEl.setAttribute("aria-pressed","true");
+  playLoop()}
+function pausePlay(){if(!play.playing)return;play.playing=false;play.run++;clearFlows();
+  btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}
+function endPlaySession(){play.playing=false;play.live=false;play.run++;clearFlows();beatRowEl.hidden=true;syncTimeh();
+  btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}
+window.__playPause=pausePlay;
+btnPlayEl.onclick=()=>{play.playing?pausePlay():startPlay()};
+document.getElementById("btnBeatClose").onclick=()=>{endPlaySession()};
+beatSliderEl.addEventListener("input",function(){if(play.playing)pausePlay();
+  if(!play.live){play.live=true;beatRowEl.hidden=false;syncTimeh()}
+  applyBeat(+beatSliderEl.value,false)});
+beatSliderEl.addEventListener("change",function(){applyBeat(+beatSliderEl.value,true)});
+cv.addEventListener("pointerdown",()=>{if(play.playing)pausePlay()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&play.playing)pausePlay()});
 const btnCovEl=document.getElementById("btnCov");
 if(window.__SESSION){btnCovEl.textContent="SESSION "+window.__SESSION;btnCovEl.setAttribute("aria-label","This Covening — its record");btnCovEl.onclick=function(){openDetail(sessionNode(window.__SESSION))}}
 else btnCovEl.onclick=function(){openDetail({id:"covindex",type:"covindex",title:"The Covenings — Six Graphs"})};
@@ -1491,6 +1643,8 @@ window.__graph={
   settle:function(){ALL.forEach(n=>{n.cx=n.tx;n.cy=n.ty;n.cr=n.tr;n.ca=n.ta});EDGES.forEach(e=>{e._a=edgeOn(e)})},
   tick:function(n){for(let i=0;i<(n||1);i++)draw()},
   frameBoxes:function(){return ALL.filter(n=>n.ca>(n.type==="anchor"?.4:.72)).map(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})},
+  playState:function(){return{live:play.live,playing:play.playing,idx:play.idx,beats:BEATS.length,flows:flows.length,beat:BEATS[play.idx]?BEATS[play.idx].label:null}},
+  playTo:function(i){if(!play.live){play.live=true;beatRowEl.hidden=false;syncTimeh()}if(play.playing)pausePlay();applyBeat(Math.max(0,Math.min(BEATS.length-1,i|0)),true)},
   setDepth:function(i){if(!depthOnFlag){depthOnFlag=true;btnDepthEl.setAttribute("aria-pressed","true");btnDepthEl.classList.add("on");syncBarRows()}depthIdx=Math.max(0,Math.min(3,i|0));depthSliderEl.value=depthIdx;updateDepthUI();solve()},
   depthState:function(){return{depthOn:depthOnFlag,depthIdx:depthIdx,depthName:DEPTH_STOPS[depthIdx].name}},
   setTime:function(i){sessionView=null;progStage=0;timeIdx=Math.max(0,Math.min(EVENTS.length-1,i|0));applyTime()},
