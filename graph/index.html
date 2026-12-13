@@ -55,9 +55,9 @@ a.famrow{text-decoration:none}
 #detail dt{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;color:var(--dim);padding-top:3px}
 #detail dd{margin:0;font-family:Georgia,serif;font-size:14.5px;line-height:1.55}
 #closeBtn{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:transparent;color:#fff;cursor:pointer;font-size:18px;line-height:1}
-#btnPlay{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;background:transparent;border:1px solid rgba(183,166,232,.5);color:#cfc4f5;border-radius:999px;padding:9px 14px;cursor:pointer;white-space:nowrap;flex:none}
+#btnPlay{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;background:transparent;border:1px solid rgba(183,166,232,.5);color:#cfc4f5;border-radius:999px;padding:9px 14px;cursor:pointer;white-space:nowrap;flex:none;width:auto;height:36px}
 #btnPlay:hover{background:rgba(183,166,232,.12)}
-#beatrow{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;margin-bottom:8px}
+#beatrow{position:fixed;left:0;right:0;bottom:var(--timeh,0px);z-index:8;display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:rgba(10,10,16,.85);backdrop-filter:blur(12px);border-top:1px solid rgba(183,166,232,.25);margin-bottom:0}
 #beatrow[hidden]{display:none}
 #beatCaption{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.5;overflow-wrap:break-word}
 #beatCaption b{color:#cfc4f5;font-weight:400;display:block;line-height:1.5;overflow-wrap:break-word}
@@ -103,6 +103,7 @@ a.famrow{text-decoration:none}
   <button id="btnTime" class="txt on" aria-pressed="true" title="Show or hide the time slider">TIME</button>
   <button id="btnDepth" class="txt" aria-pressed="false" title="Show or hide the depth slider — how far in you are looking">DEPTH</button>
   <button id="btnCov" class="txt" title="The Covenings — each one has its own graph" aria-label="The Covenings — each one has its own graph">COVENINGS</button>
+  <button id="btnPlay" type="button" aria-pressed="false" title="Play the whole evolution, beat by beat — its own system: it steps the time, the depth, the scope, and the camera">▶ PLAY</button>
 </div>
 <nav id="crumbs" aria-label="Ancestry — go back up to a prior node" hidden></nav>
 <div class="legend" aria-hidden="true">
@@ -133,7 +134,6 @@ a.famrow{text-decoration:none}
   </div>
   <div id="timerow">
     <span class="timeEnd">The Greater Canon</span>
-    <button id="btnPlay" type="button" aria-pressed="false" title="Play the whole evolution, beat by beat">▶ Play the evolution</button>
     <input id="timeSlider" type="range" min="0" max="7" step="1" value="7" aria-label="Canon time — from the Greater Canon to the Complete Canon">
     <span id="timeReadout" aria-live="polite"></span>
     <span class="timeEnd">The Complete Canon</span>
@@ -601,6 +601,18 @@ const DEPTH_STOPS=[
  {name:"The Web",full:"Depth 2 · The Web — positions, relations and threads: the argument's full weave"},
  {name:"The Record",full:"Depth 3 · The Record — the apparatus layer: tallies, spans and state on the map"}];
 function depthOn(){return depthOnFlag}
+function depthCap(){
+  /* the effective depth ceiling. Unconfigured (the toggle untouched):
+     no ceiling — the tap-delve and the fans show their full record, as
+     they did before the axis existed. Configured: the slider's step,
+     applied in EVERY scope — rest, fan, focus, deep — not only in the
+     ambient state (the defect the Author's report caught: the focus
+     ring ignored the slider entirely). During playback the play steps
+     the depth axis itself: the cap is the configured step raised to
+     the floor the current beat's subject needs to be visible at all. */
+  if(window.__playLive)return Math.max(depthOnFlag?depthIdx:1,window.__playFloor||0);
+  return depthOnFlag?depthIdx:99;
+}
 function depthClass(n){if(!n)return 9;if(n.type==="anchor")return 0;if(n.type==="position")return 2;if(n.type==="relation")return amendedApplied(n)?1:2;return 1}
 function sizeF(n){const c=depthClass(n);return c===0?1:c===1?.8:.62}
 function delveSet(id){
@@ -647,7 +659,7 @@ function visibleRoles(ignoreTime){
   const pass=id=>ignoreTime||timeVis(id);
   (ignoreTime?FAMILY:ROOTS).forEach(a=>vis.set(a.id,"anchor"));
   if(expanded)byId[expanded].children.forEach(id=>{if(pass(id))vis.set(id,"child")});
-  if(expanded&&depthOn()&&depthIdx>=2)NODES.forEach(p=>{if(p.type==="position"&&byId[expanded].children.indexOf(p.crux)>=0&&pass(p.id)&&!vis.has(p.id))vis.set(p.id,"delve")});
+  if(expanded&&depthCap()>=2)NODES.forEach(p=>{if(p.type==="position"&&byId[expanded].children.indexOf(p.crux)>=0&&pass(p.id)&&!vis.has(p.id))vis.set(p.id,"delve")});
   /* the depth ceiling inside a selected scope: at depth 2 the family's
      delve content — each crux's positions — stands in the family map,
      ringing its crux at scoped size; below depth 2 it stays at delve
@@ -659,19 +671,19 @@ function visibleRoles(ignoreTime){
      surfaced by focusing a verse, never drawn in the expansion before
      their time. Placement (ignoreTime) always uses the complete canon,
      so a verse keeps its station whether or not its relations are lit. */
-  if(focusId){delveSet(focusId).forEach(id=>{if(!vis.has(id)&&pass(id))vis.set(id,"delve")});vis.set(focusId,"focus")}
-  if(deepId){deepSet(deepId).forEach(id=>{if(!vis.has(id)&&pass(id))vis.set(id,"delve")});if(vis.has(deepId))vis.set(deepId,"focus")}
-  if(!expanded&&!focusId&&!deepId&&depthOn()){
+  if(focusId){delveSet(focusId).forEach(id=>{if(!vis.has(id)&&pass(id)&&(ignoreTime||depthClass(byId[id])<=depthCap()))vis.set(id,"delve")});vis.set(focusId,"focus")}
+  if(deepId){deepSet(deepId).forEach(id=>{if(!vis.has(id)&&pass(id)&&(ignoreTime||depthClass(byId[id])<=depthCap()))vis.set(id,"delve")});if(vis.has(deepId))vis.set(deepId,"focus")}
+  if(!expanded&&!focusId&&!deepId&&(depthOnFlag||window.__playLive)){
     /* the ambient depth layer: at rest, every node whose depth class the
        slider admits is lit, as of this time stop. Placement (ignoreTime)
        admits the full membership, so a depth scrub changes only what is
        lit — never where anything sits. The Office needs no special case:
        ejected, it is a child of the Cruxes and lights with that family;
        before Session 4 it rings its own anchor like any child. */
-    FAMILY.forEach(a=>a.children.forEach(id=>{const cn=byId[id];if(cn&&!vis.has(id)&&pass(id)&&(ignoreTime||depthClass(cn)<=depthIdx))vis.set(id,"child")}));
-    if(!vis.has("office")&&pass("office")&&(ignoreTime||depthClass(byId["office"])<=depthIdx))vis.set("office","child");
-    NODES.forEach(r=>{if(r.type==="relation"&&!vis.has(r.id)&&pass(r.id)&&(ignoreTime||depthClass(r)<=depthIdx))vis.set(r.id,"child")});
-    if(ignoreTime||depthIdx>=2)NODES.forEach(p=>{if(p.type==="position"&&!vis.has(p.id)&&pass(p.id))vis.set(p.id,"delve")});
+    FAMILY.forEach(a=>a.children.forEach(id=>{const cn=byId[id];if(cn&&!vis.has(id)&&pass(id)&&(ignoreTime||depthClass(cn)<=depthCap()))vis.set(id,"child")}));
+    if(!vis.has("office")&&pass("office")&&(ignoreTime||depthClass(byId["office"])<=depthCap()))vis.set("office","child");
+    NODES.forEach(r=>{if(r.type==="relation"&&!vis.has(r.id)&&pass(r.id)&&(ignoreTime||depthClass(r)<=depthCap()))vis.set(r.id,"child")});
+    if(ignoreTime||depthCap()>=2)NODES.forEach(p=>{if(p.type==="position"&&!vis.has(p.id)&&pass(p.id))vis.set(p.id,"delve")});
   }
   return vis;
 }
@@ -727,7 +739,7 @@ function applyFS(){const s=VW<430?{al:15,as:10.5,label:11.5,tally:10.5,pos:11,re
    panelTopY is the panel's measured top edge, and the layout re-solves
    into the space above it whenever the panel opens, closes, or resizes. */
 function regionTop(){return 56}
-function timebarH(){const tb=document.getElementById("timebar");return tb?tb.offsetHeight:110}
+function timebarH(){const tb=document.getElementById("timebar");let h=tb?tb.offsetHeight:110;const br=document.getElementById("beatrow");if(br&&!br.hidden)h+=br.offsetHeight;return h}
 function syncTimeh(){const tb=document.getElementById("timebar");if(tb)document.documentElement.style.setProperty("--timeh",tb.offsetHeight+"px")}
 function regionBot(){return panelTopY>0?Math.max(regionTop()+120,panelTopY-10):VH-timebarH()-8}
 const cv=document.getElementById("c"),ctx=cv.getContext("2d");
@@ -746,16 +758,16 @@ function labelLines(n){
       if(n.sub)return[{t:n.label||"",f:FS.label}];
     }
   }
-  if(depthOn()&&!expanded&&!focusId&&n.type==="anchor")return[{t:n.label,f:FS.al}];
-  if(depthOn()&&!expanded&&!focusId&&depthIdx<3&&n.type!=="anchor"){
+  if(depthCap()<99&&!expanded&&!focusId&&n.type==="anchor")return[{t:n.label,f:FS.al}];
+  if(depthCap()<99&&!expanded&&!focusId&&depthCap()<3&&n.type!=="anchor"){
     if(n.type==="position")return[{t:n.label+" · "+n.n+"/10",f:FS.pos}];
     if(n.type==="relation")return[{t:n.label,f:FS.rel}];
     return[{t:n.label||"",f:FS.label}];
   }
   if(n.type==="anchor")return n.receded?((VW<430&&panelTopY>0)?[]:[{t:n.label,f:VW<430?12:FS.al}]):(((regionBot()-regionTop())<430)?[{t:n.label,f:FS.al}]:[{t:n.label,f:FS.al},{t:n.sub,f:FS.as}]);
-  if(n.type==="position"&&expanded&&!focusId&&depthOn()&&depthIdx===2)return[{t:n.n+"/10",f:FS.pos}];
-  if(n.type==="position"){if(depthOn()&&depthIdx>=3)return[{t:n.label,f:FS.pos},{t:n.n+"/10 · "+(byId[n.crux].title||"").split(" — ")[0],f:FS.as}];return[{t:n.label+" · "+n.n+"/10",f:FS.pos}]}
-  if(n.type==="relation"){const L=[{t:n.label,f:FS.rel}];if(depthOn()&&depthIdx>=3){const sp=[...relAdj[n.id]].filter(x=>byId[x]&&byId[x].type==="verse").map(x=>byId[x].glyph);if(sp.length)L.push({t:sp.join(" · "),f:FS.as})}return L}
+  if(n.type==="position"&&expanded&&!focusId&&depthCap()===2)return[{t:n.n+"/10",f:FS.pos}];
+  if(n.type==="position"){if(depthCap()>=3)return[{t:n.label,f:FS.pos},{t:n.n+"/10 · "+(byId[n.crux].title||"").split(" — ")[0],f:FS.as}];return[{t:n.label+" · "+n.n+"/10",f:FS.pos}]}
+  if(n.type==="relation"){const L=[{t:n.label,f:FS.rel}];if(depthCap()>=3){const sp=[...relAdj[n.id]].filter(x=>byId[x]&&byId[x].type==="verse").map(x=>byId[x].glyph);if(sp.length)L.push({t:sp.join(" · "),f:FS.as})}return L}
   const L=[{t:n.label||"",f:FS.label}]; if(n.sub&&!(VW<430&&panelTopY>0))L.push({t:n.sub,f:FS.tally}); return L;
 }
 const _twCache=new Map();
@@ -797,7 +809,7 @@ let curKey=""; /* the state+geometry key of the layout currently on screen —
    ring glyph-only. The ladder changes the STATE, never the tolerance:
    a level is used only when the level above it verifiably cannot settle. */
 let shedLevel=0;
-function layoutKey(){return [expanded||"",focusId||"",deepId||"",VW,VH,MODE,Math.round(panelTopY),timeIdx,sessionView||"",sessionView!==null?effProg():"",depthOnFlag?depthIdx:"off"].join("|")}
+function layoutKey(){return [expanded||"",focusId||"",deepId||"",VW,VH,MODE,Math.round(panelTopY),timeIdx,sessionView||"",sessionView!==null?effProg():"","cap"+depthCap()].join("|")}
 function solve(){
   solveStamp++;
   renderCrumbs();
@@ -808,7 +820,7 @@ function solve(){
   let lastOrdWorst=0,lastSlotPos=null; /* the last attempt's verified order
      violation and its slot template — the fallback's raw material */
   ALL.forEach(n=>{n.receded=(n.type==="anchor"&&!!expanded&&n.id!==expanded);n.ghost=false;
-    const role=vis.get(n.id); n.ring=(role==="delve"); n.sib=(role==="child"&&!!focusId); n.amb=(!expanded&&!focusId&&depthOn()&&(role==="child"||role==="delve"))});
+    const role=vis.get(n.id); n.ring=(role==="delve"); n.sib=(role==="child"&&!!focusId); n.amb=(!expanded&&!focusId&&(depthOnFlag||window.__playLive)&&(role==="child"||role==="delve"))});
   const key=layoutKey(), hit=layoutCache.get(key);
   curKey=key;
   if(hit){
@@ -833,7 +845,7 @@ function solve(){
        keeps the same station at both (station stability across time) */
     const pos=NARROW?{"A-GC":[.30,.16],"A-CRUX":[.70,.39],"A-CH":[.30,.62],"A-LC":[.70,.85],"A-OFF":[.50,.50],"A-CONV":[.5,.48]}:{"A-GC":[.27,.31],"A-CRUX":[.73,.29],"A-CH":[.27,.71],"A-LC":[.73,.69],"A-OFF":[.50,.50],"A-CONV":[.5,.48]};
     FAMILY.forEach(a=>{const q=pos[a.id]||[.5,.5];put(a.id,q[0]*VW,RT+q[1]*RH,31,"below",1)});
-    if(depthOn()&&!focusId){
+    if((depthOnFlag||window.__playLive)&&!focusId){
       /* the ambient depth layout: each family's members ring their anchor,
          dealt from the FULL membership in canonical order, so a depth
          scrub — like a time scrub — changes only what is lit, never where
@@ -929,7 +941,7 @@ function solve(){
       }
     }
   }
-  if(expanded&&!focusId&&depthOn()&&depthIdx>=2){
+  if(expanded&&!focusId&&depthCap()>=2){
     const byCruxP={};NODES.forEach(p=>{if(p.type==="position"&&vis.get(p.id)==="delve")(byCruxP[p.crux]=byCruxP[p.crux]||[]).push(p.id)});
     Object.keys(byCruxP).forEach(cid=>{const c=P[cid];if(!c)return;const mem=byCruxP[cid];const R=Math.max(42,mem.length*9.5);
       mem.forEach((id,i)=>{const n=byId[id];const ang=-Math.PI/2+i*(Math.PI*2/mem.length);put(id,c.x+Math.cos(ang)*R,c.y+Math.sin(ang)*R,baseR(n)*sizeF(n),"below",.96)})});
@@ -1537,7 +1549,7 @@ const btnTimeEl=document.getElementById("btnTime"), btnDepthEl=document.getEleme
 function updateDepthUI(){depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[depthIdx].full)+"</b>";syncTimeh()}
 function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";depthRowEl.hidden=!depthOnFlag;document.getElementById("timebar").style.display=(timeRowEl.hidden&&depthRowEl.hidden)?"none":"";syncTimeh()}
 depthSliderEl.addEventListener("input",function(){depthIdx=+depthSliderEl.value;updateDepthUI();solve()});
-btnTimeEl.onclick=function(){if(window.__playPause)window.__playPause();const on=btnTimeEl.getAttribute("aria-pressed")!=="true";btnTimeEl.setAttribute("aria-pressed",String(on));btnTimeEl.classList.toggle("on",on);syncBarRows();solve()};
+btnTimeEl.onclick=function(){const on=btnTimeEl.getAttribute("aria-pressed")!=="true";btnTimeEl.setAttribute("aria-pressed",String(on));btnTimeEl.classList.toggle("on",on);syncBarRows();solve()};
 btnDepthEl.onclick=function(){depthOnFlag=!depthOnFlag;btnDepthEl.setAttribute("aria-pressed",String(depthOnFlag));btnDepthEl.classList.toggle("on",depthOnFlag);syncBarRows();updateDepthUI();solve()};
 updateDepthUI();
 
@@ -1679,10 +1691,9 @@ beatSliderEl.max=BEATS.length-1;
 /* ---- transfer flows: derived from the proceedings, never invented ---- */
 let flows=[];
 function launchFlows(list){
-  const D=depthOn()?depthIdx:1;
-  /* unconfigured depth (the toggle off) plays at the default step's
-     detail — families and headline flows; depth 0 configured (toggle on,
-     slider at The Glance) plays the map alone, no flows. */
+  const D=window.__playLive?depthCap():(depthOn()?depthIdx:1);
+  /* during playback the depth cap rules (the play steps the axis);
+     outside it, unconfigured depth plays at the default step's detail. */
   if(D===0||!list.length){flows=[];return}
   const now=performance.now();
   flows=list.filter(f=>D>=2||(depthClass(byId[f.a])<=1&&depthClass(byId[f.b])<=1))
@@ -1696,6 +1707,38 @@ function clearFlows(){flows=[]}
    paper files, across the weave on a crossover arc, down into a crux as
    its positions gather — while stage and monument beats hold the wide
    fit: stillness is reserved for the landmarks. */
+function famOf(id){const n=byId[id];if(!n)return null;if(n.type==="anchor")return id;const p=parentOf[id];if(!p)return null;const pn=byId[p];if(pn&&(pn.type==="crux"||pn.type==="lcrux"||pn.type==="llaw"))return parentOf[p]||p;return p}
+function playScope(e){
+  /* the play steps the scope axis as it steps the others: each beat
+     opens onto the area where its work is happening, and the expansion
+     itself is the motion. A beat whose introduced record belongs to
+     one family opens that family — a position's filing focuses its
+     crux, so the ring visibly gathers the position. A beat whose work
+     is the whole council (an arbitration's convergence, a summons)
+     stays on the wide map, and a cross-family event keeps the wide
+     map too: half the actors must never be scoped out of their own
+     event. The floor is the depth the beat's subject needs to exist
+     in the scope at all. */
+  if(e.halo==="office")return{expanded:null,focusId:null,floor:2};
+  const intro=e.intro||[];
+  const iFams=new Set(intro.map(famOf).filter(Boolean));
+  if(iFams.size===1){const F=[...iFams][0];
+    const posN=intro.map(id=>byId[id]).find(n=>n&&n.type==="position");
+    if(posN)return{expanded:F,focusId:posN.crux,floor:2};
+    const relN=intro.map(id=>byId[id]).find(n=>n&&n.type==="relation");
+    return{expanded:F,focusId:null,floor:relN?2:1}}
+  const subj=new Set(intro);(e.flows||[]).forEach(f=>{subj.add(f[0]);subj.add(f[1])});
+  if(subj.has("S6plan")||subj.has("S6x"))return{expanded:"A-LC",focusId:null,floor:1};
+  const fams=new Set([...subj].map(famOf).filter(Boolean));
+  if(fams.size===1){const F=[...fams][0];
+    const poss=[...subj].map(id=>byId[id]).filter(n=>n&&n.type==="position");
+    if(poss.length&&poss.every(p=>p.crux===poss[0].crux))return{expanded:F,focusId:poss[0].crux,floor:2};
+    const hasDelve=[...subj].some(id=>{const n=byId[id];return n&&(n.type==="position"||n.type==="relation")});
+    return{expanded:F,focusId:null,floor:hasDelve?2:1}}
+  if(e.kind==="stage")return{expanded:null,focusId:null,floor:0};
+  if(e.kind==="monument")return{expanded:null,focusId:null,floor:0};
+  return{expanded:null,focusId:null,floor:2};
+}
 function directCamera(e){
   if(e.kind==="monument"||e.kind==="stage")return;
   const ids=new Set();(e.intro||[]).forEach(id=>ids.add(id));(e.flows||[]).forEach(f=>{ids.add(f[0]);ids.add(f[1])});
@@ -1719,6 +1762,7 @@ function directCamera(e){
 function applyBeat(i,withFlows){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
   evCur=i;
+  const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;window.__playFloor=sc.floor;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
   applyTime();
   directCamera(e);
@@ -1738,9 +1782,9 @@ async function playLoop(){const run=play.run;
     if(!await waitMs(({micro:480,standard:850,stage:1500,monument:4200}[BEATS[play.idx].kind]||900),run)||!play.playing)break;
     play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
-  else if(play.playing){play.playing=false;btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}}
+  else if(play.playing){play.playing=false;btnPlayEl.textContent="▶ Play";btnPlayEl.setAttribute("aria-pressed","false")}}
 function startPlay(){
-  if(!play.live){play.live=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
+  if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
     play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};
     expanded=null;focusId=null;deepId=null;if(selected)closeDetail()}
   if(play.idx>=BEATS.length)play.idx=0;
@@ -1748,16 +1792,16 @@ function startPlay(){
   btnPlayEl.textContent="⏸ Pause";btnPlayEl.setAttribute("aria-pressed","true");
   playLoop()}
 function pausePlay(){if(!play.playing)return;play.playing=false;play.run++;clearFlows();
-  btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}
-function endPlaySession(){play.playing=false;play.live=false;play.run++;clearFlows();halos=[];evCur=null;
+  btnPlayEl.textContent="▶ Resume";btnPlayEl.setAttribute("aria-pressed","false")}
+function endPlaySession(){play.playing=false;play.live=false;window.__playLive=false;window.__playFloor=0;play.run++;clearFlows();halos=[];evCur=null;
   if(play.saved){timeIdx=play.saved.timeIdx;sessionView=play.saved.sessionView;progStage=play.saved.progStage;expanded=play.saved.expanded;focusId=play.saved.focusId;deepId=play.saved.deepId;play.saved=null}
   applyTime();beatRowEl.hidden=true;syncTimeh();
-  btnPlayEl.textContent="▶ Play the evolution";btnPlayEl.setAttribute("aria-pressed","false")}
+  btnPlayEl.textContent="▶ Play";btnPlayEl.setAttribute("aria-pressed","false")}
 window.__playPause=pausePlay;
 btnPlayEl.onclick=()=>{play.playing?pausePlay():startPlay()};
 document.getElementById("btnBeatClose").onclick=()=>{endPlaySession()};
 beatSliderEl.addEventListener("input",function(){if(play.playing)pausePlay();
-  if(!play.live){play.live=true;beatRowEl.hidden=false;syncTimeh()}
+  if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};beatRowEl.hidden=false;syncTimeh()}
   applyBeat(+beatSliderEl.value,false)});
 beatSliderEl.addEventListener("change",function(){applyBeat(+beatSliderEl.value,true)});
 cv.addEventListener("pointerdown",()=>{if(play.playing)pausePlay()});
@@ -1781,7 +1825,7 @@ window.__graph={
   tick:function(n){for(let i=0;i<(n||1);i++)draw()},
   frameBoxes:function(){return ALL.filter(n=>n.ca>(n.type==="anchor"?.4:.72)).map(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})},
   playState:function(){return{live:play.live,playing:play.playing,idx:play.idx,beats:BEATS.length,flows:flows.length,beat:BEATS[play.idx]?BEATS[play.idx].label:null}},
-  playTo:function(i){if(!play.live){play.live=true;beatRowEl.hidden=false;syncTimeh()}if(play.playing)pausePlay();applyBeat(Math.max(0,Math.min(BEATS.length-1,i|0)),true)},
+  playTo:function(i){if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};beatRowEl.hidden=false;syncTimeh()}if(play.playing)pausePlay();applyBeat(Math.max(0,Math.min(BEATS.length-1,i|0)),true)},
   setDepth:function(i){if(!depthOnFlag){depthOnFlag=true;btnDepthEl.setAttribute("aria-pressed","true");btnDepthEl.classList.add("on");syncBarRows()}depthIdx=Math.max(0,Math.min(3,i|0));depthSliderEl.value=depthIdx;updateDepthUI();solve()},
   depthState:function(){return{depthOn:depthOnFlag,depthIdx:depthIdx,depthName:DEPTH_STOPS[depthIdx].name}},
   setTime:function(i){sessionView=null;progStage=0;timeIdx=Math.max(0,Math.min(EVENTS.length-1,i|0));applyTime()},
