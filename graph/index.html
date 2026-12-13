@@ -1910,18 +1910,24 @@ function applyBeat(i,withFlows,auto){
   const present=!auto||grainOf(e)<=grainDepth();
   const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;window.__playFloor=present?sc.floor:0;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
-  if(present){
-    play.shown=e;
-    const scEl=document.getElementById("storycard");
-    if(e.x){scEl.hidden=false;const g=grainOf(e);scEl.className=g<=1?"story":(g===2?"record":"filing");document.getElementById("storyKicker").textContent=g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING");document.getElementById("storyText").textContent=e.x;document.getElementById("storyAttr").textContent=(g>=2&&e.xa)?e.xa:""}else scEl.hidden=true;
-    syncTimeh();
-  }
+  /* the narration is NOT gated. The Author's words gate "things
+     for nodes at lower depths" — the map's contents. The beat line
+     and the story are the performance's voice, and they track
+     every beat as it elapses, at every depth: a cold viewer
+     follows the work from the text even where the depth has
+     chosen not to draw it. (The first build of the timing model
+     gated the text with the map and opened the tour with half a
+     minute of silence; her finding named it.) */
+  play.shown=e;
+  const scEl=document.getElementById("storycard");
+  if(e.x){scEl.hidden=false;const g=grainOf(e);scEl.className=g<=1?"story":(g===2?"record":"filing");document.getElementById("storyKicker").textContent=g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING");document.getElementById("storyText").textContent=e.x;document.getElementById("storyAttr").textContent=(g>=2&&e.xa)?e.xa:""}else scEl.hidden=true;
+  syncTimeh();
   applyTime();
   if(present)directCamera(e);
   beatSliderEl.value=i;
+  beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
+  beatCaptionEl.className=e.kind==="monument"?"monument":"";
   if(present){
-    beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
-    beatCaptionEl.className=e.kind==="monument"?"monument":"";
     if(e.halo)halos.push({id:e.halo,t0:performance.now()+400});
     if(withFlows)launchFlows((e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]})));
   }
