@@ -711,7 +711,7 @@ function labelLines(n){
      glyphs — they still sit in the sequence, still tappable, their names
      one tap away — before any verse loses its place in the order */
   if(shedLevel>=2&&n.type==="relation"&&expanded==="A-GC"&&!focusId&&!n.ring)return[];
-  if(shedLevel>0&&(n.ring||n.sib)){
+  if(shedLevel>0&&(n.ring||n.sib||n.amb)){
     if(n.sib||shedLevel>2)return[];
     if(n.type==="position")return[{t:n.n+"/10",f:FS.pos}];
     if(shedLevel>1){
@@ -719,6 +719,7 @@ function labelLines(n){
       if(n.sub)return[{t:n.label||"",f:FS.label}];
     }
   }
+  if(depthOn()&&!expanded&&!focusId&&n.type==="anchor")return[{t:n.label,f:FS.al}];
   if(depthOn()&&!expanded&&!focusId&&depthIdx<3&&n.type!=="anchor"){
     if(n.type==="position")return[{t:n.label+" · "+n.n+"/10",f:FS.pos}];
     if(n.type==="relation")return[{t:n.label,f:FS.rel}];
@@ -779,7 +780,7 @@ function solve(){
   let lastOrdWorst=0,lastSlotPos=null; /* the last attempt's verified order
      violation and its slot template — the fallback's raw material */
   ALL.forEach(n=>{n.receded=(n.type==="anchor"&&!!expanded&&n.id!==expanded);n.ghost=false;
-    const role=vis.get(n.id); n.ring=(role==="delve"); n.sib=(role==="child"&&!!focusId)});
+    const role=vis.get(n.id); n.ring=(role==="delve"); n.sib=(role==="child"&&!!focusId); n.amb=(!expanded&&!focusId&&depthOn()&&(role==="child"||role==="delve"))});
   const key=layoutKey(), hit=layoutCache.get(key);
   curKey=key;
   if(hit){
@@ -811,9 +812,9 @@ function solve(){
          scrub — like a time scrub — changes only what is lit, never where
          anything sits. Positions ring the crux they belong to. */
       const ringOf=(ax,ay,members,R0,per)=>{const mem=members.filter(id=>vis.has(id));if(!mem.length)return;const R=Math.max(R0,mem.length*per);mem.forEach((id,i)=>{const n=byId[id];const ang=-Math.PI/2+i*(Math.PI*2/mem.length);put(id,ax+Math.cos(ang)*R*1.18,ay+Math.sin(ang)*R*.8,baseR(n)*sizeF(n),Math.abs(Math.cos(ang))>Math.abs(Math.sin(ang))?(Math.cos(ang)<0?"left":"right"):(Math.sin(ang)<0?"above":"below"),1)})};
-      FAMILY.forEach(a=>{const c=P[a.id];if(!c)return;let mem=a.id==="A-GC"?GC_SEQ.slice():a.children.slice();if(a.id==="A-CRUX"&&officeEjected())mem.push("office");ringOf(c.x,c.y,mem,NARROW?84:106,NARROW?11:12.5)});
+      FAMILY.forEach(a=>{const c=P[a.id];if(!c)return;let mem=a.id==="A-GC"?GC_SEQ.slice():a.children.slice();if(a.id==="A-CRUX"&&officeEjected())mem.push("office");ringOf(c.x,c.y,mem,NARROW?88:112,NARROW?11.5:14)});
       const byCrux={};NODES.forEach(p=>{if(p.type==="position")(byCrux[p.crux]=byCrux[p.crux]||[]).push(p.id)});
-      Object.keys(byCrux).forEach(cid=>{const c=P[cid];if(c)ringOf(c.x,c.y,byCrux[cid],38,8.5)});
+      Object.keys(byCrux).forEach(cid=>{const c=P[cid];if(c)ringOf(c.x,c.y,byCrux[cid],42,10)});
     }
   }else{
     const corners=[[.085,.06],[.915,.06],[.085,.95],[.915,.95]]; let ci=0;
