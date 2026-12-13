@@ -1548,9 +1548,9 @@ const depthSliderEl=document.getElementById("depthSlider"), depthReadoutEl=docum
 const btnTimeEl=document.getElementById("btnTime"), btnDepthEl=document.getElementById("btnDepth");
 function updateDepthUI(){depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[depthIdx].full)+"</b>";syncTimeh()}
 function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true";depthRowEl.hidden=!depthOnFlag;document.getElementById("timebar").style.display=(timeRowEl.hidden&&depthRowEl.hidden)?"none":"";syncTimeh()}
-depthSliderEl.addEventListener("input",function(){depthIdx=+depthSliderEl.value;updateDepthUI();solve()});
+depthSliderEl.addEventListener("input",function(){depthIdx=+depthSliderEl.value;updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()});
 btnTimeEl.onclick=function(){const on=btnTimeEl.getAttribute("aria-pressed")!=="true";btnTimeEl.setAttribute("aria-pressed",String(on));btnTimeEl.classList.toggle("on",on);syncBarRows();solve()};
-btnDepthEl.onclick=function(){depthOnFlag=!depthOnFlag;btnDepthEl.setAttribute("aria-pressed",String(depthOnFlag));btnDepthEl.classList.toggle("on",depthOnFlag);syncBarRows();updateDepthUI();solve()};
+btnDepthEl.onclick=function(){depthOnFlag=!depthOnFlag;btnDepthEl.setAttribute("aria-pressed",String(depthOnFlag));btnDepthEl.classList.toggle("on",depthOnFlag);syncBarRows();updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()};
 updateDepthUI();
 
 /* ============ PLAY — the evolution, beat by beat =====================
@@ -1588,7 +1588,7 @@ function buildLedger(){
   const sectIds=Object.keys(SECTNAME);
   /* ---- the prelude: the Greater Canon is spoken ---- */
   for(let i=0;i<6;i++)ev(0,0,0,"standard","Verse "+ROMAN[i]+" is spoken — the Author's words enter the record",{intro:["v"+(i+1)],ctxLabel:"The Greater Canon"});
-  NODES.filter(n=>n.type==="relation").forEach(r=>{ev(0,0,0,"micro","An embedded relation surfaces — "+r.label,{intro:[r.id],ctxLabel:"The Greater Canon",flows:[...relAdj[r.id]].map(v=>FL(v,r.id))})});
+  NODES.filter(n=>n.type==="relation").forEach(r=>{ev(0,0,0,"standard","An embedded relation surfaces — "+r.label,{intro:[r.id],ctxLabel:"The Greater Canon",flows:[...relAdj[r.id]].map(v=>FL(v,r.id))})});
   ev(0,0,0,"monument","“Now this. This is scripture.” — the Author designates the canon",{ctxLabel:"The Greater Canon",halo:"A-GC"});
   /* ---- Session 1 ---- */
   (function(){const s=1,st=PROG[1].stages;
@@ -1669,7 +1669,7 @@ function buildLedger(){
   seq.forEach(e=>{if(!e.ctxLabel)e.ctxLabel=e.sess?("Session "+e.sess+" · "+PROG[e.sess].stages[e.stage]):"The Greater Canon"});
   function assignEv(list){
     NODES.forEach(n=>{delete n.evIntro});EDGES.forEach(e=>{delete e.evIntro});
-    list.forEach((e,i)=>{(e.intro||[]).forEach(id=>{if(byId[id])byId[id].evIntro=i})});
+    list.forEach((e,i)=>{(e.intro||[]).forEach(id=>{if(byId[id]&&byId[id].evIntro===undefined)byId[id].evIntro=i});(e.flows||[]).forEach(f=>{[f[0],f[1]].forEach(id=>{if(byId[id]&&byId[id].evIntro===undefined)byId[id].evIntro=i})})});
     EDGES.forEach(e=>{
       if(e.kind==="adhere"){const p=byId[e.b];if(p&&p.evIntro!==undefined)e.evIntro=p.evIntro}
       else if(e.kind==="pos"){const p=byId[e.a];if(p&&p.evIntro!==undefined)e.evIntro=p.evIntro}
@@ -1684,8 +1684,29 @@ function buildLedger(){
   return seq;
 }
 
-const BEATS=buildLedger();
-const play={live:false,playing:false,idx:0,run:0};
+const LEDGER=buildLedger();
+let BEATS=LEDGER;
+const play={live:false,playing:false,idx:0,run:0,shown:null,skipAdvance:false};
+/* depth's third job (the Author's addition): in playback, depth gates
+   the NUMBER of beats — it selects the grain the tour plays at. The
+   ledger is hierarchical: canon chapters and monuments at the glance;
+   session stages at the families; the structural events at the web;
+   the full event stream — every filing, every review — at the record.
+   The configured depth chooses; unconfigured plays at the default
+   step, the families. */
+function grainOf(e){if(e.kind==="monument")return 0;if(e.kind==="stage")return e.ctxLabel==="The Canon"?0:1;if(e.kind==="standard")return 2;return 3}
+function grainDepth(){return depthOnFlag?depthIdx:1}
+function refreshPlayList(){
+  const shown=play.shown;
+  BEATS=LEDGER.filter(e=>grainOf(e)<=grainDepth());
+  beatSliderEl.max=Math.max(0,BEATS.length-1);
+  if(!play.live||!shown)return;
+  const i=BEATS.indexOf(shown);
+  if(play.playing){play.idx=i>=0?i:Math.min(play.idx,Math.max(0,BEATS.length-1));play.skipAdvance=true}
+  else if(i>=0){play.idx=i;applyBeat(i,false)}
+  else{const li=LEDGER.indexOf(shown);let j=BEATS.findIndex(e=>LEDGER.indexOf(e)>li);if(j<0)j=BEATS.length-1;play.idx=Math.max(0,j);if(BEATS[play.idx])applyBeat(play.idx,false)}
+}
+window.__playDepthChanged=function(){if(play.live)refreshPlayList()};
 const btnPlayEl=document.getElementById("btnPlay"), beatRowEl=document.getElementById("beatrow"), beatSliderEl=document.getElementById("beatSlider"), beatCaptionEl=document.getElementById("beatCaption");
 beatSliderEl.max=BEATS.length-1;
 /* ---- transfer flows: derived from the proceedings, never invented ---- */
@@ -1761,7 +1782,7 @@ function directCamera(e){
 }
 function applyBeat(i,withFlows){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
-  evCur=i;
+  evCur=LEDGER.indexOf(e);play.shown=e;
   const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;window.__playFloor=sc.floor;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
   applyTime();
@@ -1780,10 +1801,11 @@ async function playLoop(){const run=play.run;
     applyBeat(play.idx,true);
     if(!await waitSettle(run,BEATS[play.idx].kind==="monument"||BEATS[play.idx].kind==="stage")||!play.playing)break;
     if(!await waitMs(({micro:480,standard:850,stage:1500,monument:4200}[BEATS[play.idx].kind]||900),run)||!play.playing)break;
-    play.idx++}
+    if(play.skipAdvance)play.skipAdvance=false;else play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
   else if(play.playing){play.playing=false;btnPlayEl.textContent="▶ Play";btnPlayEl.setAttribute("aria-pressed","false")}}
 function startPlay(){
+  refreshPlayList();
   if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
     play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};
     expanded=null;focusId=null;deepId=null;if(selected)closeDetail()}
@@ -1801,7 +1823,7 @@ window.__playPause=pausePlay;
 btnPlayEl.onclick=()=>{play.playing?pausePlay():startPlay()};
 document.getElementById("btnBeatClose").onclick=()=>{endPlaySession()};
 beatSliderEl.addEventListener("input",function(){if(play.playing)pausePlay();
-  if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};beatRowEl.hidden=false;syncTimeh()}
+  if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};refreshPlayList();beatRowEl.hidden=false;syncTimeh()}
   applyBeat(+beatSliderEl.value,false)});
 beatSliderEl.addEventListener("change",function(){applyBeat(+beatSliderEl.value,true)});
 cv.addEventListener("pointerdown",()=>{if(play.playing)pausePlay()});
@@ -1824,9 +1846,9 @@ window.__graph={
   settle:function(){ALL.forEach(n=>{n.cx=n.tx;n.cy=n.ty;n.cr=n.tr;n.ca=n.ta});EDGES.forEach(e=>{e._a=edgeOn(e)})},
   tick:function(n){for(let i=0;i<(n||1);i++)draw()},
   frameBoxes:function(){return ALL.filter(n=>n.ca>(n.type==="anchor"?.4:.72)).map(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})},
-  playState:function(){return{live:play.live,playing:play.playing,idx:play.idx,beats:BEATS.length,flows:flows.length,beat:BEATS[play.idx]?BEATS[play.idx].label:null}},
+  playState:function(){return{live:play.live,playing:play.playing,idx:play.idx,beats:BEATS.length,ledger:LEDGER.length,grain:grainDepth(),flows:flows.length,beat:BEATS[play.idx]?BEATS[play.idx].label:null,kind:BEATS[play.idx]?BEATS[play.idx].kind:null}},
   playTo:function(i){if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};beatRowEl.hidden=false;syncTimeh()}if(play.playing)pausePlay();applyBeat(Math.max(0,Math.min(BEATS.length-1,i|0)),true)},
-  setDepth:function(i){if(!depthOnFlag){depthOnFlag=true;btnDepthEl.setAttribute("aria-pressed","true");btnDepthEl.classList.add("on");syncBarRows()}depthIdx=Math.max(0,Math.min(3,i|0));depthSliderEl.value=depthIdx;updateDepthUI();solve()},
+  setDepth:function(i){if(!depthOnFlag){depthOnFlag=true;btnDepthEl.setAttribute("aria-pressed","true");btnDepthEl.classList.add("on");syncBarRows()}depthIdx=Math.max(0,Math.min(3,i|0));depthSliderEl.value=depthIdx;updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()},
   depthState:function(){return{depthOn:depthOnFlag,depthIdx:depthIdx,depthName:DEPTH_STOPS[depthIdx].name}},
   setTime:function(i){sessionView=null;progStage=0;timeIdx=Math.max(0,Math.min(EVENTS.length-1,i|0));applyTime()},
   session:function(s){if(s===null||s===undefined){leaveSession()}else enterSession(s)},
