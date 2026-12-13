@@ -61,17 +61,17 @@ a.famrow{text-decoration:none}
 #btnPlay:hover{border-color:rgba(183,166,232,.9);color:#e6defc;background:rgba(183,166,232,.14)}
 #btnPlay:hover{background:rgba(183,166,232,.12)}
 #btnStop[hidden]{display:none}
-#beatrow{position:fixed;left:0;right:0;bottom:var(--barh,59px);z-index:8;display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:rgba(10,10,16,.85);backdrop-filter:blur(12px);border-top:1px solid rgba(183,166,232,.25);margin-bottom:0}
+#beatrow{position:fixed;left:0;right:0;bottom:var(--barh,59px);z-index:8;display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap;padding:8px 14px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:rgba(10,10,16,.85);backdrop-filter:blur(12px);border-top:1px solid rgba(183,166,232,.25);margin-bottom:0}
 #beatrow[hidden]{display:none}
-#beatCaption{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.5;overflow-wrap:break-word}
-#storycard{position:fixed;left:12px;bottom:calc(var(--timeh) + 14px);width:min(520px,calc(100vw - 24px));z-index:8;background:rgba(10,10,16,.88);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.13);border-left:3px solid var(--gold);border-radius:12px;padding:11px 14px 12px;pointer-events:none}
+#beatCaption{font-size:11.5px;letter-spacing:.04em;color:var(--ink);white-space:normal;overflow:visible;min-width:0;flex:1 1 220px;line-height:1.38;overflow-wrap:break-word}
+#storycard{flex:1 1 100%;order:5;border-top:1px solid rgba(255,255,255,.10);border-left:3px solid var(--gold);padding:9px 2px 1px 11px;pointer-events:none}
 #storycard[hidden]{display:none}
 #storycard.record{border-left-color:var(--teal)}
 #storycard.filing{border-left-color:#b7a6e8}
 #storyKicker{font-size:9.5px;letter-spacing:.22em;color:var(--dim);margin-bottom:5px}
 #storyText{margin:0;font-size:13.5px;line-height:1.55;color:var(--ink)}
 #storyAttr{margin-top:6px;font-size:10.5px;letter-spacing:.06em;color:var(--dim)}
-@media(max-width:600px){#storyText{font-size:12.5px}}
+@media(max-width:600px){#storyText{font-size:12px;line-height:1.45}#beatrow .timeEnd{display:none}#storyKicker{margin-bottom:3px}}
 #beatCaption b{color:#cfc4f5;font-weight:400;display:block;line-height:1.5;overflow-wrap:break-word}
 #beatCaption span{display:block;color:var(--dim);line-height:1.5;overflow-wrap:break-word}
 #beatCaption.monument b{color:var(--gold)}
@@ -182,8 +182,8 @@ a.famrow{text-decoration:none}
     <input id="beatSlider" type="range" min="0" max="49" step="1" value="0" aria-label="Playhead — move back and forth along the beats of the evolution">
     <span id="beatCaption" aria-live="polite"></span>
     <span class="timeEnd">Last beat</span>
+    <div id="storycard" hidden><div id="storyKicker"></div><p id="storyText"></p><div id="storyAttr"></div></div>
   </div>
-<div id="storycard" hidden><div id="storyKicker"></div><p id="storyText"></p><div id="storyAttr"></div></div>
 
 <aside id="detail" aria-live="polite" hidden><div id="detailBody"></div></aside>
 
@@ -814,7 +814,7 @@ function labelLines(n){
   if(n.type==="position"&&expanded&&!focusId&&depthCap()===2)return[{t:n.n+"/10",f:FS.pos}];
   if(n.type==="position"){if(depthCap()>=3)return[{t:n.label,f:FS.pos},{t:n.n+"/10 · "+(byId[n.crux].title||"").split(" — ")[0],f:FS.as}];return[{t:n.label+" · "+n.n+"/10",f:FS.pos}]}
   if(n.type==="relation"){const L=[{t:n.label,f:FS.rel}];if(depthCap()>=3){const sp=[...relAdj[n.id]].filter(x=>byId[x]&&byId[x].type==="verse").map(x=>byId[x].glyph);if(sp.length)L.push({t:sp.join(" · "),f:FS.as})}return L}
-  const L=[{t:n.label||"",f:FS.label}]; if(n.sub&&!(VW<430&&panelTopY>0))L.push({t:n.sub,f:FS.tally}); return L;
+  const L=[{t:n.label||"",f:FS.label}]; if(n.sub&&!(VW<430&&(panelTopY>0||focusId===n.id)))L.push({t:n.sub,f:FS.tally}); return L; /* at phone width the focus node's sub-line yields while its ring is open — the ring's members carry the tallies it would repeat */
 }
 const _twCache=new Map();
 function textW(t,f){const k=f+"|"+t;let w=_twCache.get(k);if(w===undefined){ctx.font=f+"px ui-monospace,monospace";w=ctx.measureText(t).width;if(_twCache.size>4000)_twCache.clear();_twCache.set(k,w)}return w}
@@ -1764,6 +1764,7 @@ function buildLedger(){
     });
   }
   explain(seq);
+  seq.forEach(e=>{if(e.x&&e.x.length>290){const c=e.x.slice(0,290);const s=Math.max(c.lastIndexOf(". "),c.lastIndexOf(".” "),c.lastIndexOf("! "),c.lastIndexOf("? "));e.x=s>120?c.slice(0,s+1):c.replace(/\s+\S*$/,"")+"…"}});
   function captureIntro(){const FI={},FE={};NODES.forEach(n=>{if(n.evIntro!==undefined)FI[n.id]=n.evIntro});EDGES.forEach(e=>{if(e.evIntro!==undefined)FE[e.kind+":"+e.a+">"+e.b]=e.evIntro});window.__fullIntro=FI;window.__fullEdgeIntro=FE}
   function assignEv(list){
     NODES.forEach(n=>{delete n.evIntro});EDGES.forEach(e=>{delete e.evIntro});
@@ -1872,31 +1873,43 @@ function directCamera(e){
      neighbourhoods, never points */
   [...ids].forEach(id=>{const par=parentOf[id];if(par&&byId[par])ids.add(par)});
   const pts=[];ids.forEach(id=>{const n=byId[id];if(n&&n.ta>.3)pts.push(n)});
+  window.__lastSubjects=pts.map(n=>n.id);
   if(!pts.length)return;
-  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
-  pts.forEach(n=>{const r=n.tr*3+60;x0=Math.min(x0,n.tx-r);y0=Math.min(y0,n.ty-r);x1=Math.max(x1,n.tx+r);y1=Math.max(y1,n.ty+r)});
   const RT=regionTop(),RB=regionBot(),AH=Math.max(RB-RT,80);
-  const bw=Math.max(x1-x0,340),bh=Math.max(y1-y0,240),fitK=viewT.k;
-  /* the push-in is gentle (at most 1.5x the fit): the label system is
-     tuned near the fit scale, and the journey — not the zoom — is what
-     carries the eye. Cross-map beats stay wide so the pulse's travel
-     itself is the motion. */
-  const k=Math.max(fitK*.85,Math.min(fitK*1.5,Math.min((W()-24)/bw,AH/bh)));
+  /* the frame is built from the subjects' LABEL BOXES — the same
+     measure fitView frames the whole map by — plus margin */
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+  pts.forEach(n=>{const b=labelBox(n,n.tx,n.ty,n.tr,n.dir);x0=Math.min(x0,b.x0);y0=Math.min(y0,b.y0);x1=Math.max(x1,b.x1);y1=Math.max(y1,b.y1)});
+  const PAD=26;x0-=PAD;y0-=PAD;x1+=PAD;y1+=PAD;
+  if(x1-x0<220){const cx=(x0+x1)/2;x0=cx-110;x1=cx+110}
+  if(y1-y0<160){const cy=(y0+y1)/2;y0=cy-80;y1=cy+80}
+  const bw=x1-x0,bh=y1-y0;
+  /* containment is the hard constraint: the chosen scale never
+     exceeds the scale that holds the whole subject box inside the
+     map region. The push-in cap (1.6x) is measured against the
+     CURRENT STATE's own fit, recomputed here the way fitView
+     computes it — never against the previous beat's camera, whose
+     clamps compounded until wide beats stood outside the picture. */
+  let ax0=1e9,ay0=1e9,ax1=-1e9,ay1=-1e9;
+  ALL.forEach(n=>{if(n.ta<.05)return;const b=labelBox(n,n.tx,n.ty,n.tr,n.dir);ax0=Math.min(ax0,b.x0);ay0=Math.min(ay0,b.y0);ax1=Math.max(ax1,b.x1);ay1=Math.max(ay1,b.y1)});
+  const restK=Math.min(1,(W()-16)/Math.max(ax1-ax0,10),AH/Math.max(ay1-ay0,10));
+  const kFit=Math.min((W()-16)/bw,AH/bh);
+  const k=Math.min(kFit,restK*1.35);
   viewT.k=k;viewT.x=(W()-bw*k)/2-x0*k;viewT.y=RT+(AH-bh*k)/2-y0*k;
 }
 function applyBeat(i,withFlows){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
   evCur=i;play.shown=e;
-  {const bs=document.getElementById("btnStop");if(bs)bs.hidden=false;syncBarRows()}
+  {const bs=document.getElementById("btnStop");if(bs)bs.hidden=false;const ht=document.querySelector(".hint");if(ht)ht.style.opacity="0";syncBarRows()}
   const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;window.__playFloor=sc.floor;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
+  const scEl=document.getElementById("storycard");
+  if(e.x){scEl.hidden=false;const g=grainOf(e);scEl.className=g<=1?"story":(g===2?"record":"filing");document.getElementById("storyKicker").textContent=g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING");document.getElementById("storyText").textContent=e.x;document.getElementById("storyAttr").textContent=(g>=2&&e.xa)?e.xa:""}else scEl.hidden=true;
+  syncTimeh();
   applyTime();
   directCamera(e);
   beatSliderEl.value=i;
   beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
-  const scEl=document.getElementById("storycard");
-  if(e.x){scEl.hidden=false;const g=grainOf(e);scEl.className=g<=1?"story":(g===2?"record":"filing");document.getElementById("storyKicker").textContent=g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING");document.getElementById("storyText").textContent=e.x;document.getElementById("storyAttr").textContent=(g>=2&&e.xa)?e.xa:""}else scEl.hidden=true;
-  syncTimeh();
   beatCaptionEl.className=e.kind==="monument"?"monument":"";
   if(e.halo)halos.push({id:e.halo,t0:performance.now()+400});
   if(withFlows)launchFlows((e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]})));
