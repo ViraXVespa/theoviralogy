@@ -1294,13 +1294,39 @@ function relaxNeeded(){
   if(relaxedStamp!==solveStamp)return true;
   return moved;
 }
+/* the per-frame pass and the arrival pass are different instruments
+   wearing one body. The arrival pass (finalPass) is the solver's own
+   grade — forty iterations, the verify after clamping, adoption on
+   its result — and it runs once, when the map has arrived. The
+   per-frame pass is transit policing: it keeps label boxes from
+   overlapping while nodes fly, and its product is read by nobody at
+   solver precision — the next frame re-runs it, and the arrival pass
+   produces the resting arrangement when the flying ends. Spending
+   the solver's forty-iteration budget on EVERY frame made each frame
+   at the deep stops a ~100 ms task (76 lit nodes, ~2,850 pairs per
+   iteration), and at the Record's density the pass never converges,
+   so it ran at that price on every frame of every transit — and of
+   the rest that followed a deep stop's solve, until adoption slowly
+   accumulated — while everything that waits on frames starved
+   behind it: a real drive's click delivery and its observation
+   polls, which is where the opening's measured cost at grains 2–3
+   actually sat (the first beat itself lands in the Play handler, in
+   ~100 ms, at every grain). The transit pass therefore carries a
+   transit budget: enough iterations per frame to keep the flying
+   map legible and to keep pushing toward the arrangement, few
+   enough that a frame stays a frame. The total relaxation a settle
+   receives is conserved — it is spread over the settle's frames
+   instead of being spent forty-deep in each — and the resting state
+   is still the arrival pass's, at full grade, adopted exactly as
+   before. */
+const RELAX_STEP_ITERS=6;
 function relaxFrame(finalPass){
   const vis=ALL.filter(n=>n.ca>.05);
   if(!vis.length){relaxSnap=ALL.map(n=>[n.cx,n.cy,n.cr]);relaxedStamp=solveStamp;return}
   const FM=vis.map(n=>{const lines=frameLines(n);return{n:n,lines:lines,mt:lineMetrics(lines)}});
   const mass=n=>n.type==="anchor"?3:(selected&&n.id===selected.id)?5:1;
   let converged=false;
-  for(let it=0;it<40;it++){
+  for(let it=0;it<(finalPass?40:RELAX_STEP_ITERS);it++){
     let worst=0;
     for(let i=0;i<FM.length;i++)for(let j=i+1;j<FM.length;j++){
       const A=FM[i].n,B=FM[j].n;
