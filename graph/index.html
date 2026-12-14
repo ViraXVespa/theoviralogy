@@ -919,6 +919,17 @@ let curKey=""; /* the state+geometry key of the layout currently on screen —
    arrival adoption writes its resting positions back under this key, so
    leaving a state and returning to it restores the arrangement the reader
    actually saw, not a re-derivation that drifted along the way */
+let solveFrame=null; /* the frame the current state's targets were solved
+   under (solve()'s union frame, in world units), restored with the layout
+   on a cache hit. The in-motion relaxation clamps against THIS frame —
+   the same bounds the solver clamped its targets to — so the clamp can
+   never push a node off a lawful target. It used to clamp against the
+   screen under the CURRENT view: while the tour's camera frames a beat's
+   subject (k=1.35 on a fraction of the map), every off-frame node's
+   target lies outside the glass, and the clamp dragged those nodes into
+   the visible region and held them in a crowd too dense to separate —
+   perpetual motion the settle gate could never see end (Session 7, the
+   depth-3 strike: beats 103–105 carried 29–34 off-frame targets of 74). */
 /* phone delve label shedding (Session 5 defect a): at phone widths the
    delve ring cannot carry every full label — the panel already lists the
    ring's contents in full — so a state that cannot settle with full labels
@@ -944,6 +955,7 @@ function solve(){
   curKey=key;
   if(hit){
     shedLevel=hit.shed||0;
+    if(hit.frame)solveFrame={x0:hit.frame[0],x1:hit.frame[1],y0:hit.frame[2],y1:hit.frame[3]};
     ALL.forEach(n=>{
       const p=hit.P[n.id];
       if(p){ if(n.ca<.02){const ja=ALL.indexOf(n)*2.39996; n.cx=p[0]+Math.cos(ja)*9; n.cy=p[1]+Math.sin(ja)*9; n.cr=p[2]; n._hold=castHold(n)}
@@ -953,6 +965,8 @@ function solve(){
     viewT.x=hit.view[0];viewT.y=hit.view[1];viewT.k=hit.view[2];
     return;
   }
+  let frameOut=null; /* this solve's frame, carried out of the attempt for
+     the cache record (the attempt's CX0..CY1 are its own scope) */
   const attempt=()=>{
   P={}; ordPairs=[]; lastSlotPos=null;
   const cx=VW/2;
@@ -1086,6 +1100,7 @@ function solve(){
   let CX0=8,CX1=VW-8,CY0=RT,CY1=RB;
   {let ux0=1e9,uy0=1e9,ux1=-1e9,uy1=-1e9; ids.forEach(id=>{const p=P[id],O=BOFF[id];ux0=Math.min(ux0,p.x+O[0]);uy0=Math.min(uy0,p.y+O[2]);ux1=Math.max(ux1,p.x+O[1]);uy1=Math.max(uy1,p.y+O[3])});
    if(ux0<6||ux1>VW-6||uy0<RT-2||uy1>RB+2){CX0=Math.min(8,ux0-12);CX1=Math.max(VW-8,ux1+12);CY0=Math.min(RT,uy0-12);CY1=Math.max(RB,uy1+12)}}
+  solveFrame={x0:CX0,x1:CX1,y0:CY0,y1:CY1}; frameOut=[CX0,CX1,CY0,CY1];
   const mass=id=>{const r=vis.get(id);return byId[id].type==="anchor"?3:r==="focus"?5:r==="delve"?.8:1};
   const ordViol=()=>{let ov=0;for(const pr of ordPairs){const A=P[pr.a],B=P[pr.b];if(!A||!B)continue;
     const m=pr.axis==="x"?(B.x-A.x)*pr.dir:(B.y-A.y)*pr.dir; if(pr.mg-m>ov)ov=pr.mg-m} return ov};
@@ -1183,7 +1198,7 @@ function solve(){
     else n.ta=0;
   });
   fitView(P);
-  const rec={P:{},view:[viewT.x,viewT.y,viewT.k],shed:shedLevel};
+  const rec={P:{},view:[viewT.x,viewT.y,viewT.k],shed:shedLevel,frame:frameOut};
   Object.keys(P).forEach(id=>{const p=P[id];rec.P[id]=[p.x,p.y,p.r,p.alpha,p.dir]});
   layoutCache.set(key,rec);
   if(layoutCache.size>160)layoutCache.delete(layoutCache.keys().next().value);
@@ -1257,7 +1272,6 @@ const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
    relaxation work at all. */
 let solveStamp=0, relaxedStamp=-1, relaxSnap=null, adoptedStamp=-1;
 let stillFrames=0; const drawSnap=[];
-let adoptedNodes=new Set(), adoptSetStamp=-1;
 function relaxNeeded(){
   if(!relaxSnap)return true;
   let moved=false,traveling=false;
@@ -1289,17 +1303,20 @@ function relaxFrame(finalPass){
         if(ox<oy){const s=(A.cx<=B.cx?-1:1)*(ox+1);A.cx+=s*(mb/tot);B.cx-=s*(ma/tot)}
         else{const s=(A.cy<=B.cy?-1:1)*(oy+1);A.cy+=s*(mb/tot);B.cy-=s*(ma/tot)} }
     }
-    const RT=regionTop(),RB=regionBot();
-    /* clamping is a SCREEN-space act: what must stay on the glass is the
-       rendered box, which is the world box under the view transform. In a
-       state fitView scaled down (k<1), world boxes legitimately exceed
-       the screen's pixel bounds — clamping them in world units shoved
-       nodes tens of pixels off their targets and the map rested at a
-       trembling equilibrium, off-target, different on every visit. */
-    FM.forEach(F=>{const n=F.n,b=labelBox(n,n.cx,n.cy,n.cr,n.dir,F.lines,F.mt),k=view.k;
-      const sx0=b.x0*k+view.x,sx1=b.x1*k+view.x,sy0=b.y0*k+view.y,sy1=b.y1*k+view.y;
-      if(sx0<4)n.cx+=(4-sx0)/k; if(sx1>VW-4)n.cx-=(sx1-(VW-4))/k;
-      if(sy0<RT)n.cy+=(RT-sy0)/k; if(sy1>RB)n.cy-=(sy1-RB)/k});
+    /* clamping is a SOLVER-frame act: the rendered box is held inside the
+       frame the current state's targets were solved under (world units —
+       the region, or the union frame an over-full template was solved
+       in). The solver clamped every target to these same bounds, so the
+       clamp can never push a node off its target, whatever the camera is
+       doing. It used to clamp in SCREEN space under the current view:
+       in a state fitView scaled down (k<1) that already shoved nodes off
+       lawful targets, and under the tour's subject framing it dragged
+       every off-frame node into the glass and held it there — the crowd
+       that could never settle, nor ever leave the frame (see solveFrame). */
+    if(solveFrame){const SF=solveFrame;
+      FM.forEach(F=>{const n=F.n,b=labelBox(n,n.cx,n.cy,n.cr,n.dir,F.lines,F.mt);
+        if(b.x0<SF.x0)n.cx+=SF.x0-b.x0; if(b.x1>SF.x1)n.cx-=b.x1-SF.x1;
+        if(b.y0<SF.y0)n.cy+=SF.y0-b.y0; if(b.y1>SF.y1)n.cy-=b.y1-SF.y1});}
     if(worst<=0.5){ /* verify after clamping, same rule as the solver */
       let w2=0;
       for(let i=0;i<FM.length;i++)for(let j=i+1;j<FM.length;j++){
@@ -1366,7 +1383,6 @@ function draw(){
      is what it looks like — a resting state — and adoption ends the
      fight at the arrangement the relaxation actually found. */
   let maxMove=0;
-  if(adoptSetStamp!==solveStamp){adoptSetStamp=solveStamp;adoptedNodes=new Set()}
   for(let i=0;i<ALL.length;i++){const n=ALL[i];if(n.ca<=.05)continue;const s=drawSnap[i];if(s)maxMove=Math.max(maxMove,Math.abs(n.cx-s[0]),Math.abs(n.cy-s[1]));drawSnap[i]=[n.cx,n.cy];
     /* per-node adoption: global stillness is too much to ask of a dense
        ring — somewhere in eighteen nodes something always micro-jitters,
@@ -1382,8 +1398,20 @@ function draw(){
     if(!n._still){n._sx=n.cx;n._sy=n.cy}
     if(Math.hypot(n.cx-n._sx,n.cy-n._sy)>1.2){n._still=0;n._sx=n.cx;n._sy=n.cy}
     else n._still=(n._still||0)+1;
-    if(n._still>45&&!adoptedNodes.has(n.id)&&(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5)){
-      n.tx=n.cx;n.ty=n.cy;adoptedNodes.add(n.id);
+    /* adoption is per RESTING EPISODE, not per solve: a node the crowd
+       ejects a second time — an adoption nearby re-deals the local
+       equilibrium and the relaxation pushes the adopted node out again —
+       and that then rests at the new equilibrium is trapped again, and
+       is adopted again. The episode boundary is the stillness window
+       itself: the ejection re-anchors it, and only a fresh 45 frames of
+       rest earns the new adoption. A once-per-solve guard here left the
+       re-ejected node resting tens of pixels from a target nothing
+       would ever rewrite, and the tour's settle gate — every node
+       within 1.5px of its target — burned its full 6 s cap on beat
+       after beat at the Record's density (Session 7, the depth-3
+       strike: 39 of 172 driven beats at the cap). */
+    if(n._still>45&&(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5)){
+      n.tx=n.cx;n.ty=n.cy;
       const rec=layoutCache.get(curKey);if(rec&&rec.P[n.id]){rec.P[n.id][0]=n.tx;rec.P[n.id][1]=n.ty}}}
   if(maxMove<.35)stillFrames++;else stillFrames=0;
   if((arrived||stillFrames>45)&&adoptedStamp!==solveStamp){adoptedStamp=solveStamp;relaxFrame(true)}
