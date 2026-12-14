@@ -788,9 +788,18 @@ function castHold(n){
      clause is judged at the beat's own presentation, and a cast held
      invisible for the first stretch of its own beat is the blink in
      miniature (the grain-3 omission of Session 7's gate run: the
-     beat's own verse still inside its hold when the beat was read). */
+     beat's own verse still inside its hold when the beat was read).
+     The hold is denominated in TIME, like every other motion in draw():
+     the flights it waits out are time-based (the lerp's rate comes
+     from dt, not from the frame count), so a frame-counted hold
+     stretched with the frame rate — at a slow frame rate the incoming
+     family of an anchor-to-anchor delve stayed invisible for over a
+     second of wall time, and the transition's frame read as a settled
+     state missing the subject's whole family (Session 7, gate run on
+     a3503b6, defect N-2). 400 ms is the hold's designed length: the
+     24 frames it replaces, at the 60 fps they were counted on. */
   if(window.__playLive&&tourShown&&(tourShown.intro||[]).indexOf(n.id)>=0)return 0;
-  return (!REDUCED&&(expanded||focusId))?24:0;
+  return (!REDUCED&&(expanded||focusId))?400:0;
 }
 function renderSet(roles){
   const out=new Set();
@@ -1271,7 +1280,7 @@ const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
    has converged and nothing has moved since — an idle map costs no
    relaxation work at all. */
 let solveStamp=0, relaxedStamp=-1, relaxSnap=null, adoptedStamp=-1;
-let stillFrames=0; const drawSnap=[];
+let stillMs=0; const drawSnap=[];
 function relaxNeeded(){
   if(!relaxSnap)return true;
   let moved=false,traveling=false;
@@ -1360,9 +1369,13 @@ function draw(){
   if(Math.abs(viewT.x-view.x)<.1)view.x=viewT.x; if(Math.abs(viewT.y-view.y)<.1)view.y=viewT.y; if(Math.abs(viewT.k-view.k)<.001)view.k=viewT.k;
   let arrived=true;
   ALL.forEach(n=>{ if(n.tx===undefined){n.cx=0;n.cy=0;n.cr=10;n.ca=0}
-    if(n._hold>0){n._hold--;return} /* held at its station, invisible, while
-       the persisting nodes make their flights through the space it will
-       occupy — then it blooms where it stands */
+    if(n._hold>0){n._hold-=dt;if(n._hold>0)return} /* held at its station,
+       invisible, while the persisting nodes make their flights through
+       the space it will occupy — then it blooms where it stands. The
+       hold is a millisecond budget (castHold), spent by the same dt
+       that times the flights: denominated in frames it stretched with
+       the frame rate, and a delve transition's incoming family could
+       stay invisible past any reasonable reading of "settled" */
     n.cx+=(n.tx-n.cx)*rate; n.cy+=(n.ty-n.cy)*rate; n.cr+=(n.tr-n.cr)*rate; n.ca+=(n.ta-n.ca)*rate;
     if(Math.abs(n.tx-n.cx)<.08)n.cx=n.tx; if(Math.abs(n.ty-n.cy)<.08)n.cy=n.ty;
     if(Math.abs(n.tr-n.cr)<.08)n.cr=n.tr; if(Math.abs(n.ta-n.ca)<.01)n.ca=n.ta;
@@ -1383,7 +1396,7 @@ function draw(){
      is what it looks like — a resting state — and adoption ends the
      fight at the arrangement the relaxation actually found. */
   let maxMove=0;
-  for(let i=0;i<ALL.length;i++){const n=ALL[i];if(n.ca<=.05)continue;const s=drawSnap[i];if(s)maxMove=Math.max(maxMove,Math.abs(n.cx-s[0]),Math.abs(n.cy-s[1]));drawSnap[i]=[n.cx,n.cy];
+  for(let i=0;i<ALL.length;i++){const n=ALL[i];if(n.ca<=.05)continue;const s=drawSnap[i];const mv=s?Math.max(Math.abs(n.cx-s[0]),Math.abs(n.cy-s[1])):0;if(s)maxMove=Math.max(maxMove,mv);drawSnap[i]=[n.cx,n.cy];
     /* per-node adoption: global stillness is too much to ask of a dense
        ring — somewhere in eighteen nodes something always micro-jitters,
        and a trapped node would wait forever for a silence that never
@@ -1391,30 +1404,65 @@ function draw(){
        target while the relaxation policed its neighbours is AT its
        resting place: adopt it, alone, and write it back like any other
        adoption, so the state it joins is the state a return restores. */
-    /* stillness is NET displacement over the window, not per-frame calm:
-       a node jittering in place around a contact point returns to the
-       same spot and must accumulate; a node slowly creeping toward its
-       target must not — its window keeps re-anchoring as it travels */
-    if(!n._still){n._sx=n.cx;n._sy=n.cy}
-    if(Math.hypot(n.cx-n._sx,n.cy-n._sy)>1.2){n._still=0;n._sx=n.cx;n._sy=n.cy}
-    else n._still=(n._still||0)+1;
+    /* stillness is PER-FRAME CALM — this frame's movement against the
+       last frame's snapshot, at the same .35 measure the global
+       stillness accumulation below uses — not net displacement from
+       a window anchor. The net test re-anchored on every wobble:
+       a node resting at a contact equilibrium breathes a few pixels
+       across a long window as its neighbours micro-move, its anchor
+       kept resetting at a displacement of 1.2, and the trapped
+       node — the one adoption exists for — could never accumulate
+       the stillness that earns adoption. The tour's settle gate
+       then burned its
+       full 6 s cap on beat after beat while the map sat visibly at
+       rest tens of pixels off target (Session 7, the a3503b6 runs:
+       nodes read resting at d=36 and d=120, their stillness counters
+       resetting in the thirties, settle after settle at the cap —
+       the depth-2 session openings the re-screening convicted, beat
+       59 among them). A traveller is safe under the per-frame
+       measure: the lerp moves it a fixed fraction of its remaining
+       distance each frame, far above .35 until it is within ~2px of
+       its target — and a node that close is at its resting place for
+       any reading the map offers, which is all adoption ever claims.
+       The calm is accumulated in TIME, not frames — 750 ms, the 45
+       frames it replaces at the 60 fps they were counted on. Counted
+       in frames, the window stretched with the frame rate exactly as
+       the frame-counted entering hold did: on a slow frame rate the
+       tour's trapped nodes needed four-plus seconds of unbroken calm
+       while each adoption that landed re-dealt its neighbours'
+       equilibrium and broke their calm in turn — a relay that could
+       not finish inside the settle gate's cap, with the worst node
+       of the cluster sitting visibly motionless some 77px from its
+       target through whole beats, its counter resetting in the teens
+       and twenties (Session 7, the same a3503b6 runs, read closer). */
+    if(mv<.35)n._stillMs=(n._stillMs||0)+dt;else n._stillMs=0;
     /* adoption is per RESTING EPISODE, not per solve: a node the crowd
        ejects a second time — an adoption nearby re-deals the local
        equilibrium and the relaxation pushes the adopted node out again —
        and that then rests at the new equilibrium is trapped again, and
-       is adopted again. The episode boundary is the stillness window
-       itself: the ejection re-anchors it, and only a fresh 45 frames of
-       rest earns the new adoption. A once-per-solve guard here left the
-       re-ejected node resting tens of pixels from a target nothing
-       would ever rewrite, and the tour's settle gate — every node
-       within 1.5px of its target — burned its full 6 s cap on beat
-       after beat at the Record's density (Session 7, the depth-3
-       strike: 39 of 172 driven beats at the cap). */
-    if(n._still>45&&(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5)){
+       is adopted again. The episode boundary is the calm itself: the
+       ejection drains it, and only a fresh accumulation of 750 ms
+       of rest earns the new adoption. A once-per-solve guard here
+       left the re-ejected node resting tens of pixels from a target
+       nothing would ever
+       rewrite, and the tour's settle gate — every node within 1.5px
+       of its target — burned its full 6 s cap on beat after beat at
+       the Record's density (Session 7, the depth-3 strike: 39 of 172
+       driven beats at the cap). */
+    if(n._stillMs>750&&(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5)){
       n.tx=n.cx;n.ty=n.cy;
       const rec=layoutCache.get(curKey);if(rec&&rec.P[n.id]){rec.P[n.id][0]=n.tx;rec.P[n.id][1]=n.ty}}}
-  if(maxMove<.35)stillFrames++;else stillFrames=0;
-  if((arrived||stillFrames>45)&&adoptedStamp!==solveStamp){adoptedStamp=solveStamp;relaxFrame(true)}
+  if(maxMove<.35)stillMs+=dt;else stillMs=0;
+  /* the arrival adoption's trigger is the same currency as the
+     per-node calm above: 750 ms of global stillness, accumulated in
+     time — not 45 frames. Counted in frames, the window stretched
+     past the per-node relay's own wave period on a slow frame rate
+     (each wave's re-deal breaks the count before it can complete),
+     so the one-wave bridge never fired in a tour and the settle
+     waited on the relay wave after wave; in time it fires as soon
+     as the whole map has genuinely rested, and the trapped cluster
+     is adopted in the single pass this call exists to make. */
+  if((arrived||stillMs>750)&&adoptedStamp!==solveStamp){adoptedStamp=solveStamp;relaxFrame(true)}
   ctx.save();ctx.translate(view.x,view.y);ctx.scale(view.k,view.k);
   EDGES.forEach(e=>{
     const a=byId[e.a],b=byId[e.b]; if(!a||!b)return;
@@ -2153,6 +2201,14 @@ async function playLoop(){const run=play.run;
   else if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}}
 function timeLock(){const locked=play.live&&play.playing;timeSliderEl.disabled=locked;document.getElementById("timerow").classList.toggle("locked",locked);syncBarRows()}
 function startPlay(){
+  if(depthFlyOpen)setDepthFly(false); /* Play closes the depth flyout:
+     while the tour runs, the time furniture is absent by its hidden
+     property, and the flyout is furniture of the same kind — the
+     control's open state standing over the film for a whole tour is
+     the one residue both screenings named at both HEADs. The depth
+     itself stays engaged: the toggle governs the control's
+     visibility, and closing the flyout is a visibility act, not a
+     release — the tour plays at the engaged stop. */
   refreshPlayList();
   document.getElementById("btnStop").hidden=false; /* the stop belongs to the session, not to a beat: it stands from the moment playback starts — the lead-in included — not from the first beat's application (plan §5 step 4) */
   if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
