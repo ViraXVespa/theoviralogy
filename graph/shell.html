@@ -1329,10 +1329,29 @@ function relaxNeeded(){
   for(let i=0;i<ALL.length;i++){const n=ALL[i];if(n.ca<=.05)continue;const s=relaxSnap[i];
     if(!s||Math.abs(n.cx-s[0])>.5||Math.abs(n.cy-s[1])>.5||Math.abs(n.cr-s[2])>.5)moved=true;
     if(Math.abs(n.cx-n.tx)>.5||Math.abs(n.cy-n.ty)>.5)traveling=true}
-  /* at rest there is no relaxation work — even where a deep state's geometry
-     admits no fully converged pass, the map rests at the equilibrium the
-     transit reached instead of paying for the attempt every frame forever */
-  if(!moved&&!traveling)return false;
+  /* the transit pass polices TRANSIT — nodes interpolating between two
+     solved resting states. When nothing is traveling, the only motion
+     on the map is the pass's own output, and at the Record's density
+     that output re-triggered the pass forever: a node whose solved
+     target grazes a neighbour's box is pushed off the target by up to
+     ~0.75px, the lerp pulls it back across the snapshot threshold,
+     and the pass runs again — a limit cycle at rest, measured live
+     (Session 7, N-1's grain-3 face): six seconds after the deepest
+     configuration the pass still fired ~5 times a second, the map
+     trembling sub-pixel without pause, the stillness accumulation
+     pinned at zero by the tremble it was meant to end, and the paint
+     gate — tripped by the same motion — never closing. Every real
+     drive's click and every observation poll queued behind that
+     train, which is where the deepest grain's opening went. So the
+     pass stands down when nothing travels: the lerp finishes the
+     last fraction of a pixel alone and snaps it home, stillness
+     accumulates as it does at every shallower stop, and the resting
+     arrangement is the arrival pass's, exactly as it is elsewhere —
+     the arrival machinery (arrived, or 750 ms of stillness, in draw)
+     never consulted this test and does not now. A flight in progress
+     is untouched: any lit node more than half a pixel from its
+     target is traveling, and the pass runs for it as before. */
+  if(!traveling)return false;
   if(relaxedStamp!==solveStamp)return true;
   return moved;
 }
