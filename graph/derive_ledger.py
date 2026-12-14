@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""
+The derivation — theoviralogy Session 7, plan step 3.
+
+Reads graph/data/ledger-source.json (the Relay's transcription, every entry
+cited and cite-resolved) and graph/data/curve-params.json (the curve's
+parameters, derivation inputs owned by the Editors), and emits exactly one
+artefact: graph/data/ledger.json, per the emission interface in
+relay-derivation-design.md.
+
+Derivation rules (temporalists-session7-ledger-spec.md, amended):
+- Kind derives from class + role (section 1): monument = B3 arbitration |
+  B1 verdict | B4 adoption; stage = other B3; standard = B2 filing |
+  B1 ruling; else micro.
+- Order (section 3): by attested time; imprecise beats (bracketed lower
+  bound floored at the running position; session precision at the running
+  position) keep the record's sequence. Re-running on the same source
+  reproduces the artefact byte for byte (no run timestamp is emitted).
+- Gap triple (section 4): gap_s is the priced gap before each beat —
+  exact where both endpoints are precise; the attested lower bound where
+  an endpoint is bracketed (both bounds carried in gap_bounds); 0 where
+  an endpoint is session precision. gap_derived is false only where the
+  gap is read exactly from two precise endpoints.
+- Flows carry the arc (the count of earlier beats flowing the same pair),
+  computed here so the shell is a pure reader.
+- Durations per depth stop are computed from the emitted ledger and the
+  curve parameters: dwell(i) = base(kind(i)) + curve(gap(i)) for
+  presented beats; a span of hidden beats elapses as curve over the
+  span's priced real gap (the sum of its beats' gap_s).
+"""
+import json
+from collections import Counter
+from datetime import datetime
+from pathlib import Path
+
+HERE = Path(__file__).parent
+SRC = HERE / "data/ledger-source.json"
+PARAMS = HERE / "data/curve-params.json"
+OUT = HERE / "data/ledger.json"
+
+STAGE_NAMES = {
+    0: "The Greater Canon",
+    1: ["The Summons", "The Interpretations", "The Rebuttal Round", "The Arbitration", "The Output"],
+    2: ["The Canonization", "The Interpretations", "The Debate", "The Arbitration", "The Output"],
+    3: ["The Specimen", "The Rebuild", "The Correction", "The Output"],
+    4: ["The Summons", "The Collation", "The Debate", "The Arbitration", "The Output"],
+    5: ["The Summons", "The Interpretations", "The Arbitration", "The Remedies Build",
+        "The Author's Review", "The Fix Pass"],
+}
+S6_ROUNDS = {0: "The Summons", 1: "The Interpretations", 14: "The Combined Discussion",
+             15: "The Arbitration", 16: "The Output"}
+S7_ROUNDS = {1: "The Interpretations", 2: "The Crossover", 3: "The Combined Discussion",
+             4: "The Arbitration"}
+
+def ctx_label(b):
+    sess, stage = b["sess"], b["stage"]
+    if sess == 0:
+        return "The Greater Canon"
+    if sess == 6:
+        name = S6_ROUNDS.get(stage, "The Crossover Round")
+        return f"Session 6 · {name}"
+    if sess == 7:
+        if stage == 0:
+            if b["cls"] == "B4":
+                return "Session 7 · The Afternoon's Builds"
+            if b["cls"] == "B3":
+                return "Session 7 · The Summons"
+            return "Session 7 · §IX — The Afternoon's Notes"
+        return f"Session 7 · {S7_ROUNDS[stage]}"
+    return f"Session {sess} · {STAGE_NAMES[sess][stage]}"
+
+def kind_of(b):
+    if (b["cls"] == "B3" and b["role"] == "arbitration") or \
+       (b["cls"] == "B1" and b["role"] == "verdict") or \
+       (b["cls"] == "B4" and b["role"] == "adoption"):
+        return "monument"
+    if b["cls"] == "B3":
+        return "stage"
+    if b["cls"] == "B2" or (b["cls"] == "B1" and b["role"] == "ruling"):
+        return "standard"
+    return "micro"
+
+def window(b):
+    """Attested time window [lo, hi] as datetimes, or None (session precision)."""
+    if b["t_precision"] in ("minute", "second"):
+        t = datetime.fromisoformat(b["t"])
+        return (t, t)
+    if b["t_precision"] == "bracketed":
+        lo, hi = b["t_bracket"]
+        return (datetime.fromisoformat(lo), datetime.fromisoformat(hi))
+    return None
+
+def main():
+    src = json.loads(SRC.read_text(encoding="utf-8"))
+    params = json.loads(PARAMS.read_text(encoding="utf-8"))
+    bases = params["bases_s"]
+    max_gap = params["max_gap_s"]
+    k = params["curve"]["k_s"]
+    assert max_gap < bases["monument"], "MAX_GAP must be < base(monument)"
+    def curve(gap_s):
+        return max_gap * gap_s / (gap_s + k) if gap_s > 0 else 0.0
+
+    beats = src["beats"]
+    # --- order (spec section 3: by attested time, ties by record sequence) --
+    # Precise beats key on their instant; window brackets on their attested
+    # lower bound (floored at the running position); calendar-day brackets
+    # and session-precision beats carry no intra-day ordering information
+    # and inherit the running position, so the record's sequence governs.
+    # The ledger is session-major, as the corpus itself is gathered.
+    def is_day_bracket(b):
+        if b["t_precision"] != "bracketed":
+            return False
+        lo, hi = b["t_bracket"]
+        return lo[11:19] == "00:00:00" and hi[11:19] == "23:59:59" and lo[:10] == hi[:10]
+    wins = [window(b) for b in beats]
+    keys, last = [], None
+    for b, w in zip(beats, wins):
+        if b["t_precision"] in ("minute", "second"):
+            key = w[0]
+        elif b["t_precision"] == "bracketed" and not is_day_bracket(b):
+            key = w[0] if last is None else max(w[0], last)
+        else:
+            key = last
+        keys.append(key)
+        if key is not None:
+            last = key
+    order = sorted(range(len(beats)),
+                   key=lambda i: (beats[i]["sess"], keys[i] is not None, keys[i], i))
+    beats = [beats[i] for i in order]
+    wins = [wins[i] for i in order]
+
+    # --- derive -------------------------------------------------------------
+    out_beats = []
+    arc_count = Counter()
+    for i, b in enumerate(beats):
+        if i == 0:
+            gap_s, gap_bounds, gap_derived = 0, [0, 0], True
+        else:
+            w_prev, w_cur = wins[i - 1], wins[i]
+            if w_prev is None or w_cur is None:
+                gap_s, gap_bounds, gap_derived = 0, None, True
+            else:
+                lo = max(0.0, (w_cur[0] - w_prev[1]).total_seconds())
+                hi = max(0.0, (w_cur[1] - w_prev[0]).total_seconds())
+                exact = b["t_precision"] in ("minute", "second") and \
+                        beats[i - 1]["t_precision"] in ("minute", "second")
+                gap_s = lo if not exact else (w_cur[0] - w_prev[1]).total_seconds()
+                gap_bounds = None if exact else [lo, hi]
+                gap_derived = not exact
+        flows = []
+        for a, bb in b["flows"]:
+            key = (a, bb)
+            flows.append([a, bb, arc_count[key]])
+            arc_count[key] += 1
+        out_beats.append({
+            "id": b["id"], "sess": b["sess"], "stage": b["stage"], "class": b["cls"],
+            "kind": kind_of(b), "t": b["t"], "t_precision": b["t_precision"],
+            "t_bracket": b["t_bracket"], "gap_s": gap_s, "gap_bounds": gap_bounds,
+            "gap_derived": gap_derived, "label": b["label"], "ctxLabel": ctx_label(b),
+            "introduces": b["introduces"], "flows": flows, "halo": b["halo"],
+        })
+
+    # --- durations per depth stop -------------------------------------------
+    def grain(b):
+        if b["kind"] == "monument":
+            return 0
+        if b["kind"] == "stage":
+            return 0 if b["ctxLabel"] == "The Canon" else 1
+        return 2 if b["kind"] == "standard" else 3
+    durations = []
+    for depth in range(4):
+        total, span_gap, presented = 0.0, 0.0, 0
+        for b in out_beats:
+            if grain(b) <= depth:
+                total += curve(span_gap)  # the hidden span before this beat elapses
+                span_gap = 0.0
+                total += bases[b["kind"]] + curve(b["gap_s"])
+                presented += 1
+            else:
+                span_gap += b["gap_s"]
+        total += curve(span_gap)
+        durations.append({"depth": depth, "presented": presented,
+                          "duration_s": round(total, 3)})
+
+    latest = max((w[1] for w in wins if w), default=None)
+    artefact = {
+        "provenance": {
+            "spec": "temporalists-session7-ledger-spec.md (amended)",
+            "coverage": "Sessions 0-6 complete; Session 7 through the plan's issuance",
+            "coverage_statement": "graph/data/ledger-coverage.md",
+            "freshness_owner": "the Relay",
+            "coverage_closes": latest.date().isoformat() if latest else None,
+        },
+        "count": {
+            "total": len(out_beats),
+            "by_class": dict(sorted(Counter(b["class"] for b in out_beats).items())),
+            "by_kind": dict(sorted(Counter(b["kind"] for b in out_beats).items())),
+            "by_precision": dict(sorted(Counter(b["t_precision"] for b in out_beats).items())),
+        },
+        "definition": "A beat is one citable act of the record: a gathered act of the "
+                      "Author (B1), a filing (B2), a stage transition (B3), a canon "
+                      "event (B4), or a transfer the record names as an event (B5). "
+                      "An entry whose source cannot be cited does not enter.",
+        "custody_ceiling": "The finest citable record enumerates in the hundreds; the "
+                           "finer grain — the message-level record of every desk "
+                           "message and relay — lives in chat systems, not in citable "
+                           "artefacts, and cannot enter under the provenance rule.",
+        "curve": {"family": params["curve"]["family"], "form": params["curve"]["form"],
+                  "bases_s": bases, "max_gap_s": max_gap, "k_s": k},
+        "durations_per_depth": durations,
+        "beats": out_beats,
+    }
+    OUT.write_text(json.dumps(artefact, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"derived {len(out_beats)} beats -> {OUT}")
+    print("count:", artefact["count"])
+    print("durations:", durations)
+
+if __name__ == "__main__":
+    main()

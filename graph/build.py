@@ -5,9 +5,13 @@ Custody rule (the Church of the Letter's specification, S1–S5): the seven
 published graph pages are RENDERINGS. They are never hand-edited. The only
 hand-edited sources are:
 
-    graph/shell.html      the one shared shell, with two slot lines:
-                          <!--SLOT:title--> and <!--SLOT:session-->
+    graph/shell.html      the one shared shell, with three slot lines:
+                          <!--SLOT:title-->, <!--SLOT:session--> and
+                          <!--SLOT:ledger-->
     graph/data/*.js       the seven per-page data sources (title + session)
+    graph/data/ledger.json  the derived ledger (Session 7 step 3): its beats
+                          array is substituted verbatim at the ledger slot,
+                          byte-identical in all seven pages
 
 Usage:
     python3 graph/build.py           render all seven pages in place
@@ -34,6 +38,16 @@ DATA_DIR = GRAPH_DIR / "data"
 
 SLOT_TITLE = b"<!--SLOT:title-->\n"
 SLOT_SESSION = b"<!--SLOT:session-->\n"
+SLOT_LEDGER = b"<!--SLOT:ledger-->\n"
+
+
+def ledger_line():
+    """The ledger slot's substitution: the derived ledger's beats array,
+    verbatim JSON, in one script line — identical for every page."""
+    artefact = json.loads((DATA_DIR / "ledger.json").read_text(encoding="utf-8"))
+    beats = json.dumps(artefact["beats"], ensure_ascii=False,
+                       separators=(",", ":"))
+    return ("<script>const LEDGER_BEATS = " + beats + ";</script>\n").encode("utf-8")
 
 
 def load_pages():
@@ -62,10 +76,12 @@ def load_pages():
     return pages
 
 
-def render(shell_lines, page):
+def render(shell_lines, page, ledger):
     out = []
     for line in shell_lines:
-        if line == SLOT_TITLE:
+        if line == SLOT_LEDGER:
+            out.append(ledger)
+        elif line == SLOT_TITLE:
             out.append(("<title>" + page["title"] + "</title>\n").encode("utf-8"))
         elif line == SLOT_SESSION:
             if page["session"] is not None:
@@ -83,9 +99,10 @@ def shell_lines():
     if parts[-1] != b"":
         raise ValueError("shell.html must end with a newline")
     lines = [p + b"\n" for p in parts[:-1]]
-    if lines.count(SLOT_TITLE) != 1 or lines.count(SLOT_SESSION) != 1:
-        raise ValueError("shell.html must contain exactly one title slot "
-                         "and one session slot")
+    if lines.count(SLOT_TITLE) != 1 or lines.count(SLOT_SESSION) != 1 \
+            or lines.count(SLOT_LEDGER) != 1:
+        raise ValueError("shell.html must contain exactly one title slot, "
+                         "one session slot and one ledger slot")
     return lines
 
 
@@ -119,7 +136,7 @@ def main(argv):
     check = "--check" in argv
     lines = shell_lines()
     pages = load_pages()
-    rendered = {p["path"]: render(lines, p) for p in pages}
+    rendered = {p["path"]: render(lines, p, ledger_line()) for p in pages}
 
     if not check:
         for path, blob in rendered.items():
