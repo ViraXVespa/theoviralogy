@@ -1,1 +1,18 @@
-{"bases_s": {"micro": 0.48, "monument": 4.2, "stage": 3.0, "standard": 0.85}, "comment": "Derivation inputs for the compression curve (amended ledger spec section 4; relay-derivation-design section 3). The Editors own the cut and may re-price the tour by editing this file and re-running graph/derive_ledger.py \u2014 no beat is re-transcribed. Lawful form: dwell(i) = base(kind(i)) + curve(gap(i)); curve is monotone and bounded by max_gap_s, which is strictly less than base.monument. The flight cap (the settlement, editors-session7-edit.md \u00a73): a scope-change beat's price carries its flight \u2014 price = base(kind) + curve(gap) + min(flight, flight_cap_s) \u2014 one maximum for motion across the edit, the span's maximum and the flight's; a flight beyond the cap is a renderer's defect to shorten, not a price to raise.", "curve": {"family": "saturating-rational", "form": "curve(gap) = max_gap_s * gap / (gap + k_s)", "k_s": 1800}, "max_gap_s": 3.5, "flight_cap_s": 3.5}
+{
+ "bases_s": {
+  "micro": 0.48,
+  "monument": 4.2,
+  "stage": 3.0,
+  "standard": 0.85
+ },
+ "comment": "Derivation inputs for the compression curve (amended ledger spec section 4; relay-derivation-design section 3). The Editors own the cut and may re-price the tour by editing this file and re-running graph/derive_ledger.py — no beat is re-transcribed. Lawful form: dwell(i) = base(kind(i)) + curve(gap(i)); curve is monotone and bounded by max_gap_s, which is strictly less than base.monument. The flight cap (the settlement, editors-session7-edit.md §3): a scope-change beat's price carries its flight — price = base(kind) + curve(gap) + min(flight, flight_cap_s) — one maximum for motion across the edit, the span's maximum and the flight's; a flight beyond the cap is a renderer's defect to shorten, not a price to raise. The narration floor (edit SS3, settled on the depth-2 screening's evidence): a presented beat that shows a story prices at least narration_floor_s - dwell = max(base + curve(gap) + flight term, narration_floor_s) for story-carrying beats; beats showing no story are untouched. The derivation applies the floor and prints each beat's floored dwell in the artefact (dwell_s); the page prices from the printed values. The cut registers (edit §6, the settlement of the withdrawn questions): each depth stop is a different cut of the same record and carries its own register — one multiplier on (base + curve(gap)), applied before the floor, the flight term, and the ceiling, in the order register -> floor -> flight -> ceiling. registers are indexed by depth stop: 0 the Glance (the timeslot cut, 0.75), 1 the Families (the reference cut, 1.0 — SS3's table stands as its table), 2 the Web (1.0), 3 the Record (the extended edition, 1.25). The narration floor, the ceiling (base.monument + max_gap_s = 7.7 s), and the flight cap are cut-invariant — promises to the viewer, not properties of a cut; where the ceiling binds, the cuts converge at the maximum. The derivation prints each beat's dwell at every stop (dwell_s_by_stop; dwell_s carries the reference cut's figure) and each cut's duration from them.",
+ "curve": {
+  "family": "saturating-rational",
+  "form": "curve(gap) = max_gap_s * gap / (gap + k_s)",
+  "k_s": 1800
+ },
+ "max_gap_s": 3.5,
+ "flight_cap_s": 3.5,
+ "narration_floor_s": 2.2,
+ "registers": [0.75, 1.0, 1.0, 1.25]
+}
