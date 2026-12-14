@@ -1061,23 +1061,8 @@ function solve(){
       }
     }
   }
-  if(expanded&&depthStop()>=2){
-    /* the fan is the expanded family's depth presentation: each crux's
-       positions ring their crux at scoped size. It is not displaced by
-       a focus inside the family — the focus deals its own ring from
-       its delve set (those placements are the focus block's, above,
-       and are held out of the fan here), and the rest of the family's
-       delve content keeps its fan stations. The gate this block used
-       to carry (!focusId) unseated every sibling crux's positions the
-       moment any beat focused a crux — including positions the
-       presented beat itself introduced, which renderSet admits as the
-       beat's own cast: membership without placement, a cast named in
-       the frame and never lit (the creed beats' papers on the unfocused
-       cruxes, Session 7 gate strikes). */
-    const held=new Set();
-    if(focusId)delveSet(focusId).forEach(id=>held.add(id));
-    if(deepId)deepSet(deepId).forEach(id=>held.add(id));
-    const byCruxP={};NODES.forEach(p=>{if(p.type==="position"&&vis.get(p.id)==="delve"&&!held.has(p.id))(byCruxP[p.crux]=byCruxP[p.crux]||[]).push(p.id)});
+  if(expanded&&!focusId&&depthStop()>=2){
+    const byCruxP={};NODES.forEach(p=>{if(p.type==="position"&&vis.get(p.id)==="delve")(byCruxP[p.crux]=byCruxP[p.crux]||[]).push(p.id)});
     Object.keys(byCruxP).forEach(cid=>{const c=P[cid];if(!c)return;const mem=byCruxP[cid];const R=Math.max(42,mem.length*9.5);
       mem.forEach((id,i)=>{const n=byId[id];const ang=-Math.PI/2+i*(Math.PI*2/mem.length);put(id,c.x+Math.cos(ang)*R,c.y+Math.sin(ang)*R,baseR(n)*sizeF(n),"below",.96)})});
   }
