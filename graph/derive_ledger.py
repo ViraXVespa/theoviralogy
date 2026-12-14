@@ -206,7 +206,9 @@ def main():
                            "message and relay — lives in chat systems, not in citable "
                            "artefacts, and cannot enter under the provenance rule.",
         "curve": {"family": params["curve"]["family"], "form": params["curve"]["form"],
-                  "bases_s": bases, "max_gap_s": max_gap, "k_s": k},
+                  "bases_s": bases, "max_gap_s": max_gap, "k_s": k,
+                  "max_span_s": max_gap,
+                  "max_total_dwell_s": max(bases.values()) + max_gap},
         "durations_per_depth": durations,
         "beats": out_beats,
     }

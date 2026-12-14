@@ -1719,15 +1719,15 @@ function buildLedger(){
      constructions and the LEDGER6 constant retired in the same build
      that first emitted the derived ledger — at no point do two ledgers
      live in the tree. */
-  const L=LEDGER_BEATS.map(b=>({sess:b.sess,stage:b.stage,time:b.sess,kind:b.kind,label:b.label,ctxLabel:b.ctxLabel,intro:(b.introduces||[]).map(s=>s.indexOf("node:")===0?s.slice(5):s),flows:(b.flows||[]).map(f=>[f[0],f[1],f[2]?1:0]),halo:b.halo||null}));
+  const L=LEDGER_BEATS.map(b=>({sess:b.sess,stage:b.stage,time:b.sess,kind:b.kind,label:b.label,ctxLabel:b.ctxLabel,gap:b.gap_s||0,intro:(b.introduces||[]).map(s=>s.indexOf("node:")===0?s.slice(5):s),flows:(b.flows||[]).map(f=>[f[0],f[1],f[2]?1:0]),halo:b.halo||null}));
   L.forEach((e,i)=>{e.idx=i});
   /* ---- canon chapters: after each Covening, the canon as it now stands ---- */
   const seq=[];const bySess={};L.forEach(e=>{(bySess[e.sess]=bySess[e.sess]||[]).push(e)});
   (bySess[0]||[]).forEach(e=>seq.push(e));
   for(let s=1;s<=6;s++){(bySess[s]||[]).forEach(e=>seq.push(e));
-    seq.push({sess:0,stage:0,time:s,kind:"stage",label:EVENTS[s].full,ctxLabel:"The Canon",intro:[],flows:[],halo:null})}
+    seq.push({sess:0,stage:0,time:s,kind:"stage",label:EVENTS[s].full,ctxLabel:"The Canon",gap:0,intro:[],flows:[],halo:null})}
   (bySess[7]||[]).forEach(e=>seq.push(e));
-  seq.push({sess:0,stage:0,time:7,kind:"stage",label:EVENTS[7].full,ctxLabel:"The Canon",intro:[],flows:[],halo:null});
+  seq.push({sess:0,stage:0,time:7,kind:"stage",label:EVENTS[7].full,ctxLabel:"The Canon",gap:0,intro:[],flows:[],halo:null});
   seq.forEach(e=>{if(!e.ctxLabel)e.ctxLabel=e.sess?("Session "+e.sess+" · "+PROG[e.sess].stages[e.stage]):"The Greater Canon"});
   /* ---- the explanation layer: every beat carries its meaning ----
      The ledger enumerated the proceedings' events; this layer restores
@@ -1945,35 +1945,65 @@ function setTourState(pos){
 }
 async function waitSpan(run){
   /* a presented beat's tenure: its own dwell, then its span — the
-     ledger beats between it and the next presented beat, elapsing at
-     their base dwells, each one moving the state as its moment passes
-     (the Author's 16:52 sentence: the hidden beats are timed and move
-     the state — and are never enumerated as stops, never narrated,
-     never shown as beats; the position passes through them, that is
-     all). The tenure's total is the standing arithmetic, unchanged:
-     dwellFor + spanAfter. */
+     ledger beats between it and the next presented beat, elapsing
+     inside the span's priced time, each one moving the state as its
+     moment passes (the Author's 16:52 sentence: the hidden beats are
+     timed and move the state — and are never enumerated as stops,
+     never narrated, never shown as beats; the position passes through
+     them, that is all). A hidden beat's moment inside the span is its
+     share of the span's priced time: its own gap's share of the
+     span's whole attested gap, in ledger order — so the state grows
+     across the span in the record's proportions. The tenure's total
+     is the standing arithmetic: dwellFor + spanAfter. */
   const e=BEATS[play.idx]; if(!e)return true;
   const a=LEDGER.indexOf(e), b=play.idx+1<BEATS.length?LEDGER.indexOf(BEATS[play.idx+1]):LEDGER.length;
   const dwell=dwellFor(e), t0=performance.now();
-  let acc=dwell;
+  const span=spanAfter(play.idx);
+  let G=0; for(let j=a+1;j<b;j++)G+=LEDGER[j].gap||0;
+  let cum=0;
   for(let j=a+1;j<b;j++){
-    const at=acc; acc+=baseDwell(LEDGER[j]);
+    const at=dwell+(G>0?span*cum/G:0); cum+=LEDGER[j].gap||0;
     const remain=at-(performance.now()-t0);
     if(remain>0&&!await waitMs(remain,run))return false;
     if(!play.playing)return false;
     setTourState(j);
   }
-  const remain=dwell+spanAfter(play.idx)-(performance.now()-t0);
+  const remain=dwell+span-(performance.now()-t0);
   if(remain>0&&!await waitMs(remain,run))return false;
   return play.playing;
 }
-function baseDwell(e){return {micro:480,standard:850,stage:1500,monument:4200}[e.kind]||900}
-function dwellFor(e){const base=baseDwell(e);if(!e.x)return base;const read=450+e.x.split(/\s+/).length*205;return Math.max(base,Math.min(read,6200))}
-/* the pacing: the span between two presented beats elapses at the
-   summed base dwells of every ledger beat inside it — the timing
-   beats supply the TIME, never a step of their own */
-function spanAfter(i){const a=LEDGER.indexOf(BEATS[i]);const b=i+1<BEATS.length?LEDGER.indexOf(BEATS[i+1]):LEDGER.length;let s=0;for(let j=a+1;j<b;j++)s+=baseDwell(LEDGER[j]);return s}
-function spanBeforeFirst(){if(!BEATS.length)return 0;const a=LEDGER.indexOf(BEATS[0]);let s=0;for(let j=0;j<a;j++)s+=baseDwell(LEDGER[j]);return s}
+/* ---- the pacing: the curve (Session 7, plan §§3–4; the Temporalists'
+   spec §4; the Editors' edit §3) ----
+   dwell(i) = base(kind(i)) + curve(gap(i)), where gap(i) is the
+   record's attested interval before beat i (the derivation's gap_s:
+   exact between precise endpoints; the attested lower bound where an
+   endpoint is bracketed, both bounds carried in the artefact's
+   gap_bounds; 0 where an endpoint is session precision — unattested
+   time prices as no time), and curve(gap) = MAX_GAP · gap / (gap + k),
+   saturating-rational: monotone in the gap, bounded by MAX_GAP on
+   every span, and MAX_GAP strictly less than base(monument), so no
+   silence holds the stage longer than a monument. A beat's total
+   dwell never exceeds base(monument) + MAX_GAP (7.7 s). The
+   parameters are the derivation's inputs (graph/data/curve-params.json,
+   owned by the Editors — the stage base is the edit's amendment,
+   §3: the stage beat is the narration's carrier at the default
+   grain); the values here are that file's, and the emitted ledger
+   artefact prints them beside the durations they produce. */
+const CURVE_K_S=1800, MAX_GAP_MS=3500;
+function curveMs(gapS){return gapS>0?MAX_GAP_MS*gapS/(gapS+CURVE_K_S):0}
+function baseDwell(e){return {micro:480,standard:850,stage:3000,monument:4200}[e.kind]||900}
+function dwellFor(e){return baseDwell(e)+curveMs(e.gap||0)}
+/* a span — the hidden beats between two presented beats — elapses as
+   the curve over its aggregated attested gap: curved once over the
+   whole span, never summed per beat. The timing beats supply the
+   TIME, never a step of their own. */
+function spanAfter(i){const a=LEDGER.indexOf(BEATS[i]);const b=i+1<BEATS.length?LEDGER.indexOf(BEATS[i+1]):LEDGER.length;let g=0;for(let j=a+1;j<b;j++)g+=LEDGER[j].gap||0;return curveMs(g)}
+/* the opening: the span before the first presented beat is cut
+   entire (the Editors' edit §1) — the first presented beat, its
+   story, its caption and the stop arrive when Play is pressed. The
+   ledger's first beat carries gap 0; what the ledger does not
+   contain, the cut does not screen. */
+function spanBeforeFirst(){return 0}
 async function playLoop(){const run=play.run;
   if(play.leadWait){const lw=play.leadWait;play.leadWait=0;if(!await waitMs(lw,run)||!play.playing){if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}return}}
   while(play.playing&&play.idx<BEATS.length){

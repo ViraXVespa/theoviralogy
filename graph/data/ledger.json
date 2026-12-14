@@ -36,11 +36,13 @@
   "bases_s": {
    "micro": 0.48,
    "monument": 4.2,
-   "stage": 1.5,
+   "stage": 3.0,
    "standard": 0.85
   },
   "max_gap_s": 3.5,
-  "k_s": 1800
+  "k_s": 1800,
+  "max_span_s": 3.5,
+  "max_total_dwell_s": 7.7
  },
  "durations_per_depth": [
   {
@@ -51,17 +53,17 @@
   {
    "depth": 1,
    "presented": 37,
-   "duration_s": 125.382
+   "duration_s": 155.382
   },
   {
    "depth": 2,
    "presented": 161,
-   "duration_s": 237.09
+   "duration_s": 267.09
   },
   {
    "depth": 3,
    "presented": 238,
-   "duration_s": 281.737
+   "duration_s": 311.737
   }
  ],
  "beats": [
