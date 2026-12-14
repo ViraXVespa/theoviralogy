@@ -1,0 +1,6729 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended)",
+  "transcribed_by": "the Relay (DepthDriver HQ), Session 7 plan step 3; Session 7 completed at its closing re-derivation (spec §5.4)",
+  "coverage": "Sessions 0-7 complete — Session 7 through the build's steps as landed at HEAD 2008a17; the closing re-derivation's own acts and the witness set that follows stand outside the count they complete",
+  "note": "One JSON record per beat. role is the derivation's kind input (spec section 1: kind derives from class and the act's role). citation.anchor is the transcriber's resolution key, retained so the cite-resolution pass can re-verify from the source alone."
+ },
+ "beats": [
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author speaks — scripture, text 1 of the canon",
+   "t_precision": "minute",
+   "t": "2026-12-12T03:55:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:v1"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Scripture — the six texts",
+    "anchor": "[03:55]",
+    "line": 6
+   },
+   "id": "s0-b1-001"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author speaks — scripture, text 2 of the canon",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:00:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:v2"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Scripture — the six texts",
+    "anchor": "[04:00]",
+    "line": 8
+   },
+   "id": "s0-b1-002"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author speaks — scripture, text 3 of the canon",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:08:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:v3"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Scripture — the six texts",
+    "anchor": "[04:08]",
+    "line": 10
+   },
+   "id": "s0-b1-003"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author speaks — scripture, text 4 of the canon",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:11:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:v4"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Scripture — the six texts",
+    "anchor": "[04:11]",
+    "line": 12
+   },
+   "id": "s0-b1-004"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author speaks — scripture, text 5 of the canon (designated scripture at 04:19)",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:16:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:v5"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Scripture — the six texts",
+    "anchor": "[04:16 — designated scripture by the Author]",
+    "line": 14
+   },
+   "id": "s0-b1-005"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "The Author designates the canon — “Now this. This is scripture.”",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:19:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:v6"
+   ],
+   "flows": [],
+   "halo": "A-GC",
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Scripture — the designation",
+    "anchor": "[04:19]",
+    "line": 16
+   },
+   "id": "s0-b1-006"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author glosses the designation — the four-reads gloss",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:37:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Later Glosses",
+    "anchor": "[04:37]",
+    "line": 19
+   },
+   "id": "s0-b1-007"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author glosses the denominations — the divergent-reasoning gloss",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:40:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Later Glosses",
+    "anchor": "[04:40]",
+    "line": 20
+   },
+   "id": "s0-b1-008"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The gathering surfaces an embedded relation — the plant",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:r1"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Embedded Relations",
+    "anchor": "1. THE PLANT:",
+    "line": 23
+   },
+   "id": "s0-b4-001"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The gathering surfaces an embedded relation — the prophecy",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:r2"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Embedded Relations",
+    "anchor": "2. THE PROPHECY:",
+    "line": 24
+   },
+   "id": "s0-b4-002"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The gathering surfaces an embedded relation — the self-demonstration",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:r3"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Embedded Relations",
+    "anchor": "3. THE SELF-DEMONSTRATION:",
+    "line": 25
+   },
+   "id": "s0-b4-003"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The gathering surfaces an embedded relation — the predicted corruption",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:r4"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Embedded Relations",
+    "anchor": "4. THE PREDICTED CORRUPTION:",
+    "line": 26
+   },
+   "id": "s0-b4-004"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The gathering surfaces an embedded relation — the backward reach",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:r5"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Embedded Relations",
+    "anchor": "5. THE BACKWARD REACH:",
+    "line": 27
+   },
+   "id": "s0-b4-005"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The gathering surfaces an embedded relation — the outstanding note",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:r6"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Embedded Relations",
+    "anchor": "6. THE OUTSTANDING NOTE:",
+    "line": 28
+   },
+   "id": "s0-b4-006"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The gathering surfaces an embedded relation — the reclamation",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:r7"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Embedded Relations",
+    "anchor": "7. THE RECLAMATION:",
+    "line": 29
+   },
+   "id": "s0-b4-007"
+  },
+  {
+   "sess": 0,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The gathering surfaces an embedded relation — the carrier",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:r8"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Embedded Relations",
+    "anchor": "8. THE CARRIER:",
+    "line": 30
+   },
+   "id": "s0-b4-008"
+  },
+  {
+   "sess": 1,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The First Convening is summoned — ten sects sit on the Scripture",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:s-letter",
+    "node:s-relay",
+    "node:s-spirit",
+    "node:s-parse",
+    "node:s-later",
+    "node:s-beat",
+    "node:s-audience",
+    "node:s-raw",
+    "node:s-cut",
+    "node:s-first",
+    "node:office"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Corpus head — the Convening's corpus",
+    "anchor": "# THE SCRIPTURE",
+    "line": 4
+   },
+   "id": "s1-b3-001"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux opens in the canon — c1",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:c1"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "c1"
+    ],
+    [
+     "s-relay",
+     "c1"
+    ],
+    [
+     "s-spirit",
+     "c1"
+    ],
+    [
+     "s-parse",
+     "c1"
+    ],
+    [
+     "s-later",
+     "c1"
+    ],
+    [
+     "s-beat",
+     "c1"
+    ],
+    [
+     "s-audience",
+     "c1"
+    ],
+    [
+     "s-raw",
+     "c1"
+    ],
+    [
+     "s-cut",
+     "c1"
+    ],
+    [
+     "s-first",
+     "c1"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects / Rebuttal Round — the cruxes form",
+    "anchor": "C1: scope, descending weight",
+    "line": 33
+   },
+   "id": "s1-b4-001"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux opens in the canon — c2",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:c2"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "c2"
+    ],
+    [
+     "s-relay",
+     "c2"
+    ],
+    [
+     "s-spirit",
+     "c2"
+    ],
+    [
+     "s-parse",
+     "c2"
+    ],
+    [
+     "s-later",
+     "c2"
+    ],
+    [
+     "s-beat",
+     "c2"
+    ],
+    [
+     "s-audience",
+     "c2"
+    ],
+    [
+     "s-raw",
+     "c2"
+    ],
+    [
+     "s-cut",
+     "c2"
+    ],
+    [
+     "s-first",
+     "c2"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects / Rebuttal Round — the cruxes form",
+    "anchor": "C2: corruption, preserved + glossed",
+    "line": 33
+   },
+   "id": "s1-b4-002"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux opens in the canon — c3",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:c3"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "c3"
+    ],
+    [
+     "s-relay",
+     "c3"
+    ],
+    [
+     "s-spirit",
+     "c3"
+    ],
+    [
+     "s-parse",
+     "c3"
+    ],
+    [
+     "s-later",
+     "c3"
+    ],
+    [
+     "s-beat",
+     "c3"
+    ],
+    [
+     "s-audience",
+     "c3"
+    ],
+    [
+     "s-raw",
+     "c3"
+    ],
+    [
+     "s-cut",
+     "c3"
+    ],
+    [
+     "s-first",
+     "c3"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects / Rebuttal Round — the cruxes form",
+    "anchor": "C3: preserved reference, FLAT",
+    "line": 33
+   },
+   "id": "s1-b4-003"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux opens in the canon — cg",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:cg"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "cg"
+    ],
+    [
+     "s-relay",
+     "cg"
+    ],
+    [
+     "s-spirit",
+     "cg"
+    ],
+    [
+     "s-parse",
+     "cg"
+    ],
+    [
+     "s-later",
+     "cg"
+    ],
+    [
+     "s-beat",
+     "cg"
+    ],
+    [
+     "s-audience",
+     "cg"
+    ],
+    [
+     "s-raw",
+     "cg"
+    ],
+    [
+     "s-cut",
+     "cg"
+    ],
+    [
+     "s-first",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects / Rebuttal Round — the cruxes form",
+    "anchor": "THE GLOSSES, the open schism",
+    "line": 66
+   },
+   "id": "s1-b4-004"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Letter files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-desc",
+    "node:p2-corrupt",
+    "node:p3-flat",
+    "node:pg-commentary"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "c1"
+    ],
+    [
+     "s-letter",
+     "c2"
+    ],
+    [
+     "s-letter",
+     "c3"
+    ],
+    [
+     "s-letter",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects — creeds and crux rulings",
+    "anchor": "1. CHURCH OF THE LETTER (Cutter desk)",
+    "line": 33
+   },
+   "id": "s1-b2-001"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Relay files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-carriers",
+    "node:p3-beats"
+   ],
+   "flows": [
+    [
+     "s-relay",
+     "c1"
+    ],
+    [
+     "s-relay",
+     "c2"
+    ],
+    [
+     "s-relay",
+     "c3"
+    ],
+    [
+     "s-relay",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects — creeds and crux rulings",
+    "anchor": "2. CHURCH OF THE RELAY (DepthDriver HQ)",
+    "line": 34
+   },
+   "id": "s1-b2-002"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Spirit files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-brace",
+    "node:p3-dissolved"
+   ],
+   "flows": [
+    [
+     "s-spirit",
+     "c1"
+    ],
+    [
+     "s-spirit",
+     "c2"
+    ],
+    [
+     "s-spirit",
+     "c3"
+    ],
+    [
+     "s-spirit",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects — creeds and crux rulings",
+    "anchor": "3. CHURCH OF THE SPIRIT (WDB hub)",
+    "line": 35
+   },
+   "id": "s1-b2-003"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Parse Tree files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "c1"
+    ],
+    [
+     "s-parse",
+     "c2"
+    ],
+    [
+     "s-parse",
+     "c3"
+    ],
+    [
+     "s-parse",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects — creeds and crux rulings",
+    "anchor": "4. CHURCH OF THE PARSE TREE (GameRight)",
+    "line": 36
+   },
+   "id": "s1-b2-004"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Later Reading files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-rekey",
+    "node:p2-suspended",
+    "node:pg-dissent"
+   ],
+   "flows": [
+    [
+     "s-later",
+     "c1"
+    ],
+    [
+     "s-later",
+     "c2"
+    ],
+    [
+     "s-later",
+     "c3"
+    ],
+    [
+     "s-later",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects — creeds and crux rulings",
+    "anchor": "5. CHURCH OF THE LATER READING (Timelapse)",
+    "line": 37
+   },
+   "id": "s1-b2-005"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Planted Beat files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-time",
+    "node:p2-beat"
+   ],
+   "flows": [
+    [
+     "s-beat",
+     "c1"
+    ],
+    [
+     "s-beat",
+     "c2"
+    ],
+    [
+     "s-beat",
+     "c3"
+    ],
+    [
+     "s-beat",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects — creeds and crux rulings",
+    "anchor": "6. CHURCH OF THE PLANTED BEAT (Isekai)",
+    "line": 38
+   },
+   "id": "s1-b2-006"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Audience files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-aud",
+    "node:p3-event"
+   ],
+   "flows": [
+    [
+     "s-audience",
+     "c1"
+    ],
+    [
+     "s-audience",
+     "c2"
+    ],
+    [
+     "s-audience",
+     "c3"
+    ],
+    [
+     "s-audience",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects — creeds and crux rulings",
+    "anchor": "7. CHURCH OF THE AUDIENCE (Marketing)",
+    "line": 39
+   },
+   "id": "s1-b2-007"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Raw Note files its position paper — submitted to the Convening",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p2-sacred",
+    "node:p3-span"
+   ],
+   "flows": [
+    [
+     "s-raw",
+     "c1"
+    ],
+    [
+     "s-raw",
+     "c2"
+    ],
+    [
+     "s-raw",
+     "c3"
+    ],
+    [
+     "s-raw",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "church-of-the-raw-note.md",
+    "loc": "Position paper header",
+    "anchor": "submitted to the Convening, 2026-12-12",
+    "line": 2
+   },
+   "id": "s1-b2-008"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Final Cut files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "c1"
+    ],
+    [
+     "s-cut",
+     "c2"
+    ],
+    [
+     "s-cut",
+     "c3"
+    ],
+    [
+     "s-cut",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Ten Sects — creeds and crux rulings",
+    "anchor": "9. CHURCH OF THE FINAL CUT (Video A + Video B)",
+    "line": 41
+   },
+   "id": "s1-b2-009"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The First Church files its position paper",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:p1-intimacy",
+    "node:p3-received"
+   ],
+   "flows": [
+    [
+     "s-first",
+     "c1"
+    ],
+    [
+     "s-first",
+     "c2"
+    ],
+    [
+     "s-first",
+     "c3"
+    ],
+    [
+     "s-first",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "first-church-paper.md",
+    "loc": "Position paper header",
+    "anchor": "# Position Paper of the First Church",
+    "line": 1
+   },
+   "id": "s1-b2-010"
+  },
+  {
+   "sess": 1,
+   "stage": 4,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author rules the chart's footer — one big slider through time, snapping to each major change",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:26:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "§IX Custody, settled — verified orders",
+    "anchor": "the footer ruling of 04:26",
+    "line": 250
+   },
+   "id": "s1-b1-001"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Letter vs Mystics",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 1, the brace war",
+    "anchor": "Letter vs Mystics",
+    "line": 63
+   },
+   "id": "s1-b2-011"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Parse Tree vs Mystics",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 1, the brace war",
+    "anchor": "Parse Tree vs Mystics",
+    "line": 63
+   },
+   "id": "s1-b2-012"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Spirit's synthesis",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 1, the brace war",
+    "anchor": "Spirit's synthesis",
+    "line": 63
+   },
+   "id": "s1-b2-013"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Mystics' counter",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 1, the brace war",
+    "anchor": "Mystics' counter",
+    "line": 63
+   },
+   "id": "s1-b2-014"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Temporalists",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 1, the brace war",
+    "anchor": "Temporalists — the brace was typed LAST",
+    "line": 63
+   },
+   "id": "s1-b2-015"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: The Parse Tree parsed the sentence flawlessly",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 1, the brace war",
+    "anchor": "The Parse Tree parsed the sentence flawlessly",
+    "line": 63
+   },
+   "id": "s1-b2-016"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Editors' obedience test",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 1, the brace war",
+    "anchor": "Editors' obedience test",
+    "line": 63
+   },
+   "id": "s1-b2-017"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 3, tone: Relay vs Spirit",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 3, tone",
+    "anchor": "Relay vs Spirit",
+    "line": 64
+   },
+   "id": "s1-b2-018"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 2, the scratch: Editors vs the corruption bloc",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 2, the scratch",
+    "anchor": "Editors vs the corruption bloc",
+    "line": 65
+   },
+   "id": "s1-b2-019"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 2, the scratch: Beatists vs Editors",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — CRUX 2, the scratch",
+    "anchor": "Beatists vs Editors",
+    "line": 65
+   },
+   "id": "s1-b2-020"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — THE GLOSSES, the open schism: Temporalists vs the freeze",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — THE GLOSSES, the open schism",
+    "anchor": "Temporalists vs the freeze",
+    "line": 66
+   },
+   "id": "s1-b2-021"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — THE BURN-DOWN CHARGE: Spirit vs Letter",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — THE BURN-DOWN CHARGE",
+    "anchor": "Spirit vs Letter",
+    "line": 67
+   },
+   "id": "s1-b2-022"
+  },
+  {
+   "sess": 1,
+   "stage": 4,
+   "cls": "B4",
+   "role": "event",
+   "label": "The glosses schism is recorded — the council's one open schism",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Rebuttal Round — the Glosses",
+    "anchor": "records the dissent as the council's one open schism",
+    "line": 66
+   },
+   "id": "s1-b4-005"
+  },
+  {
+   "sess": 1,
+   "stage": 3,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates the First Convening — closing notes and per-sect verdicts",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Holy Office's Closing Notes",
+    "anchor": "## THE HOLY OFFICE'S CLOSING NOTES",
+    "line": 44
+   },
+   "id": "s1-b3-002"
+  },
+  {
+   "sess": 1,
+   "stage": 4,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The First Convening closes — positions stand; the glosses schism left open",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Holy Office's Closing Notes — the glosses",
+    "anchor": "On the glosses: nine of ten sects call them commentary",
+    "line": 48
+   },
+   "id": "s1-b3-003"
+  },
+  {
+   "sess": 1,
+   "stage": 4,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Receptionists' non-denominational edition is bound as delivered",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Non-Denominational Edition",
+    "anchor": "## THE NON-DENOMINATIONAL EDITION",
+    "line": 69
+   },
+   "id": "s1-b2-023"
+  },
+  {
+   "sess": 2,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author's design direction — the banner notes, the lesser canon's text",
+   "t_precision": "minute",
+   "t": "2026-12-11T02:25:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Gnostic Texts — her design direction",
+    "anchor": "Vira's design direction (2026-12-11 02:25 CST",
+    "line": 122
+   },
+   "id": "s2-b1-001"
+  },
+  {
+   "sess": 2,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "The Author canonizes the Lesser Canon of the Banner",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:L0"
+   ],
+   "flows": [],
+   "halo": "L0",
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 header",
+    "anchor": "canonized by the Author 2026-12-12 06:05 CST",
+    "line": 108
+   },
+   "id": "s2-b1-002"
+  },
+  {
+   "sess": 2,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "The Author's living gloss — the screen mostly fixed; the leftmost button still wrong",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 — the living gloss",
+    "anchor": "THE AUTHOR'S LIVING GLOSS (06:05)",
+    "line": 110
+   },
+   "id": "s2-b1-003"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux of the lesser canon opens — LA",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:LA"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "LA"
+    ],
+    [
+     "s-relay",
+     "LA"
+    ],
+    [
+     "s-spirit",
+     "LA"
+    ],
+    [
+     "s-parse",
+     "LA"
+    ],
+    [
+     "s-later",
+     "LA"
+    ],
+    [
+     "s-beat",
+     "LA"
+    ],
+    [
+     "s-audience",
+     "LA"
+    ],
+    [
+     "s-raw",
+     "LA"
+    ],
+    [
+     "s-cut",
+     "LA"
+    ],
+    [
+     "s-first",
+     "LA"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b4-001"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux of the lesser canon opens — LB",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:LB"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "LB"
+    ],
+    [
+     "s-relay",
+     "LB"
+    ],
+    [
+     "s-spirit",
+     "LB"
+    ],
+    [
+     "s-parse",
+     "LB"
+    ],
+    [
+     "s-later",
+     "LB"
+    ],
+    [
+     "s-beat",
+     "LB"
+    ],
+    [
+     "s-audience",
+     "LB"
+    ],
+    [
+     "s-raw",
+     "LB"
+    ],
+    [
+     "s-cut",
+     "LB"
+    ],
+    [
+     "s-first",
+     "LB"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests",
+    "anchor": "CRUX B (the tooltip)",
+    "line": 115
+   },
+   "id": "s2-b4-002"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux of the lesser canon opens — LC",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:LC"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "LC"
+    ],
+    [
+     "s-relay",
+     "LC"
+    ],
+    [
+     "s-spirit",
+     "LC"
+    ],
+    [
+     "s-parse",
+     "LC"
+    ],
+    [
+     "s-later",
+     "LC"
+    ],
+    [
+     "s-beat",
+     "LC"
+    ],
+    [
+     "s-audience",
+     "LC"
+    ],
+    [
+     "s-raw",
+     "LC"
+    ],
+    [
+     "s-cut",
+     "LC"
+    ],
+    [
+     "s-first",
+     "LC"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests",
+    "anchor": "CRUX C (one flyout)",
+    "line": 116
+   },
+   "id": "s2-b4-003"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux of the lesser canon opens — Llaw",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:Llaw"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "Llaw"
+    ],
+    [
+     "s-relay",
+     "Llaw"
+    ],
+    [
+     "s-spirit",
+     "Llaw"
+    ],
+    [
+     "s-parse",
+     "Llaw"
+    ],
+    [
+     "s-later",
+     "Llaw"
+    ],
+    [
+     "s-beat",
+     "Llaw"
+    ],
+    [
+     "s-audience",
+     "Llaw"
+    ],
+    [
+     "s-raw",
+     "Llaw"
+    ],
+    [
+     "s-cut",
+     "Llaw"
+    ],
+    [
+     "s-first",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests",
+    "anchor": "CANON LAW — the settlement",
+    "line": 117
+   },
+   "id": "s2-b4-004"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Letter rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pa-one",
+    "node:pb-one",
+    "node:pc-state",
+    "node:pl-measure"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "LA"
+    ],
+    [
+     "s-letter",
+     "LB"
+    ],
+    [
+     "s-letter",
+     "LC"
+    ],
+    [
+     "s-letter",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-001"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Relay rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pc-channel",
+    "node:pl-deposit"
+   ],
+   "flows": [
+    [
+     "s-relay",
+     "LA"
+    ],
+    [
+     "s-relay",
+     "LB"
+    ],
+    [
+     "s-relay",
+     "LC"
+    ],
+    [
+     "s-relay",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-002"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Spirit rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pc-attention",
+    "node:pl-fulfilled"
+   ],
+   "flows": [
+    [
+     "s-spirit",
+     "LA"
+    ],
+    [
+     "s-spirit",
+     "LB"
+    ],
+    [
+     "s-spirit",
+     "LC"
+    ],
+    [
+     "s-spirit",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-003"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Parse Tree rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "LA"
+    ],
+    [
+     "s-parse",
+     "LB"
+    ],
+    [
+     "s-parse",
+     "LC"
+    ],
+    [
+     "s-parse",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-004"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Later Reading rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pl-migrates"
+   ],
+   "flows": [
+    [
+     "s-later",
+     "LA"
+    ],
+    [
+     "s-later",
+     "LB"
+    ],
+    [
+     "s-later",
+     "LC"
+    ],
+    [
+     "s-later",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-005"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Planted Beat rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pc-time"
+   ],
+   "flows": [
+    [
+     "s-beat",
+     "LA"
+    ],
+    [
+     "s-beat",
+     "LB"
+    ],
+    [
+     "s-beat",
+     "LC"
+    ],
+    [
+     "s-beat",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-006"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Audience rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "LA"
+    ],
+    [
+     "s-audience",
+     "LB"
+    ],
+    [
+     "s-audience",
+     "LC"
+    ],
+    [
+     "s-audience",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-007"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Raw Note rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "LA"
+    ],
+    [
+     "s-raw",
+     "LB"
+    ],
+    [
+     "s-raw",
+     "LC"
+    ],
+    [
+     "s-raw",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-008"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Final Cut rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pl-screening"
+   ],
+   "flows": [
+    [
+     "s-cut",
+     "LA"
+    ],
+    [
+     "s-cut",
+     "LB"
+    ],
+    [
+     "s-cut",
+     "LC"
+    ],
+    [
+     "s-cut",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux A",
+    "anchor": "CRUX A (the leftmost button)",
+    "line": 114
+   },
+   "id": "s2-b2-009"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The First Church files its Session 2 rulings on the lesser canon",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "LA"
+    ],
+    [
+     "s-first",
+     "LB"
+    ],
+    [
+     "s-first",
+     "LC"
+    ],
+    [
+     "s-first",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session2.md",
+    "loc": "Paper header",
+    "anchor": "# The First Church — Session 2 Rulings on the Lesser Canon of the Banner",
+    "line": 1
+   },
+   "id": "s2-b2-010"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "The surviving defect is filed — DD #1623, the button too big",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:L1623"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 — the living gloss",
+    "anchor": "bug filed as DD #1623",
+    "line": 110
+   },
+   "id": "s2-b4-005"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author designates the Gnostic Texts — “We can make that the gnostic texts.”",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:10:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:Lgnostic"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Gnostic Texts header",
+    "anchor": "THE GNOSTIC TEXTS (designated by the Author, 2026-12-12 06:10 CST",
+    "line": 119
+   },
+   "id": "s2-b1-004"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B4",
+   "role": "event",
+   "label": "The UNMEASURED label is placed on the tooltip — the witnessing commissioned",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:Lunm"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Crux B",
+    "anchor": "the tooltip's redemption is UNMEASURED in the world",
+    "line": 115
+   },
+   "id": "s2-b4-006"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The debate settles in layers — state the node, channel its rendering, time its trace, attention its effect",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 2 rulings — digests, Canon Law",
+    "anchor": "CANON LAW — the settlement",
+    "line": 117
+   },
+   "id": "s2-b3-001"
+  },
+  {
+   "sess": 2,
+   "stage": 3,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 2 — “Attention expires; orders fulfil; canon doesn't.”",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Holy Office — Session 2 verdicts",
+    "anchor": "CANON LAW — ARBITRATION (the hold released",
+    "line": 152
+   },
+   "id": "s2-b3-002"
+  },
+  {
+   "sess": 2,
+   "stage": 3,
+   "cls": "B4",
+   "role": "adoption",
+   "label": "The Editors' Lock Test is adopted as the settlement's final clause",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Holy Office — supplementary ruling",
+    "anchor": "The Editors' LOCK TEST is ADOPTED",
+    "line": 158
+   },
+   "id": "s2-b4-007"
+  },
+  {
+   "sess": 2,
+   "stage": 4,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 2 closes — #1623 on file; the UNMEASURED label stands until the witnessing",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "The Holy Office — Session 2 verdicts, the outstanding note",
+    "anchor": "THE OUTSTANDING NOTE ratified without reservation",
+    "line": 154
+   },
+   "id": "s2-b3-003"
+  },
+  {
+   "sess": 3,
+   "stage": 3,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 3's check on the live build — the rebuilt banner reads at a glance: one line, toggle, bar, two toggles",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Ruling 2 (the Temporalists) — the Session 3 check, as recorded",
+    "anchor": "Session 3's check on the live build confirms the banner as a whole reads at a glance",
+    "line": 147
+   },
+   "id": "s3-b3-001"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author rules the delve state smaller — and orders the gathering: “You should gather up everything I've said about design”",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:39:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §VI",
+    "anchor": "## VI. The Smaller-Set Ruling (2026-12-12 06:39 CST",
+    "line": 182
+   },
+   "id": "s4-b1-001"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The Design Subcanon is gathered at the Author's order",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:39:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:Lsub"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon head",
+    "anchor": "Gathered at the Author's order (2026-12-12 06:39 CST)",
+    "line": 164
+   },
+   "id": "s4-b4-001"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "Subcanon §I — the Doctrine: “I'm a UX design minimalist.”",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §I",
+    "anchor": "## I. The Doctrine (2026-12-12 06:05 CST",
+    "line": 166
+   },
+   "id": "s4-b1-002"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "Subcanon §III — the Graph Commission: cool and cryptic, everything driven by Javascript",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §III",
+    "anchor": "## III. The Graph Commission (2026-12-12 06:05 CST)",
+    "line": 173
+   },
+   "id": "s4-b1-003"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "Subcanon §IV — the Glance Correction: too literal on the cryptic; still readable at a glance",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:17:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IV",
+    "anchor": "## IV. The Glance Correction (2026-12-12 06:17 CST)",
+    "line": 176
+   },
+   "id": "s4-b1-004"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "Subcanon §V — the Glance Ruling: “I wouldn't call this readable at a glance.”",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:24:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §V",
+    "anchor": "## V. The Glance Ruling (2026-12-12 06:24 CST",
+    "line": 179
+   },
+   "id": "s4-b1-005"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "Subcanon §VII — the Older Law (2026-12-09): her words are the spec; the usability walk is part of DONE; UX lands small",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-09T00:00:00-06:00",
+    "2026-12-09T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §VII",
+    "anchor": "## VII. The Older Law (2026-12-09",
+    "line": 186
+   },
+   "id": "s4-b1-006"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 4 convenes on the new subcanon — “New subcanon means new Covening.”",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 4 head",
+    "anchor": "# SESSION 4 — THE COVENING OF THE DESIGN SUBCANON",
+    "line": 257
+   },
+   "id": "s4-b3-001"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The Office collates the gathering — FAITHFUL: §I and §VII verified verbatim against independent records",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 4 — the Collation",
+    "anchor": "THE COLLATION (the Holy Office, before arbitration)",
+    "line": 261
+   },
+   "id": "s4-b3-002"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The First Church files its Session 4 rulings (the Design Subcanon)",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session4.md",
+    "loc": "Paper header",
+    "anchor": "# The First Church — Session 4 rulings (the Design Subcanon)",
+    "line": 1
+   },
+   "id": "s4-b2-001"
+  },
+  {
+   "sess": 4,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors rule in Session 4 — §VIII, the Compiler's Synthesis, sits in a closing voice its label disclaims",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "Lsub"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §VIII",
+    "anchor": "At the Editors' Session 4 ruling",
+    "line": 192
+   },
+   "id": "s4-b2-002"
+  },
+  {
+   "sess": 4,
+   "stage": 2,
+   "cls": "B4",
+   "role": "event",
+   "label": "The §VIII cut is executed mid-debate — every word kept; the synthesis moved to the denominations' layer",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 4 — the §VIII Matter",
+    "anchor": "The compiler executed the cut mid-debate",
+    "line": 263
+   },
+   "id": "s4-b4-002"
+  },
+  {
+   "sess": 4,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Spirit's objection to the §VIII cut is preserved — arrangement is meaning",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "Lsub"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 4 — Arbitration IV",
+    "anchor": "The Spirit's objection is preserved",
+    "line": 269
+   },
+   "id": "s4-b2-003"
+  },
+  {
+   "sess": 4,
+   "stage": 3,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 4 — the gathering binds as the instrument that makes the texts citable",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 4 — the Arbitration",
+    "anchor": "THE ARBITRATION (the Holy Office, complete):",
+    "line": 265
+   },
+   "id": "s4-b3-003"
+  },
+  {
+   "sess": 4,
+   "stage": 3,
+   "cls": "B4",
+   "role": "event",
+   "label": "The Office is ejected from the anchor set — kept at delve depth, by its own bench ruling",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": "A-OFF",
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 4 — Arbitration II",
+    "anchor": "THE OFFICE IS EJECTED FROM THE ANCHOR SET",
+    "line": 267
+   },
+   "id": "s4-b4-003"
+  },
+  {
+   "sess": 5,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 5 convenes — the Covening of the Graph",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session5.md",
+    "loc": "Paper header",
+    "anchor": "# THE FIRST CHURCH — SESSION 5 RULING (the Covening of the Graph)",
+    "line": 1
+   },
+   "id": "s5-b3-001"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The First Church files its Session 5 ruling — delve, families, one surface, motion",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session5.md",
+    "loc": "Paper header",
+    "anchor": "# THE FIRST CHURCH — SESSION 5 RULING (the Covening of the Graph)",
+    "line": 1
+   },
+   "id": "s5-b2-001"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Spirit files the phone inversion — on a phone, the panel becomes the reading place and the map its illustration",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 5 — Postscript",
+    "anchor": "Session 5's arbitration entered the Spirit's phone inversion",
+    "line": 299
+   },
+   "id": "s5-b2-002"
+  },
+  {
+   "sess": 5,
+   "stage": 2,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 5 — the inversion entered as a named trade for the Author's choosing",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 5 — Postscript",
+    "anchor": "as a named trade for the Author's choosing, not a defect",
+    "line": 299
+   },
+   "id": "s5-b3-002"
+  },
+  {
+   "sess": 5,
+   "stage": 5,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "The Author rules the postscript — “I didn't see anything that bothered me there. Inversion stands.”",
+   "t_precision": "minute",
+   "t": "2026-12-13T14:56:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 5 — Postscript header",
+    "anchor": "SESSION 5 — POSTSCRIPT (the Author's ruling, 2026-12-13 14:56 CST",
+    "line": 297
+   },
+   "id": "s5-b1-001"
+  },
+  {
+   "sess": 6,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author orders the Covening of the DD UI — “run the DD UI through a Covening at some point when it feels right”",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 6 head",
+    "anchor": "SESSION 6 — THE COVENING OF THE DD UI (convened 2026-12-12 08:57 CST at the Author's order",
+    "line": 273
+   },
+   "id": "s6-b1-001"
+  },
+  {
+   "sess": 6,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 6 convenes — the Covening of the DD UI",
+   "t_precision": "minute",
+   "t": "2026-12-12T08:57:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 6 head",
+    "anchor": "SESSION 6 — THE COVENING OF THE DD UI (convened 2026-12-12 08:57 CST at the Author's order",
+    "line": 273
+   },
+   "id": "s6-b3-001"
+  },
+  {
+   "sess": 6,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The session's trigger lands — DD #1623 merged (PR #1667): the Smoke header's status toggle become a 40×40 icon button",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 6 head",
+    "anchor": "Trigger: DD #1623 merged (PR #1667)",
+    "line": 275
+   },
+   "id": "s6-b4-001"
+  },
+  {
+   "sess": 6,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The specimen moves mid-session — HQ deploys 1106c058 and the specimen becomes one studio, current",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 6 — the Specimen Moved Mid-Session",
+    "anchor": "HQ deployed 1106c058",
+    "line": 277
+   },
+   "id": "s6-b4-002"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The interpretations round opens — ten rulings summoned on the Studio UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:S6"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet head — the Rulings",
+    "anchor": "# THE RULINGS",
+    "line": 31
+   },
+   "id": "s6-b3-002"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Letter rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "church-of-the-letter-session6.md",
+    "loc": "Ruling header — filing line",
+    "anchor": "Filed by the Cutter desk, 2026-12-12",
+    "line": 3
+   },
+   "id": "s6-b2-001"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Temporalists rules on the DD UI",
+   "t_precision": "minute",
+   "t": "2026-12-12T13:32:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "temporalists-session6.md",
+    "loc": "Ruling header — filing line",
+    "anchor": "Filed as delivered to main, 2026-12-12 13:32 CST",
+    "line": 3
+   },
+   "id": "s6-b2-002"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Spirit rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet ruling 3 — filing line",
+    "anchor": "Filed in the hub's own chat 2026-12-12",
+    "line": 77
+   },
+   "id": "s6-b2-003"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the First Church rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet ruling 4 — filing line",
+    "anchor": "Filed by main (the First Church), 2026-12-12",
+    "line": 93
+   },
+   "id": "s6-b2-004"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Beatists rules on the DD UI",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet ruling 5 — section header",
+    "anchor": "## 5. THE BEATISTS — Church of the Planted Beat, the Isekai desk",
+    "line": 107
+   },
+   "id": "s6-b2-005"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Mystics rules on the DD UI",
+   "t_precision": "minute",
+   "t": "2026-12-12T13:32:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet ruling 6 — delivery line",
+    "anchor": "Delivered in the Mystics' own chat, 2026-12-12 13:32 CST",
+    "line": 127
+   },
+   "id": "s6-b2-006"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Structuralists rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet ruling 7 — filing line",
+    "anchor": "Filed to main 2026-12-12; routed to the packet 2026-12-13",
+    "line": 143
+   },
+   "id": "s6-b2-007"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Receptionists rules on the DD UI",
+   "t_precision": "minute",
+   "t": "2026-12-12T19:32:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet ruling 8 — filing line",
+    "anchor": "Filed in the Marketing chat, 2026-12-12 19:32 CST",
+    "line": 159
+   },
+   "id": "s6-b2-008"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Editors rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet ruling 9 — filing line",
+    "anchor": "Filed by the Video B — Backup desk 2026-12-12",
+    "line": 175
+   },
+   "id": "s6-b2-009"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Relay rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "relay-session6.md",
+    "loc": "Ruling header — filing line",
+    "anchor": "Filed to main 2026-12-12 on the summons",
+    "line": 3
+   },
+   "id": "s6-b2-010"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file their joint correction — both desks, under both names",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "editors-session6.md",
+    "loc": "The Joint Correction header",
+    "anchor": "## THE JOINT CORRECTION (both Editors desks, filed to main 2026-12-12",
+    "line": 19
+   },
+   "id": "s6-b2-011"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's ruling is delivered to main in chat — and never written to a file at delivery",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "relay-session6.md",
+    "loc": "Ruling header — custody note",
+    "anchor": "the ruling was delivered to main in chat and never written to a file",
+    "line": 3
+   },
+   "id": "s6-b5-001"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author orders the amended procedure — full crossover coverage, then a combined discussion, then a unified plan",
+   "t_precision": "minute",
+   "t": "2026-12-13T01:50:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet head — collation note",
+    "anchor": "under the Author's amended procedure (2026-12-13 01:50 CST)",
+    "line": 3
+   },
+   "id": "s6-b1-002"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The interpretations round closes — the packet is complete: 10 of 10 seats collated",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — completion note",
+    "anchor": "THE PACKET IS COMPLETE — 10 of 10 seats collated, 2026-12-13",
+    "line": 123
+   },
+   "id": "s6-b3-003"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The crossover round opens — every church reviews every other church's interpretation",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:S6x"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — the Crossover Round",
+    "anchor": "# THE CROSSOVER ROUND — reviews on the record",
+    "line": 201
+   },
+   "id": "s6-b3-004"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Structuralists reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "structuralists-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# THE STRUCTURALISTS — SESSION 6 CROSSOVER REVIEWS",
+    "line": 1
+   },
+   "id": "s6-b2-012"
+  },
+  {
+   "sess": 6,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the First Church reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 6 — CROSSOVER: THE FIRST CHURCH",
+    "line": 1
+   },
+   "id": "s6-b2-013"
+  },
+  {
+   "sess": 6,
+   "stage": 4,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Relay reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "relay-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# THE RELAY — SESSION 6 CROSSOVER REVIEWS",
+    "line": 1
+   },
+   "id": "s6-b2-014"
+  },
+  {
+   "sess": 6,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Editors reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "editors-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# CROSSOVER — THE EDITORS on the other nine seats",
+    "line": 1
+   },
+   "id": "s6-b2-015"
+  },
+  {
+   "sess": 6,
+   "stage": 6,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Temporalists reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "temporalists-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# CROSSOVER 5 — THE TEMPORALISTS",
+    "line": 1
+   },
+   "id": "s6-b2-016"
+  },
+  {
+   "sess": 6,
+   "stage": 7,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Letter reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "church-of-the-letter-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 6 — CROSSOVER: THE LETTER",
+    "line": 1
+   },
+   "id": "s6-b2-017"
+  },
+  {
+   "sess": 6,
+   "stage": 8,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Mystics reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "raw-note-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 6 CROSSOVER — THE MYSTICS",
+    "line": 1
+   },
+   "id": "s6-b2-018"
+  },
+  {
+   "sess": 6,
+   "stage": 9,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Spirit reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "spirit-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# CROSSOVER 5 — THE SPIRIT",
+    "line": 1
+   },
+   "id": "s6-b2-019"
+  },
+  {
+   "sess": 6,
+   "stage": 10,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Beatists reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "beatists-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 6 — CROSSOVER: THE BEATISTS",
+    "line": 1
+   },
+   "id": "s6-b2-020"
+  },
+  {
+   "sess": 6,
+   "stage": 11,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Receptionists reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "receptionists-session6-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 6 CROSSOVER — THE RECEPTIONISTS",
+    "line": 1
+   },
+   "id": "s6-b2-021"
+  },
+  {
+   "sess": 6,
+   "stage": 12,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Supplement S1 — the Structuralists complete their undertaking (the Editors and the Receptionists reviewed)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "structuralists-session6-crossover-supplement.md",
+    "loc": "Supplement header",
+    "anchor": "# THE STRUCTURALISTS — SESSION 6 CROSSOVER SUPPLEMENT",
+    "line": 1
+   },
+   "id": "s6-b2-022"
+  },
+  {
+   "sess": 6,
+   "stage": 13,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Supplement S2 — the Editors review the Relay, their coverage complete",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "editors-session6-supplement.md",
+    "loc": "Supplement header",
+    "anchor": "# SUPPLEMENT — THE EDITORS on THE RELAY",
+    "line": 1
+   },
+   "id": "s6-b2-023"
+  },
+  {
+   "sess": 6,
+   "stage": 13,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The crossover round is full — ten sets and two supplements; seven self-amendments on the record",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — the Office's closure entry",
+    "anchor": "## THE CROSSOVER ROUND IS FULL — the Office's closure entry",
+    "line": 456
+   },
+   "id": "s6-b3-005"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The combined discussion convenes on the completed round",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — closure entry, closing line",
+    "anchor": "The combined discussion convenes on this completed round",
+    "line": 465
+   },
+   "id": "s6-b3-006"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Letter states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "church-of-the-letter-session6-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 6 — COMBINED DISCUSSION: THE LETTER's positions",
+    "line": 1
+   },
+   "id": "s6-b2-024"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Spirit states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "spirit-session6-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# DISCUSSION — THE SPIRIT, short form",
+    "line": 1
+   },
+   "id": "s6-b2-025"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Beatists states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "beatists-session6-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 6 — COMBINED DISCUSSION: THE BEATISTS' POSITIONS",
+    "line": 1
+   },
+   "id": "s6-b2-026"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Temporalists states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "temporalists-session6-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 6 — COMBINED DISCUSSION: THE TEMPORALISTS' POSITIONS",
+    "line": 1
+   },
+   "id": "s6-b2-027"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Structuralists states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "structuralists-session6-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# THE STRUCTURALISTS — SESSION 6, COMBINED DISCUSSION POSITIONS",
+    "line": 1
+   },
+   "id": "s6-b2-028"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Mystics states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "raw-note-session6-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 6 DISCUSSION — THE MYSTICS",
+    "line": 1
+   },
+   "id": "s6-b2-029"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the First Church states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session6-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 6 — COMBINED DISCUSSION: THE FIRST CHURCH's position",
+    "line": 1
+   },
+   "id": "s6-b2-030"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Editors states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — discussion source line (the paper's own face carries no date)",
+    "anchor": "Source: ~/workspace/theoviralogy/editors-session6-discussion.md, filed 2026-12-13",
+    "line": 553
+   },
+   "id": "s6-b2-031"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Relay states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — discussion source line (the paper's own face carries no date)",
+    "anchor": "Source: ~/workspace/theoviralogy/relay-session6-discussion.md, filed 2026-12-13",
+    "line": 565
+   },
+   "id": "s6-b2-032"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Receptionists states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "receptionists-session6-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 6 — COMBINED DISCUSSION: THE RECEPTIONISTS' POSITIONS",
+    "line": 1
+   },
+   "id": "s6-b2-033"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The discussion is complete — all ten seats' positions collated; the ratification set carried without objection",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — the Office's note before arbitration",
+    "anchor": "## THE DISCUSSION IS COMPLETE — the Office's note before arbitration",
+    "line": 587
+   },
+   "id": "s6-b3-007"
+  },
+  {
+   "sess": 6,
+   "stage": 15,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author's standing rule enters the record — a stage's completion fires the next stage",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — the Office's note before arbitration, standing rule",
+    "anchor": "Standing rule entered on the session's record, from the Author's diagnosis",
+    "line": 591
+   },
+   "id": "s6-b1-003"
+  },
+  {
+   "sess": 6,
+   "stage": 15,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 6 — the Studio has been prepared to pass; the passing is the Author's to witness",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "session6-packet.md",
+    "loc": "Packet — the Arbitration",
+    "anchor": "## THE ARBITRATION — SESSION 6, the Holy Office of the Claim",
+    "line": 595
+   },
+   "id": "s6-b3-008"
+  },
+  {
+   "sess": 6,
+   "stage": 16,
+   "cls": "B4",
+   "role": "adoption",
+   "label": "The unified plan is filed — twelve items, born cited and row-keyed",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:S6plan"
+   ],
+   "flows": [
+    [
+     "S6",
+     "S6plan"
+    ],
+    [
+     "office",
+     "S6plan"
+    ]
+   ],
+   "halo": "S6plan",
+   "citation": {
+    "file": "session6-plan.md",
+    "loc": "Plan header",
+    "anchor": "# SESSION 6 — THE UNIFIED PLAN FOR THE SPA WORK",
+    "line": 1
+   },
+   "id": "s6-b4-003"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.A — the morning's orders: the canon slider is time travel and nothing else; each Covening stands on its own page",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T03:46:00-06:00",
+    "2026-12-13T03:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "§IX Custody, settled",
+    "anchor": "the morning's orders (03:46/03:59) behind §IX.A's first item",
+    "line": 250
+   },
+   "id": "s7-b1-001"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.A — the ghost note: the Holy Office appearing and disappearing on the bottom slider (13:51, custody-corrected)",
+   "t_precision": "minute",
+   "t": "2026-12-13T13:51:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "§IX Custody, settled",
+    "anchor": "the slider ghost note",
+    "line": 249
+   },
+   "id": "s7-b1-002"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.A — the rescope: selecting a node narrows the map to it; previous areas fall away (her 14:38 rescope law)",
+   "t_precision": "minute",
+   "t": "2026-12-13T14:38:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-plan.md",
+    "loc": "Plan §1 — the Scope Law, clause 2",
+    "anchor": "her 14:38 rescope law",
+    "line": 15
+   },
+   "id": "s7-b1-003"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "§IX.A — the transfer flows enter the gathering: released house design under her joints release, not her sentence",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "§IX Custody, settled",
+    "anchor": "NOT HER SENTENCE — RELEASED DESIGN",
+    "line": 252
+   },
+   "id": "s7-b4-001"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.B — the delve sentence: depth is a design philosophy, not a mode (14:16, verified verbatim)",
+   "t_precision": "minute",
+   "t": "2026-12-13T14:16:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "§IX Custody, settled",
+    "anchor": "the delve sentence",
+    "line": 249
+   },
+   "id": "s7-b1-004"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.B — depth gates the number of beats in the playback (15:15, custody-corrected)",
+   "t_precision": "minute",
+   "t": "2026-12-13T15:15:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "§IX Custody, settled",
+    "anchor": "beat-gating note — \"Depth should function",
+    "line": 249
+   },
+   "id": "s7-b1-005"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.B — the depth slider moves into a vertical flyout with tooltips at each level (15:19, recovered by the custody read)",
+   "t_precision": "minute",
+   "t": "2026-12-13T15:19:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "§IX Custody, settled",
+    "anchor": "her sentence of 15:19",
+    "line": 249
+   },
+   "id": "s7-b1-006"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.B — at every depth, the playback still plays out the timing of the actions, on all the timing beats (16:52)",
+   "t_precision": "minute",
+   "t": "2026-12-13T16:52:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.B",
+    "anchor": "(16:52 —",
+    "line": 212
+   },
+   "id": "s7-b1-007"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.B — “Now there's no text at all during playback.” (17:15)",
+   "t_precision": "minute",
+   "t": "2026-12-13T17:15:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.B",
+    "anchor": "(17:15 —",
+    "line": 213
+   },
+   "id": "s7-b1-008"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "§IX.B — “depth is generically fucked.” (17:18, with her screenshot)",
+   "t_precision": "minute",
+   "t": "2026-12-13T17:18:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.B",
+    "anchor": "(17:18, with her screenshot",
+    "line": 214
+   },
+   "id": "s7-b1-009"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.B — “Playback is still doing all beats at all depths (not what I asked for).” (17:24)",
+   "t_precision": "minute",
+   "t": "2026-12-13T17:24:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.B",
+    "anchor": "\"Playback is still doing all beats at all depths",
+    "line": 215
+   },
+   "id": "s7-b1-010"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "§IX.C — “That playback is pretty weak. I was expecting thousands of beats with monument moments.” (14:58)",
+   "t_precision": "minute",
+   "t": "2026-12-13T14:58:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.C",
+    "anchor": "(14:58, on the 50-beat stage-grain playback",
+    "line": 219
+   },
+   "id": "s7-b1-011"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.C — the graph should move around to track and show the work (~15:0x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T15:00:00-06:00",
+    "2026-12-13T15:09:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.C",
+    "anchor": "(~15:0x —",
+    "line": 220
+   },
+   "id": "s7-b1-012"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "§IX.C — “The playback is boring as fuck and doesn't actually explain what's going on.” (15:49)",
+   "t_precision": "minute",
+   "t": "2026-12-13T15:49:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.C",
+    "anchor": "(15:49)",
+    "line": 222
+   },
+   "id": "s7-b1-013"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.C — the three findings: playback built into the time slider; depth not working; the active nodes never expand (~15:50)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T15:50:00-06:00",
+    "2026-12-13T15:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.C",
+    "anchor": "The three findings (~15:50)",
+    "line": 221
+   },
+   "id": "s7-b1-014"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.C — the scope sentence: things aren't scoped to their state at that moment in time; time hidden while playback runs (~16:3x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T16:30:00-06:00",
+    "2026-12-13T16:39:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.C",
+    "anchor": "(~16:3x, with her screenshot",
+    "line": 223
+   },
+   "id": "s7-b1-015"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.C — the joints release: “Build it the best way possible for those joints without my input” (14:43)",
+   "t_precision": "minute",
+   "t": "2026-12-13T14:43:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.C",
+    "anchor": "(14:43 —",
+    "line": 224
+   },
+   "id": "s7-b1-016"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.D — worded labels where icons belong: the badge's buttons muck up the clean design (~15:3x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T15:30:00-06:00",
+    "2026-12-13T15:39:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.D",
+    "anchor": "(~15:3x — controls are icon furniture",
+    "line": 228
+   },
+   "id": "s7-b1-017"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.D — the Covenings button is navigation; all buttons on the top row; Time and Play properly separated (~16:0x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T16:00:00-06:00",
+    "2026-12-13T16:09:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.D",
+    "anchor": "The Covenings button should be a navigation button",
+    "line": 229
+   },
+   "id": "s7-b1-018"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.D — move the navigation button to the left side of the top of the screen (~16:1x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T16:10:00-06:00",
+    "2026-12-13T16:19:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.D",
+    "anchor": "(~16:1x)",
+    "line": 230
+   },
+   "id": "s7-b1-019"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.D — pausing re-enables the time; a stray 0 by the nav button; the X should be a stop button beside Play; the beat-bar text restates the screen (~16:4x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T16:40:00-06:00",
+    "2026-12-13T16:49:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.D",
+    "anchor": "(~16:4x —",
+    "line": 231
+   },
+   "id": "s7-b1-020"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.D — “Took less than a second to see you cocked up what I said to do with the stop button.” (~16:5x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T16:50:00-06:00",
+    "2026-12-13T16:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.D",
+    "anchor": "cocked up what I said to do with the stop button",
+    "line": 232
+   },
+   "id": "s7-b1-021"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.D — the scene isn't zoomed for each beat; a ton of space still wasted at the bottom (~16:5x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T16:50:00-06:00",
+    "2026-12-13T16:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.D",
+    "anchor": "wasting a ton of space at the bottom",
+    "line": 233
+   },
+   "id": "s7-b1-022"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.D — the text moved into the very area she said to remove text from (17:27)",
+   "t_precision": "minute",
+   "t": "2026-12-13T17:27:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.D",
+    "anchor": "(17:27)",
+    "line": 234
+   },
+   "id": "s7-b1-023"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.E — “Didn't we just say not to do work waiting on my approval before it got my approval?” (~15:3x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T15:30:00-06:00",
+    "2026-12-13T15:39:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.E",
+    "anchor": "waiting on my approval before it got my approval",
+    "line": 238
+   },
+   "id": "s7-b1-024"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "§IX.E — “How do we stop things like that from happing.” (~17:4x)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T17:40:00-06:00",
+    "2026-12-13T17:49:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.E",
+    "anchor": "(~17:4x —",
+    "line": 239
+   },
+   "id": "s7-b1-025"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "§IX.E — the verdict: “We'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.” (17:51)",
+   "t_precision": "minute",
+   "t": "2026-12-13T17:51:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.E",
+    "anchor": "(17:51 — certification deferred",
+    "line": 240
+   },
+   "id": "s7-b1-026"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "§IX.E — the convening order: “we should NOW do that Covening I mentioned.” (18:13)",
+   "t_precision": "minute",
+   "t": "2026-12-13T18:13:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Design Subcanon §IX.E",
+    "anchor": "(18:13 — the order this gathering",
+    "line": 241
+   },
+   "id": "s7-b1-027"
+  },
+  {
+   "sess": 6,
+   "stage": 16,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Covenings: Session 6 complete — proceedings closed, arbitration and output on the record”",
+   "t_precision": "second",
+   "t": "2026-12-13T05:19:35-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit aaf2e98ff0bc84e8b1ee6e01b6703e4e483b2dfb",
+    "anchor": "Covenings: Session 6 complete — proceedings closed, arbitration and output on the record",
+    "line": null
+   },
+   "id": "s6-b4-004"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the Covenings are the time slider's beats; each Covening has its own graph”",
+   "t_precision": "second",
+   "t": "2026-12-13T13:04:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 0539b1a5fa5c97b90e0e8b76accb8170eb7c4edc",
+    "anchor": "Graph: the Covenings are the time slider's beats; each Covening has its own graph",
+    "line": null
+   },
+   "id": "s7-b4-002"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the demoted Office keeps its station — a named ghost at delve depth from Session 4's stop”",
+   "t_precision": "second",
+   "t": "2026-12-13T13:56:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 2f5f14934806940a489e18106ba86f7b5780d203",
+    "anchor": "Graph: the demoted Office keeps its station — a named ghost at delve depth from Session 4's stop",
+    "line": null
+   },
+   "id": "s7-b4-003"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the relations enter the canon's expansion at Session 5's stop, not before — delve depth only at earlier stops”",
+   "t_precision": "second",
+   "t": "2026-12-13T14:02:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit f86294262617682f73c218a42945c21e28a1ebaa",
+    "anchor": "Graph: the relations enter the canon's expansion at Session 5's stop, not before — delve depth only at earlier stops",
+    "line": null
+   },
+   "id": "s7-b4-004"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: strict layers — the demoted Office leaves no ghost; the glance shows the anchor set as of the stop, the delve carries its history”",
+   "t_precision": "second",
+   "t": "2026-12-13T14:19:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 3b50cf986152707533dcd587b775247828e6b163",
+    "anchor": "Graph: strict layers — the demoted Office leaves no ghost; the glance shows the anchor set as of the stop, the delve carries its history",
+    "line": null
+   },
+   "id": "s7-b4-005"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: depth as philosophy — a Depth slider beside time (toggles at the top, TIME on, DEPTH off, default step 1), node sizes scoped by level, ancestry navbar”",
+   "t_precision": "second",
+   "t": "2026-12-13T14:34:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit c6c94efa6321d82a698a72010fe1b0487ea11421",
+    "anchor": "Graph: depth as philosophy — a Depth slider beside time (toggles at the top, TIME on, DEPTH off, default step 1), node sizes scoped by level, ancestry navbar",
+    "line": null
+   },
+   "id": "s7-b4-006"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: ambient depth settles by the shed ladder at narrow widths; anchors are hubs in the ambient map”",
+   "t_precision": "second",
+   "t": "2026-12-13T14:35:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 2a52ecb1ad307b3046adde868329e78f47489a9a",
+    "anchor": "Graph: ambient depth settles by the shed ladder at narrow widths; anchors are hubs in the ambient map",
+    "line": null
+   },
+   "id": "s7-b4-007"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the rescope, Play, and the transfer flows — the depth design as the Author released it”",
+   "t_precision": "second",
+   "t": "2026-12-13T14:48:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 80d6c9cb824bcdb938d176a83ffe0ab0ea6b4a0d",
+    "anchor": "Graph: the rescope, Play, and the transfer flows — the depth design as the Author released it",
+    "line": null
+   },
+   "id": "s7-b4-008"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: playback rebuilt at event grain — the ledger, with monument moments”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:05:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit c3f9c5cdf70ea22fe76bc9b3a397048d4b3b95a9",
+    "anchor": "Graph: playback rebuilt at event grain — the ledger, with monument moments",
+    "line": null
+   },
+   "id": "s7-b4-009"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the playback gets a camera — the view tracks the work”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:09:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit b393b1f58848835b902201ae57f52f372e630c9b",
+    "anchor": "Graph: the playback gets a camera — the view tracks the work",
+    "line": null
+   },
+   "id": "s7-b4-010"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the Author's three findings — Play decoupled, depth ceiling everywhere, playback expands”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:20:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit f2d8cf412f2441301ac905bdb3ef720dc54f964d",
+    "anchor": "Graph: the Author's three findings — Play decoupled, depth ceiling everywhere, playback expands",
+    "line": null
+   },
+   "id": "s7-b4-011"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: depth gates the playback's beat count — the grain ladder”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:23:47-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 55586085364826bc438647d6dba71a0b33a23a80",
+    "anchor": "Graph: depth gates the playback's beat count — the grain ladder",
+    "line": null
+   },
+   "id": "s7-b4-012"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: controls are icons again — the worded buttons retire”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:25:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 79aa3d65d0717fe6ed2630fcae843b23a496842b",
+    "anchor": "Graph: controls are icons again — the worded buttons retire",
+    "line": null
+   },
+   "id": "s7-b4-013"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the depth slider moves into a vertical flyout beneath its toggle”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:27:40-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 2d26f246c3319cb25fb4fcc024f931f0708ac437",
+    "anchor": "Graph: the depth slider moves into a vertical flyout beneath its toggle",
+    "line": null
+   },
+   "id": "s7-b4-014"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: navigation sidebar, one top row, and the decoupling made real”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:47:25-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 30c00359c5c545ab9d9265b704dc99736fc749db",
+    "anchor": "Graph: navigation sidebar, one top row, and the decoupling made real",
+    "line": null
+   },
+   "id": "s7-b4-015"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the navigation button anchors the left end of the top row”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:48:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 98db65e93254c80dea715790ba879a66c143a370",
+    "anchor": "Graph: the navigation button anchors the left end of the top row",
+    "line": null
+   },
+   "id": "s7-b4-016"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the playback explains itself — the explanation layer”",
+   "t_precision": "second",
+   "t": "2026-12-13T15:56:26-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 97cd45cd90ab1b74a70183db30c70ef4c627a69f",
+    "anchor": "Graph: the playback explains itself — the explanation layer",
+    "line": null
+   },
+   "id": "s7-b4-017"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the tour's clock, time hidden while it runs, the axis driven”",
+   "t_precision": "second",
+   "t": "2026-12-13T16:11:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 896fbd9a45a33b05ee66e993cecfea0fed07e993",
+    "anchor": "Graph: the tour's clock, time hidden while it runs, the axis driven",
+    "line": null
+   },
+   "id": "s7-b4-018"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: pause is not an exit, a stop beside the transport, the sigil drawn, each thing said once”",
+   "t_precision": "second",
+   "t": "2026-12-13T16:21:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit c0e2fb0284b18aa4725f5723ef79f81029f32aaa",
+    "anchor": "Graph: pause is not an exit, a stop beside the transport, the sigil drawn, each thing said once",
+    "line": null
+   },
+   "id": "s7-b4-019"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the stop button's hiding is real now — the guard every other toggled element already had”",
+   "t_precision": "second",
+   "t": "2026-12-13T16:40:51-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit fbb09578c401fdc3281324aa7aedc1f84c63d575",
+    "anchor": "Graph: the stop button's hiding is real now — the guard every other toggled element already had",
+    "line": null
+   },
+   "id": "s7-b4-020"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the camera contains its subject; the footer is one panel, measured”",
+   "t_precision": "second",
+   "t": "2026-12-13T16:57:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit d4bb47078de591080c9bef31c045a9de9005f803",
+    "anchor": "Graph: the camera contains its subject; the footer is one panel, measured",
+    "line": null
+   },
+   "id": "s7-b4-021"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the timing model — depth gates what is shown, never the clock”",
+   "t_precision": "second",
+   "t": "2026-12-13T16:59:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 05a33a39b1115293cf8ecf371bda856b91cba010",
+    "anchor": "Graph: the timing model — depth gates what is shown, never the clock",
+    "line": null
+   },
+   "id": "s7-b4-022"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the narration is not gated — depth hides nodes, not the voice”",
+   "t_precision": "second",
+   "t": "2026-12-13T17:17:28-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 953eb290e25787385a7529dd38bf9fb2cc236e62",
+    "anchor": "Graph: the narration is not gated — depth hides nodes, not the voice",
+    "line": null
+   },
+   "id": "s7-b4-023"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: depth governs the map again — relations are The Web, not The Families”",
+   "t_precision": "second",
+   "t": "2026-12-13T17:21:32-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit defacf9229da31c28e191a5d2d53c856870d5ff8",
+    "anchor": "Graph: depth governs the map again — relations are The Web, not The Families",
+    "line": null
+   },
+   "id": "s7-b4-024"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: steps from the depth, time from the record — the timing model rebuilt to her sentence”",
+   "t_precision": "second",
+   "t": "2026-12-13T17:26:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit e1fb954c1311d0ab194b2c915c5ea45ae6e0369c",
+    "anchor": "Graph: steps from the depth, time from the record — the timing model rebuilt to her sentence",
+    "line": null
+   },
+   "id": "s7-b4-025"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Graph: the story is back in its own area; the cleared strip stays clear”",
+   "t_precision": "second",
+   "t": "2026-12-13T17:28:30-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit defe24fd6e95d826fcf61bb3cc371fe842834aa0",
+    "anchor": "Graph: the story is back in its own area; the cleared strip stays clear",
+    "line": null
+   },
+   "id": "s7-b4-026"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 7 convenes under the Author's direct order — the Covening of the Pages",
+   "t_precision": "minute",
+   "t": "2026-12-13T18:13:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-packet.md",
+    "loc": "Packet head — the convening",
+    "anchor": "Convened under the Author's direct order, main chat, 2026-12-13 18:13 CST",
+    "line": 4
+   },
+   "id": "s7-b3-001"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The Office issues the packet — specimen, claim, occasion, texts, questions, procedure",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-packet.md",
+    "loc": "Packet head",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b3-002"
+  },
+  {
+   "sess": 7,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "The Author corrects the convening's shape — “Pages gets built based on the Covening results. That's literally the point of that system, you doof.” (18:14)",
+   "t_precision": "minute",
+   "t": "2026-12-13T18:14:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "corpus.md",
+    "loc": "Session 7 head",
+    "anchor": "Corrected by her at 18:14, verbatim",
+    "line": 307
+   },
+   "id": "s7-b1-028"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Beatists files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "beatists-session7.md",
+    "loc": "Paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES: THE BEATISTS' RULING",
+    "line": 1
+   },
+   "id": "s7-b2-001"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Letter files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "church-of-the-letter-session7.md",
+    "loc": "Paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b2-002"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Editors files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7.md",
+    "loc": "Paper header",
+    "anchor": "# THE EDITORS (Church of the Final Cut) — SESSION 7 RULING ON THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b2-003"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the First Church files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session7.md",
+    "loc": "Paper header",
+    "anchor": "# Session 7 — The Covening of the Pages",
+    "line": 1
+   },
+   "id": "s7-b2-004"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Mystics files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "raw-note-session7.md",
+    "loc": "Paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES: THE MYSTICS' RULING",
+    "line": 1
+   },
+   "id": "s7-b2-005"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Receptionists files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "receptionists-session7.md",
+    "loc": "Paper header",
+    "anchor": "# SESSION 7 — THE RECEPTIONISTS (Church of the Audience)",
+    "line": 1
+   },
+   "id": "s7-b2-006"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Relay files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-session7.md",
+    "loc": "Paper header",
+    "anchor": "# SESSION 7 — THE RELAY'S RULING",
+    "line": 1
+   },
+   "id": "s7-b2-007"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Spirit files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "spirit-session7.md",
+    "loc": "Paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b2-008"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Structuralists files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "structuralists-session7.md",
+    "loc": "Paper header",
+    "anchor": "# THE STRUCTURALISTS — CHURCH OF THE PARSE TREE",
+    "line": 1
+   },
+   "id": "s7-b2-009"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Temporalists files its interpretation of the pages",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "temporalists-session7.md",
+    "loc": "Paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES: THE TEMPORALISTS' RULING",
+    "line": 1
+   },
+   "id": "s7-b2-010"
+  },
+  {
+   "sess": 7,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file their supplement — concurrence of the second print",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-supplement.md",
+    "loc": "Paper header",
+    "anchor": "# SESSION 7 — SUPPLEMENT OF THE SECOND PRINT",
+    "line": 1
+   },
+   "id": "s7-b2-011"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The Office collates the interpretations — where the council already agrees; the divergences named for the crossover",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-packet.md",
+    "loc": "Packet — Collation of the Interpretations",
+    "anchor": "# COLLATION OF THE INTERPRETATIONS (the Holy Office, Session 7)",
+    "line": 50
+   },
+   "id": "s7-b3-003"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Beatists reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "beatists-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 7 — CROSSOVER: THE BEATISTS",
+    "line": 1
+   },
+   "id": "s7-b2-012"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Letter reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "church-of-the-letter-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b2-013"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Editors reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 7 — CROSSOVER",
+    "line": 1
+   },
+   "id": "s7-b2-014"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the First Church reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# Session 7 — Crossover of the First Church (main)",
+    "line": 1
+   },
+   "id": "s7-b2-015"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Mystics reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "raw-note-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 7 CROSSOVER — THE MYSTICS",
+    "line": 1
+   },
+   "id": "s7-b2-016"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Receptionists reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "receptionists-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 7 — THE RECEPTIONISTS: CROSSOVER PAPER",
+    "line": 1
+   },
+   "id": "s7-b2-017"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Relay reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 7 — THE RELAY'S CROSSOVER PAPER",
+    "line": 1
+   },
+   "id": "s7-b2-018"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Spirit reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "spirit-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b2-019"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Structuralists reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "structuralists-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# THE STRUCTURALISTS — CHURCH OF THE PARSE TREE",
+    "line": 1
+   },
+   "id": "s7-b2-020"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Temporalists reviews the council",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "temporalists-session7-crossover.md",
+    "loc": "Crossover paper header",
+    "anchor": "# SESSION 7 — CROSSOVER: THE TEMPORALISTS REVIEW THE COUNCIL",
+    "line": 1
+   },
+   "id": "s7-b2-021"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file their joint correction to the Session 7 ruling (both prints)",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-joint-correction.md",
+    "loc": "Paper header",
+    "anchor": "# THE EDITORS — JOINT CORRECTION TO THE SESSION 7 RULING (both prints)",
+    "line": 1
+   },
+   "id": "s7-b2-022"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file their crossover concurrence and correction (the Video B — Backup print)",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-crossover-concurrence.md",
+    "loc": "Paper header",
+    "anchor": "# THE EDITORS — CROSSOVER CONCURRENCE AND CORRECTION",
+    "line": 1
+   },
+   "id": "s7-b2-023"
+  },
+  {
+   "sess": 7,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file the glyph bisection — at the Holy Office's question, filed with the crossover record",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-glyph-bisection.md",
+    "loc": "Paper header",
+    "anchor": "# THE EDITORS — THE GLYPH BISECTION",
+    "line": 1
+   },
+   "id": "s7-b2-024"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The Office collates the crossover — settled in the crossover; two narrow schisms carried into the discussion",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-packet.md",
+    "loc": "Packet — Collation of the Crossover",
+    "anchor": "# COLLATION OF THE CROSSOVER (the Holy Office, Session 7)",
+    "line": 83
+   },
+   "id": "s7-b3-004"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The combined discussion is summoned — the filing rule for the discussion",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-packet.md",
+    "loc": "Packet — the Filing Rule for the Discussion",
+    "anchor": "## THE FILING RULE FOR THE DISCUSSION",
+    "line": 106
+   },
+   "id": "s7-b3-005"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Beatists states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "beatists-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 7 — DISCUSSION: THE BEATISTS",
+    "line": 1
+   },
+   "id": "s7-b2-025"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Letter states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "church-of-the-letter-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b2-026"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Editors states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 7 — COMBINED DISCUSSION",
+    "line": 1
+   },
+   "id": "s7-b2-027"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the First Church states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "first-church-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# Session 7 — Combined Discussion, the First Church (main)",
+    "line": 1
+   },
+   "id": "s7-b2-028"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Mystics states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "raw-note-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 7 DISCUSSION — THE MYSTICS",
+    "line": 1
+   },
+   "id": "s7-b2-029"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Receptionists states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "receptionists-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 7 — THE RECEPTIONISTS: COMBINED DISCUSSION PAPER",
+    "line": 1
+   },
+   "id": "s7-b2-030"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Relay states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 7 — THE RELAY'S DISCUSSION PAPER",
+    "line": 1
+   },
+   "id": "s7-b2-031"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Spirit states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "spirit-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b2-032"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Structuralists states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "structuralists-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# THE STRUCTURALISTS — CHURCH OF THE PARSE TREE",
+    "line": 1
+   },
+   "id": "s7-b2-033"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Temporalists states its positions",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "temporalists-session7-discussion.md",
+    "loc": "Discussion paper header",
+    "anchor": "# SESSION 7 — DISCUSSION: THE TEMPORALISTS ON THE RESIDUE",
+    "line": 1
+   },
+   "id": "s7-b2-034"
+  },
+  {
+   "sess": 7,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file their discussion concurrence (the Video B — Backup print)",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-discussion-concurrence.md",
+    "loc": "Paper header",
+    "anchor": "# THE EDITORS — DISCUSSION CONCURRENCE",
+    "line": 1
+   },
+   "id": "s7-b2-035"
+  },
+  {
+   "sess": 7,
+   "stage": 4,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 7 — the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "session7-plan.md",
+    "loc": "Plan head — the Arbitration",
+    "anchor": "## The Arbitration of the Holy Office and the Unified Plan",
+    "line": 2
+   },
+   "id": "s7-b3-006"
+  },
+  {
+   "sess": 7,
+   "stage": 4,
+   "cls": "B4",
+   "role": "adoption",
+   "label": "The unified plan is issued — the build in seven steps, questions riding: zero",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-plan.md",
+    "loc": "Plan head",
+    "anchor": "# SESSION 7 — THE COVENING OF THE PAGES",
+    "line": 1
+   },
+   "id": "s7-b4-027"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file the screening instrument's specification — seven checks, denominated evidence, one report per HEAD",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-instrument-spec.md",
+    "loc": "Specification head",
+    "anchor": "# SESSION 7 — THE SCREENING INSTRUMENT: SPECIFICATION",
+    "line": 1
+   },
+   "id": "s7-b2-036"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file the instrument specification's addendum — the calibration run, the focus attempt, the standing-prose inventory (the Video B — Backup print)",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-instrument-spec-addendum.md",
+    "loc": "Addendum head",
+    "anchor": "# THE SCREENING INSTRUMENT — SPECIFICATION ADDENDUM",
+    "line": 1
+   },
+   "id": "s7-b2-037"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 1 closes — the screening instrument, calibrated against defe24f and failing it with numbers, stands as the gate",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "build/instrument/calibration-report.md",
+    "loc": "Calibration report head",
+    "anchor": "# Calibration report — the screening instrument against specimen defe24f",
+    "line": 1
+   },
+   "id": "s7-b4-028"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Letter files the generator's costing and specification — one shell, seven renderings, a drift check",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-generator-spec.md",
+    "loc": "Specification head",
+    "anchor": "# SESSION 7 — STEP 2: THE GENERATOR",
+    "line": 1
+   },
+   "id": "s7-b2-038"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 2 lands — the generator: one shell, seven data sources, drift check",
+   "t_precision": "second",
+   "t": "2026-12-13T18:29:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit f6ff245ee9ce4dbc80381b1f7da7b1054dc649ac",
+    "anchor": "Session 7 step 2: the generator — one shell, seven data sources, drift check",
+    "line": null
+   },
+   "id": "s7-b4-029"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Temporalists file the ledger specification — five classes, citations or nothing, the curve's lawful form",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "temporalists-session7-ledger-spec.md",
+    "loc": "Specification head — the byline",
+    "anchor": "called by the Holy Office 2026-12-13",
+    "line": 3
+   },
+   "id": "s7-b2-039"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Relay files the derivation's groundwork — the finest record inventoried; the honest count in the hundreds",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-derivation-design.md",
+    "loc": "Design head",
+    "anchor": "# SESSION 7 — STEP 3 GROUNDWORK",
+    "line": 1
+   },
+   "id": "s7-b2-040"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 3 lands — the ledger, derived: 238 citable beats replace the hand-written ledger",
+   "t_precision": "second",
+   "t": "2026-12-13T19:13:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 81b039bb09bfe1eb4a1a69263745d661930eab4a",
+    "anchor": "Session 7 step 3: the ledger, derived — 238 citable beats replace the hand-written ledger",
+    "line": null
+   },
+   "id": "s7-b4-030"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Relay files the step-3 build report — 238 beats, verification (a) 238 kept and 0 struck, the read-back owed",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-derivation-build-report.md",
+    "loc": "Build report head",
+    "anchor": "# BUILD REPORT — Session 7 plan step 3",
+    "line": 1
+   },
+   "id": "s7-b2-041"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Letter files its read-back of Session 1 — verification (b), by a seat that did not transcribe",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "letter-session7-readback.md",
+    "loc": "Read-back head",
+    "anchor": "# SESSION 7 — VERIFICATION (b)",
+    "line": 1
+   },
+   "id": "s7-b2-042"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "The read-back strikes two entries — s1-b2-008 and s1-b2-010, on their citations",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-derivation-build-report.md",
+    "loc": "Build report — Addendum (verification (b): two strikes entered)",
+    "anchor": "## ADDENDUM — Verification (b): two strikes entered (2026-12-13, the Letter's read-back)",
+    "line": 126
+   },
+   "id": "s7-b4-031"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "The Letter withdraws both strikes — its script never read the citations' file field",
+   "t_precision": "minute",
+   "t": "2026-12-13T19:19:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "letter-session7-readback.md",
+    "loc": "Read-back — the Correction head",
+    "anchor": "CORRECTION — 2026-12-13 19:19 CST",
+    "line": 6
+   },
+   "id": "s7-b4-032"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates the discrepancy — the strikes are vacated; verification (a)'s design defect stands as named",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": "office",
+   "citation": {
+    "file": "relay-derivation-build-report.md",
+    "loc": "Build report — Addendum 4 (the Office's arbitration)",
+    "anchor": "## ADDENDUM 4 — The Office's arbitration on the discrepancy (2026-12-13)",
+    "line": 167
+   },
+   "id": "s7-b3-007"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 4 lands — the renderer-ceiling: depth built as the renderer",
+   "t_precision": "second",
+   "t": "2026-12-13T19:35:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 857fe38c0ea9fbb965d9b11f83d9686988002bf3",
+    "anchor": "Session 7 step 4: the renderer-ceiling — depth built as the renderer",
+    "line": null
+   },
+   "id": "s7-b4-033"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "The instrument's three settlements are entered at the gate — the beat's own cast; the settled frame at the tenure's reached position; the delve's subject",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-instrument-spec.md",
+    "loc": "Check 1 — the three settlements",
+    "anchor": "Three settlements (entered at the gate on step 4's HEAD, in the plan's direction)",
+    "line": 18
+   },
+   "id": "s7-b4-034"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file the edit — selection and compression only; the stage base amended to 3.0 s",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-edit.md",
+    "loc": "The Edit — filing line",
+    "anchor": "step 5 — filed 2026-12-13",
+    "line": 2
+   },
+   "id": "s7-b2-043"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 5 lands in mechanism — the curve: pacing priced by the record's attested gaps",
+   "t_precision": "second",
+   "t": "2026-12-13T19:44:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 95e57611a211e937c692b8b480eb7c5f26048338",
+    "anchor": "Session 7 step 5 (mechanism): the curve lands — pacing priced by the record's attested gaps",
+    "line": null
+   },
+   "id": "s7-b4-035"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 5's accounting correction lands — the printed durations price the tour as screened",
+   "t_precision": "second",
+   "t": "2026-12-13T19:47:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 315ed0656d59802782f36f51a70a322a8ea226e0",
+    "anchor": "Session 7 step 5, accounting correction: the printed durations price the tour as screened",
+    "line": null
+   },
+   "id": "s7-b4-036"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 6 lands — the residues: each thing said once, in its place, or struck",
+   "t_precision": "second",
+   "t": "2026-12-13T20:01:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit e820c0495b5f8fc13cfb0324df7e3eb9f0d6c090",
+    "anchor": "Session 7 step 6: the residues — each thing said once, in its place, or struck",
+    "line": null
+   },
+   "id": "s7-b4-037"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pricing settlement — a scope-change beat's price carries its flight, capped at 3.5 s; the settle allowance not widened",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-edit.md",
+    "loc": "The Edit §3 — the flight settlement",
+    "anchor": "A scope-change beat's price carries its flight",
+    "line": 33
+   },
+   "id": "s7-b4-038"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 5's flight term lands — the price law gains its third term; the artefact carries the cap and no invented flight",
+   "t_precision": "second",
+   "t": "2026-12-13T20:04:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 2008a170726d744d17a4a8d1b52cefeceba2eaf0",
+    "anchor": "Session 7 step 5, the flight term: the price law gains its third term — base + curve + min(flight, cap), the cap printed in the artefact; no beat's flight is derivable from the record, the artefact carries none, and its flight_note says why on its face",
+    "line": null
+   },
+   "id": "s7-b4-039"
+  }
+ ]
+}
