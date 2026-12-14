@@ -951,6 +951,7 @@ let shedLevel=0;
 function layoutKey(){return [expanded||"",focusId||"",deepId||"",VW,VH,MODE,Math.round(panelTopY),timeIdx,sessionView||"","cap"+depthStop(),ambientOn()?"amb":"gla"].join("|")} /* the key carries everything PLACEMENT reads — the scope, the geometry, the canon stop, the session view, the ceiling in force, and the ambient scope's engagement. It does NOT carry the tour's ledger position or the session's progression stage: those change only which nodes are lit, never where anything sits, so keying on them made every beat and every hidden advance a guaranteed miss and a full relaxation. The record stores PLACEMENT alphas; the hit path applies the fresh lit set, so one solved placement serves every state that shares it */
 function solve(){
   solveStamp++;
+  forcePaint=true; /* a solve re-deals the stage: the next frame repaints */
   renderCrumbs();
   shedLevel=0;
   const vis=scopeRoles(), lit=renderSet(vis); let P={};
@@ -1281,6 +1282,46 @@ const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
    relaxation work at all. */
 let solveStamp=0, relaxedStamp=-1, relaxSnap=null, adoptedStamp=-1;
 let stillMs=0; const drawSnap=[];
+/* the paint gate's record: what the last painted frame showed, and the
+   flag that forces a repaint regardless. The canvas holds its picture
+   between frames, so a frame whose picture cannot have changed since
+   the last painted one is not repainted — the bookkeeping above this
+   gate (the lerp, the relaxation, both adoptions) runs on every frame
+   exactly as before; only the paint is skipped, and with it the
+   resting map's per-frame tax on everything that waits for a main-
+   thread slot beside the loop: a real drive's click delivery and its
+   observation polls, which is where the opening's measured cost sat
+   at every grain (Session 7, N-1: the handler lands the first beat
+   in ~100 ms; the rest of the measured opening was the price of the
+   frames around it, at rest as in transit). The gate is conservative
+   by construction: any solve, any arrival adoption, any motion, any
+   edge still fading, any flow or halo alive, any change in the
+   furniture of the picture (hover, selection, scope, ceiling, time,
+   panel, geometry, an anchor's shed sub-line) — or two seconds since
+   the last paint, as a bound on the canvas's own persistence —
+   repaints in full. */
+let forcePaint=true, paintSnap=null, paintEdges=null, paintView=null, paintFlags="", lastPaintT=0;
+function paintFlagStr(){
+  let shed=0; for(const n of ALL)if(n.type==="anchor"&&n.tx!==undefined&&Math.hypot(n.cx-n.tx,n.cy-n.ty)>25)shed++;
+  return [hovered?hovered.id:"",selected?selected.id:"",showLabels?"L":"",expanded||"",focusId||"",deepId||"",timeIdx,sessionView||"",progStage,depthIdx,depthEngaged?"E":"",panelTopY,W(),H(),shed].join("|");
+}
+function paintDirty(nowT){
+  if(forcePaint)return true;
+  /* weather counts only while it is alive: a flow past its landing
+     and a halo past its decay paint nothing, and the arrays that hold
+     them are only swept on a painted frame — liveness is read from
+     the clock, never from the array's length */
+  if(flows.some(f=>{const p=(nowT-f.t0)/f.dur;return p>=0&&p<=1}))return true;
+  if(halos.some(h=>nowT-h.t0<2000))return true;
+  if(!paintSnap)return true;
+  if(nowT-lastPaintT>2000)return true;
+  if(paintFlagStr()!==paintFlags)return true;
+  if(Math.abs(view.x-paintView[0])>.05||Math.abs(view.y-paintView[1])>.05||Math.abs(view.k-paintView[2])>.0005)return true;
+  for(let i=0;i<ALL.length;i++){const n=ALL[i],s=paintSnap[i];
+    if(Math.abs(n.cx-s[0])>.05||Math.abs(n.cy-s[1])>.05||Math.abs(n.cr-s[2])>.05||Math.abs(n.ca-s[3])>.004)return true}
+  for(let i=0;i<EDGES.length;i++){if(Math.abs((EDGES[i]._a||0)-paintEdges[i])>.004)return true}
+  return false;
+}
 function relaxNeeded(){
   if(!relaxSnap)return true;
   let moved=false,traveling=false;
@@ -1380,13 +1421,10 @@ function relaxFrame(finalPass){
     /* write the adopted resting state back into the layout cache: the next
        visit to this exact state restores THESE positions, so navigation is
        a restoration, exact, never a fresh approximation of the same state */
-    const rec=layoutCache.get(curKey); if(rec)vis.forEach(n=>{const rp=rec.P[n.id];if(rp){rp[0]=n.tx;rp[1]=n.ty}}); }
+    const rec=layoutCache.get(curKey); if(rec)vis.forEach(n=>{const rp=rec.P[n.id];if(rp){rp[0]=n.tx;rp[1]=n.ty}}); forcePaint=true; }
 }
 let lastT=0;
 function draw(){
-  ctx.clearRect(0,0,W(),H());
-  ctx.fillStyle="rgba(255,255,255,.25)";
-  for(let i=0;i<60;i++){const x=(i*197.3)%W(),y=(i*311.7)%H();ctx.fillRect(x,y,1,1)}
   /* easing is time-based, not per-frame: the remap takes the same wall-clock
      time at 30fps as at 120fps, instead of stretching when frames drop */
   const nowT=performance.now(), dt=lastT?Math.min(100,nowT-lastT):16.7; lastT=nowT;
@@ -1476,7 +1514,7 @@ function draw(){
        the Record's density (Session 7, the depth-3 strike: 39 of 172
        driven beats at the cap). */
     if(n._stillMs>750&&(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5)){
-      n.tx=n.cx;n.ty=n.cy;
+      n.tx=n.cx;n.ty=n.cy;forcePaint=true;
       const rec=layoutCache.get(curKey);if(rec&&rec.P[n.id]){rec.P[n.id][0]=n.tx;rec.P[n.id][1]=n.ty}}}
   if(maxMove<.35)stillMs+=dt;else stillMs=0;
   /* the arrival adoption's trigger is the same currency as the
@@ -1489,6 +1527,15 @@ function draw(){
      as the whole map has genuinely rested, and the trapped cluster
      is adopted in the single pass this call exists to make. */
   if((arrived||stillMs>750)&&adoptedStamp!==solveStamp){adoptedStamp=solveStamp;relaxFrame(true)}
+  /* the paint gate (its record stands with drawSnap above): the
+     bookkeeping is complete for this frame — if the picture it
+     produces is the picture already on the canvas, the paint is
+     skipped and the frame costs its arithmetic only. */
+  if(!paintDirty(nowT))return;
+  forcePaint=false;
+  ctx.clearRect(0,0,W(),H());
+  ctx.fillStyle="rgba(255,255,255,.25)";
+  for(let i=0;i<60;i++){const x=(i*197.3)%W(),y=(i*311.7)%H();ctx.fillRect(x,y,1,1)}
   ctx.save();ctx.translate(view.x,view.y);ctx.scale(view.k,view.k);
   EDGES.forEach(e=>{
     const a=byId[e.a],b=byId[e.b]; if(!a||!b)return;
@@ -1583,6 +1630,7 @@ function draw(){
     ctx.globalAlpha=1;
   });
   ctx.restore();
+  paintSnap=ALL.map(n=>[n.cx,n.cy,n.cr,n.ca]); paintEdges=EDGES.map(e=>e._a||0); paintView=[view.x,view.y,view.k]; paintFlags=paintFlagStr(); lastPaintT=nowT;
 }
 function loop(){draw();requestAnimationFrame(loop)}
 
@@ -2257,6 +2305,25 @@ function startPlay(){
      itself stays engaged: the toggle governs the control's
      visibility, and closing the flyout is a visibility act, not a
      release — the tour plays at the engaged stop. */
+  /* the tour takes the stage as it stands: a flight still in the air
+     when Play is pressed — a depth scrub's entrance, a restore's
+     return — completes on the spot, before the pre-roll re-stages
+     the map. The opening's law is that the first beat arrives when
+     Play is pressed; a half-finished configure flight underneath it
+     is not part of the record the tour plays, and its frames are
+     the tax the opening's drives itemized at every grain — the
+     handler lands the beat in ~100 ms, and the rest of the measured
+     opening was the price of the main thread's frames around it
+     (Session 7, N-1). The snap is the settle the probe API performs
+     (__graph.settle), extended to the entering holds: a node whose
+     hold is still burning has, for the tour's purposes, arrived —
+     the pre-roll re-deals every station in the same task, so no
+     frame ever paints the snapped state as a destination; it is
+     the ground the tour's own first flight departs from. */
+  ALL.forEach(n=>{n.cx=n.tx;n.cy=n.ty;n.cr=n.tr;n.ca=n.ta;n._hold=0});
+  view.x=viewT.x;view.y=viewT.y;view.k=viewT.k;
+  EDGES.forEach(e=>{e._a=edgeOn(e)});
+  forcePaint=true;
   refreshPlayList();
   document.getElementById("btnStop").hidden=false; /* the stop belongs to the session, not to a beat: it stands from the moment playback starts — the lead-in included — not from the first beat's application (plan §5 step 4) */
   if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
