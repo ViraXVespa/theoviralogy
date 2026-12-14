@@ -2195,8 +2195,8 @@ function buildNav(){const base=window.__SESSION?"../":"";const subs={1:"the Scri
   h+='<div class="snsep"></div>';
   for(let s=1;s<=6;s++)h+=row(base+"session-"+s+"/","Session "+s+" — its own graph",subs[s],window.__SESSION===s);
   h+='<div class="snsep"></div>';
-  h+=row(base+"../covenings/","The proceedings","every Covening's record, in full",false);
-  if(window.__SESSION)h+='<button type="button" class="snrow" id="snRecord">This Covening’s record<span class="snsub">the session card — its stages and its output</span></button>';
+  h+=row(base+"../covenings/","The proceedings","every Convening's record, in full",false);
+  if(window.__SESSION)h+='<button type="button" class="snrow" id="snRecord">This Convening’s record<span class="snsub">the session card — its stages and its output</span></button>';
   document.getElementById("snLinks").innerHTML=h;
   const rec=document.getElementById("snRecord");if(rec)rec.onclick=function(){setNav(false);openDetail(sessionNode(window.__SESSION))}}
 let navOpen=false;
