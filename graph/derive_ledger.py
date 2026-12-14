@@ -33,6 +33,15 @@ Derivation rules (temporalists-session7-ledger-spec.md, amended):
   printed figure, and each figure includes the page's seven reader
   separators at the stage base (named in the artefact's
   durations_note).
+- The flight term (the settlement, editors-session7-edit.md §3): a
+  scope-change beat's price carries its flight — price = base(kind) +
+  curve(gap) + min(flight, flight_cap_s), the cap one maximum for
+  motion across the edit. The duration computation carries the term
+  and names any beat whose flight exceeds the cap as a flight defect.
+  The transcription carries no flight for any beat (flight is not a
+  property of the record — see the artefact's flight_note), so every
+  emitted beat's flight_s is null and no flight term stands in the
+  printed durations: the derivation never invents a flight.
 """
 import json
 from collections import Counter
@@ -101,6 +110,7 @@ def main():
     params = json.loads(PARAMS.read_text(encoding="utf-8"))
     bases = params["bases_s"]
     max_gap = params["max_gap_s"]
+    flight_cap = params["flight_cap_s"]
     k = params["curve"]["k_s"]
     assert max_gap < bases["monument"], "MAX_GAP must be < base(monument)"
     def curve(gap_s):
@@ -164,6 +174,7 @@ def main():
             "t_bracket": b["t_bracket"], "gap_s": gap_s, "gap_bounds": gap_bounds,
             "gap_derived": gap_derived, "label": b["label"], "ctxLabel": ctx_label(b),
             "introduces": b["introduces"], "flows": flows, "halo": b["halo"],
+            "flight_s": b.get("flight_s"),
         })
 
     # --- durations per depth stop -------------------------------------------
@@ -173,6 +184,11 @@ def main():
         if b["kind"] == "stage":
             return 0 if b["ctxLabel"] == "The Canon" else 1
         return 2 if b["kind"] == "standard" else 3
+    # the flight term (edit §3): a beat whose carried flight exceeds the
+    # cap is a flight defect, named here — a renderer's defect to
+    # shorten, not a price to raise; its price carries the capped term.
+    flight_defects = [b for b in out_beats
+                      if b["flight_s"] is not None and b["flight_s"] > flight_cap]
     durations = []
     for depth in range(4):
         total, span_gap, presented = 0.0, 0.0, 0
@@ -186,6 +202,8 @@ def main():
                 # figure prices the tour as screened, so it does not stand
                 span_gap = 0.0
                 total += bases[b["kind"]] + curve(b["gap_s"])
+                if b["flight_s"] is not None:
+                    total += min(b["flight_s"], flight_cap)
                 presented += 1
             else:
                 span_gap += b["gap_s"]
@@ -224,7 +242,7 @@ def main():
                            "artefacts, and cannot enter under the provenance rule.",
         "curve": {"family": params["curve"]["family"], "form": params["curve"]["form"],
                   "bases_s": bases, "max_gap_s": max_gap, "k_s": k,
-                  "max_span_s": max_gap,
+                  "max_span_s": max_gap, "flight_cap_s": flight_cap,
                   "max_total_dwell_s": max(bases.values()) + max_gap},
         "durations_per_depth": durations,
         "durations_note": "Printed durations price the tour as screened. Each "
@@ -237,12 +255,57 @@ def main():
                           "The attested silence before the first presented beat "
                           "at each depth — cut from the screen entire by the "
                           "edit — stands in no printed figure.",
+        "flight_note": "A scope-change beat's price carries its flight "
+                       "(the settlement, editors-session7-edit.md §3): "
+                       "price = base(kind) + curve(gap) + min(flight, "
+                       f"{flight_cap} s), the flight cap printed in the curve "
+                       "block as flight_cap_s — one maximum for motion across "
+                       "the edit, the span's maximum and the flight's. The "
+                       "derivation's duration computation carries the term, "
+                       "and a beat whose flight exceeds the cap is named by "
+                       "the derivation as a flight defect (a renderer's "
+                       "defect to shorten, not a price to raise; the settle "
+                       "allowance is not widened for the class). No beat in "
+                       "this artefact carries a flight value — flight_s is "
+                       "null on every beat, and no flight term stands in the "
+                       "printed durations — because a beat's flight cannot "
+                       "be derived from the record this ledger transcribes. "
+                       "The page's flight is its settle-gated glide to the "
+                       "beat's state (graph/shell.html): every node and the "
+                       "camera approach their targets exponentially "
+                       "(remaining distance multiplied by 0.845 per "
+                       "16.667 ms), and the beat's clock opens only when "
+                       "every visible node rests within 1.5 units of its "
+                       "target and 0.02 of its alpha — the camera within "
+                       "2 px and 0.01 of its target on stage and monument "
+                       "beats — sustained for 18 frames, under a 6 s cap, "
+                       "with entering nodes held 24 frames at their "
+                       "stations under an expanded or focused scope. Its "
+                       "duration is therefore a property of the resting "
+                       "geometry the page's layout solver computes for the "
+                       "states before and after the beat, of the visitor's "
+                       "viewport, and of the display's frame cadence — "
+                       "none of which the ledger carries (the ledger "
+                       "carries a beat's introduced set, never its "
+                       "geometry), and the transit relaxation that "
+                       "dominates the measured flights has no closed form. "
+                       "Flight is measured by the renderer at screening, "
+                       "on the timed denomination, and the instrument "
+                       "names a measured flight beyond the cap as a flight "
+                       "defect there.",
         "beats": out_beats,
     }
     OUT.write_text(json.dumps(artefact, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"derived {len(out_beats)} beats -> {OUT}")
     print("count:", artefact["count"])
     print("durations:", durations)
+    carried = [b["id"] for b in out_beats if b["flight_s"] is not None]
+    print(f"flights: {len(carried)} beat(s) carry a flight value; "
+          f"{len(flight_defects)} flight defect(s) over the {flight_cap} s cap")
+    for b in flight_defects:
+        print(f"FLIGHT DEFECT {b['id']}: flight {b['flight_s']} s exceeds "
+              f"the {flight_cap} s cap — a renderer's defect to shorten, "
+              f"not a price to raise")
 
 if __name__ == "__main__":
     main()

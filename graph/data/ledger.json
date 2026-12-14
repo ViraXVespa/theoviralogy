@@ -42,6 +42,7 @@
   "max_gap_s": 3.5,
   "k_s": 1800,
   "max_span_s": 3.5,
+  "flight_cap_s": 3.5,
   "max_total_dwell_s": 7.7
  },
  "durations_per_depth": [
@@ -67,6 +68,7 @@
   }
  ],
  "durations_note": "Printed durations price the tour as screened. Each depth's figure includes the page's seven reader separators (the canon chapters) at the stage base (3.0 s each, 21.0 s per tour): the page presents them at every depth, but they are the reader's furniture, not the record's acts, and the ledger's count does not include them. The attested silence before the first presented beat at each depth — cut from the screen entire by the edit — stands in no printed figure.",
+ "flight_note": "A scope-change beat's price carries its flight (the settlement, editors-session7-edit.md §3): price = base(kind) + curve(gap) + min(flight, 3.5 s), the flight cap printed in the curve block as flight_cap_s — one maximum for motion across the edit, the span's maximum and the flight's. The derivation's duration computation carries the term, and a beat whose flight exceeds the cap is named by the derivation as a flight defect (a renderer's defect to shorten, not a price to raise; the settle allowance is not widened for the class). No beat in this artefact carries a flight value — flight_s is null on every beat, and no flight term stands in the printed durations — because a beat's flight cannot be derived from the record this ledger transcribes. The page's flight is its settle-gated glide to the beat's state (graph/shell.html): every node and the camera approach their targets exponentially (remaining distance multiplied by 0.845 per 16.667 ms), and the beat's clock opens only when every visible node rests within 1.5 units of its target and 0.02 of its alpha — the camera within 2 px and 0.01 of its target on stage and monument beats — sustained for 18 frames, under a 6 s cap, with entering nodes held 24 frames at their stations under an expanded or focused scope. Its duration is therefore a property of the resting geometry the page's layout solver computes for the states before and after the beat, of the visitor's viewport, and of the display's frame cadence — none of which the ledger carries (the ledger carries a beat's introduced set, never its geometry), and the transit relaxation that dominates the measured flights has no closed form. Flight is measured by the renderer at screening, on the timed denomination, and the instrument names a measured flight beyond the cap as a flight defect there.",
  "beats": [
   {
    "id": "s0-b1-001",
@@ -89,7 +91,8 @@
     "node:v1"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b1-002",
@@ -109,7 +112,8 @@
     "node:v2"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b1-003",
@@ -129,7 +133,8 @@
     "node:v3"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b1-004",
@@ -149,7 +154,8 @@
     "node:v4"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b1-005",
@@ -169,7 +175,8 @@
     "node:v5"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b1-006",
@@ -189,7 +196,8 @@
     "node:v6"
    ],
    "flows": [],
-   "halo": "A-GC"
+   "halo": "A-GC",
+   "flight_s": null
   },
   {
    "id": "s0-b1-007",
@@ -207,7 +215,8 @@
    "ctxLabel": "The Greater Canon",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b1-008",
@@ -225,7 +234,8 @@
    "ctxLabel": "The Greater Canon",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b4-001",
@@ -245,7 +255,8 @@
     "node:r1"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b4-002",
@@ -265,7 +276,8 @@
     "node:r2"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b4-003",
@@ -285,7 +297,8 @@
     "node:r3"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b4-004",
@@ -305,7 +318,8 @@
     "node:r4"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b4-005",
@@ -325,7 +339,8 @@
     "node:r5"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b4-006",
@@ -345,7 +360,8 @@
     "node:r6"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b4-007",
@@ -365,7 +381,8 @@
     "node:r7"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s0-b4-008",
@@ -385,7 +402,8 @@
     "node:r8"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b1-001",
@@ -403,7 +421,8 @@
    "ctxLabel": "Session 1 · The Output",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-011",
@@ -427,7 +446,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-012",
@@ -451,7 +471,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-013",
@@ -475,7 +496,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-014",
@@ -499,7 +521,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-015",
@@ -523,7 +546,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-016",
@@ -547,7 +571,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-017",
@@ -571,7 +596,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-018",
@@ -595,7 +621,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-019",
@@ -619,7 +646,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-020",
@@ -643,7 +671,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-021",
@@ -667,7 +696,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-022",
@@ -691,7 +721,8 @@
    "ctxLabel": "Session 1 · The Rebuttal Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b4-005",
@@ -715,7 +746,8 @@
    "ctxLabel": "Session 1 · The Output",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b3-002",
@@ -790,7 +822,8 @@
      0
     ]
    ],
-   "halo": "office"
+   "halo": "office",
+   "flight_s": null
   },
   {
    "id": "s1-b3-003",
@@ -814,7 +847,8 @@
    "ctxLabel": "Session 1 · The Output",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-023",
@@ -844,7 +878,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b3-001",
@@ -874,7 +909,8 @@
     "node:office"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b4-001",
@@ -945,7 +981,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b4-002",
@@ -1016,7 +1053,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b4-003",
@@ -1087,7 +1125,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b4-004",
@@ -1158,7 +1197,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-001",
@@ -1205,7 +1245,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-002",
@@ -1253,7 +1294,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-003",
@@ -1301,7 +1343,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-004",
@@ -1346,7 +1389,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-005",
@@ -1395,7 +1439,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-006",
@@ -1443,7 +1488,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-007",
@@ -1491,7 +1537,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-008",
@@ -1539,7 +1586,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-009",
@@ -1584,7 +1632,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s1-b2-010",
@@ -1626,7 +1675,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b1-001",
@@ -1644,7 +1694,8 @@
    "ctxLabel": "Session 2 · The Canonization",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b1-002",
@@ -1664,7 +1715,8 @@
     "node:L0"
    ],
    "flows": [],
-   "halo": "L0"
+   "halo": "L0",
+   "flight_s": null
   },
   {
    "id": "s2-b1-003",
@@ -1682,7 +1734,8 @@
    "ctxLabel": "Session 2 · The Canonization",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b4-001",
@@ -1759,7 +1812,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b4-002",
@@ -1836,7 +1890,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b4-003",
@@ -1913,7 +1968,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b4-004",
@@ -1990,7 +2046,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-001",
@@ -2040,7 +2097,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-002",
@@ -2088,7 +2146,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-003",
@@ -2136,7 +2195,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-004",
@@ -2181,7 +2241,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-005",
@@ -2228,7 +2289,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-006",
@@ -2275,7 +2337,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-007",
@@ -2320,7 +2383,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-008",
@@ -2365,7 +2429,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-009",
@@ -2412,7 +2477,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b2-010",
@@ -2451,7 +2517,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b4-005",
@@ -2474,7 +2541,8 @@
     "node:L1623"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b1-004",
@@ -2497,7 +2565,8 @@
     "node:Lgnostic"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b4-006",
@@ -2523,7 +2592,8 @@
     "node:Lunm"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b3-001",
@@ -2547,7 +2617,8 @@
    "ctxLabel": "Session 2 · The Debate",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b3-002",
@@ -2622,7 +2693,8 @@
      1
     ]
    ],
-   "halo": "office"
+   "halo": "office",
+   "flight_s": null
   },
   {
    "id": "s2-b4-007",
@@ -2646,7 +2718,8 @@
    "ctxLabel": "Session 2 · The Arbitration",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s2-b3-003",
@@ -2670,7 +2743,8 @@
    "ctxLabel": "Session 2 · The Output",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s3-b3-001",
@@ -2688,7 +2762,8 @@
    "ctxLabel": "Session 3 · The Output",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b1-002",
@@ -2706,7 +2781,8 @@
    "ctxLabel": "Session 4 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b1-003",
@@ -2724,7 +2800,8 @@
    "ctxLabel": "Session 4 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b1-004",
@@ -2742,7 +2819,8 @@
    "ctxLabel": "Session 4 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b1-005",
@@ -2760,7 +2838,8 @@
    "ctxLabel": "Session 4 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b1-006",
@@ -2784,7 +2863,8 @@
    "ctxLabel": "Session 4 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b3-001",
@@ -2802,7 +2882,8 @@
    "ctxLabel": "Session 4 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b3-002",
@@ -2823,7 +2904,8 @@
    "ctxLabel": "Session 4 · The Collation",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b2-001",
@@ -2841,7 +2923,8 @@
    "ctxLabel": "Session 4 · The Collation",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b2-002",
@@ -2868,7 +2951,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b4-002",
@@ -2892,7 +2976,8 @@
    "ctxLabel": "Session 4 · The Debate",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b2-003",
@@ -2922,7 +3007,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b3-003",
@@ -2997,7 +3083,8 @@
      2
     ]
    ],
-   "halo": "office"
+   "halo": "office",
+   "flight_s": null
   },
   {
    "id": "s4-b4-003",
@@ -3021,7 +3108,8 @@
    "ctxLabel": "Session 4 · The Arbitration",
    "introduces": [],
    "flows": [],
-   "halo": "A-OFF"
+   "halo": "A-OFF",
+   "flight_s": null
   },
   {
    "id": "s4-b1-001",
@@ -3042,7 +3130,8 @@
    "ctxLabel": "Session 4 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s4-b4-001",
@@ -3062,7 +3151,8 @@
     "node:Lsub"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s5-b3-001",
@@ -3080,7 +3170,8 @@
    "ctxLabel": "Session 5 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s5-b2-001",
@@ -3098,7 +3189,8 @@
    "ctxLabel": "Session 5 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s5-b2-002",
@@ -3116,7 +3208,8 @@
    "ctxLabel": "Session 5 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s5-b3-002",
@@ -3185,7 +3278,8 @@
      3
     ]
    ],
-   "halo": "office"
+   "halo": "office",
+   "flight_s": null
   },
   {
    "id": "s5-b1-001",
@@ -3203,7 +3297,8 @@
    "ctxLabel": "Session 5 · The Fix Pass",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b3-001",
@@ -3221,7 +3316,8 @@
    "ctxLabel": "Session 6 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b4-001",
@@ -3239,7 +3335,8 @@
    "ctxLabel": "Session 6 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b4-002",
@@ -3257,7 +3354,8 @@
    "ctxLabel": "Session 6 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b3-002",
@@ -3280,7 +3378,8 @@
     "node:S6"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-001",
@@ -3310,7 +3409,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-002",
@@ -3337,7 +3437,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-003",
@@ -3367,7 +3468,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-004",
@@ -3397,7 +3499,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-005",
@@ -3421,7 +3524,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-006",
@@ -3445,7 +3549,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-007",
@@ -3475,7 +3580,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-008",
@@ -3502,7 +3608,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-009",
@@ -3532,7 +3639,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-010",
@@ -3562,7 +3670,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-011",
@@ -3592,7 +3701,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b5-001",
@@ -3622,7 +3732,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b1-002",
@@ -3643,7 +3754,8 @@
    "ctxLabel": "Session 6 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b3-003",
@@ -3667,7 +3779,8 @@
    "ctxLabel": "Session 6 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b3-004",
@@ -3693,7 +3806,8 @@
     "node:S6x"
    ],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-012",
@@ -3723,7 +3837,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-013",
@@ -3753,7 +3868,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-014",
@@ -3783,7 +3899,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-015",
@@ -3813,7 +3930,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-016",
@@ -3843,7 +3961,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-017",
@@ -3873,7 +3992,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-018",
@@ -3903,7 +4023,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-019",
@@ -3933,7 +4054,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-020",
@@ -3963,7 +4085,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-021",
@@ -3993,7 +4116,8 @@
      0
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-022",
@@ -4023,7 +4147,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-023",
@@ -4053,7 +4178,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b3-005",
@@ -4077,7 +4203,8 @@
    "ctxLabel": "Session 6 · The Crossover Round",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b3-006",
@@ -4101,7 +4228,8 @@
    "ctxLabel": "Session 6 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-024",
@@ -4131,7 +4259,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-025",
@@ -4161,7 +4290,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-026",
@@ -4191,7 +4321,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-027",
@@ -4221,7 +4352,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-028",
@@ -4251,7 +4383,8 @@
      2
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-029",
@@ -4281,7 +4414,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-030",
@@ -4311,7 +4445,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-031",
@@ -4341,7 +4476,8 @@
      2
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-032",
@@ -4371,7 +4507,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b2-033",
@@ -4401,7 +4538,8 @@
      1
     ]
    ],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b3-007",
@@ -4425,7 +4563,8 @@
    "ctxLabel": "Session 6 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b1-003",
@@ -4443,7 +4582,8 @@
    "ctxLabel": "Session 6 · The Arbitration",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b3-008",
@@ -4515,7 +4655,8 @@
      4
     ]
    ],
-   "halo": "office"
+   "halo": "office",
+   "flight_s": null
   },
   {
    "id": "s6-b4-003",
@@ -4552,7 +4693,8 @@
      0
     ]
    ],
-   "halo": "S6plan"
+   "halo": "S6plan",
+   "flight_s": null
   },
   {
    "id": "s6-b4-004",
@@ -4573,7 +4715,8 @@
    "ctxLabel": "Session 6 · The Output",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s6-b1-001",
@@ -4591,7 +4734,8 @@
    "ctxLabel": "Session 6 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-001",
@@ -4612,7 +4756,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-002",
@@ -4633,7 +4778,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-002",
@@ -4651,7 +4797,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-003",
@@ -4669,7 +4816,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-004",
@@ -4687,7 +4835,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-004",
@@ -4705,7 +4854,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-005",
@@ -4723,7 +4873,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-006",
@@ -4741,7 +4892,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-007",
@@ -4759,7 +4911,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-003",
@@ -4777,7 +4930,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-001",
@@ -4795,7 +4949,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-016",
@@ -4813,7 +4968,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-008",
@@ -4831,7 +4987,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-011",
@@ -4849,7 +5006,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-012",
@@ -4873,7 +5031,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-009",
@@ -4894,7 +5053,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-010",
@@ -4912,7 +5072,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-005",
@@ -4930,7 +5091,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-006",
@@ -4948,7 +5110,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-011",
@@ -4966,7 +5129,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-012",
@@ -4984,7 +5148,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-013",
@@ -5002,7 +5167,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-014",
@@ -5020,7 +5186,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-017",
@@ -5044,7 +5211,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-015",
@@ -5065,7 +5233,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-016",
@@ -5083,7 +5252,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-013",
@@ -5101,7 +5271,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-014",
@@ -5125,7 +5296,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-017",
@@ -5146,7 +5318,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-018",
@@ -5170,7 +5343,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-019",
@@ -5194,7 +5368,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-018",
@@ -5215,7 +5390,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-019",
@@ -5233,7 +5409,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-015",
@@ -5257,7 +5434,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-020",
@@ -5281,7 +5459,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-020",
@@ -5302,7 +5481,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-021",
@@ -5326,7 +5506,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-022",
@@ -5350,7 +5531,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-007",
@@ -5371,7 +5553,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-021",
@@ -5389,7 +5572,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-022",
@@ -5407,7 +5591,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-008",
@@ -5425,7 +5610,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-023",
@@ -5443,7 +5629,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-009",
@@ -5461,7 +5648,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-024",
@@ -5479,7 +5667,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-010",
@@ -5497,7 +5686,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-025",
@@ -5515,7 +5705,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-023",
@@ -5533,7 +5724,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-024",
@@ -5557,7 +5749,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b4-026",
@@ -5578,7 +5771,8 @@
    "ctxLabel": "Session 7 · The Afternoon's Builds",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-025",
@@ -5602,7 +5796,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-026",
@@ -5623,7 +5818,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-027",
@@ -5641,7 +5837,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b3-001",
@@ -5659,7 +5856,8 @@
    "ctxLabel": "Session 7 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b3-002",
@@ -5677,7 +5875,8 @@
    "ctxLabel": "Session 7 · The Summons",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b1-028",
@@ -5695,7 +5894,8 @@
    "ctxLabel": "Session 7 · §IX — The Afternoon's Notes",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-001",
@@ -5713,7 +5913,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-002",
@@ -5731,7 +5932,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-003",
@@ -5749,7 +5951,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-004",
@@ -5767,7 +5970,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-005",
@@ -5785,7 +5989,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-006",
@@ -5803,7 +6008,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-007",
@@ -5821,7 +6027,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-008",
@@ -5839,7 +6046,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-009",
@@ -5857,7 +6065,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-010",
@@ -5875,7 +6084,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-011",
@@ -5893,7 +6103,8 @@
    "ctxLabel": "Session 7 · The Interpretations",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b3-003",
@@ -5911,7 +6122,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-012",
@@ -5929,7 +6141,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-013",
@@ -5947,7 +6160,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-014",
@@ -5965,7 +6179,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-015",
@@ -5983,7 +6198,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-016",
@@ -6001,7 +6217,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-017",
@@ -6019,7 +6236,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-018",
@@ -6037,7 +6255,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-019",
@@ -6055,7 +6274,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-020",
@@ -6073,7 +6293,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-021",
@@ -6091,7 +6312,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-022",
@@ -6109,7 +6331,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-023",
@@ -6127,7 +6350,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-024",
@@ -6145,7 +6369,8 @@
    "ctxLabel": "Session 7 · The Crossover",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b3-004",
@@ -6163,7 +6388,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b3-005",
@@ -6181,7 +6407,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-025",
@@ -6199,7 +6426,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-026",
@@ -6217,7 +6445,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-027",
@@ -6235,7 +6464,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-028",
@@ -6253,7 +6483,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-029",
@@ -6271,7 +6502,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-030",
@@ -6289,7 +6521,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-031",
@@ -6307,7 +6540,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-032",
@@ -6325,7 +6559,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-033",
@@ -6343,7 +6578,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-034",
@@ -6361,7 +6597,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b2-035",
@@ -6379,7 +6616,8 @@
    "ctxLabel": "Session 7 · The Combined Discussion",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   },
   {
    "id": "s7-b3-006",
@@ -6448,7 +6686,8 @@
      5
     ]
    ],
-   "halo": "office"
+   "halo": "office",
+   "flight_s": null
   },
   {
    "id": "s7-b4-027",
@@ -6466,7 +6705,8 @@
    "ctxLabel": "Session 7 · The Arbitration",
    "introduces": [],
    "flows": [],
-   "halo": null
+   "halo": null,
+   "flight_s": null
   }
  ]
 }
