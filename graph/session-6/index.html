@@ -15,8 +15,8 @@ canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
 canvas:active{cursor:grabbing}
 /* minimal chrome */
 .mark{position:fixed;top:14px;left:58px;z-index:5;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:rgba(232,230,223,.72);pointer-events:none;line-height:1}
-.mark b{position:relative;display:inline-block;width:11px;height:13px;border:1.6px solid var(--gold);border-radius:50%;vertical-align:-2px;color:transparent;font-size:0;font-weight:400}
-.mark b::after{content:"";position:absolute;left:1.5px;right:1.5px;top:50%;height:1.6px;margin-top:-.8px;background:var(--gold)}
+.mark b{position:relative;display:inline-block;width:15px;height:17px;border:1.8px solid var(--gold);border-radius:50%;vertical-align:-4px;color:transparent;font-size:0;font-weight:400}
+.mark b::after{content:"";position:absolute;left:1.5px;right:1.5px;top:50%;height:1.8px;margin-top:-.9px;background:var(--gold)}
 .controls{position:fixed;top:10px;right:12px;z-index:6;display:flex;gap:6px}
 .controls button{width:36px;height:36px;min-height:36px;border-radius:999px;border:1px solid rgba(255,255,255,.10);background:rgba(10,10,16,.45);backdrop-filter:blur(8px);color:#d6d3c8;display:grid;place-items:center;cursor:pointer;padding:0}
 .controls button svg{width:14px;height:14px}
@@ -28,13 +28,13 @@ body.sessionpage #homeLink{display:block}
 a.famrow{text-decoration:none}
 .controls{flex-wrap:nowrap;justify-content:flex-end}
 @media(max-width:600px){.mark .marksub{display:none}}
-.hint{position:fixed;right:16px;bottom:calc(var(--timeh) + 10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(232,230,223,.45);pointer-events:none;transition:opacity .6s;white-space:nowrap}
-.legend{position:fixed;left:16px;bottom:calc(var(--timeh) + 8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:4;display:flex;gap:12px;font-size:10px;letter-spacing:.08em;color:rgba(232,230,223,.5);pointer-events:none;flex-wrap:wrap;max-width:60vw}
 /* the bottom strip: ONE slider at the bottom edge — it travels through
    time and snaps to each major change to the canon; in a session view the
-   same slider replays that session's progression. The legend and hint ride
-   above it, the detail panel opens above it, and the solver's map region
-   ends above it */
+   same slider replays that session's progression. The strip stands alone:
+   no legend strip and no hint line ride above it (Session 7, step 6 —
+   the taxonomy lives in the navigation sidebar, on demand; the map shows
+   its interactions instead of instructing them). The detail panel opens
+   above the strip, and the solver's map region ends above it */
 #timebar{position:fixed;left:0;right:0;bottom:0;z-index:7;background:rgba(10,10,16,.82);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.10);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 #timebar:has(>#timerow[hidden]){display:none} /* the bar is the row's container, not a second control: when the row is absent by its one route — the hidden property — the bar leaves with it, so the strip the row vacates is never left standing empty behind the beat row */
 #timerow{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap}
@@ -43,7 +43,8 @@ a.famrow{text-decoration:none}
 #timeSlider{flex:2 1 200px;accent-color:var(--gold);height:34px;cursor:pointer;min-width:120px}
 .timeEnd{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(232,230,223,.45);white-space:nowrap}
 @media(max-width:600px){:root{--timeh:118px}.timeEnd{display:none}#timeReadout{font-size:11px;flex:1 1 100%;order:2}#timeSlider{flex:1 1 100%;order:1;height:36px;min-width:0}}
-.legend span{display:flex;align-items:center;gap:5px}
+#snLegend{display:flex;flex-wrap:wrap;gap:7px 12px;padding:2px 10px 0;font-size:10px;letter-spacing:.08em;color:rgba(232,230,223,.55)}
+#snLegend span{display:flex;align-items:center;gap:5px}
 .dot{width:7px;height:7px;border-radius:50%;display:inline-block}
 /* single detail surface */
 #detail{position:fixed;left:50%;transform:translate(-50%,16px);bottom:calc(var(--timeh) + 10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:min(680px,calc(100vw - 20px));max-height:44vh;overflow:auto;background:rgba(12,12,20,.92);border:1px solid rgba(255,255,255,.14);border-radius:16px;backdrop-filter:blur(14px);padding:18px 20px 20px;z-index:10;opacity:0;pointer-events:none;transition:.25s}
@@ -101,8 +102,8 @@ a.famrow{text-decoration:none}
 #depthReadout{font-size:11.5px;letter-spacing:.04em;color:var(--ink);line-height:1.5;overflow-wrap:break-word}
 #depthReadout b{color:var(--teal);font-weight:400;display:block;line-height:1.5;overflow-wrap:break-word}
 #depthTipText{margin:0;font-size:11.5px;line-height:1.55;color:var(--ink)}
-#depthTipBeats{margin:0;font-size:11px;line-height:1.5;color:var(--dim)}
-#depthRelease{margin-top:auto;align-self:flex-start;background:transparent;border:1px solid rgba(255,255,255,.16);color:var(--dim);border-radius:999px;padding:5px 10px;font-size:10.5px;letter-spacing:.04em;cursor:pointer}
+#depthRelease{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid rgba(255,255,255,.16);color:var(--dim);border-radius:999px;padding:5px 10px;font-size:10.5px;letter-spacing:.04em;cursor:pointer}
+#depthRelease svg{width:13px;height:13px;flex:none}
 #depthRelease:hover{color:var(--ink);border-color:rgba(94,234,212,.5)}
 #depthFly .dcol{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}
 #depthFly .dlab{font-size:9.5px;color:var(--dim);letter-spacing:.08em}
@@ -112,7 +113,6 @@ a.famrow{text-decoration:none}
 #crumbs[hidden]{display:none}
 .crumb{background:transparent;border:0;color:var(--dim);font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;padding:5px 7px;border-radius:999px;white-space:nowrap}
 .crumb:hover{color:var(--ink);background:rgba(255,255,255,.06)}
-.crumb.cur{color:var(--gold)}
 .csep{color:rgba(232,230,223,.35);font-size:11px}
 @media(max-width:600px){#crumbs{top:102px}}
 #delveBtn{margin-top:14px;font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:transparent;border:1px solid rgba(232,200,116,.45);color:var(--gold);border-radius:999px;padding:8px 14px;cursor:pointer}
@@ -122,7 +122,7 @@ a.famrow{text-decoration:none}
 .famrow .chev{color:var(--gold);font-family:ui-monospace,monospace;font-size:16px;flex:none}
 .famrow:hover,.famrow:active{border-color:rgba(232,200,116,.55);background:rgba(232,200,116,.07)}
 #detail::-webkit-scrollbar{width:4px}#detail::-webkit-scrollbar-thumb{background:#333;border-radius:4px}
-@media(max-width:600px){.legend{display:none}.mark .mname{display:none}#detail{max-height:36vh} .mark{font-size:9.5px;letter-spacing:.16em;white-space:nowrap} .hint{left:16px;white-space:normal;text-align:right;line-height:1.55}}
+@media(max-width:600px){.mark .mname{display:none}.mark b{display:none}#detail{max-height:36vh} .mark{font-size:9.5px;letter-spacing:.16em;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){#detail{transition:none}}
 </style>
 </head>
@@ -144,8 +144,7 @@ a.famrow{text-decoration:none}
   <div id="depthTip">
     <span id="depthReadout" aria-live="polite"></span>
     <p id="depthTipText"></p>
-    <p id="depthTipBeats"></p>
-    <button id="depthRelease" type="button">Release the axis — the map unconfigured</button>
+    <button id="depthRelease" type="button" title="Release the axis — disengage the depth layer" aria-label="Release the axis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.2 20 8.6 12 13 4 8.6Z"/></svg>Release</button>
   </div>
   <div class="dcol">
     <span class="dlab">0</span>
@@ -156,20 +155,19 @@ a.famrow{text-decoration:none}
 <aside id="sidenav" hidden aria-label="Navigation">
   <div class="snhead"><span class="sntitle">NAVIGATION</span><button id="snClose" type="button" aria-label="Close navigation">×</button></div>
   <nav id="snLinks"></nav>
+  <div class="snsep"></div>
+  <div id="snLegend" aria-label="The map's kinds — what each colour of node is">
+    <span><i class="dot" style="background:var(--gold)"></i>VERSE</span>
+    <span><i class="dot" style="background:var(--teal)"></i>RELATION</span>
+    <span><i class="dot" style="background:var(--violet)"></i>SECT</span>
+    <span><i class="dot" style="background:var(--rose)"></i>CRUX</span>
+    <span><i class="dot" style="background:#fff"></i>OFFICE</span>
+    <span><i class="dot" style="background:var(--rose);width:11px;height:11px"></i>CRUX · SIZED BY LEADING POSITION</span>
+    <span><i class="dot" style="background:var(--copper)"></i>LESSER CANON</span>
+    <span><i class="dot" style="background:#6b6355"></i>GNOSTIC</span>
+  </div>
 </aside>
 <nav id="crumbs" aria-label="Ancestry — go back up to a prior node" hidden></nav>
-<div class="legend" aria-hidden="true">
-  <span><i class="dot" style="background:var(--gold)"></i>VERSE</span>
-  <span><i class="dot" style="background:var(--teal)"></i>RELATION</span>
-  <span><i class="dot" style="background:var(--violet)"></i>SECT</span>
-  <span><i class="dot" style="background:var(--rose)"></i>CRUX</span>
-  <span><i class="dot" style="background:#fff"></i>OFFICE</span>
-  <span><i class="dot" style="background:var(--rose);width:11px;height:11px"></i>CRUX · SIZED BY LEADING POSITION</span>
-  <span><i class="dot" style="background:var(--copper)"></i>LESSER CANON</span>
-  <span><i class="dot" style="background:#6b6355"></i>GNOSTIC</span>
-</div>
-<div class="hint" id="hint">tap an anchor to expand — the map remaps · tap a node to delve</div>
-
 <div id="timebar">
   <div id="timerow">
     <span class="timeEnd">The Greater Canon</span>
@@ -1489,11 +1487,11 @@ function hit(px,py){const p=toWorld(px,py);let best=null,bd=1e9,bestBox=null,bxd
   const b=labelBox(n,n.cx,n.cy,n.cr,n.dir||"below",lines);
   if(p.x>=b.x0-3&&p.x<=b.x1+3&&p.y>=b.y0-3&&p.y<=b.y1+3&&d<bxd){bxd=d;bestBox=n}
 });return best||bestBox}
-const detail=document.getElementById("detail"),body=document.getElementById("detailBody"),hint=document.getElementById("hint");
+const detail=document.getElementById("detail"),body=document.getElementById("detailBody");
 const KINDNAME={anchor:"ANCHOR · THE INITIAL SET",verse:"VERSE · SCRIPTURE VERBATIM",relation:"EMBEDDED RELATION",sect:"SECT · DENOMINATION",crux:"CRUX · DISPUTED QUESTION",office:"THE HOLY OFFICE · ARBITRATION",lesser:"LESSER CANON · THE BANNER · VERBATIM",lcrux:"LESSER CANON · CRUX · SESSION 2",llaw:"LESSER CANON · CANON LAW",lerrata:"LESSER CANON · ERRATA · LIVING GLOSS",lunmeasured:"LESSER CANON · UNMEASURED",gnostic:"GNOSTIC TEXTS · PRESERVED · NOT CANON",lsub:"DESIGN SUBCANON · HER WORDS ON DESIGN",position:"POSITION · BY SUBSCRIPTION",s6:"SESSION 6 · COMPLETE",s6plan:"SESSION 6 · THE UNIFIED PLAN · FILED",session:"COVENING · SESSION VIEW",covindex:"THE COVENINGS · EACH ONE ITS OWN GRAPH"};
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function openDetail(n){
-  selected=n;hint.style.opacity=0;detail.hidden=false;detailOpen=true;
+  selected=n;detail.hidden=false;detailOpen=true;
   let h='<button id="closeBtn" aria-label="Close detail">×</button><div class="kicker" style="color:'+nodeColor(n)+'">'+KINDNAME[n.type]+'</div><h2>'+esc(n.title)+'</h2>';
   if(n.intro)h+='<p>'+esc(n.intro)+'</p>';
   if(n.tIntro!==undefined)h+='<p class="meta">PROVENANCE — INTRODUCED IN '+esc(EVENTS[n.tIntro].prov.toUpperCase())+(n.tAmended!==undefined&&n.tAmended!==null?' · LAST AMENDED IN '+esc(EVENTS[n.tAmended].prov.toUpperCase()):' · NEVER AMENDED SINCE')+'</p>';
@@ -1546,8 +1544,10 @@ function openDetail(n){
 function closeDetail(){selected=null;deepId=null;detailOpen=false;panelTopY=0;detail.classList.remove("open");detail.hidden=true;solve()}
 /* ============ ANCESTRY NAVBAR — up is a place, not an exit ============
    From a focused node, the path back up — anchor, then the verse or crux
-   it hangs from, then the node itself — as tappable furniture. Each crumb
-   focuses its node; the ✕ returns to the whole map. */
+   it hangs from — as tappable furniture. The node itself is not a crumb:
+   its name is said in the panel and on the map, and the bar is only the
+   way back up. Each crumb focuses its node; the ✕ returns to the whole
+   map. */
 function crumbLabel(n){if(!n)return"";if(n.type==="anchor"||n.type==="position")return n.label||n.title||n.id;return (n.title||n.label||n.id).split(" — ")[0]}
 function chainOf(id){const n=byId[id];if(!n)return[];if(n.type==="anchor")return[id];
   const ch=[id];let cur=id;
@@ -1557,9 +1557,13 @@ function chainOf(id){const n=byId[id];if(!n)return[];if(n.type==="anchor")return
   return ch}
 let _crumbKey="";
 function renderCrumbs(){const bar=document.getElementById("crumbs");if(!bar)return;const ch=focusId?chainOf(focusId):[];const key=ch.join(">");if(key===_crumbKey)return;_crumbKey=key;
-  if(!ch.length){bar.hidden=true;bar.innerHTML="";return}
+  const up=ch.slice(0,-1); /* the way back up only: the focused node's own
+     name is NOT a crumb — it stands in the detail panel, the place it is
+     read, and as its label on the map; a third saying in the bar was the
+     thrice-said name (Session 7, step 6). The bar carries ancestors. */
+  if(!up.length){bar.hidden=true;bar.innerHTML="";return}
   bar.hidden=false;
-  bar.innerHTML=ch.map((id,i)=>{const last=i===ch.length-1;return (i?"<span class=\"csep\">›</span>":"")+"<button type=\"button\" class=\"crumb"+(last?" cur":"")+"\" data-crumb=\""+id+"\">"+esc(crumbLabel(byId[id]))+"</button>"}).join("")+"<button type=\"button\" class=\"crumb\" data-crumb=\"\" aria-label=\"Close — back to the whole map\">✕</button>";
+  bar.innerHTML=up.map((id,i)=>{return (i?"<span class=\"csep\">›</span>":"")+"<button type=\"button\" class=\"crumb\" data-crumb=\""+id+"\">"+esc(crumbLabel(byId[id]))+"</button>"}).join("")+"<button type=\"button\" class=\"crumb\" data-crumb=\"\" aria-label=\"Close — back to the whole map\">✕</button>";
   bar.querySelectorAll("[data-crumb]").forEach(b=>b.onclick=()=>{const id=b.getAttribute("data-crumb");if(!id){focusId=null;deepId=null;closeDetail()}else if(id!==focusId)tapNode(byId[id])});
 }
 function tapNode(n){
@@ -1623,8 +1627,8 @@ function updateTimeUI(){
   if(sessionView!==null){const P=PROG[sessionView];const st=P.stages[Math.min(progStage,P.stages.length-1)];
     timeReadoutEl.innerHTML="<b>Session "+sessionView+" · "+esc(st)+"</b>"+(progUnreached()?" · NOT YET REACHED":"")}
   else timeReadoutEl.innerHTML="<b>"+esc(EVENTS[timeIdx].full)+"</b>";
-  const ends=document.querySelectorAll(".timeEnd");
-  if(ends.length===2){ends[0].textContent=sessionView!==null?"Session "+sessionView+" · first stage":"The Greater Canon";ends[1].textContent=sessionView!==null?"Session "+sessionView+" · last stage":"The Complete Canon"}
+  const ends=document.querySelectorAll("#timerow .timeEnd");
+  if(ends.length===2){ends[0].textContent=sessionView!==null?"Session "+sessionView+" · first stage":"The Greater Canon";ends[1].textContent=sessionView!==null?"Session "+sessionView+" · last stage":"The Complete Canon"} /* scoped to the time row: the beat row carries its own ends ("First beat"/"Last beat"), and an unscoped query found four ends, so this swap — the session axis's own stage labels — never fired and the progression slider stood flanked by the canon's names (Session 7, step 6) */
 }
 function applyTime(){
   ROOTS=computeRoots();
@@ -1659,11 +1663,11 @@ const depthSliderEl=document.getElementById("depthSlider"), depthReadoutEl=docum
 const btnTimeEl=document.getElementById("btnTime"), btnDepthEl=document.getElementById("btnDepth");
 const DEPTH_TIPS=[
  "The anchors alone — the canon's shape at a look. Families open only by your tap, and what lives at delve depth stays there.",
- "Every family stands open on the map. Positions, relations, and the apparatus wait at delve depth — tap a crux to descend to them.",
+ "Every family stands open on the map. Positions, relations, and the apparatus wait at delve depth.",
  "Positions ring their cruxes, the relations stand between their verses, and the threads show — the argument's full weave, at tally scale.",
  "Everything, at full record: complete headings, tallies, provenance lines, and the apparatus riding along."];
 let depthHover=null;
-function updateDepthUI(){const val=depthHover!==null?depthHover:depthIdx;depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[val].full)+"</b>";const tt=document.getElementById("depthTipText");if(tt)tt.textContent=DEPTH_TIPS[val];const tb=document.getElementById("depthTipBeats");if(tb)tb.textContent=window.__ledgerReady?("At this depth the playback presents "+LEDGER.filter(e=>grainOf(e)<=val).length+" beats; the spans between them elapse on the full record's timing — all "+LEDGER.length+" beats of it."):"";syncTimeh()}
+function updateDepthUI(){const val=depthHover!==null?depthHover:depthIdx;depthReadoutEl.innerHTML="<b>"+esc(DEPTH_STOPS[val].full)+"</b>";const tt=document.getElementById("depthTipText");if(tt)tt.textContent=DEPTH_TIPS[val];syncTimeh()} /* the flyout carries the stop's name and what that stop shows, in plain words — nothing else: the timing model is not restated beside the control that sets it (Session 7, step 6). The tour's beat count at this depth is said in its place, by the beat row's own count while the tour runs. */
 let depthFlyOpen=false;
 function setDepthFly(open){depthFlyOpen=open;depthFlyEl.hidden=!open;btnDepthEl.setAttribute("aria-expanded",String(open));if(open)updateDepthUI()}
 document.getElementById("depthRelease").onclick=function(){depthEngaged=false;depthHover=null;btnDepthEl.setAttribute("aria-pressed","false");btnDepthEl.classList.remove("on");setDepthFly(false);if(window.__playDepthChanged)window.__playDepthChanged();updateDepthUI();solve()}; /* release disengages the ambient scope and closes the control — a scope act, like collapsing an anchor. The stop itself is untouched: the ceiling stays in force at its configured step in every scope, released or not. */
@@ -1913,7 +1917,7 @@ function directCamera(e){
 function applyBeat(i,withFlows){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
   play.shown=e;window.__tourLedgerPos=LEDGER.indexOf(e);tourStatePos=window.__tourLedgerPos;tourShown=e;
-  {const ht=document.querySelector(".hint");if(ht)ht.style.opacity="0";syncBarRows()}
+  {syncBarRows()}
   const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;
   if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
   const scEl=document.getElementById("storycard");
@@ -2098,7 +2102,7 @@ window.__graph={
     visible:ALL.filter(n=>n.ta>.05).map(n=>n.id),
     boxes:ALL.filter(n=>n.ta>.05).map(n=>{const b=labelBox(n,n.tx,n.ty,n.tr,n.dir);return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})}}
 };
-setTimeout(()=>{if(!selected)hint.style.opacity=.0},9000);
+
 </script>
 </body>
 </html>
