@@ -54,6 +54,21 @@ Derivation rules (temporalists-session7-ledger-spec.md, amended):
   beat at grain 3, the page's own truth test — the same `e.x` the
   story card stands on). A beat the scan names storyless is entered
   in STORYLESS by identity and the floor leaves it untouched.
+- The cut registers (edit §6, the settlement of the withdrawn
+  questions): each depth stop is a different cut of the same record
+  and carries its own pacing register — one multiplier on
+  (base(kind) + curve(gap)), applied in the order register -> floor
+  -> flight -> ceiling: dwell at a stop = min(max((base + curve) *
+  register, floor when the beat shows a story) + flight term,
+  ceiling), the ceiling being base(monument) + max_gap (7.7 s). The
+  registers stand in curve-params.json, indexed by depth stop: the
+  Glance 0.75 (the timeslot cut), the Families 1.0 (the reference
+  cut — §3's table stands as its table), the Web 1.0, the Record
+  1.25 (the extended edition). The floor, the ceiling, and the
+  flight cap are cut-invariant. Each beat's dwell is printed at
+  every stop as dwell_s_by_stop; dwell_s carries the reference
+  cut's figure, the single dwell existing readers join by. The
+  printed durations price each cut from its own stop's dwells.
 """
 import json
 from collections import Counter
@@ -133,22 +148,29 @@ def main():
     max_gap = params["max_gap_s"]
     flight_cap = params["flight_cap_s"]
     floor = params.get("narration_floor_s") or 0.0
+    registers = params["registers"]
+    assert len(registers) == 4, "one register per depth stop (edit §6)"
+    ceiling = bases["monument"] + max_gap
     k = params["curve"]["k_s"]
     assert max_gap < bases["monument"], "MAX_GAP must be < base(monument)"
-    assert floor < bases["monument"] + max_gap, "the floor lives inside the stated maximum"
+    assert floor < ceiling, "the floor lives inside the stated maximum"
     def curve(gap_s):
         return max_gap * gap_s / (gap_s + k) if gap_s > 0 else 0.0
-    def priced_dwell(b):
-        """A beat's printed dwell (seconds): base(kind) + curve(its own
-        gap) + its flight term (min(flight, cap) when one is carried),
-        raised to the narration floor when the beat shows a story —
-        every beat does, unless STORYLESS names it (edit §3)."""
-        d = bases[b["kind"]] + curve(b["gap_s"])
-        if b["flight_s"] is not None:
-            d += min(b["flight_s"], flight_cap)
+    def priced_dwell(b, register):
+        """A beat's printed dwell at one depth stop (seconds), in the
+        settlement's order (edit §6): (base(kind) + curve(its own
+        gap)) scaled by the cut's register; raised to the narration
+        floor when the beat shows a story — every beat does, unless
+        STORYLESS names it (edit §3); plus its flight term
+        (min(flight, cap) when one is carried); and never above the
+        ceiling, base(monument) + max_gap, which is cut-invariant —
+        where it binds, the cuts converge at the maximum."""
+        d = (bases[b["kind"]] + curve(b["gap_s"])) * register
         if floor and b["id"] not in STORYLESS:
             d = max(d, floor)
-        return d
+        if b["flight_s"] is not None:
+            d += min(b["flight_s"], flight_cap)
+        return min(d, ceiling)
 
     beats = src["beats"]
     # --- order (spec section 3: by attested time, ties by record sequence) --
@@ -210,7 +232,9 @@ def main():
             "introduces": b["introduces"], "flows": flows, "halo": b["halo"],
             "flight_s": b.get("flight_s"),
         })
-        out_beats[-1]["dwell_s"] = round(priced_dwell(out_beats[-1]), 3)
+        dwells = [priced_dwell(out_beats[-1], registers[d]) for d in range(4)]
+        out_beats[-1]["dwell_s"] = round(dwells[1], 3)
+        out_beats[-1]["dwell_s_by_stop"] = [round(d, 3) for d in dwells]
 
     # --- durations per depth stop -------------------------------------------
     def grain(b):
@@ -236,7 +260,7 @@ def main():
                 # from the screen entire (the Editors' edit) — the printed
                 # figure prices the tour as screened, so it does not stand
                 span_gap = 0.0
-                total += b["dwell_s"]
+                total += b["dwell_s_by_stop"][depth]
                 presented += 1
             else:
                 span_gap += b["gap_s"]
@@ -279,8 +303,8 @@ def main():
         "curve": {"family": params["curve"]["family"], "form": params["curve"]["form"],
                   "bases_s": bases, "max_gap_s": max_gap, "k_s": k,
                   "max_span_s": max_gap, "flight_cap_s": flight_cap,
-                  "narration_floor_s": floor,
-                  "max_total_dwell_s": max(bases.values()) + max_gap},
+                  "narration_floor_s": floor, "registers": registers,
+                  "max_total_dwell_s": ceiling},
         "durations_per_depth": durations,
         "durations_note": "Printed durations price the tour as screened. Each "
                           "depth's figure includes the page's seven reader "
@@ -340,11 +364,13 @@ def main():
                       "story are untouched. The floor lives inside the "
                       "stated maximum (2.2 < 7.7) and moves no other "
                       "price. Each beat's floored dwell is printed in "
-                      "this artefact as dwell_s; the printed durations "
-                      "re-derive from those dwells, the page prices "
-                      "from the same printed values, and the screening "
-                      "instrument's expectation reads the printed dwell "
-                      "with no model term of its own for the floor. The "
+                      "this artefact per cut as dwell_s_by_stop, with "
+                      "dwell_s carrying the reference cut's figure; "
+                      "the printed durations re-derive from those "
+                      "dwells, the page prices from the same printed "
+                      "values, and the screening instrument's "
+                      "expectation reads the printed dwell with no "
+                      "model term of its own for the floor. The "
                       "page's explanation layer is the story authority: "
                       "the derivation's storyless set stands EMPTY, "
                       "verified by the full narration scan of the built "
@@ -354,18 +380,60 @@ def main():
                       "scan names storyless is entered in the "
                       "derivation's STORYLESS set by identity, and the "
                       "floor leaves it untouched, as the edit states.",
+        "register_note": "The cut registers (edit §6, the settlement "
+                      "of the withdrawn questions): each depth stop "
+                      "is a different cut of the same record, and "
+                      "pacing is a property of the cut. A register is "
+                      "one multiplier on a beat's (base(kind) + "
+                      "curve(gap)), applied in the order register -> "
+                      "floor -> flight -> ceiling: the Glance (stop "
+                      "0) 0.75, the timeslot cut, tight by "
+                      "construction; the Families (stop 1) 1.0, the "
+                      "reference cut, whose prices are §3's table "
+                      "exactly as landed; the Web (stop 2) 1.0; the "
+                      "Record (stop 3) 1.25, the extended edition, "
+                      "dwelling. The narration floor, the ceiling "
+                      f"({ceiling} s), and the flight cap are "
+                      "cut-invariant — promises to the viewer, not "
+                      "properties of a cut — and where the ceiling "
+                      "binds, the cuts converge at the maximum, by "
+                      "design. Each beat's dwell is printed at every "
+                      "stop as dwell_s_by_stop; dwell_s carries the "
+                      "reference cut's figure (stop 1) for readers "
+                      "that join a single dwell by beat identity, and "
+                      "the screening instrument's expectation reads "
+                      "the printed dwell for the stop its tour runs "
+                      "at. The printed durations price each cut from "
+                      "its own stop's dwells; the hidden spans "
+                      "between presented beats keep the curve's own "
+                      "price at every cut, as do the seven reader "
+                      "separators at the stage base — the register "
+                      "prices beats, and nothing else in the edit "
+                      "moves.",
         "beats": out_beats,
     }
     OUT.write_text(json.dumps(artefact, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"derived {len(out_beats)} beats -> {OUT}")
     print("count:", artefact["count"])
     print("durations:", durations)
-    floored = [b["id"] for b in out_beats
-               if floor and b["id"] not in STORYLESS
-               and b["dwell_s"] > bases[b["kind"]] + curve(b["gap_s"])
-               + (min(b["flight_s"], flight_cap) if b["flight_s"] is not None else 0)]
-    print(f"narration floor {floor} s: {len(floored)} beat(s) priced up to the floor; "
-          f"{len(STORYLESS)} storyless beat(s) untouched")
+    for d in range(4):
+        floored = [b["id"] for b in out_beats
+                   if floor and b["id"] not in STORYLESS
+                   and b["dwell_s_by_stop"][d]
+                   > (bases[b["kind"]] + curve(b["gap_s"])) * registers[d]
+                   + (min(b["flight_s"], flight_cap) if b["flight_s"] is not None else 0)]
+        def pre_ceiling(b, d):
+            p = (bases[b["kind"]] + curve(b["gap_s"])) * registers[d]
+            if floor and b["id"] not in STORYLESS:
+                p = max(p, floor)
+            if b["flight_s"] is not None:
+                p += min(b["flight_s"], flight_cap)
+            return p
+        capped = [b["id"] for b in out_beats if pre_ceiling(b, d) > ceiling]
+        print(f"stop {d} (register {registers[d]}): narration floor {floor} s: "
+              f"{len(floored)} beat(s) priced up to the floor; "
+              f"{len(capped)} beat(s) at the {ceiling} s ceiling")
+    print(f"{len(STORYLESS)} storyless beat(s) untouched by the floor")
     carried = [b["id"] for b in out_beats if b["flight_s"] is not None]
     print(f"flights: {len(carried)} beat(s) carry a flight value; "
           f"{len(flight_defects)} flight defect(s) over the {flight_cap} s cap")
