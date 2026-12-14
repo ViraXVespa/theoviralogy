@@ -781,6 +781,18 @@ function stateMember(n){
   if(window.__playLive)return n.evPos!==undefined&&n.evPos<=tourStatePos;
   return timeVis(n.id);
 }
+function castHold(n){
+  /* the entering hold (in solve, below) keeps an entering node invisible
+     while persisting nodes fly through the space it will occupy. The
+     presented beat's own cast is exempt while the tour is live: a beat
+     opens with its cast standing in the frame — the scope law's first
+     clause is judged at the beat's own presentation, and a cast held
+     invisible for the first stretch of its own beat is the blink in
+     miniature (the grain-3 omission of Session 7's gate run: the
+     beat's own verse still inside its hold when the beat was read). */
+  if(window.__playLive&&tourShown&&(tourShown.intro||[]).indexOf(n.id)>=0)return 0;
+  return (!REDUCED&&(expanded||focusId))?24:0;
+}
 function renderSet(roles){
   const out=new Set();
   roles.forEach((role,id)=>{
@@ -935,7 +947,7 @@ function solve(){
     shedLevel=hit.shed||0;
     ALL.forEach(n=>{
       const p=hit.P[n.id];
-      if(p){ if(n.ca<.02){const ja=ALL.indexOf(n)*2.39996; n.cx=p[0]+Math.cos(ja)*9; n.cy=p[1]+Math.sin(ja)*9; n.cr=p[2]; n._hold=(!REDUCED&&(expanded||focusId))?24:0}
+      if(p){ if(n.ca<.02){const ja=ALL.indexOf(n)*2.39996; n.cx=p[0]+Math.cos(ja)*9; n.cy=p[1]+Math.sin(ja)*9; n.cr=p[2]; n._hold=castHold(n)}
         n.tx=p[0];n.ty=p[1];n.tr=p[2];n.ta=p[3];n.dir=p[4] }
       else n.ta=0;
     });
@@ -1167,7 +1179,7 @@ function solve(){
   if(lastOrdWorst>0.5&&lastSlotPos)for(const id in lastSlotPos){if(P[id]){P[id].x=lastSlotPos[id].x;P[id].y=lastSlotPos[id].y}}
   ALL.forEach(n=>{
     const p=P[n.id];
-    if(p){ if(n.ca<.02){const ja=ALL.indexOf(n)*2.39996; n.cx=p.x+Math.cos(ja)*9; n.cy=p.y+Math.sin(ja)*9; n.cr=p.r; n._hold=(!REDUCED&&(expanded||focusId))?24:0}
+    if(p){ if(n.ca<.02){const ja=ALL.indexOf(n)*2.39996; n.cx=p.x+Math.cos(ja)*9; n.cy=p.y+Math.sin(ja)*9; n.cr=p.r; n._hold=castHold(n)}
       n.tx=p.x;n.ty=p.y;n.tr=p.r;n.ta=lit.has(n.id)?p.alpha:0;n.dir=p.dir }
     else n.ta=0;
   });
@@ -1948,7 +1960,7 @@ function setTourState(pos){
   viewT.x=vx;viewT.y=vy;viewT.k=vk;
   ALL.forEach(n=>{if(n.ta>0)n._hold=0});
 }
-async function waitSpan(run){
+async function waitSpan(run,t0){
   /* a presented beat's tenure: its own dwell, then its span — the
      ledger beats between it and the next presented beat, elapsing
      inside the span's priced time, each one moving the state as its
@@ -1959,10 +1971,17 @@ async function waitSpan(run){
      share of the span's priced time: its own gap's share of the
      span's whole attested gap, in ledger order — so the state grows
      across the span in the record's proportions. The tenure's total
-     is the standing arithmetic: dwellFor + spanAfter. */
+     is the standing arithmetic: dwellFor + spanAfter. The tenure's
+     clock (t0, handed in by the driver) starts at the beat's
+     APPLICATION, and the schedule runs while the map settles from the
+     beat's own transition: the settle is that transition's overhead,
+     not a prelude — a schedule that waited for the settle before its
+     clock started would defer every arrival inside the span to the
+     tenure's final instant, and the state would teleport at the next
+     beat instead of growing across the span. */
   const e=BEATS[play.idx]; if(!e)return true;
   const a=LEDGER.indexOf(e), b=play.idx+1<BEATS.length?LEDGER.indexOf(BEATS[play.idx+1]):LEDGER.length;
-  const dwell=dwellFor(e), t0=performance.now();
+  const dwell=dwellFor(e);
   const span=spanAfter(play.idx);
   let G=0; for(let j=a+1;j<b;j++)G+=LEDGER[j].gap||0;
   let cum=0;
@@ -2013,8 +2032,10 @@ async function playLoop(){const run=play.run;
   if(play.leadWait){const lw=play.leadWait;play.leadWait=0;if(!await waitMs(lw,run)||!play.playing){if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}return}}
   while(play.playing&&play.idx<BEATS.length){
     applyBeat(play.idx,true);
+    const adv=waitSpan(run,performance.now()); /* the span's schedule
+      starts on the beat's own clock, concurrent with the settle below */
     if(!await waitSettle(run,BEATS[play.idx].kind==="monument"||BEATS[play.idx].kind==="stage")||!play.playing)break;
-    if(!await waitSpan(run)||!play.playing)break;
+    if(!await adv||!play.playing)break;
     if(play.skipAdvance)play.skipAdvance=false;else play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
   else if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}}
