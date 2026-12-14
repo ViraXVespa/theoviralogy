@@ -1,8 +1,8 @@
 {
  "provenance": {
   "spec": "temporalists-session7-ledger-spec.md (amended)",
-  "transcribed_by": "the Relay (DepthDriver HQ), Session 7 plan step 3",
-  "coverage": "Sessions 0-6 complete; Session 7 through the plan's issuance",
+  "transcribed_by": "the Relay (DepthDriver HQ), Session 7 plan step 3; Session 7 completed at its closing re-derivation (spec §5.4)",
+  "coverage": "Sessions 0-7 complete — Session 7 through the build's steps as landed at HEAD 2008a17; the closing re-derivation's own acts and the witness set that follows stand outside the count they complete",
   "note": "One JSON record per beat. role is the derivation's kind input (spec section 1: kind derives from class and the act's role). citation.anchor is the transcriber's resolution key, retained so the cite-resolution pass can re-verify from the source alone."
  },
  "beats": [
@@ -6292,6 +6292,438 @@
     "line": 1
    },
    "id": "s7-b4-027"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file the screening instrument's specification — seven checks, denominated evidence, one report per HEAD",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-instrument-spec.md",
+    "loc": "Specification head",
+    "anchor": "# SESSION 7 — THE SCREENING INSTRUMENT: SPECIFICATION",
+    "line": 1
+   },
+   "id": "s7-b2-036"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file the instrument specification's addendum — the calibration run, the focus attempt, the standing-prose inventory (the Video B — Backup print)",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-instrument-spec-addendum.md",
+    "loc": "Addendum head",
+    "anchor": "# THE SCREENING INSTRUMENT — SPECIFICATION ADDENDUM",
+    "line": 1
+   },
+   "id": "s7-b2-037"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 1 closes — the screening instrument, calibrated against defe24f and failing it with numbers, stands as the gate",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "build/instrument/calibration-report.md",
+    "loc": "Calibration report head",
+    "anchor": "# Calibration report — the screening instrument against specimen defe24f",
+    "line": 1
+   },
+   "id": "s7-b4-028"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Letter files the generator's costing and specification — one shell, seven renderings, a drift check",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "session7-generator-spec.md",
+    "loc": "Specification head",
+    "anchor": "# SESSION 7 — STEP 2: THE GENERATOR",
+    "line": 1
+   },
+   "id": "s7-b2-038"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 2 lands — the generator: one shell, seven data sources, drift check",
+   "t_precision": "second",
+   "t": "2026-12-13T18:29:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit f6ff245ee9ce4dbc80381b1f7da7b1054dc649ac",
+    "anchor": "Session 7 step 2: the generator — one shell, seven data sources, drift check",
+    "line": null
+   },
+   "id": "s7-b4-029"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Temporalists file the ledger specification — five classes, citations or nothing, the curve's lawful form",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "temporalists-session7-ledger-spec.md",
+    "loc": "Specification head — the byline",
+    "anchor": "called by the Holy Office 2026-12-13",
+    "line": 3
+   },
+   "id": "s7-b2-039"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Relay files the derivation's groundwork — the finest record inventoried; the honest count in the hundreds",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-derivation-design.md",
+    "loc": "Design head",
+    "anchor": "# SESSION 7 — STEP 3 GROUNDWORK",
+    "line": 1
+   },
+   "id": "s7-b2-040"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 3 lands — the ledger, derived: 238 citable beats replace the hand-written ledger",
+   "t_precision": "second",
+   "t": "2026-12-13T19:13:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 81b039bb09bfe1eb4a1a69263745d661930eab4a",
+    "anchor": "Session 7 step 3: the ledger, derived — 238 citable beats replace the hand-written ledger",
+    "line": null
+   },
+   "id": "s7-b4-030"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Relay files the step-3 build report — 238 beats, verification (a) 238 kept and 0 struck, the read-back owed",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-derivation-build-report.md",
+    "loc": "Build report head",
+    "anchor": "# BUILD REPORT — Session 7 plan step 3",
+    "line": 1
+   },
+   "id": "s7-b2-041"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Letter files its read-back of Session 1 — verification (b), by a seat that did not transcribe",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "letter-session7-readback.md",
+    "loc": "Read-back head",
+    "anchor": "# SESSION 7 — VERIFICATION (b)",
+    "line": 1
+   },
+   "id": "s7-b2-042"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "The read-back strikes two entries — s1-b2-008 and s1-b2-010, on their citations",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "relay-derivation-build-report.md",
+    "loc": "Build report — Addendum (verification (b): two strikes entered)",
+    "anchor": "## ADDENDUM — Verification (b): two strikes entered (2026-12-13, the Letter's read-back)",
+    "line": 126
+   },
+   "id": "s7-b4-031"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "The Letter withdraws both strikes — its script never read the citations' file field",
+   "t_precision": "minute",
+   "t": "2026-12-13T19:19:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "letter-session7-readback.md",
+    "loc": "Read-back — the Correction head",
+    "anchor": "CORRECTION — 2026-12-13 19:19 CST",
+    "line": 6
+   },
+   "id": "s7-b4-032"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates the discrepancy — the strikes are vacated; verification (a)'s design defect stands as named",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": "office",
+   "citation": {
+    "file": "relay-derivation-build-report.md",
+    "loc": "Build report — Addendum 4 (the Office's arbitration)",
+    "anchor": "## ADDENDUM 4 — The Office's arbitration on the discrepancy (2026-12-13)",
+    "line": 167
+   },
+   "id": "s7-b3-007"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 4 lands — the renderer-ceiling: depth built as the renderer",
+   "t_precision": "second",
+   "t": "2026-12-13T19:35:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 857fe38c0ea9fbb965d9b11f83d9686988002bf3",
+    "anchor": "Session 7 step 4: the renderer-ceiling — depth built as the renderer",
+    "line": null
+   },
+   "id": "s7-b4-033"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "The instrument's three settlements are entered at the gate — the beat's own cast; the settled frame at the tenure's reached position; the delve's subject",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-instrument-spec.md",
+    "loc": "Check 1 — the three settlements",
+    "anchor": "Three settlements (entered at the gate on step 4's HEAD, in the plan's direction)",
+    "line": 18
+   },
+   "id": "s7-b4-034"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file the edit — selection and compression only; the stage base amended to 3.0 s",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-edit.md",
+    "loc": "The Edit — filing line",
+    "anchor": "step 5 — filed 2026-12-13",
+    "line": 2
+   },
+   "id": "s7-b2-043"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 5 lands in mechanism — the curve: pacing priced by the record's attested gaps",
+   "t_precision": "second",
+   "t": "2026-12-13T19:44:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 95e57611a211e937c692b8b480eb7c5f26048338",
+    "anchor": "Session 7 step 5 (mechanism): the curve lands — pacing priced by the record's attested gaps",
+    "line": null
+   },
+   "id": "s7-b4-035"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 5's accounting correction lands — the printed durations price the tour as screened",
+   "t_precision": "second",
+   "t": "2026-12-13T19:47:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 315ed0656d59802782f36f51a70a322a8ea226e0",
+    "anchor": "Session 7 step 5, accounting correction: the printed durations price the tour as screened",
+    "line": null
+   },
+   "id": "s7-b4-036"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 6 lands — the residues: each thing said once, in its place, or struck",
+   "t_precision": "second",
+   "t": "2026-12-13T20:01:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit e820c0495b5f8fc13cfb0324df7e3eb9f0d6c090",
+    "anchor": "Session 7 step 6: the residues — each thing said once, in its place, or struck",
+    "line": null
+   },
+   "id": "s7-b4-037"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pricing settlement — a scope-change beat's price carries its flight, capped at 3.5 s; the settle allowance not widened",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "editors-session7-edit.md",
+    "loc": "The Edit §3 — the flight settlement",
+    "anchor": "A scope-change beat's price carries its flight",
+    "line": 33
+   },
+   "id": "s7-b4-038"
+  },
+  {
+   "sess": 7,
+   "stage": 5,
+   "cls": "B4",
+   "role": "event",
+   "label": "Step 5's flight term lands — the price law gains its third term; the artefact carries the cap and no invented flight",
+   "t_precision": "second",
+   "t": "2026-12-13T20:04:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "theoviralogy-pub (git)",
+    "loc": "commit 2008a170726d744d17a4a8d1b52cefeceba2eaf0",
+    "anchor": "Session 7 step 5, the flight term: the price law gains its third term — base + curve + min(flight, cap), the cap printed in the artefact; no beat's flight is derivable from the record, the artefact carries none, and its flight_note says why on its face",
+    "line": null
+   },
+   "id": "s7-b4-039"
   }
  ]
 }

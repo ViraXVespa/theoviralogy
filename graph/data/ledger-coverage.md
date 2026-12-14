@@ -1,38 +1,30 @@
-# COVERAGE STATEMENT — the derived ledger, first derivation
+# COVERAGE STATEMENT — the derived ledger, closing re-derivation
 
 Filed with the source (`graph/data/ledger-source.json`) by the transcriber,
-the Relay (DepthDriver HQ), Session 7 plan step 3, under the amended ledger
-spec (`temporalists-session7-ledger-spec.md`).
+the Relay (DepthDriver HQ), at Session 7's closing re-derivation under the
+amended ledger spec (`temporalists-session7-ledger-spec.md`, §5.4). This
+statement supersedes the first derivation's; the first statement's text is
+preserved in the build report's record of that build.
 
-**Coverage in words: Sessions 0–6 complete; Session 7 through the plan's
-issuance.** Session 7 completes at its closing re-derivation, which will
-extend this source with the session's step deliverables and closing record.
+**Coverage in words: Sessions 0–7 complete — Session 7 through the build's
+steps as landed at HEAD 2008a17.** The closing re-derivation's own acts
+(its call, its transcription, its commit) and the witness set that follows
+stand outside the count they complete: a derivation does not cite itself,
+and the session's remaining acts enter at the next re-derivation or stand
+as the record's open edge, named here rather than silently absent.
 
 ## Files transcribed — attested whole
 
 Every file below was read whole for this transcription; the beat classes
 were applied to whole files, not to extracts. A file's beat count is the
-number of ledger entries citing it.
+number of ledger entries citing it. Files carried from the first
+derivation stand as that statement attested them; the closing
+re-derivation's additions are marked †.
 
-- `corpus.md` — 118 entries. The canon record itself: the Scripture and its
-  glosses (Session 0/1), the embedded relations, the ten sects' creeds and
-  crux rulings, the rebuttal round, the Holy Office's closing notes,
-  Session 2 complete (the lesser canon, its digests, the Gnostic Texts,
-  the Office's verdicts and supplementary ruling), the Design Subcanon
-  §§I–IX with its Session 7 custody settling read, Session 4's collation,
-  §VIII matter and arbitration, Session 6's head, specimen, roster finding
-  and arbitration digest, the Session 5 postscript, and the Session 7 head.
-- `session6-packet.md` — 19 entries. The collated Session 6 record: the
-  amended-procedure order, filing lines for the rulings whose own faces
-  carry no minute (Spirit, First Church, Structuralists, Receptionists,
-  Editors), the Beatists' ruling section, the Mystics' delivery line, the
-  packet-completion note, the crossover round's opening, closure entry and
-  discussion summons, the discussion-completion note with the Author's
-  standing rule, the arbitration, and the Session 3 check attested in
-  ruling 2. Two discussion papers whose own faces carry no date
-  (`editors-session6-discussion.md`, `relay-session6-discussion.md`) are
-  transcribed through this packet's source lines, which attest their
-  filings and date.
+- `corpus.md` — 118 entries. The canon record itself, as the first
+  statement describes it.
+- `session6-packet.md` — 19 entries. The collated Session 6 record, as
+  the first statement describes it.
 - `session7-packet.md` — 5 entries: the convening, the packet's issuance,
   both collations, the discussion summons.
 - `session7-plan.md` — 3 entries: the rescope law's time (§1), the
@@ -42,80 +34,101 @@ number of ledger entries citing it.
   `church-of-the-letter-session6.md`, `temporalists-session6.md`,
   `relay-session6.md` (2: the ruling and its chat delivery, a B5),
   `editors-session6.md` (the joint correction; the ruling itself is cited
-  to the packet's filing line); the ten crossover papers
-  (`structuralists-`, `first-church-`, `relay-`, `editors-`,
-  `temporalists-`, `church-of-the-letter-`, `raw-note-`, `spirit-`,
-  `beatists-`, `receptionists-session6-crossover.md`); the two supplements
-  (`structuralists-session6-crossover-supplement.md`,
-  `editors-session6-supplement.md`); the eight discussion papers whose
-  faces carry their date (`church-of-the-letter-`, `spirit-`, `beatists-`,
-  `temporalists-`, `structuralists-`, `raw-note-`, `first-church-`,
-  `receptionists-session6-discussion.md`).
-- The Session 7 papers, one entry each: the ten interpretations
-  (`beatists-`, `church-of-the-letter-`, `editors-`, `first-church-`,
-  `raw-note-`, `receptionists-`, `relay-`, `spirit-`, `structuralists-`,
-  `temporalists-session7.md`), the ten crossovers and ten discussions of
-  the same seats (`*-session7-crossover.md`, `*-session7-discussion.md`),
-  and the Editors' four further filings (`editors-session7-supplement.md`,
+  to the packet's filing line); the ten crossover papers; the two
+  supplements; the eight discussion papers whose faces carry their date.
+  (Full list as the first statement gives it.)
+- The Session 7 papers of the council rounds, one entry each: the ten
+  interpretations, the ten crossovers, the ten discussions, and the
+  Editors' five further filings (`editors-session7-supplement.md`,
   `editors-session7-joint-correction.md`,
   `editors-session7-crossover-concurrence.md`,
   `editors-session7-discussion-concurrence.md`,
   `editors-session7-glyph-bisection.md`).
-- The earlier papers: `church-of-the-raw-note.md` (the Raw Note's
-  Session 1 position paper; its appended Session 6 ruling is attested
-  through the packet's delivery line), `first-church-paper.md`,
+- † The Session 7 build-stage filings, one entry each unless noted:
+  `editors-session7-instrument-spec.md` (2: the specification; the three
+  settlements entered in its check 1), `editors-session7-instrument-spec-addendum.md`,
+  `session7-generator-spec.md`, `temporalists-session7-ledger-spec.md`,
+  `relay-derivation-design.md`, `relay-derivation-build-report.md`
+  (3: the step-3 report; the read-back's strikes as its first addendum
+  records them; the Office's arbitration on the discrepancy as its
+  Addendum 4 records it), `letter-session7-readback.md` (2: the read-back;
+  the withdrawal of its strikes, at its correction's stated minute),
+  `editors-session7-edit.md` (2: the edit; the pricing settlement in
+  its §3), `build/instrument/calibration-report.md` (the calibration
+  that closed step 1).
+- The earlier papers: `church-of-the-raw-note.md`, `first-church-paper.md`,
   `first-church-session2.md`, `first-church-session4.md`,
-  `first-church-session5.md` (2 entries: the convening and the ruling cite
-  its header).
-- The pub repo's git log — 26 publication acts (B4, second precision,
-  cited by full commit hash): Session 6's closing publication and the
-  2026-12-13 afternoon's twenty-five, the specimen's making that §IX
-  answers.
+  `first-church-session5.md` (2 entries: the convening and the ruling
+  cite its header).
+- The pub repo's git log — 33 publication acts (B4, second precision,
+  cited by full commit hash): Session 6's closing publication, the
+  2026-12-13 afternoon's twenty-five, and † the build's seven step
+  publications (steps 2, 3, 4, 6, and step 5 in its three landings:
+  mechanism, accounting correction, flight term).
 
 ## Conventions applied
 
-- One gathered item, one beat; one filing, one beat (the amended B2 grain).
-  A filing's contents — a plan's items, a crossover's several reviews, an
-  arbitration's several holdings — are not separate beats.
-- Brackets are the attested bounds the record supports: a calendar day
-  where a face states only a filing date; the ten-minute block containing
-  a time the corpus marks approximate ("~HH:Mx" / "~HH:MM"); the custody
-  read's stated bounds for §IX.A's first item (03:46/03:59).
-- Kinds derive by the spec's rule from class + role; the role is recorded
-  on each source record as the derivation's input.
-- `introduces` for Session 1–2 positions follows the page's own POSITIONS
-  subscription layer (the design's S-F cross-check): a position is
-  introduced by the filing of the first sect subscribing to it.
+- One gathered item, one beat; one filing, one beat (the amended B2
+  grain). A filing's contents are not separate beats.
+- Brackets are the attested bounds the record supports, as the first
+  statement gives them.
+- Kinds derive by the spec's rule from class + role.
 - Git is cited for B4 publication acts alone. File mtimes are never
   evidence.
+- † One convention amended knowingly at this re-derivation: the first
+  statement excluded the whole `build/` directory as state-evidence.
+  The screening instrument's calibration report is a filed prose report
+  with citable lines, and it is the step-1 landing's attestation; it is
+  admitted. The directory's remaining contents — run JSONs, captures,
+  the gate's per-HEAD run reports — remain excluded as evidence of
+  states, not acts; the gate's judgements enter where the record's
+  prose names them (the instrument specification's settlements and
+  flight correction; the edit's §3).
+- † The first derivation's entries stand unrenumbered and unedited:
+  the closing entries continue each (session, class) counter, and a
+  field-by-field diff of the 238 against their committed source shows
+  no change. The two vacated entries (s1-b2-008, s1-b2-010) stand as
+  cited — no further touch, per the Office's arbitration.
+
+## Verification at this re-derivation — the rebuilt pass
+
+Verification (a) was rebuilt for this re-derivation, as its design
+defect (build report, Addendum 2) assigned: the old pass re-checked the
+transcription builder's own anchor lookup and so could never catch a
+citation wrong in file or line. The rebuilt pass
+(`relay-verification.py`) shares no code with the builder and never
+searches a file for an anchor: it resolves each citation against the
+corpus of record by path — the recorded file opened, the recorded line
+read, the anchor and the time attestation tested against what stands on
+that line — over 100% of entries, old and new, and it does not rewrite
+the source it checks. Result: **259 checked, 259 kept, 0 struck.** Time
+attestations denominated: 189 STRONG (attested on the recorded line, or,
+for a day bracket, on its section's heading line) and 70 FILE (calendar-
+day brackets whose date is attested in the cited file but not at the
+cited place — Sessions 1, 2, 4, 6 filings; the weaker denomination is
+reported, not dressed as the stronger). IDs verified unique and gapless
+per (session, class). Verification (b) stands discharged for Session 1
+by the Letter's corrected read-back (32 of 32 standing); no new session
+was added at this re-derivation beyond Session 7's completion, whose
+read-back is the witness set's to call.
 
 ## Named exclusions (considered, not entered)
 
-- `spirit-session3-measurement.png` and Session 3's convening, specimen,
-  rebuild and correction stages: no citable line attests act or time.
-  Session 3 enters by its one attested act (the Office's check, recorded
-  in the Session 6 packet).
-- Session 5's remaining seats' rulings, its remedies build, the Author's
-  review and the fix pass: attested only in the built page's own prose,
-  which the derivation design rules out as a source (S-F). Session 5
-  enters by its First Church paper, the Spirit's inversion and the
-  arbitration as attested in the postscript, and the Author's ruling.
-- Session 4's remaining eight seats' papers: they stand in the desks'
-  records, not in the citable workspace record; the session enters by the
-  corpus's collation, §VIII matter and arbitration.
-- Session 6's plan items and Session 7's plan items: contents of filings,
-  not separate acts (above).
-- Commit `b48f8b57` (an empty probe commit): publishes no edition, changes
-  no state — not a publication act.
-- Commit `f6ff245` (the Session 7 step-2 generator) and the Session 7 step
-  deliverables (`editors-session7-instrument-spec.md` and its addendum,
-  `session7-generator-spec.md`, `temporalists-session7-ledger-spec.md`,
-  `relay-derivation-design.md`): after the plan's issuance — outside this
-  ledger's coverage; they enter at Session 7's closing re-derivation.
-- Capture and evidence directories (`session5-spirit/`, `session6-spirit/`,
-  `session7-editors/`, `build/`, `montage/`, `before-after/`,
-  `footer-verify/`) and the `session6-probe` scripts: they attest states,
-  not acts, and carry no citable lines for this ledger.
+- The first statement's exclusions stand: Session 3's unattested stages
+  and the Spirit's measurement PNG; Session 5's page-attested remainder;
+  Session 4's remaining eight seats' papers; both plans' items as
+  contents of filings; commit `b48f8b57` (an empty probe).
+- † The closing re-derivation's own acts — the Office's call, this
+  transcription, the verification's running, this statement's filing,
+  the re-derivation's commit: they complete the coverage and cannot
+  cite themselves into it. They stand in the build report's closing
+  addendum, outside the count.
+- † The gate's per-HEAD run reports and the instrument's run evidence
+  (`build/instrument/runs/`, captures generally): states, not acts,
+  as above.
+- † The witness set, the Street's cold read, and the Author's
+  certification: they follow this re-derivation and are not in its
+  record. Gate G-1 is untouched by this build.
 
 ## The custody ceiling
 

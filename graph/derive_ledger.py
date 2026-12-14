@@ -65,7 +65,7 @@ STAGE_NAMES = {
 S6_ROUNDS = {0: "The Summons", 1: "The Interpretations", 14: "The Combined Discussion",
              15: "The Arbitration", 16: "The Output"}
 S7_ROUNDS = {1: "The Interpretations", 2: "The Crossover", 3: "The Combined Discussion",
-             4: "The Arbitration"}
+             4: "The Arbitration", 5: "The Build"}
 
 def ctx_label(b):
     sess, stage = b["sess"], b["stage"]
@@ -221,7 +221,10 @@ def main():
     artefact = {
         "provenance": {
             "spec": "temporalists-session7-ledger-spec.md (amended)",
-            "coverage": "Sessions 0-6 complete; Session 7 through the plan's issuance",
+            "coverage": "Sessions 0-7 complete — Session 7 through the build's steps "
+                        "as landed at HEAD 2008a17; the closing re-derivation's own "
+                        "acts and the witness set that follows stand outside the "
+                        "count they complete",
             "coverage_statement": "graph/data/ledger-coverage.md",
             "freshness_owner": "the Relay",
             "coverage_closes": latest.date().isoformat() if latest else None,
