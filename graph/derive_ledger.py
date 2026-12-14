@@ -26,7 +26,13 @@ Derivation rules (temporalists-session7-ledger-spec.md, amended):
 - Durations per depth stop are computed from the emitted ledger and the
   curve parameters: dwell(i) = base(kind(i)) + curve(gap(i)) for
   presented beats; a span of hidden beats elapses as curve over the
-  span's priced real gap (the sum of its beats' gap_s).
+  span's priced real gap (the sum of its beats' gap_s). The printed
+  figures price the tour as screened (the Holy Office's ruling on step
+  5's first divergence): the span before the first presented beat —
+  cut from the screen entire by the Editors' edit — stands in no
+  printed figure, and each figure includes the page's seven reader
+  separators at the stage base (named in the artefact's
+  durations_note).
 """
 import json
 from collections import Counter
@@ -172,13 +178,24 @@ def main():
         total, span_gap, presented = 0.0, 0.0, 0
         for b in out_beats:
             if grain(b) <= depth:
-                total += curve(span_gap)  # the hidden span before this beat elapses
+                if presented:
+                    # the hidden span since the last presented beat elapses
+                    total += curve(span_gap)
+                # else: the span before the first presented beat was cut
+                # from the screen entire (the Editors' edit) — the printed
+                # figure prices the tour as screened, so it does not stand
                 span_gap = 0.0
                 total += bases[b["kind"]] + curve(b["gap_s"])
                 presented += 1
             else:
                 span_gap += b["gap_s"]
         total += curve(span_gap)
+        # the page presents seven reader separators (the canon chapters)
+        # at every depth, each dwelling at the stage base; they are the
+        # reader's furniture, not the record's acts, so the ledger does
+        # not count them — but the printed figure prices the tour as
+        # screened, so their dwell stands in it (named in durations_note)
+        total += 7 * bases["stage"]
         durations.append({"depth": depth, "presented": presented,
                           "duration_s": round(total, 3)})
 
@@ -210,6 +227,16 @@ def main():
                   "max_span_s": max_gap,
                   "max_total_dwell_s": max(bases.values()) + max_gap},
         "durations_per_depth": durations,
+        "durations_note": "Printed durations price the tour as screened. Each "
+                          "depth's figure includes the page's seven reader "
+                          "separators (the canon chapters) at the stage base "
+                          f"({bases['stage']} s each, {7 * bases['stage']} s per "
+                          "tour): the page presents them at every depth, but "
+                          "they are the reader's furniture, not the record's "
+                          "acts, and the ledger's count does not include them. "
+                          "The attested silence before the first presented beat "
+                          "at each depth — cut from the screen entire by the "
+                          "edit — stands in no printed figure.",
         "beats": out_beats,
     }
     OUT.write_text(json.dumps(artefact, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

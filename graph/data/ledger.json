@@ -48,24 +48,25 @@
   {
    "depth": 0,
    "presented": 17,
-   "duration_s": 92.632
+   "duration_s": 112.191
   },
   {
    "depth": 1,
    "presented": 37,
-   "duration_s": 155.382
+   "duration_s": 174.941
   },
   {
    "depth": 2,
    "presented": 161,
-   "duration_s": 267.09
+   "duration_s": 286.649
   },
   {
    "depth": 3,
    "presented": 238,
-   "duration_s": 311.737
+   "duration_s": 332.737
   }
  ],
+ "durations_note": "Printed durations price the tour as screened. Each depth's figure includes the page's seven reader separators (the canon chapters) at the stage base (3.0 s each, 21.0 s per tour): the page presents them at every depth, but they are the reader's furniture, not the record's acts, and the ledger's count does not include them. The attested silence before the first presented beat at each depth — cut from the screen entire by the edit — stands in no printed figure.",
  "beats": [
   {
    "id": "s0-b1-001",
