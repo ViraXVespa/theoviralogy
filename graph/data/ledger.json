@@ -43,6 +43,7 @@
   "k_s": 1800,
   "max_span_s": 3.5,
   "flight_cap_s": 3.5,
+  "narration_floor_s": 2.2,
   "max_total_dwell_s": 7.7
  },
  "durations_per_depth": [
@@ -59,16 +60,17 @@
   {
    "depth": 2,
    "presented": 170,
-   "duration_s": 298.91
+   "duration_s": 471.288
   },
   {
    "depth": 3,
    "presented": 259,
-   "duration_s": 350.932
+   "duration_s": 652.868
   }
  ],
  "durations_note": "Printed durations price the tour as screened. Each depth's figure includes the page's seven reader separators (the canon chapters) at the stage base (3.0 s each, 21.0 s per tour): the page presents them at every depth, but they are the reader's furniture, not the record's acts, and the ledger's count does not include them. The attested silence before the first presented beat at each depth — cut from the screen entire by the edit — stands in no printed figure.",
  "flight_note": "A scope-change beat's price carries its flight (the settlement, editors-session7-edit.md §3): price = base(kind) + curve(gap) + min(flight, 3.5 s), the flight cap printed in the curve block as flight_cap_s — one maximum for motion across the edit, the span's maximum and the flight's. The derivation's duration computation carries the term, and a beat whose flight exceeds the cap is named by the derivation as a flight defect (a renderer's defect to shorten, not a price to raise; the settle allowance is not widened for the class). No beat in this artefact carries a flight value — flight_s is null on every beat, and no flight term stands in the printed durations — because a beat's flight cannot be derived from the record this ledger transcribes. The page's flight is its settle-gated glide to the beat's state (graph/shell.html): every node and the camera approach their targets exponentially (remaining distance multiplied by 0.845 per 16.667 ms), and the beat's clock opens only when every visible node rests within 1.5 units of its target and 0.02 of its alpha — the camera within 2 px and 0.01 of its target on stage and monument beats — sustained for 18 frames, under a 6 s cap, with entering nodes held 24 frames at their stations under an expanded or focused scope. Its duration is therefore a property of the resting geometry the page's layout solver computes for the states before and after the beat, of the visitor's viewport, and of the display's frame cadence — none of which the ledger carries (the ledger carries a beat's introduced set, never its geometry), and the transit relaxation that dominates the measured flights has no closed form. Flight is measured by the renderer at screening, on the timed denomination, and the instrument names a measured flight beyond the cap as a flight defect there.",
+ "floor_note": "The narration floor (edit §3, settled on the depth-2 screening's evidence: story cards exposed for 0.41–0.9 s — the telling priced below the reading floor): a presented beat that shows a story prices at least 2.2 s — dwell = max(base(kind) + curve(gap) + flight term, 2.2 s) — at every depth; beats showing no story are untouched. The floor lives inside the stated maximum (2.2 < 7.7) and moves no other price. Each beat's floored dwell is printed in this artefact as dwell_s; the printed durations re-derive from those dwells, the page prices from the same printed values, and the screening instrument's expectation reads the printed dwell with no model term of its own for the floor. The page's explanation layer is the story authority: the derivation's storyless set stands EMPTY, verified by the full narration scan of the built page (every presented beat at grain 3 carries a story under the page's own truth test — the same test the story card stands on). A beat a future scan names storyless is entered in the derivation's STORYLESS set by identity, and the floor leaves it untouched, as the edit states.",
  "beats": [
   {
    "id": "s0-b1-001",
@@ -92,7 +94,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b1-002",
@@ -113,7 +116,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b1-003",
@@ -134,7 +138,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b1-004",
@@ -155,7 +160,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b1-005",
@@ -176,7 +182,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b1-006",
@@ -197,7 +204,8 @@
    ],
    "flows": [],
    "halo": "A-GC",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.518
   },
   {
    "id": "s0-b1-007",
@@ -216,7 +224,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b1-008",
@@ -235,7 +244,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b4-001",
@@ -256,7 +266,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b4-002",
@@ -277,7 +288,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b4-003",
@@ -298,7 +310,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b4-004",
@@ -319,7 +332,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b4-005",
@@ -340,7 +354,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b4-006",
@@ -361,7 +376,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b4-007",
@@ -382,7 +398,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s0-b4-008",
@@ -403,7 +420,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b1-001",
@@ -422,7 +440,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-011",
@@ -447,7 +466,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-012",
@@ -472,7 +492,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-013",
@@ -497,7 +518,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-014",
@@ -522,7 +544,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-015",
@@ -547,7 +570,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-016",
@@ -572,7 +596,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-017",
@@ -597,7 +622,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-018",
@@ -622,7 +648,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-019",
@@ -647,7 +674,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-020",
@@ -672,7 +700,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-021",
@@ -697,7 +726,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-022",
@@ -722,7 +752,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b4-005",
@@ -747,7 +778,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b3-002",
@@ -823,7 +855,8 @@
     ]
    ],
    "halo": "office",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s1-b3-003",
@@ -848,7 +881,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s1-b2-023",
@@ -879,7 +913,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b3-001",
@@ -910,7 +945,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s1-b4-001",
@@ -982,7 +1018,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b4-002",
@@ -1054,7 +1091,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b4-003",
@@ -1126,7 +1164,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b4-004",
@@ -1198,7 +1237,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-001",
@@ -1246,7 +1286,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-002",
@@ -1295,7 +1336,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-003",
@@ -1344,7 +1386,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-004",
@@ -1390,7 +1433,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-005",
@@ -1440,7 +1484,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-006",
@@ -1489,7 +1534,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-007",
@@ -1538,7 +1584,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-008",
@@ -1587,7 +1634,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-009",
@@ -1633,7 +1681,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s1-b2-010",
@@ -1676,7 +1725,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b1-001",
@@ -1695,7 +1745,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b1-002",
@@ -1716,7 +1767,8 @@
    ],
    "flows": [],
    "halo": "L0",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 7.638
   },
   {
    "id": "s2-b1-003",
@@ -1735,7 +1787,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b4-001",
@@ -1813,7 +1866,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b4-002",
@@ -1891,7 +1945,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b4-003",
@@ -1969,7 +2024,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b4-004",
@@ -2047,7 +2103,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-001",
@@ -2098,7 +2155,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-002",
@@ -2147,7 +2205,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-003",
@@ -2196,7 +2255,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-004",
@@ -2242,7 +2302,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-005",
@@ -2290,7 +2351,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-006",
@@ -2338,7 +2400,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-007",
@@ -2384,7 +2447,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-008",
@@ -2430,7 +2494,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-009",
@@ -2478,7 +2543,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b2-010",
@@ -2518,7 +2584,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b4-005",
@@ -2542,7 +2609,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b1-004",
@@ -2566,7 +2634,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b4-006",
@@ -2593,7 +2662,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s2-b3-001",
@@ -2618,7 +2688,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s2-b3-002",
@@ -2694,7 +2765,8 @@
     ]
    ],
    "halo": "office",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s2-b4-007",
@@ -2719,7 +2791,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s2-b3-003",
@@ -2744,7 +2817,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s3-b3-001",
@@ -2763,7 +2837,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s4-b1-002",
@@ -2782,7 +2857,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b1-003",
@@ -2801,7 +2877,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b1-004",
@@ -2820,7 +2897,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b1-005",
@@ -2839,7 +2917,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.862
   },
   {
    "id": "s4-b1-006",
@@ -2864,7 +2943,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b3-001",
@@ -2883,7 +2963,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s4-b3-002",
@@ -2905,7 +2986,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s4-b2-001",
@@ -2924,7 +3006,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b2-002",
@@ -2952,7 +3035,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b4-002",
@@ -2977,7 +3061,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b2-003",
@@ -3008,7 +3093,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b3-003",
@@ -3084,7 +3170,8 @@
     ]
    ],
    "halo": "office",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s4-b4-003",
@@ -3109,7 +3196,8 @@
    "introduces": [],
    "flows": [],
    "halo": "A-OFF",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b1-001",
@@ -3131,7 +3219,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s4-b4-001",
@@ -3152,7 +3241,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s5-b3-001",
@@ -3171,7 +3261,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s5-b2-001",
@@ -3190,7 +3281,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s5-b2-002",
@@ -3209,7 +3301,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s5-b3-002",
@@ -3279,7 +3372,8 @@
     ]
    ],
    "halo": "office",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s5-b1-001",
@@ -3298,7 +3392,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s6-b3-001",
@@ -3317,7 +3412,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s6-b4-001",
@@ -3336,7 +3432,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b4-002",
@@ -3355,7 +3452,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b3-002",
@@ -3379,7 +3477,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s6-b2-001",
@@ -3410,7 +3509,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-002",
@@ -3438,7 +3538,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-003",
@@ -3469,7 +3570,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-004",
@@ -3500,7 +3602,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-005",
@@ -3525,7 +3628,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-006",
@@ -3550,7 +3654,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-007",
@@ -3581,7 +3686,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-008",
@@ -3609,7 +3715,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-009",
@@ -3640,7 +3747,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-010",
@@ -3671,7 +3779,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-011",
@@ -3702,7 +3811,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b5-001",
@@ -3733,7 +3843,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b1-002",
@@ -3755,7 +3866,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.6
   },
   {
    "id": "s6-b3-003",
@@ -3780,7 +3892,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s6-b3-004",
@@ -3807,7 +3920,8 @@
    ],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s6-b2-012",
@@ -3838,7 +3952,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-013",
@@ -3869,7 +3984,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-014",
@@ -3900,7 +4016,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-015",
@@ -3931,7 +4048,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-016",
@@ -3962,7 +4080,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-017",
@@ -3993,7 +4112,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-018",
@@ -4024,7 +4144,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-019",
@@ -4055,7 +4176,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-020",
@@ -4086,7 +4208,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-021",
@@ -4117,7 +4240,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-022",
@@ -4148,7 +4272,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-023",
@@ -4179,7 +4304,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b3-005",
@@ -4204,7 +4330,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s6-b3-006",
@@ -4229,7 +4356,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s6-b2-024",
@@ -4260,7 +4388,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-025",
@@ -4291,7 +4420,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-026",
@@ -4322,7 +4452,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-027",
@@ -4353,7 +4484,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-028",
@@ -4384,7 +4516,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-029",
@@ -4415,7 +4548,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-030",
@@ -4446,7 +4580,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-031",
@@ -4477,7 +4612,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-032",
@@ -4508,7 +4644,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b2-033",
@@ -4539,7 +4676,8 @@
     ]
    ],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b3-007",
@@ -4564,7 +4702,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s6-b1-003",
@@ -4583,7 +4722,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b3-008",
@@ -4656,7 +4796,8 @@
     ]
    ],
    "halo": "office",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s6-b4-003",
@@ -4694,7 +4835,8 @@
     ]
    ],
    "halo": "S6plan",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s6-b4-004",
@@ -4716,7 +4858,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s6-b1-001",
@@ -4735,7 +4878,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-001",
@@ -4757,7 +4901,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-002",
@@ -4779,7 +4924,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.797
   },
   {
    "id": "s7-b1-002",
@@ -4798,7 +4944,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.615
   },
   {
    "id": "s7-b4-003",
@@ -4817,7 +4964,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-004",
@@ -4836,7 +4984,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-004",
@@ -4855,7 +5004,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-005",
@@ -4874,7 +5024,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-006",
@@ -4893,7 +5044,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-007",
@@ -4912,7 +5064,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-003",
@@ -4931,7 +5084,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-001",
@@ -4950,7 +5104,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-016",
@@ -4969,7 +5124,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-008",
@@ -4988,7 +5144,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-011",
@@ -5007,7 +5164,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 5.054
   },
   {
    "id": "s7-b1-012",
@@ -5032,7 +5190,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-009",
@@ -5054,7 +5213,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-010",
@@ -5073,7 +5233,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-005",
@@ -5092,7 +5253,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-006",
@@ -5111,7 +5273,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-011",
@@ -5130,7 +5293,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-012",
@@ -5149,7 +5313,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-013",
@@ -5168,7 +5333,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-014",
@@ -5187,7 +5353,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-017",
@@ -5212,7 +5379,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-015",
@@ -5234,7 +5402,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-016",
@@ -5253,7 +5422,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-013",
@@ -5272,7 +5442,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.255
   },
   {
    "id": "s7-b1-014",
@@ -5297,7 +5468,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-017",
@@ -5319,7 +5491,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-018",
@@ -5344,7 +5517,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-019",
@@ -5369,7 +5543,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-018",
@@ -5391,7 +5566,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-019",
@@ -5410,7 +5586,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-015",
@@ -5435,7 +5612,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-020",
@@ -5460,7 +5638,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-020",
@@ -5482,7 +5661,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-021",
@@ -5507,7 +5687,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-022",
@@ -5532,7 +5713,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-007",
@@ -5554,7 +5736,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-021",
@@ -5573,7 +5756,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-022",
@@ -5592,7 +5776,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-008",
@@ -5611,7 +5796,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-023",
@@ -5630,7 +5816,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-009",
@@ -5649,7 +5836,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.261
   },
   {
    "id": "s7-b4-024",
@@ -5668,7 +5856,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-010",
@@ -5687,7 +5876,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-025",
@@ -5706,7 +5896,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-023",
@@ -5725,7 +5916,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-024",
@@ -5750,7 +5942,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-026",
@@ -5772,7 +5965,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.222
   },
   {
    "id": "s7-b1-025",
@@ -5797,7 +5991,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b1-026",
@@ -5819,7 +6014,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.315
   },
   {
    "id": "s7-b1-027",
@@ -5838,7 +6034,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.331
   },
   {
    "id": "s7-b3-001",
@@ -5857,7 +6054,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s7-b3-002",
@@ -5876,7 +6074,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s7-b1-028",
@@ -5895,7 +6094,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-001",
@@ -5914,7 +6114,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-002",
@@ -5933,7 +6134,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-003",
@@ -5952,7 +6154,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-004",
@@ -5971,7 +6174,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-005",
@@ -5990,7 +6194,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-006",
@@ -6009,7 +6214,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-007",
@@ -6028,7 +6234,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-008",
@@ -6047,7 +6254,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-009",
@@ -6066,7 +6274,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-010",
@@ -6085,7 +6294,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-011",
@@ -6104,7 +6314,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b3-003",
@@ -6123,7 +6334,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s7-b2-012",
@@ -6142,7 +6354,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-013",
@@ -6161,7 +6374,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-014",
@@ -6180,7 +6394,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-015",
@@ -6199,7 +6414,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-016",
@@ -6218,7 +6434,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-017",
@@ -6237,7 +6454,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-018",
@@ -6256,7 +6474,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-019",
@@ -6275,7 +6494,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-020",
@@ -6294,7 +6514,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-021",
@@ -6313,7 +6534,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-022",
@@ -6332,7 +6554,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-023",
@@ -6351,7 +6574,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-024",
@@ -6370,7 +6594,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b3-004",
@@ -6389,7 +6614,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s7-b3-005",
@@ -6408,7 +6634,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 3.0
   },
   {
    "id": "s7-b2-025",
@@ -6427,7 +6654,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-026",
@@ -6446,7 +6674,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-027",
@@ -6465,7 +6694,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-028",
@@ -6484,7 +6714,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-029",
@@ -6503,7 +6734,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-030",
@@ -6522,7 +6754,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-031",
@@ -6541,7 +6774,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-032",
@@ -6560,7 +6794,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-033",
@@ -6579,7 +6814,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-034",
@@ -6598,7 +6834,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-035",
@@ -6617,7 +6854,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b3-006",
@@ -6687,7 +6925,8 @@
     ]
    ],
    "halo": "office",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s7-b4-027",
@@ -6706,7 +6945,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s7-b2-036",
@@ -6725,7 +6965,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-037",
@@ -6744,7 +6985,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-028",
@@ -6763,7 +7005,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-038",
@@ -6782,7 +7025,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-029",
@@ -6801,7 +7045,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-039",
@@ -6826,7 +7071,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-040",
@@ -6845,7 +7091,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-030",
@@ -6864,7 +7111,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-041",
@@ -6883,7 +7131,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-042",
@@ -6902,7 +7151,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-031",
@@ -6924,7 +7174,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-032",
@@ -6946,7 +7197,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b3-007",
@@ -6971,7 +7223,8 @@
    "introduces": [],
    "flows": [],
    "halo": "office",
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 4.2
   },
   {
    "id": "s7-b4-033",
@@ -6993,7 +7246,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-034",
@@ -7012,7 +7266,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b2-043",
@@ -7034,7 +7289,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-035",
@@ -7056,7 +7312,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-036",
@@ -7075,7 +7332,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-037",
@@ -7094,7 +7352,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-038",
@@ -7113,7 +7372,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   },
   {
    "id": "s7-b4-039",
@@ -7132,7 +7392,8 @@
    "introduces": [],
    "flows": [],
    "halo": null,
-   "flight_s": null
+   "flight_s": null,
+   "dwell_s": 2.2
   }
  ]
 }

@@ -1736,7 +1736,7 @@ function buildLedger(){
      constructions and the LEDGER6 constant retired in the same build
      that first emitted the derived ledger — at no point do two ledgers
      live in the tree. */
-  const L=LEDGER_BEATS.map(b=>({sess:b.sess,stage:b.stage,time:b.sess,kind:b.kind,label:b.label,ctxLabel:b.ctxLabel,gap:b.gap_s||0,intro:(b.introduces||[]).map(s=>s.indexOf("node:")===0?s.slice(5):s),flows:(b.flows||[]).map(f=>[f[0],f[1],f[2]?1:0]),halo:b.halo||null}));
+  const L=LEDGER_BEATS.map(b=>({sess:b.sess,stage:b.stage,time:b.sess,kind:b.kind,label:b.label,ctxLabel:b.ctxLabel,gap:b.gap_s||0,dwellMs:(b.dwell_s!=null?Math.round(b.dwell_s*1000):null),intro:(b.introduces||[]).map(s=>s.indexOf("node:")===0?s.slice(5):s),flows:(b.flows||[]).map(f=>[f[0],f[1],f[2]?1:0]),halo:b.halo||null}));
   L.forEach((e,i)=>{e.idx=i});
   /* ---- canon chapters: after each Covening, the canon as it now stands ---- */
   const seq=[];const bySess={};L.forEach(e=>{(bySess[e.sess]=bySess[e.sess]||[]).push(e)});
@@ -2075,7 +2075,12 @@ async function waitSpan(run,t0){
    saturating-rational: monotone in the gap, bounded by MAX_GAP on
    every span, and MAX_GAP strictly less than base(monument), so no
    silence holds the stage longer than a monument. A beat's total
-   dwell never exceeds base(monument) + MAX_GAP (7.7 s). The
+   dwell never exceeds base(monument) + MAX_GAP (7.7 s) — and a
+   presented beat that shows a story prices at least the narration
+   floor, 2.2 s (edit §3): the derivation applies the floor and
+   prints each beat's dwell (dwell_s), and dwellFor below prices
+   from the printed figure, so this page and the artefact can never
+   quote two prices for one beat. The
    parameters are the derivation's inputs (graph/data/curve-params.json,
    owned by the Editors — the stage base is the edit's amendment,
    §3: the stage beat is the narration's carrier at the default
@@ -2084,7 +2089,19 @@ async function waitSpan(run,t0){
 const CURVE_K_S=1800, MAX_GAP_MS=3500;
 function curveMs(gapS){return gapS>0?MAX_GAP_MS*gapS/(gapS+CURVE_K_S):0}
 function baseDwell(e){return {micro:480,standard:850,stage:3000,monument:4200}[e.kind]||900}
-function dwellFor(e){return baseDwell(e)+curveMs(e.gap||0)}
+/* the page prices a ledger beat from the artefact's PRINTED dwell
+   (dwell_s, carried through buildLedger as dwellMs): the derivation
+   has already applied the whole price law to that figure — base +
+   curve(gap) + the flight term — and the narration floor with it
+   (edit §3: a presented beat that shows a story prices at least
+   2.2 s, so a card a viewer cannot read is never spent; beats the
+   explanation layer leaves storyless are printed unfloored). One
+   price, printed once, read by the page and the screening instrument
+   alike. The computed path below prices only what the artefact does
+   not carry: the reader's own chapter separators, furniture the
+   ledger does not count, dwelling at the stage base exactly as the
+   artefact's durations_note states they are counted there. */
+function dwellFor(e){return e.dwellMs!=null?e.dwellMs:baseDwell(e)+curveMs(e.gap||0)}
 /* a span — the hidden beats between two presented beats — elapses as
    the curve over its aggregated attested gap: curved once over the
    whole span, never summed per beat. The timing beats supply the

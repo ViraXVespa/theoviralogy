@@ -42,6 +42,18 @@ Derivation rules (temporalists-session7-ledger-spec.md, amended):
   property of the record — see the artefact's flight_note), so every
   emitted beat's flight_s is null and no flight term stands in the
   printed durations: the derivation never invents a flight.
+- The narration floor (edit §3, settled on the depth-2 screening's
+  evidence): a presented beat that shows a story prices at least
+  narration_floor_s — dwell = max(price, floor) for story-carrying
+  beats; beats showing no story are untouched. Each beat's floored
+  dwell is printed in the artefact as dwell_s, the durations re-derive
+  from the printed dwells, and the page prices from the same printed
+  values (the shell's dwellFor reads dwell_s). The page's explanation
+  layer is the story authority; the derivation's storyless set below
+  is verified against it by the full narration scan (every presented
+  beat at grain 3, the page's own truth test — the same `e.x` the
+  story card stands on). A beat the scan names storyless is entered
+  in STORYLESS by identity and the floor leaves it untouched.
 """
 import json
 from collections import Counter
@@ -66,6 +78,15 @@ S6_ROUNDS = {0: "The Summons", 1: "The Interpretations", 14: "The Combined Discu
              15: "The Arbitration", 16: "The Output"}
 S7_ROUNDS = {1: "The Interpretations", 2: "The Crossover", 3: "The Combined Discussion",
              4: "The Arbitration", 5: "The Build"}
+
+# Beats the page's explanation layer leaves storyless (see the module
+# docstring): the narration floor does not touch them. Verified EMPTY
+# by the full narration scan of the built page at the telling's
+# completion (HEAD 91f61d1) and re-verified on the floored build —
+# every presented beat at grain 3 carries a story under the page's own
+# truth test. Enter a beat here BY IDENTITY if a future scan names
+# one storyless; never widen this set by rule.
+STORYLESS = set()
 
 def ctx_label(b):
     sess, stage = b["sess"], b["stage"]
@@ -111,10 +132,23 @@ def main():
     bases = params["bases_s"]
     max_gap = params["max_gap_s"]
     flight_cap = params["flight_cap_s"]
+    floor = params.get("narration_floor_s") or 0.0
     k = params["curve"]["k_s"]
     assert max_gap < bases["monument"], "MAX_GAP must be < base(monument)"
+    assert floor < bases["monument"] + max_gap, "the floor lives inside the stated maximum"
     def curve(gap_s):
         return max_gap * gap_s / (gap_s + k) if gap_s > 0 else 0.0
+    def priced_dwell(b):
+        """A beat's printed dwell (seconds): base(kind) + curve(its own
+        gap) + its flight term (min(flight, cap) when one is carried),
+        raised to the narration floor when the beat shows a story —
+        every beat does, unless STORYLESS names it (edit §3)."""
+        d = bases[b["kind"]] + curve(b["gap_s"])
+        if b["flight_s"] is not None:
+            d += min(b["flight_s"], flight_cap)
+        if floor and b["id"] not in STORYLESS:
+            d = max(d, floor)
+        return d
 
     beats = src["beats"]
     # --- order (spec section 3: by attested time, ties by record sequence) --
@@ -176,6 +210,7 @@ def main():
             "introduces": b["introduces"], "flows": flows, "halo": b["halo"],
             "flight_s": b.get("flight_s"),
         })
+        out_beats[-1]["dwell_s"] = round(priced_dwell(out_beats[-1]), 3)
 
     # --- durations per depth stop -------------------------------------------
     def grain(b):
@@ -201,9 +236,7 @@ def main():
                 # from the screen entire (the Editors' edit) — the printed
                 # figure prices the tour as screened, so it does not stand
                 span_gap = 0.0
-                total += bases[b["kind"]] + curve(b["gap_s"])
-                if b["flight_s"] is not None:
-                    total += min(b["flight_s"], flight_cap)
+                total += b["dwell_s"]
                 presented += 1
             else:
                 span_gap += b["gap_s"]
@@ -246,6 +279,7 @@ def main():
         "curve": {"family": params["curve"]["family"], "form": params["curve"]["form"],
                   "bases_s": bases, "max_gap_s": max_gap, "k_s": k,
                   "max_span_s": max_gap, "flight_cap_s": flight_cap,
+                  "narration_floor_s": floor,
                   "max_total_dwell_s": max(bases.values()) + max_gap},
         "durations_per_depth": durations,
         "durations_note": "Printed durations price the tour as screened. Each "
@@ -296,12 +330,42 @@ def main():
                        "on the timed denomination, and the instrument "
                        "names a measured flight beyond the cap as a flight "
                        "defect there.",
+        "floor_note": "The narration floor (edit §3, settled on the "
+                      "depth-2 screening's evidence: story cards exposed "
+                      "for 0.41–0.9 s — the telling priced below the "
+                      "reading floor): a presented beat that shows a "
+                      f"story prices at least {floor} s — dwell = "
+                      "max(base(kind) + curve(gap) + flight term, "
+                      f"{floor} s) — at every depth; beats showing no "
+                      "story are untouched. The floor lives inside the "
+                      "stated maximum (2.2 < 7.7) and moves no other "
+                      "price. Each beat's floored dwell is printed in "
+                      "this artefact as dwell_s; the printed durations "
+                      "re-derive from those dwells, the page prices "
+                      "from the same printed values, and the screening "
+                      "instrument's expectation reads the printed dwell "
+                      "with no model term of its own for the floor. The "
+                      "page's explanation layer is the story authority: "
+                      "the derivation's storyless set stands EMPTY, "
+                      "verified by the full narration scan of the built "
+                      "page (every presented beat at grain 3 carries a "
+                      "story under the page's own truth test — the same "
+                      "test the story card stands on). A beat a future "
+                      "scan names storyless is entered in the "
+                      "derivation's STORYLESS set by identity, and the "
+                      "floor leaves it untouched, as the edit states.",
         "beats": out_beats,
     }
     OUT.write_text(json.dumps(artefact, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"derived {len(out_beats)} beats -> {OUT}")
     print("count:", artefact["count"])
     print("durations:", durations)
+    floored = [b["id"] for b in out_beats
+               if floor and b["id"] not in STORYLESS
+               and b["dwell_s"] > bases[b["kind"]] + curve(b["gap_s"])
+               + (min(b["flight_s"], flight_cap) if b["flight_s"] is not None else 0)]
+    print(f"narration floor {floor} s: {len(floored)} beat(s) priced up to the floor; "
+          f"{len(STORYLESS)} storyless beat(s) untouched")
     carried = [b["id"] for b in out_beats if b["flight_s"] is not None]
     print(f"flights: {len(carried)} beat(s) carry a flight value; "
           f"{len(flight_defects)} flight defect(s) over the {flight_cap} s cap")
