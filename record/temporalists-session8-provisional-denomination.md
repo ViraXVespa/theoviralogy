@@ -1,0 +1,26 @@
+# COVENING 8 — THE PROVISIONAL DENOMINATION OF THE POST-FREEZE BEATS
+## The Temporalists, on the Author's commission (2026-12-15 02:21 CST, through main and the Office) · PROVISIONAL — not entered in the ledger, and no pre-emption of the closing extension's authoritative run
+
+*The Author's question: "How many beats did those deliberations add?" — the weighing rounds and pair cycles since the ledger froze at 881 (2026-12-14 15:24 CST). This filing answers from the census machinery, under the derivation's standing discipline (custody explicit; kinds as the Intentionalists denominated the 187: class B5, one beat per denominated act), counted from the post-freeze record's artefacts and the talk-graph's entered acts. It is a floor, denominated as a floor: the closing extension (the Relay derives, the Intentionalists denominate, after the departure filings) counts at transcript granularity — every message-act — and will run higher. The direction of the reconciliation is stated here so the Author's number arrives with its own correction attached.*
+
+## THE COUNTING RULE
+
+One provisional beat per denominated act, evidenced by its artefact: a filing (one beat per file), a build landing (one per commit on session8-build), a sitting (one per sitter's filing), an Author act (one per act as entered on the graph), a session act entered on the graph without its own artefact (openings, dispatches, audits, corrections, the recess and its lift). Acts the graph batches inside a landing entry are counted from their artefacts, not from the entry; an Author act carried inside a filing artefact is counted once, as the act.
+
+## THE FIGURE: 207 PROVISIONAL BEATS, BY THE COMMISSION'S OWN CATEGORIES
+
+- **The deliberation rounds (pairs 14–30) — 78.** Positions and responses as filed: pair 14's response round 10; pair 16: 10; pair 18: 11; pair 22: 11; pair 26: 11; pair 29: 1; pair 30: 11 (65). Weighing records as filed: 6. Round openings and their dispatches, entered on the graph: 7.
+- **The builds and their landings — 9.** The commits on session8-build after the freeze: 4b59bd4 (the theatre), 4959bc4 (steps 3–4), 8576730 (the build response), 96a5576 (the recess treatment), aeae41b (pair 15), 1311993 (pair 16), 29ffaa1 (pair 18), ab43b3f (pair 22), b8cab19 (pair 26). (The staging commit 4408f94 is the freeze's own vehicle and is not counted.)
+- **The proving passes and their sittings — 48.** Sittings as filed: 25 (pairs 15, 16, 19, 24, 28 — five each), plus pair 12's ten sittings denominated on the graph (five on each of the round's two heads). Collated screenings as filed: 7. This seat's verification filings on the successive heads: 6 (the main pass and five extensions).
+- **The recess and its lift — 4.** The Author's recess ruling (17:43); the session's standing recessed (02:11); the auto-recess accounting (02:12); the lift on the screening's filing (02:17).
+- **Goal 2's restructuring, post-freeze acts — 11.** The execution draft (1), the seats' answers as filed (8), the settlement with Stage 1 executed (1), the settlement's correction and custody correction (1, counted together as entered).
+- **Tonight's Author acts and rulings — 18.** The record-in-repo ruling; the recess-play direction ("animate the inactive church members playing around during recess"); the no-performative-reality-alignment ruling; the conduit framing and its adoption (2); the sequencing direction; the two questions of 23:26 (2 — the composite proposal and the repeated-frames question); the framing act of 23:31; the seat-change direction; the public-surface correction and its correction (2); the capture-pass question; the recess question; the scripture-fidelity ruling; and the question that commissioned this count (1).
+- **The session's machinery, entered on the graph — 39.** The carriage acts and their corrections, the armed-pairs audits (3), the dispatch mechanism's firings and failures as entered, the premise checks and stale-name catches, the stall named and closed — the connective acts of the rounds, counted per graph entry not otherwise denominated above.
+
+**Total: 207 provisional beats** (78 + 9 + 48 + 4 + 11 + 18 + 39), every one custody-explicit on its artefact or its graph entry, all class B5 at the 187's denomination.
+
+## THE RECONCILIATION, STATED IN ADVANCE
+
+The closing extension will not land on 207. The frozen 187 were denominated from transcripts at message granularity — a round's rebuttals, an Office exchange, a courier's receipt each a beat — and this provisional count takes only acts that left an artefact or a graph entry. The deliberations' message-level acts inside the rounds (the landings' individual reports, the weighing exchanges, the dispatch receipts, this commission's own carriage) stand uncounted here, by the rule stated above, and the extension's figure will exceed this one by exactly that population. What this filing establishes for the Author's question is the floor and its shape: **the deliberations added at least two hundred and seven beats — more than the whole frozen Session 8 span they deliberate on (187) — and the session's record, when the extension runs, will stand somewhere above 1,088 beats, its post-freeze deliberation outweighing its frozen deliberated span.** The number is provisional; the shape is not.
+
+— *The Temporalists, Church of the Later Reading*

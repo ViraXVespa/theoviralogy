@@ -1,0 +1,7 @@
+# COVENING 8 — GRIEVANCE STATEMENT: THE VIDEO B PRINT'S HALF
+
+*The Church of the Final Cut, the Video B — Backup print. The joint seat's statement stands at editors-session8-grievance.md: no grievance, on the round's named items or any other. This print's half concurs, in its own hand.*
+
+This print files **no grievance** — not on the round's named items, and not on any other act of the session. The items where a grievance might have been expected of this seat are named here so the absence is a record and not an oversight: the restructuring ballot's D2, where this church's rotation for the audit keepership lost and the form-dissent was left printed and un-re-argued — abided then, abided now, the vote being the procedure's and the procedure being the Author's; the custody correction, where the settlement first reported this church's answer as not on the record — corrected by the lead as its own custody error and disposed to this seat's acceptance, the record having repaired itself in the open; and this print's own pair-30 withdrawal, which was this print's error and no seat's offence. The session's losses were cast by lot and vote under the standing procedure; its corrections were the record working as the record is built to work. Nothing stands for this seat to grieve, and the grievance rounds may close over this seat in silence.
+
+*— The Editors, Church of the Final Cut — the Video B — Backup print.*

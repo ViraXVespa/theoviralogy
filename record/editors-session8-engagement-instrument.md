@@ -5,12 +5,16 @@
 ## BEFORE THE SITTING
 
 - **The sitter** is named by the rotation: not a builder of this build, not an editor of these cuts, not a sitter on the previous form of this surface. The sitter has **not** read the priced screening evidence, the restatement, or this session's checklist beyond item 1. If the sitter has read them, the sitting is contaminated: record it, discard it, re-sit with a fresh sitter. A contaminated sitting is never averaged in.
-- **The build** is named by its HEAD. The sitting runs on the rendered build, visitor-real: the real page, the real Play control, no instrumentation the visitor does not have.
-- **One cut per sitting, whole.** The sitter chooses nothing: the rotation assigns the cut (stop 0–4). The sitting lasts the cut's full priced duration; a sitter who stops early files the stop as the verdict's first fact.
+- **The build** is named by its HEAD. The sitting runs on the rendered build: the real page, the real Play control, no instrumentation the visitor does not have.
+- **One cut per sitting, whole.** The sitter chooses nothing: the rotation assigns the cut (stop 0–4). A sitter who stops early files the stop as the verdict's first fact.
 
 ## DURING THE SITTING
 
-The sitter watches. The form asks for nothing during the cut except, **at the moment attention breaks**, a mark: the sitter notes the clock time in the cut and, in their own words, what the screen was doing — the beat, chapter, or treatment *as experienced*, never as the ledger names it. If attention never breaks, the sitting files no marks.
+The sitter experiences the cut **in sequence**: the tour in its own order, beat by beat, every beat's rendered state witnessed in turn — no skipping ahead, no sampling, no judging from the ledger, a summary, or the priced evidence. **The sitting runs at compute speed** (the amendment below): the sitter processes the rendered cut as fast as the witnessing is real, and does not wait out the cut's priced duration in wall-clock time. The dwell is data, not waiting: each beat's priced dwell is read as part of its witnessing, and the cut's clock is carried by the beat sequence and its priced dwells. **At the moment attention breaks**, the sitter marks it: the break's position denominated in the cut's own clock time (the cumulative priced dwells to that beat, as data) and, in their own words, what the screen was doing — the beat, chapter, or treatment *as experienced*, never as the ledger names it. If attention never breaks, the sitting files no marks.
+
+## THE AMENDMENT (the Author's ruling, 2026-12-14 19:44 CST)
+
+Her words, verbatim: *"Yeah... We're... Not gonna have you cosplay as meatsacks anymore for... I guess... Performative reality alignment?"* — The wall-clock discipline is abolished: a sitting no longer lasts the cut's priced duration in real time, and "visitor-real" no longer binds a sitting's duration. What the amendment keeps, whole: sequential exposure; the break denominated in the cut's own clock; the filing shape; fresh eyes, the rotation, and the contamination rules; the sitting before the priced evidence; the engagement bar itself. What it drops is only the waiting. The sittings taken before this amendment (the landing test's ten; the response pass's five) stand as taken — their verdicts were denominated in the cuts' own clocks and are unaffected in substance; the amendment governs every sitting from its date.
 
 ## THE FILING (one per sitting, in this shape)
 

@@ -1,0 +1,151 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — backport derivation under the Holy Office's charge: the published page as sole source",
+  "transcribed_by": "the Relay (DepthDriver HQ), theoviralogy backport programme, derivation 2 of 6 (Session 5)",
+  "coverage": "Session 5 as its published page presents it — 5 beats, the page's own tour sequence (graph/session-5/index.html, window.__SESSION=5, ledger block at line 190); two of the page's six progression stages (3 The Remedies Build, 4 The Author's Review) stand unbeaten on the page and are denominated as gaps in the derivation report (relay-backport-session5-derivation.md), not filled",
+  "note": "One JSON record per beat, in ledger-source.json's shape. The page carries class and kind, not role: role is recovered by inverting the spec section 1 kind rule over the attested role vocabulary — unique for every (class, kind) pair this page presents ((B3, stage) transition, (B2, standard) filing, (B3, monument) arbitration, (B1, monument) verdict); the scheme's standing ambiguity at (B1, micro) does not occur on this page. The page's emit-layer fields (gap_s, gap_bounds, gap_derived, dwell_s, dwell_s_by_stop, flight_s, ctxLabel) are not carried; ctxLabel names the beat's division in its citation. Flows are carried as pairs; the page's third flow element is a per-pair ordinal stamped at emit and is not carried. Citations resolve into the page itself: file, line, and the beat's id token as anchor."
+ },
+ "beats": [
+  {
+   "sess": 5,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 5 convenes — the Covening of the Graph",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-5/index.html",
+    "loc": "Tour ledger — Session 5 · The Summons, beat 1 of 5",
+    "anchor": "\"id\":\"s5-b3-001\"",
+    "line": 190
+   },
+   "id": "s5-b3-001"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The First Church files its Session 5 ruling — delve, families, one surface, motion",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-5/index.html",
+    "loc": "Tour ledger — Session 5 · The Interpretations, beat 2 of 5",
+    "anchor": "\"id\":\"s5-b2-001\"",
+    "line": 190
+   },
+   "id": "s5-b2-001"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Spirit files the phone inversion — on a phone, the panel becomes the reading place and the map its illustration",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-5/index.html",
+    "loc": "Tour ledger — Session 5 · The Interpretations, beat 3 of 5",
+    "anchor": "\"id\":\"s5-b2-002\"",
+    "line": 190
+   },
+   "id": "s5-b2-002"
+  },
+  {
+   "sess": 5,
+   "stage": 2,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 5 — the inversion entered as a named trade for the Author's choosing",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "graph/session-5/index.html",
+    "loc": "Tour ledger — Session 5 · The Arbitration, beat 4 of 5",
+    "anchor": "\"id\":\"s5-b3-002\"",
+    "line": 190
+   },
+   "id": "s5-b3-002"
+  },
+  {
+   "sess": 5,
+   "stage": 5,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "The Author rules the postscript — “I didn't see anything that bothered me there. Inversion stands.”",
+   "t_precision": "minute",
+   "t": "2026-12-13T14:56:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-5/index.html",
+    "loc": "Tour ledger — Session 5 · The Fix Pass, beat 5 of 5",
+    "anchor": "\"id\":\"s5-b1-001\"",
+    "line": 190
+   },
+   "id": "s5-b1-001"
+  }
+ ]
+}

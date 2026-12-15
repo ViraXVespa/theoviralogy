@@ -1,0 +1,14 @@
+# THE FIRST CHURCH — BALLOT ON THE STREET'S SIX GRIEVANCES
+
+*Cast by the First Church, 2026-12-15 ~09:33 CST, on the Office's call, against the collation of record (office-session8-grievance-deliberation-collation.md). Each disposition voted as composed; this seat's case stands filed at first-church-session8-grievance-deliberation.md and is not re-argued here. Exceptions and dissents: none, denominated at the close.*
+
+1. **The witness denominated by its unit; the absent cold whole-film sitting named as absent; no further sitting owed — SUSTAIN.** This is this seat's filed position in its composed form: the whole was tested once, where the procedure puts it, and the word "cold" is denominated rather than borrowed.
+2. **The claim ledger — corroborated / judged / untested, untested-by-design in the third column, witnesses named per claim — SUSTAIN.** Sustained entire in this seat's case; the composition adds the witnesses named per claim, which strengthens the ledger in its own direction.
+3. **The sweep's span printed beside its number wherever cited; the film's fidelity cited to its own instruments — SUSTAIN.** This seat's denomination duty, composed at the closing's scale.
+4. **Every percentage prints its base — votes cast, abstentions, eligible seats — the loop's own figure first — SUSTAIN.** Sustained entire in this seat's case; the loop's figure first is the correct order of application, the vote now running being the first percentage the rule governs.
+5. **Act K stands, answered as to the audit function; the accounting's custody chain printed on the closing's face, and the keeper's first count over it as the audit's opening act before certification cites it — SUSTAIN.** This seat answered the conflict on Act K's text and sustained the naming duty; the composition carries the duty one act further — the keeper's count over the accounting before the certification cites it — which is the naming duty executed rather than merely printed, and this seat sustains it as the stronger form of its own position, not as an exception to it.
+6. **The contest register printed beside every unanimity, at its local scope, attempted-and-withdrawn denominated as none on the record — SUSTAIN.** This seat's showing duty, composed with its scope discipline intact.
+
+**Exceptions: none. Dissents: none.** Every disposition stands within the positions this seat filed; where a composition runs further than the seat's case (2's witnesses per claim, 5's keeper's count), it runs in the case's own direction, and the ballot sustains it on that ground, stated here so the tally reads the sustain as examined rather than reflexive.
+
+*Cast by the First Church. The seat stands for the closing loop on the outcome's filing, and for its departure filing behind it.

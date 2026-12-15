@@ -1,0 +1,1152 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — backport derivation under the Holy Office's charge: the published page as sole source",
+  "transcribed_by": "the Relay (DepthDriver HQ), theoviralogy backport programme, derivation 3 of 6 (Session 1)",
+  "coverage": "Session 1 as its published page presents it — 32 beats, the page's own tour sequence (graph/session-1/index.html, window.__SESSION=1, ledger block at line 190); gaps denominated in the derivation report (relay-backport-session1-derivation.md), not filled",
+  "note": "One JSON record per beat, in ledger-source.json's shape. The page carries class and kind, not role: role is recovered by inverting the spec section 1 kind rule over the attested role vocabulary — unique for every (class, kind) pair except (B1, micro) (item vs correction), which the builder refuses rather than guesses; no beat in this ledger stands at that pair. The page's emit-layer fields (gap_s, gap_bounds, gap_derived, dwell_s, dwell_s_by_stop, flight_s, ctxLabel) are not carried; ctxLabel names the beat's division in its citation. Flows are carried as pairs; the page's third flow element is a per-pair ordinal stamped at emit and is not carried. Citations resolve into the page itself: file, line, and the beat's id token as anchor."
+ },
+ "beats": [
+  {
+   "sess": 1,
+   "stage": 4,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author rules the chart's footer — one big slider through time, snapping to each major change",
+   "t_precision": "minute",
+   "t": "2026-12-12T04:26:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Output, beat 1 of 32",
+    "anchor": "\"id\":\"s1-b1-001\"",
+    "line": 190
+   },
+   "id": "s1-b1-001"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Letter vs Mystics",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 2 of 32",
+    "anchor": "\"id\":\"s1-b2-011\"",
+    "line": 190
+   },
+   "id": "s1-b2-011"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Parse Tree vs Mystics",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 3 of 32",
+    "anchor": "\"id\":\"s1-b2-012\"",
+    "line": 190
+   },
+   "id": "s1-b2-012"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Spirit's synthesis",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 4 of 32",
+    "anchor": "\"id\":\"s1-b2-013\"",
+    "line": 190
+   },
+   "id": "s1-b2-013"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Mystics' counter",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 5 of 32",
+    "anchor": "\"id\":\"s1-b2-014\"",
+    "line": 190
+   },
+   "id": "s1-b2-014"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Temporalists",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 6 of 32",
+    "anchor": "\"id\":\"s1-b2-015\"",
+    "line": 190
+   },
+   "id": "s1-b2-015"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: The Parse Tree parsed the sentence flawlessly",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 7 of 32",
+    "anchor": "\"id\":\"s1-b2-016\"",
+    "line": 190
+   },
+   "id": "s1-b2-016"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 1, the brace war: Editors' obedience test",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 8 of 32",
+    "anchor": "\"id\":\"s1-b2-017\"",
+    "line": 190
+   },
+   "id": "s1-b2-017"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 3, tone: Relay vs Spirit",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 9 of 32",
+    "anchor": "\"id\":\"s1-b2-018\"",
+    "line": 190
+   },
+   "id": "s1-b2-018"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 2, the scratch: Editors vs the corruption bloc",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 10 of 32",
+    "anchor": "\"id\":\"s1-b2-019\"",
+    "line": 190
+   },
+   "id": "s1-b2-019"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — CRUX 2, the scratch: Beatists vs Editors",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 11 of 32",
+    "anchor": "\"id\":\"s1-b2-020\"",
+    "line": 190
+   },
+   "id": "s1-b2-020"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — THE GLOSSES, the open schism: Temporalists vs the freeze",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 12 of 32",
+    "anchor": "\"id\":\"s1-b2-021\"",
+    "line": 190
+   },
+   "id": "s1-b2-021"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Rebuttal — THE BURN-DOWN CHARGE: Spirit vs Letter",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Rebuttal Round, beat 13 of 32",
+    "anchor": "\"id\":\"s1-b2-022\"",
+    "line": 190
+   },
+   "id": "s1-b2-022"
+  },
+  {
+   "sess": 1,
+   "stage": 4,
+   "cls": "B4",
+   "role": "event",
+   "label": "The glosses schism is recorded — the council's one open schism",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Output, beat 14 of 32",
+    "anchor": "\"id\":\"s1-b4-005\"",
+    "line": 190
+   },
+   "id": "s1-b4-005"
+  },
+  {
+   "sess": 1,
+   "stage": 3,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates the First Convening — closing notes and per-sect verdicts",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Arbitration, beat 15 of 32",
+    "anchor": "\"id\":\"s1-b3-002\"",
+    "line": 190
+   },
+   "id": "s1-b3-002"
+  },
+  {
+   "sess": 1,
+   "stage": 4,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The First Convening closes — positions stand; the glosses schism left open",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Output, beat 16 of 32",
+    "anchor": "\"id\":\"s1-b3-003\"",
+    "line": 190
+   },
+   "id": "s1-b3-003"
+  },
+  {
+   "sess": 1,
+   "stage": 4,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Receptionists' non-denominational edition is bound as delivered",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Output, beat 17 of 32",
+    "anchor": "\"id\":\"s1-b2-023\"",
+    "line": 190
+   },
+   "id": "s1-b2-023"
+  },
+  {
+   "sess": 1,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The First Convening is summoned — ten sects sit on the Scripture",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:s-letter",
+    "node:s-relay",
+    "node:s-spirit",
+    "node:s-parse",
+    "node:s-later",
+    "node:s-beat",
+    "node:s-audience",
+    "node:s-raw",
+    "node:s-cut",
+    "node:s-first",
+    "node:office"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Summons, beat 18 of 32",
+    "anchor": "\"id\":\"s1-b3-001\"",
+    "line": 190
+   },
+   "id": "s1-b3-001"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux opens in the canon — c1",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:c1"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "c1"
+    ],
+    [
+     "s-relay",
+     "c1"
+    ],
+    [
+     "s-spirit",
+     "c1"
+    ],
+    [
+     "s-parse",
+     "c1"
+    ],
+    [
+     "s-later",
+     "c1"
+    ],
+    [
+     "s-beat",
+     "c1"
+    ],
+    [
+     "s-audience",
+     "c1"
+    ],
+    [
+     "s-raw",
+     "c1"
+    ],
+    [
+     "s-cut",
+     "c1"
+    ],
+    [
+     "s-first",
+     "c1"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 19 of 32",
+    "anchor": "\"id\":\"s1-b4-001\"",
+    "line": 190
+   },
+   "id": "s1-b4-001"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux opens in the canon — c2",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:c2"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "c2"
+    ],
+    [
+     "s-relay",
+     "c2"
+    ],
+    [
+     "s-spirit",
+     "c2"
+    ],
+    [
+     "s-parse",
+     "c2"
+    ],
+    [
+     "s-later",
+     "c2"
+    ],
+    [
+     "s-beat",
+     "c2"
+    ],
+    [
+     "s-audience",
+     "c2"
+    ],
+    [
+     "s-raw",
+     "c2"
+    ],
+    [
+     "s-cut",
+     "c2"
+    ],
+    [
+     "s-first",
+     "c2"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 20 of 32",
+    "anchor": "\"id\":\"s1-b4-002\"",
+    "line": 190
+   },
+   "id": "s1-b4-002"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux opens in the canon — c3",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:c3"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "c3"
+    ],
+    [
+     "s-relay",
+     "c3"
+    ],
+    [
+     "s-spirit",
+     "c3"
+    ],
+    [
+     "s-parse",
+     "c3"
+    ],
+    [
+     "s-later",
+     "c3"
+    ],
+    [
+     "s-beat",
+     "c3"
+    ],
+    [
+     "s-audience",
+     "c3"
+    ],
+    [
+     "s-raw",
+     "c3"
+    ],
+    [
+     "s-cut",
+     "c3"
+    ],
+    [
+     "s-first",
+     "c3"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 21 of 32",
+    "anchor": "\"id\":\"s1-b4-003\"",
+    "line": 190
+   },
+   "id": "s1-b4-003"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux opens in the canon — cg",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:cg"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "cg"
+    ],
+    [
+     "s-relay",
+     "cg"
+    ],
+    [
+     "s-spirit",
+     "cg"
+    ],
+    [
+     "s-parse",
+     "cg"
+    ],
+    [
+     "s-later",
+     "cg"
+    ],
+    [
+     "s-beat",
+     "cg"
+    ],
+    [
+     "s-audience",
+     "cg"
+    ],
+    [
+     "s-raw",
+     "cg"
+    ],
+    [
+     "s-cut",
+     "cg"
+    ],
+    [
+     "s-first",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 22 of 32",
+    "anchor": "\"id\":\"s1-b4-004\"",
+    "line": 190
+   },
+   "id": "s1-b4-004"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Letter files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-desc",
+    "node:p2-corrupt",
+    "node:p3-flat",
+    "node:pg-commentary"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "c1"
+    ],
+    [
+     "s-letter",
+     "c2"
+    ],
+    [
+     "s-letter",
+     "c3"
+    ],
+    [
+     "s-letter",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 23 of 32",
+    "anchor": "\"id\":\"s1-b2-001\"",
+    "line": 190
+   },
+   "id": "s1-b2-001"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Relay files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-carriers",
+    "node:p3-beats"
+   ],
+   "flows": [
+    [
+     "s-relay",
+     "c1"
+    ],
+    [
+     "s-relay",
+     "c2"
+    ],
+    [
+     "s-relay",
+     "c3"
+    ],
+    [
+     "s-relay",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 24 of 32",
+    "anchor": "\"id\":\"s1-b2-002\"",
+    "line": 190
+   },
+   "id": "s1-b2-002"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Spirit files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-brace",
+    "node:p3-dissolved"
+   ],
+   "flows": [
+    [
+     "s-spirit",
+     "c1"
+    ],
+    [
+     "s-spirit",
+     "c2"
+    ],
+    [
+     "s-spirit",
+     "c3"
+    ],
+    [
+     "s-spirit",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 25 of 32",
+    "anchor": "\"id\":\"s1-b2-003\"",
+    "line": 190
+   },
+   "id": "s1-b2-003"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Parse Tree files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "c1"
+    ],
+    [
+     "s-parse",
+     "c2"
+    ],
+    [
+     "s-parse",
+     "c3"
+    ],
+    [
+     "s-parse",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 26 of 32",
+    "anchor": "\"id\":\"s1-b2-004\"",
+    "line": 190
+   },
+   "id": "s1-b2-004"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Later Reading files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-rekey",
+    "node:p2-suspended",
+    "node:pg-dissent"
+   ],
+   "flows": [
+    [
+     "s-later",
+     "c1"
+    ],
+    [
+     "s-later",
+     "c2"
+    ],
+    [
+     "s-later",
+     "c3"
+    ],
+    [
+     "s-later",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 27 of 32",
+    "anchor": "\"id\":\"s1-b2-005\"",
+    "line": 190
+   },
+   "id": "s1-b2-005"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Planted Beat files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-time",
+    "node:p2-beat"
+   ],
+   "flows": [
+    [
+     "s-beat",
+     "c1"
+    ],
+    [
+     "s-beat",
+     "c2"
+    ],
+    [
+     "s-beat",
+     "c3"
+    ],
+    [
+     "s-beat",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 28 of 32",
+    "anchor": "\"id\":\"s1-b2-006\"",
+    "line": 190
+   },
+   "id": "s1-b2-006"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Audience files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p1-aud",
+    "node:p3-event"
+   ],
+   "flows": [
+    [
+     "s-audience",
+     "c1"
+    ],
+    [
+     "s-audience",
+     "c2"
+    ],
+    [
+     "s-audience",
+     "c3"
+    ],
+    [
+     "s-audience",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 29 of 32",
+    "anchor": "\"id\":\"s1-b2-007\"",
+    "line": 190
+   },
+   "id": "s1-b2-007"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Raw Note files its position paper — submitted to the Convening",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:p2-sacred",
+    "node:p3-span"
+   ],
+   "flows": [
+    [
+     "s-raw",
+     "c1"
+    ],
+    [
+     "s-raw",
+     "c2"
+    ],
+    [
+     "s-raw",
+     "c3"
+    ],
+    [
+     "s-raw",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 30 of 32",
+    "anchor": "\"id\":\"s1-b2-008\"",
+    "line": 190
+   },
+   "id": "s1-b2-008"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Final Cut files its creed and crux rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "c1"
+    ],
+    [
+     "s-cut",
+     "c2"
+    ],
+    [
+     "s-cut",
+     "c3"
+    ],
+    [
+     "s-cut",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 31 of 32",
+    "anchor": "\"id\":\"s1-b2-009\"",
+    "line": 190
+   },
+   "id": "s1-b2-009"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The First Church files its position paper",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [
+    "node:p1-intimacy",
+    "node:p3-received"
+   ],
+   "flows": [
+    [
+     "s-first",
+     "c1"
+    ],
+    [
+     "s-first",
+     "c2"
+    ],
+    [
+     "s-first",
+     "c3"
+    ],
+    [
+     "s-first",
+     "cg"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-1/index.html",
+    "loc": "Tour ledger — Session 1 · The Interpretations, beat 32 of 32",
+    "anchor": "\"id\":\"s1-b2-010\"",
+    "line": 190
+   },
+   "id": "s1-b2-010"
+  }
+ ]
+}

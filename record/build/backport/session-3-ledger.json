@@ -1,0 +1,30 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — backport derivation under the Holy Office's charge: the published page as sole source",
+  "transcribed_by": "the Relay (DepthDriver HQ), theoviralogy backport programme, derivation 5 of 6 (Session 3)",
+  "coverage": "Session 3 as its published page presents it — 1 beats, the page's own tour sequence (graph/session-3/index.html, window.__SESSION=3, ledger block at line 190); three of the page's four progression stages (0 The Specimen, 1 The Rebuild, 2 The Correction) stand unbeaten on the page; gaps denominated in the derivation report (relay-backport-session3-derivation.md), not filled",
+  "note": "One JSON record per beat, in ledger-source.json's shape. The page carries class and kind, not role: role is recovered by inverting the spec section 1 kind rule over the attested role vocabulary — unique for every (class, kind) pair except (B1, micro) (item vs correction), which the builder refuses rather than guesses; no beat in this ledger stands at that pair. The page's emit-layer fields (gap_s, gap_bounds, gap_derived, dwell_s, dwell_s_by_stop, flight_s, ctxLabel) are not carried; ctxLabel names the beat's division in its citation. Flows are carried as pairs; the page's third flow element is a per-pair ordinal stamped at emit and is not carried. Citations resolve into the page itself: file, line, and the beat's id token as anchor."
+ },
+ "beats": [
+  {
+   "sess": 3,
+   "stage": 3,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 3's check on the live build — the rebuilt banner reads at a glance: one line, toggle, bar, two toggles",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-3/index.html",
+    "loc": "Tour ledger — Session 3 · The Output, beat 1 of 1",
+    "anchor": "\"id\":\"s3-b3-001\"",
+    "line": 190
+   },
+   "id": "s3-b3-001"
+  }
+ ]
+}

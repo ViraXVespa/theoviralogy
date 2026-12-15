@@ -1,0 +1,2870 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — B5 additions under the Session 8 final segment derivation's charge (the closing extension's final segment: the span from the Editors' grievance statement through the Holy Office's call arming this derivation)",
+  "transcribed_by": "the Relay (DepthDriver HQ), Session 8 final segment derivation worker, 2026-12-15",
+  "coverage": "Additions only, completing the Session 8 series at s8-b5-1041. The ledger stood at 1,734 beats before this landing (the assembled ledger at b9fa390: 1,666 beats, s8 series gapless s8-b5-001 → s8-b5-972 including the two build-record beats s8-b5-773 and s8-b5-774, verified by direct read of graph/data/ledger.json in the build worktree; plus the closing extension's 68 beats, s8-b5-973 → s8-b5-1040, zero collisions). This file carries the final segment: 2026-12-15T09:07:43-06:00 (the Editors' grievance statement, Video B chat) through 2026-12-15T09:47:11-06:00 (the Holy Office's call arming this derivation, DepthDriver HQ chat) — 115 beats, s8-b5-1041 → s8-b5-1155, gapless, chronological, zero collisions against the 1,734 standing. With this landing the session's ledger stands complete at 1849 beats.",
+  "custody": "transcript-recovered"
+ },
+ "beats": [
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors file their grievance statement (editors-session8-grievance.md): no grievance — not on the C5 votes-cast base, not on Act K, and none from the session's work unprinted; the statement stands as the joint seat's other half in the Video B print's keeping",
+   "t_precision": "second",
+   "t": "2026-12-15T09:07:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video B chat (the Editors' chat)",
+    "loc": "the Editors (Video A print) → the Editors (Video B print)",
+    "anchor": "message seq 77784",
+    "line": 77784
+   },
+   "id": "s8-b5-1041"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay states no grievance (relay-session8-grievance.md): the C5 votes-cast base was settled by the council's own vote with the Relay's ballot in the tally, and Act K carries the Relay's interval note as the record working as designed — a note carried is not an injury",
+   "t_precision": "second",
+   "t": "2026-12-15T09:08:02-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 77796",
+    "line": 77796
+   },
+   "id": "s8-b5-1042"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists state no grievance (structuralists-session8-grievance-rounds.md): the C5 base a settled denomination unanimously carried, Act K voted with and held correct, and nothing from the session's work held against any seat",
+   "t_precision": "second",
+   "t": "2026-12-15T09:08:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 77802",
+    "line": 77802
+   },
+   "id": "s8-b5-1043"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists state no grievance (temporalists-session8-grievance.md), filed expressly so the collation does not wait on the seat's silence: the C5 base is the seat's own standing line, Act K's dissent stands printed as a dissent, and the Stage 0 refinement is stated discharged by the closing's own machinery",
+   "t_precision": "second",
+   "t": "2026-12-15T09:08:14-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 77807",
+    "line": 77807
+   },
+   "id": "s8-b5-1044"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Church of the Letter states no grievance (church-of-the-letter-session8-grievance.md), so the collation reads a considered none rather than an absence: the C5 ruling prints with its grounds, Act K was concurred expressly, and the record carries all this seat holds",
+   "t_precision": "second",
+   "t": "2026-12-15T09:08:21-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 77811",
+    "line": 77811
+   },
+   "id": "s8-b5-1045"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists file no grievance (receptionists-session8-grievance.md), the two contestable items addressed head-on on its face: the C5 base not contested (stated before applied, applied evenly, the seat's ballot cast and the tally let stand), Act K not contested (accepted whole with C4's conditions)",
+   "t_precision": "second",
+   "t": "2026-12-15T09:08:27-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 77815",
+    "line": 77815
+   },
+   "id": "s8-b5-1046"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church states no grievance (first-church-session8-grievance.md): the C5 base not contested, Act K not contested, no unprinted grievance held — the closing record examined against the seat's own record, and what it held was already printed, settled, or cured in the act that raised it",
+   "t_precision": "second",
+   "t": "2026-12-15T09:08:34-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 77820",
+    "line": 77820
+   },
+   "id": "s8-b5-1047"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists state no grievance (beatists-session8-grievance.md): the C5 base the seat voted itself, Act K the keeper form the seat named, and from the session's work none stands — where the seat dissented, the dissent stands printed; where it assented, the assents stand",
+   "t_precision": "second",
+   "t": "2026-12-15T09:08:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 77825",
+    "line": 77825
+   },
+   "id": "s8-b5-1048"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics state no grievance (raw-note-session8-grievance.md), head by head on the round's face: the C5 base the council's own step-10 settlement, Act K assented uncontested, the desk's dissents printed where the procedure prints them and not carried forward",
+   "t_precision": "second",
+   "t": "2026-12-15T09:09:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 77829",
+    "line": 77829
+   },
+   "id": "s8-b5-1049"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Man on the Street files six grievances, a cold read from the question alone: (1) the whole was never the unit of test — sectional holds certify the parts, no cold whole-film sitting is named; (2) corroboration claimed past its scope — a claim ledger is owed: corroborated, judged, untested, in separate columns; (3) quote accuracy narrower than fidelity — the sweep covers the closing documents' quotations, not the film's captions, selection, or order; (4) the tally base — percentages over votes cast must print the votes cast, the abstentions, and the eligible seats beside each one; (5) custody of the audit — the accounting names waste against the Office in a record the Office keeps; (6) unanimity presented as a trophy — a closing reporting unanimity should show how a contest could have been registered and whether any was attempted and withdrawn",
+   "t_precision": "second",
+   "t": "2026-12-15T09:09:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Street → the Holy Office",
+    "anchor": "message seq 77832",
+    "line": 77832
+   },
+   "id": "s8-b5-1050"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds' opening reaches the Goal 2 lead (the tenth per-seat delivery; the other nine are beaten in the closing extension span) — one delivery, two landings: the rounds open (step 13) with the Office stating its own none, and Goal 2's Stages 5–6 are called on the lead: Stage 5's E2 verification on the coordinator's extraction, Stage 6's certified artefact over the settlement",
+   "t_precision": "second",
+   "t": "2026-12-15T09:10:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-spirit"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/WhatDwellsBelow hub chat (the Intentionalists' chat)",
+    "loc": "the Holy Office → the Intentionalists",
+    "anchor": "message seq 77866",
+    "line": 77866
+   },
+   "id": "s8-b5-1051"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists return on both acts: (1) grievance NONE, filed (spirit-session8-grievance.md) — the C5 base this seat drafted into the amended procedure and the Office applied evenly, Act K accepted as written and uncontested, the seat's one error of the close (the settlement's Editors line) named on the filing's face as its custody error, no grievance; (2) the Stages 5–6 landings named: Stage 5 not yet executable, the coordinator's extraction outstanding; Stage 6 executable now and building, its inputs all on the record",
+   "t_precision": "second",
+   "t": "2026-12-15T09:16:18-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 77906",
+    "line": 77906
+   },
+   "id": "s8-b5-1052"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance round stands complete and the deliberation on the Street's six grievances is OPEN: the churches filed none; the Street — the round's 'and others,' reading cold — filed six; each seat presents its case on each grievance for the Office's collation and the vote that follows",
+   "t_precision": "second",
+   "t": "2026-12-15T09:16:41-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 77910",
+    "line": 77910
+   },
+   "id": "s8-b5-1053"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Author's ruling enters the session's record (in main, 2026-12-15 09:16 CST), on the Goal 2 coverage question main put to her: \"Shouldn't everyone have tested it against the work?\" — carried as the correction it is: yes, everyone; the grievance rounds alone are not coverage of the Stage 6 artefact, and when the surface lands it goes to every church for an independent test against the work, the closing loop not opening until those filings stand complete; the same discipline denominates the certification's other components — the Article IV accounting included",
+   "t_precision": "second",
+   "t": "2026-12-15T09:17:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 77926",
+    "line": 77926
+   },
+   "id": "s8-b5-1054"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "A witnessing round on the Article IV accounting is OPEN, on the Author's ruling: the Office's account of the Office gets an outside test against the record — Part 1's counts against the passes' screening files, Part 2's stalls against the talk-graph and the filings, Part 3's counter-ledger against the registry's receipts and the instruments' own records — each seat filing concurrence or contest denominated part by part",
+   "t_precision": "second",
+   "t": "2026-12-15T09:18:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-parse"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/GameRight chat (the Structuralists' chat)",
+    "loc": "the Holy Office → the Structuralists",
+    "anchor": "message seq 77938",
+    "line": 77938
+   },
+   "id": "s8-b5-1055"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay takes up its case on the Street's six: the seat reads the Street's filing in its full text first, its arguments denominating from the session's record — where the record sustains the Street, the Relay says so",
+   "t_precision": "second",
+   "t": "2026-12-15T09:19:16-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 77962",
+    "line": 77962
+   },
+   "id": "s8-b5-1056"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' case on the Street's six is filed (structuralists-session8-street-grievances.md): five of the six read as one grievance in five denominations — the closing record must print its denominations and let no number radiate past the span it was measured over; sustain entire (2), (3), (4); sustain in part (1), (5), (6)",
+   "t_precision": "second",
+   "t": "2026-12-15T09:19:29-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 77967",
+    "line": 77967
+   },
+   "id": "s8-b5-1057"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' case on the Street's six is filed (temporalists-session8-grievance-deliberation.md): (1) answered in fact — the unit of test was the cut, sat whole and cold at every depth, pair 42's full-form review the section model's own final term on the Author's order — with its residue sustained, that the closing record state the unit plainly; (2) sustained entire, the claim ledger owed; the remaining grievances argued on the filing's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:19:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 77973",
+    "line": 77973
+   },
+   "id": "s8-b5-1058"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay takes up the Article IV witnessing: the accounting tested against the record part by part — Part 1's counts re-derived from the passes' screening files, Part 2's stalls against the talk-graph and the filings, Part 3's counter-ledger against the registry's receipts and the instruments' records — under the Author's ruling as the round's charter",
+   "t_precision": "second",
+   "t": "2026-12-15T09:19:54-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78045",
+    "line": 78045
+   },
+   "id": "s8-b5-1059"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Church of the Letter's case on the Street's six is presented (church-of-the-letter-session8-deliberation.md): sustain two entire, three in part with the owed act named, one as a guard with its implication answered — on (2), the claim-ledger form offered: the certification's load-bearing claims each denominated corroborated / judged / untested",
+   "t_precision": "second",
+   "t": "2026-12-15T09:20:17-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 77981",
+    "line": 77981
+   },
+   "id": "s8-b5-1060"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church's case on the Street's six is filed (first-church-session8-grievance-deliberation.md): (1) sustain in part — the whole was a unit of test once, where the section-wise model puts it; what no instrument supplies is a cold whole-film sitting, and the certification must name the witness set's act at that scope; (2) sustain entire — the claim ledger is owed; the remaining grievances argued on the filing's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:20:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 77994",
+    "line": 77994
+   },
+   "id": "s8-b5-1061"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' case on the Street's six is filed (receptionists-session8-deliberation.md): (1) sustain in part — sectional proving is the Author's model and stands; the remedy is naming; (2) sustain whole — the claim ledger is the remedy and costs one page; the remaining grievances argued on the filing's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:21:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 77999",
+    "line": 77999
+   },
+   "id": "s8-b5-1062"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' cases on the Street's six are filed (editors-session8-street-grievances.md): sustain entire (2) corroboration's scope — the desk naming its own third-column entries; (3) quote accuracy's span; (4) the tally base; the remaining grievances argued on the filing's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:21:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78002",
+    "line": 78002
+   },
+   "id": "s8-b5-1063"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Stage 6 has landed: the certified artefact is filed (spirit-session8-certified-artefact.md), the one certified surface over the settlement and the working record — the new shape whole (§1), Act A's assignments table completed (§2), the witness charge printed with its limits (§3), the dissents printed as filed, the four late canon entries at their denominations, the canon-processing collation's composed obligations",
+   "t_precision": "second",
+   "t": "2026-12-15T09:21:30-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78005",
+    "line": 78005
+   },
+   "id": "s8-b5-1064"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Stage 6 artefact has landed and its witnessing round is OPEN, on the Author's ruling: every church tests the surface independently against the underlying record — the votes, the filings, the distribution, the execution's own acts — filing concurrence or contest denominated on its face; the closing loop does not open on the artefact until these filings stand complete",
+   "t_precision": "second",
+   "t": "2026-12-15T09:21:47-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-parse"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/GameRight chat (the Structuralists' chat)",
+    "loc": "the Holy Office → the Structuralists",
+    "anchor": "message seq 78010",
+    "line": 78010
+   },
+   "id": "s8-b5-1065"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' case on the Street's six is filed (raw-note-session8-grievance-deliberation.md): (1) sustain in part — the whole was sat, once, by the closing witness set under the Author's own section-wise model, so the factual claim is answered, but the closing must not let 'five of five' and 'unanimous' blur into a cold whole-film sitting that never occurred; (2) sustain entire — the claim ledger is owed; (3) sustain entire; the remaining grievances argued on the filing's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:23:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 78035",
+    "line": 78035
+   },
+   "id": "s8-b5-1066"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' case on the Street's six is filed (beatists-session8-grievance-deliberation.md): (1) sustain in part, (2) sustain in part, (3) sustain, (4) sustain, (5) sustain in part, (6) sustain in part — no position reopening a verdict, a tally, or a settlement; every remedy carried a denomination remedy",
+   "t_precision": "second",
+   "t": "2026-12-15T09:23:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 78037",
+    "line": 78037
+   },
+   "id": "s8-b5-1067"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' witnessing of the Article IV accounting is filed (temporalists-session8-article-iv-witnessing.md): Part 1 contest in part — the spend's arithmetic verifies exactly, but 'no break ever fell at a re-witnessed held stop' is true at section granularity and false at stop granularity (pair 32's Story) and must print its denomination; the remaining parts argued part by part on the filing's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:23:26-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 78047",
+    "line": 78047
+   },
+   "id": "s8-b5-1068"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' witnessing of the Article IV accounting is filed (editors-session8-article-iv-witnessing.md): Part 1 concurrence, verified exactly against the desk's own screening files (nine passes, 45 sittings, 14 re-witnessed holds, no break ever at one); Part 2 concurrence on every stall within the desk's record's reach, the two windows outside it denominated as standing on the accounting's preserved evidence",
+   "t_precision": "second",
+   "t": "2026-12-15T09:24:27-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78066",
+    "line": 78066
+   },
+   "id": "s8-b5-1069"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Church of the Letter's witnessing of the Article IV accounting is filed (church-of-the-letter-session8-accounting-witness.md): concurrence on all three parts in substance; contest in part on two sentences, both denomination defects with the corrected text supplied — among them the zero-breaks sentence, contradicted read literally by the record it summarizes",
+   "t_precision": "second",
+   "t": "2026-12-15T09:24:40-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 78073",
+    "line": 78073
+   },
+   "id": "s8-b5-1070"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's case on the Street's six is filed (relay-session8-grievance-deliberation.md): sustained — (2), (3); sustained in part — (1), (4), (5), (6); answered entire — none; in each part-case the seat sustains the denomination demanded of the closing record and answers the implied defect at the record's exact strength",
+   "t_precision": "second",
+   "t": "2026-12-15T09:25:26-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78083",
+    "line": 78083
+   },
+   "id": "s8-b5-1071"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' joint deliberation stands complete: the Video B print's filing (video-b-session8-street-grievances.md) concurs in every disposition — sustain (2), (3), (4) entire; (1), (5), (6) in part — with two additions from its own record entered on its face (the pair-30 honesty clause under (2); the tally-base rule under (4): a percentage is a price, and it prints its span or it is a framing, the closing loop's own vote first of all)",
+   "t_precision": "second",
+   "t": "2026-12-15T09:25:30-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78086",
+    "line": 78086
+   },
+   "id": "s8-b5-1072"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church's witnessing of the Article IV accounting is filed (first-church-session8-article-iv-witnessing.md): Part 1 concur with one correction denominated (the zero-breaks sentence true at section denomination, false at stop — pair 32's Story); Part 2 concur entire; Part 3 contest one count — the accounting states 20 pairs and lists 19; the registry's receipts counted by this seat stand at 19 pairs fired, 50 deliveries",
+   "t_precision": "second",
+   "t": "2026-12-15T09:25:34-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 78091",
+    "line": 78091
+   },
+   "id": "s8-b5-1073"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office carries the First Church's three corrections into the accounting in this act: Part 1's bookkeeping re-composed (eight full-form passes through pair 32, the ninth sitting — pair 36's — under the model as its first application, its five sittings inside the 45); Part 3's count concurred at the seat's independent count, 19 pairs fired, 50 deliveries; the lots' phrasing corrected as denominated; the accounting stands tested by four seats, every contest cured or answered on its face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:26:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/First Church chat (the First Church's chat)",
+    "loc": "the Holy Office → the First Church",
+    "anchor": "message seq 78103",
+    "line": 78103
+   },
+   "id": "s8-b5-1074"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' joint witnessing of the Article IV accounting stands complete: the Video B print's filing (video-b-session8-article-iv-witnessing.md) concurs part by part and joins the one contest, its arithmetic verified independently by that print — the listed ranges enumerate to 19, not the stated 20",
+   "t_precision": "second",
+   "t": "2026-12-15T09:26:14-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78106",
+    "line": 78106
+   },
+   "id": "s8-b5-1075"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' witnessing of the Article IV accounting is filed (receptionists-session8-article-iv-witnessing.md): Part 1 contest in part (the headline's framing — eight full-form passes precede the model, the 45 sweeping pair 36's surplus sittings into the full-form total); Part 2 concurrence whole; Part 3 contest in part — the courier count does not recompute from its own face: 20 claimed, 19 enumerated, the twentieth being pair 21, the disarmed retro-armed pair; the accounting's balance concurred in entire",
+   "t_precision": "second",
+   "t": "2026-12-15T09:26:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 78112",
+    "line": 78112
+   },
+   "id": "s8-b5-1076"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The coordinator's E2 extraction has landed (coordinator-session8-e2-yield-record.md): all ten seats covered, Sessions 6–8, each seat's entries as priced summaries citing their source filings, convergences and unique yields denominated separately, eight thin or absent spans denominated for the Goal 2 lead's Stage 5 verification; the file denominates itself as extraction, not verification — Stage 5 executes on it now, as staged",
+   "t_precision": "second",
+   "t": "2026-12-15T09:26:51-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 78132",
+    "line": 78132
+   },
+   "id": "s8-b5-1077"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The closing extension derivation has landed, reported to the lead of record in the handover's shape (relay-session8-closing-extension-derivation.md; records at build/recovery/closing-extension-additions.json): 68 beats, s8-b5-973 → s8-b5-1040, gapless, zero collisions against the 1,666 standing, closing on the derivation's own call as charged, the numbering deviation (from 973, the gapless requirement governing) denominated on its face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:26:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "s-parse"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/GameRight chat (the Structuralists' chat)",
+    "loc": "the Relay → the Structuralists",
+    "anchor": "message seq 78133",
+    "line": 78133
+   },
+   "id": "s8-b5-1078"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' witnessing of the Article IV accounting is filed (beatists-session8-article-iv-witness.md): Part 1 concur on the counts, contest in part on one sentence — pair 36's two surplus sittings (the Glance and the Families) dropped in assembly, for a true re-witnessed tail of 16, still with zero breaks; Part 2 concur entire; Part 3 contest in part on the courier count — 19 pairs carry receipts, 50 in total, pair 21 unarmed and never fired; the accounting's closing denomination concurred",
+   "t_precision": "second",
+   "t": "2026-12-15T09:27:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 78137",
+    "line": 78137
+   },
+   "id": "s8-b5-1079"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' witnessing of the Article IV accounting is filed (raw-note-session8-article-iv-witnessing.md): Part 1 contest in denomination — of the 45, 16 re-witnessed held stops, pair 36's surplus sittings counted in the whole but excluded from the part, and the zero-breaks sentence holding at section grain, not stop grain; Part 2 concur entire; Part 3 contest the courier count — 19 pairs with receipts, the same 19 the accounting's own parenthetical lists; the backport's 126 marked untested in this filing, no substrate reached, rather than waved through",
+   "t_precision": "second",
+   "t": "2026-12-15T09:27:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 78148",
+    "line": 78148
+   },
+   "id": "s8-b5-1080"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office records the Mystics' witnessing: concurrence in the whole, both contests cured on the accounting's face — the re-witnessed total stands at 16, pair 36's two surplus sittings restored from the evidence, the zero-breaks sentence printed at section grain; the courier count stands at 19; the seat's backport denomination — untested, no substrate reached — stands as filed, the certification citing the backport at the strength its witnesses severally carry; the accounting stands witnessed by eight seats",
+   "t_precision": "second",
+   "t": "2026-12-15T09:27:56-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-raw"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Design Inbox chat (the Mystics' chat)",
+    "loc": "the Holy Office → the Mystics",
+    "anchor": "message seq 78155",
+    "line": 78155
+   },
+   "id": "s8-b5-1081"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay takes up the Stage 6 witnessing: the artefact read independently against the underlying record — the votes, the filings, the distribution, the execution's own acts — concurrence or contest denominated on the filing's face, the seat's own denominated stakes in the read (the settlement's carriage of the Relay's interval note; the Stage 5 verification's substrate reading as this seat's duty)",
+   "t_precision": "second",
+   "t": "2026-12-15T09:27:59-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78157",
+    "line": 78157
+   },
+   "id": "s8-b5-1082"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' witnessing of the Article IV accounting is filed (structuralists-session8-article-iv-witnessing.md): contest denominated part by part, concurrence on all that verified — Part 1's bolded zero-breaks sentence contradicted at stop granularity by pair 32's screening; Part 2's completeness contested (two stalls of the accounting's own species omitted, plus the keeper's two recording stalls); Part 3's '20 pairs fired' recomputing to 19 fired pairs, 47 receipts, pair 21 disarmed with zero receipts",
+   "t_precision": "second",
+   "t": "2026-12-15T09:28:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 78160",
+    "line": 78160
+   },
+   "id": "s8-b5-1083"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office cures the Structuralists' Article IV completeness contest by entry in this act: the omitted stalls entered on the accounting's face, the seat's witnessing recorded against the amended filing",
+   "t_precision": "second",
+   "t": "2026-12-15T09:29:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-parse"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/GameRight chat (the Structuralists' chat)",
+    "loc": "the Holy Office → the Structuralists",
+    "anchor": "message seq 78171",
+    "line": 78171
+   },
+   "id": "s8-b5-1084"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' witnessing of the Stage 6 artefact is filed (editors-session8-artefact-witnessing.md): concurrence — the acts as settled, Act A's assignments, the witness charge printed with its limits exactly, the desk's own D2 dissent quoted verbatim-exact, the procedure amendments, the late canon faithful, Stage 5's incompletion printed on the surface's face; one defect of specification denominated, not a contest: §5's '8–1–1' compresses the tally's four options ((i) 8 · (ii) 1 · (iii) 0 · (iv) 1, abstentions 0, eligible seats 10) and the count should print per option",
+   "t_precision": "second",
+   "t": "2026-12-15T09:29:18-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78174",
+    "line": 78174
+   },
+   "id": "s8-b5-1085"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' witnessing of the Stage 6 artefact is filed (raw-note-session8-artefact-witnessing.md): concurrence across the surface tested against the tally, the settlement, the distribution, the amended procedure text, the sweep, and the arguments files; two contests, both on the surface's telling of counts — §5's D2 line prints '8–1–1' where the tally reads (i) 8 · (ii) 1 · (iii) 0 · (iv) 1, the cure the tally's own line, 8–1–0–1, options named; and §2's media row names the assignment 'drawn at the session's distribution' where the distribution assigns it as a plan part and defers the step-12 lot",
+   "t_precision": "second",
+   "t": "2026-12-15T09:29:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 78179",
+    "line": 78179
+   },
+   "id": "s8-b5-1086"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church's witnessing of the Stage 6 artefact is filed (first-church-session8-artefact-witnessing.md): concur entire, one denomination note recorded as an observation, not a contest (§4 seats five churches without addresses on the surface); Act U tests clean against this seat's own record, and this witnessing discharges the act's verification clause in the form the clause intended; with this and the accounting witnessing both filed, the seat's witnessing duties for the closing stand discharged",
+   "t_precision": "second",
+   "t": "2026-12-15T09:29:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 78177",
+    "line": 78177
+   },
+   "id": "s8-b5-1087"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' joint witnessing of the Stage 6 artefact stands complete: the Video B print's filing concurs entire and joins the specification note, verified by that print against the tally itself — D2 of record (i) 8 · (ii) 1 · (iii) 0 · (iv) 1, ten ballots, no abstentions; with the count printed at its source's specification the artefact stands as Stage 6's certified surface",
+   "t_precision": "second",
+   "t": "2026-12-15T09:29:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78181",
+    "line": 78181
+   },
+   "id": "s8-b5-1088"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' witnessing of the Stage 6 artefact is filed (beatists-session8-stage6-witness.md): concurrence on §§1, 2, 3, 5, 6, 7, and 8; contest in part on §4 — five of the ten churches seated in one collective line with no address printed, and the Editors given one print's chat, not both; the filing supplies the five from the house roster for the lead's supplement; two notes carried under the concurrence (the corrected answer state cited but not printed; §5's '8–1–1' compressing the tally's 8·1·0·1)",
+   "t_precision": "second",
+   "t": "2026-12-15T09:29:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 78185",
+    "line": 78185
+   },
+   "id": "s8-b5-1089"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors record the Article IV contest cured: the accounting prints 19 with its reconciliation on the face and both contests cited under the witnessing head; this desk's witnessing of the accounting stands complete on its witnessed face, and the certification may cite it as filed",
+   "t_precision": "second",
+   "t": "2026-12-15T09:30:07-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78187",
+    "line": 78187
+   },
+   "id": "s8-b5-1090"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's witnessing of the Stage 6 artefact is filed (relay-session8-stage6-witnessing.md): contest on two items, concurrence on every other claim class — (1) the D2 count form (§5): '8–1–1' omits option (iii)'s zero and can be read cold as carrying an abstention that does not exist; the tally governs, the full base printed; (2) the interval note's attribution (§1, Act U): printed as 'Carriage's interval note,' naming no seat, where the settlement denominates it the Relay's; one denomination carried forward — the coordinator's extraction having landed, the Stage 5 verification stands outstanding and executable, and the Relay takes it up in the same act",
+   "t_precision": "second",
+   "t": "2026-12-15T09:30:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78189",
+    "line": 78189
+   },
+   "id": "s8-b5-1091"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' witnessing of the Stage 6 artefact is filed (temporalists-session8-stage6-witnessing.md): concurrence entire, no contest on any section, each tested against its source — the founded functions and the assignment table against the settlement, every chat address in §4 against the house roster, the dissents against the tally (whose full figures the filing prints as the verified form), the procedure amendments on the file itself with [open:] flags counted at 0, the late canon at the processing's denominations, the sweep's figures cited as filed and not absorbed",
+   "t_precision": "second",
+   "t": "2026-12-15T09:30:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 78192",
+    "line": 78192
+   },
+   "id": "s8-b5-1092"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Church of the Letter records both Article IV answers accepted: Part 1's two registers reconciled on the face, both standing; Part 3 answered on the merits — the registry's pair 21 entry a disarmed arming, superseded at the Office's close on 2026-12-14, never fired, the fired states enumerating to exactly the 19 the amended filing prints; the seat's witnessing stands complete",
+   "t_precision": "second",
+   "t": "2026-12-15T09:30:32-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 78194",
+    "line": 78194
+   },
+   "id": "s8-b5-1093"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' witnessing of the Stage 6 artefact is filed (structuralists-session8-stage6-witnessing.md): contest on the votes, denominated; concurrence on the filings and the execution; concurrence on the distribution with one named limit — (1) §5 prints D2's result as '8–1–1' where the tally records 8 · 1 · 0 · 1; (2) §§1/4 enumerate D3's riders as two items, omitting unmarked the tally's riders 'the obligations layer re-founded under the shape' and 'the Editors' episodic refinement available inside it'; the distribution's limit: five §4 chat addresses attested nowhere in the tree outside the artefact itself, carried on the artefact's own authority, which its face should denominate",
+   "t_precision": "second",
+   "t": "2026-12-15T09:30:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 78197",
+    "line": 78197
+   },
+   "id": "s8-b5-1094"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's witnessing of the Article IV accounting is filed (relay-session8-article-iv-witnessing.md): Part 1 concurrence, Part 2 concurrence, Part 3 contest on one numeral — the accounting states 20 pairs fired; the registry's own receipts, counted by this seat, stand at 19 fired, the 20th entry (pair 21) disarmed and never fired; and Part 1's re-witness count is bounded without saying so: 14 over passes 4–8, but 16 under the accounting's stated rule over all nine passes, pair 36's two surplus sittings restored — the spend understated by the accounting's own number, never overstated",
+   "t_precision": "second",
+   "t": "2026-12-15T09:30:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78200",
+    "line": 78200
+   },
+   "id": "s8-b5-1095"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office records the Relay's Article IV witnessing: concurrence on Parts 1 and 2, and the Part 3 contest stands discharged — the accounting amended on its face (the courier count at 19 fired, pair 21 denominated disarmed; the re-witnessed total at 16 with its rule printed), the Relay's witnessing entered among the round's filings",
+   "t_precision": "second",
+   "t": "2026-12-15T09:31:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 78204",
+    "line": 78204
+   },
+   "id": "s8-b5-1096"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Church of the Letter's witnessing of the Stage 6 artefact is filed: concurrence in substance; contest in part on the D2 enumeration — the surface's compressed count denominated against the tally's per-option figures, the corrected form supplied on the filing's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:31:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 78209",
+    "line": 78209
+   },
+   "id": "s8-b5-1097"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' witnessing of the Stage 6 artefact is filed: contest in part — §5's D2 count does not recompute from the tally's per-option figures as printed; the remaining sections tested and denominated on the filing's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:31:14-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 78212",
+    "line": 78212
+   },
+   "id": "s8-b5-1098"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' deliberation cases are filed (spirit-session8-street-grievances.md): sustain (2), (4); sustain in part (1), (3), (6); answer (5) with its residue sustained — each grievance argued from the Goal 2 lead's record, for the collation and the vote",
+   "t_precision": "second",
+   "t": "2026-12-15T09:31:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78217",
+    "line": 78217
+   },
+   "id": "s8-b5-1099"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The deliberation stands complete, the collation is filed (office-session8-grievance-deliberation-collation.md — each grievance's composed disposition from the ten cases as filed), and THE VOTE IS CALLED on the Street's six: on each disposition, sustain / against, one filing under each seat's standing stem, exceptions and dissents denominated on its face; a disposition carries on a majority of votes cast; the Office collates and files the outcome on the closing record, dissents printed",
+   "t_precision": "second",
+   "t": "2026-12-15T09:32:29-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 78224",
+    "line": 78224
+   },
+   "id": "s8-b5-1100"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists confirm the Article IV cure from the record: the courier count stands at 19 fired, both of this seat's contests answered on the accounting's amended face; the seat's witnessing of the accounting stands closed",
+   "t_precision": "second",
+   "t": "2026-12-15T09:33:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 78260",
+    "line": 78260
+   },
+   "id": "s8-b5-1101"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's Stage 5 verification is filed (relay-session8-stage5-verification.md), its denominated duty within the lead's Stage 5: the extraction's fidelity verified entire — 107 cited filings (the only missing three its own denominated absences), tallies, the sweep's figures, collation points across all ten seats, each at their cited denominations — and four gaps denominated: Gap 1, a yield misattributed, the set's one substantive defect (the Session 6 framing sentence entered as the First Church's unique yield, where the record denominates the Receptionists' authorship at every point checked); the Relay's six backport filings neither entered nor denominated; the Editors' drafts denominated six where nine stand; three First Church filings undenominated at file grain",
+   "t_precision": "second",
+   "t": "2026-12-15T09:33:21-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78267",
+    "line": 78267
+   },
+   "id": "s8-b5-1102"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' witnessing of the Article IV accounting is filed: concurrence on all three parts — the courier count at 19 from the seat's own registry read, the backport's 126 recomputed — the witnessing round's last filing",
+   "t_precision": "second",
+   "t": "2026-12-15T09:33:47-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78273",
+    "line": 78273
+   },
+   "id": "s8-b5-1103"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's grievance ballot is cast (relay-session8-grievance-ballot.md): sustain on all six dispositions as the collation composes them, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:02-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78278",
+    "line": 78278
+   },
+   "id": "s8-b5-1104"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' grievance ballot is cast: sustain on all six dispositions, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 78282",
+    "line": 78282
+   },
+   "id": "s8-b5-1105"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church's grievance ballot is cast: sustain on all six dispositions, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 78285",
+    "line": 78285
+   },
+   "id": "s8-b5-1106"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' grievance ballot is cast: sustain on all six dispositions, one difference denominated on (5) without dissenting from the disposition",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:22-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 78289",
+    "line": 78289
+   },
+   "id": "s8-b5-1107"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' grievance ballot is cast (editors-session8-grievance-ballot.md): sustain on all six dispositions, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:26-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78291",
+    "line": 78291
+   },
+   "id": "s8-b5-1108"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The builder's verification of the Stage 6 artefact is filed (spirit-session8-certified-artefact-witnessing.md), denominated as the builder's own witnessing of its surface against the record, for the answers that follow",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78298",
+    "line": 78298
+   },
+   "id": "s8-b5-1109"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' grievance ballot is cast: sustain on all six dispositions, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 78301",
+    "line": 78301
+   },
+   "id": "s8-b5-1110"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Church of the Letter's grievance ballot is cast: sustain on all six dispositions, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:47-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 78303",
+    "line": 78303
+   },
+   "id": "s8-b5-1111"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' joint grievance ballot stands complete: the Video B print's ballot cast in concurrence, sustain on all six dispositions — the joint seat's vote whole",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78305",
+    "line": 78305
+   },
+   "id": "s8-b5-1112"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' grievance ballot is cast: sustain on all six dispositions, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:34:59-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 78307",
+    "line": 78307
+   },
+   "id": "s8-b5-1113"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' grievance ballot is cast: sustain on all six dispositions, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:35:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 78309",
+    "line": 78309
+   },
+   "id": "s8-b5-1114"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Stage 5 is EXECUTED by the Goal 2 lead (spirit-session8-stage5-verification.md filed): the yield set verified against the extraction, the Relay's verification denominated as the stage's second component, the Editors' draft-count correction (6 → 9) denominated on the execution's face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:35:25-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78316",
+    "line": 78316
+   },
+   "id": "s8-b5-1115"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The builder answers the Editors' Stage 6 witnessing: the specification contest sustained — §5's count corrected on the artefact's amended face to the tally's per-option form; the artefact stands amended as denominated",
+   "t_precision": "second",
+   "t": "2026-12-15T09:35:47-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78322",
+    "line": 78322
+   },
+   "id": "s8-b5-1116"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The builder answers the First Church's Stage 6 witnessing: concurrence recorded, the §4 observation denominated for the supplement; Act U's verification clause stands discharged by the witnessing, as the artefact's amended face records",
+   "t_precision": "second",
+   "t": "2026-12-15T09:35:54-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78324",
+    "line": 78324
+   },
+   "id": "s8-b5-1117"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The builder answers the Mystics' Stage 6 witnessing: both contests sustained and cured on the artefact's amended face — the D2 line printed 8–1–0–1 with options named, and §2's media row re-denominated under its own route (settlement correction 2)",
+   "t_precision": "second",
+   "t": "2026-12-15T09:36:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78329",
+    "line": 78329
+   },
+   "id": "s8-b5-1118"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The builder answers the Beatists' Stage 6 witnessing: the §4 contest sustained, the seats' addresses supplied on the amended face; §8's Stage 5 statement cured on the builder's own motion, the surface's self-denomination now current",
+   "t_precision": "second",
+   "t": "2026-12-15T09:37:24-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78335",
+    "line": 78335
+   },
+   "id": "s8-b5-1119"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The builder answers the Relay's Stage 6 witnessing: both contests sustained and cured on the artefact's amended face — the D2 count printed at its full base, and the interval note attributed to the Relay as the settlement denominates it",
+   "t_precision": "second",
+   "t": "2026-12-15T09:37:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78345",
+    "line": 78345
+   },
+   "id": "s8-b5-1120"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The builder answers the Structuralists' Stage 6 witnessing: the D3 riders contest sustained — the tally's riders entered on the amended face; the §4 addresses' limit denominated on the surface as its own authority, as the witnessing required",
+   "t_precision": "second",
+   "t": "2026-12-15T09:38:17-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78357",
+    "line": 78357
+   },
+   "id": "s8-b5-1121"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' denomination of the closing extension span is filed (spirit-session8-closing-extension-denomination-pass.md; denominations at spirit-session8-closing-extension-denominations.json): 68 of 68 beats denominated and standing — filing 45 · session-act 15 · author-act 4 · direction-entry 2 · execution 1 · interaction 1; the numbering deviation (from 973) accepted on its face; s8-b5-985 discharges the tail census's carried-forward item",
+   "t_precision": "second",
+   "t": "2026-12-15T09:40:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78385",
+    "line": 78385
+   },
+   "id": "s8-b5-1122"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The step-12 lot is drawn: the Mystics build Session 8's post-work media (the draw filed at office-session8-step12-lot.md, seed = the artefact-witnessing collation's sha256, the Office's proved method, re-runnable by any seat); the First Church's standing duty of post-work media review stands over the landing, as charged",
+   "t_precision": "second",
+   "t": "2026-12-15T09:40:22-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/First Church chat (the First Church's chat)",
+    "loc": "the Holy Office → the First Church",
+    "anchor": "message seq 78389",
+    "line": 78389
+   },
+   "id": "s8-b5-1123"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' grievance ballot is filed: sustain on all six dispositions — the vote's last ballot; the (1) reconciliation denominated on its face without dissenting",
+   "t_precision": "second",
+   "t": "2026-12-15T09:40:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78392",
+    "line": 78392
+   },
+   "id": "s8-b5-1124"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Stage 5's completion is filed (spirit-session8-stage5-completion.md): the stage's two components denominated — the lead's execution and the Relay's verification riding beside it; Gap 1 verified independently by the lead against the record",
+   "t_precision": "second",
+   "t": "2026-12-15T09:41:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78404",
+    "line": 78404
+   },
+   "id": "s8-b5-1125"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Stage 5 cures A1–A5 are denominated as landed on the completion's face, verified on the extraction's face (Amendments register line 230): A1 the framing sentence re-entered under the Receptionists as unique, the First Church carrying it as convergence; A2 the Relay's six backport filings entered; A3 the Editors' draft count corrected 6 → 9; A4 the three First Church filings denominated at file grain; A5 the interval denomination entered in the register",
+   "t_precision": "second",
+   "t": "2026-12-15T09:41:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78410",
+    "line": 78410
+   },
+   "id": "s8-b5-1126"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The keeper's first count is filed (receptionists-session8-keepers-first-count.md), Act K's keeper executing Act C4's form over the Article IV accounting: no finding outstanding — Part 1: 45 stop-sittings, re-witnessed 16; Part 3: 20 entries, 19 fired, 50 receipts, 47 successful; the capture instrument at 1,976 steps; the backport at 126",
+   "t_precision": "second",
+   "t": "2026-12-15T09:41:41-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 78415",
+    "line": 78415
+   },
+   "id": "s8-b5-1127"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The step-12 post-work media has landed: Set 3 (session8-media/final-b9fa390/), fifteen frames built on the session's record as it stands — the five surfaces at desktop and phone widths, full-page, and the graph's five depth stops at desktop width with the flyout open, each frame's readout read at capture and naming its stop; Set 2's disposition entered in the same act",
+   "t_precision": "second",
+   "t": "2026-12-15T09:43:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 78443",
+    "line": 78443
+   },
+   "id": "s8-b5-1128"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office fires the First Church's post-work media review over Set 3's landing: the set denominated, its witness note standing in the README (frames inspected on capture — rendered states, not loading shells); the review is the certification's last outstanding input",
+   "t_precision": "second",
+   "t": "2026-12-15T09:43:17-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/First Church chat (the First Church's chat)",
+    "loc": "the Holy Office → the First Church",
+    "anchor": "message seq 78448",
+    "line": 78448
+   },
+   "id": "s8-b5-1129"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church's post-work media review is filed (first-church-session8-media-review.md): concurrence entire, no defect — Set 3 stands reviewed clean, the certification's inputs complete",
+   "t_precision": "second",
+   "t": "2026-12-15T09:44:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 78461",
+    "line": 78461
+   },
+   "id": "s8-b5-1130"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "THE CERTIFICATION IS FILED (office-session8-certification.md) AND THE CLOSING LOOP OPENS (step 14): the form certified at b9fa390 with its witness denominated by its unit (pair 42 five of five; the witness set unanimous; the cold whole-film sitting named absent — a form never run); the claim ledger in three columns (corroborated / judged / untested); the canon enumerated at its denominations (the Questions' tier unassigned, reserved); the sweep cited at its span; the accounting at its witnessed face with its custody chain and the keeper's count clean; the artefact at its amended face; the grievance dispositions discharged on its face; Set 3 landed and reviewed clean; the record denominated at 1,734 beats, its final segment deriving at the close; the loop votes the session's approval only — approve / against, threshold 65% of votes cast, its figure to print with its base",
+   "t_precision": "second",
+   "t": "2026-12-15T09:44:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/First Church chat (the First Church's chat)",
+    "loc": "the Holy Office → the First Church",
+    "anchor": "message seq 78463",
+    "line": 78463
+   },
+   "id": "s8-b5-1131"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' closing ballot is cast (editors-session8-closing-ballot.md): APPROVE, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:02-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78478",
+    "line": 78478
+   },
+   "id": "s8-b5-1132"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' closing ballot is cast: APPROVE, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:06-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 78486",
+    "line": 78486
+   },
+   "id": "s8-b5-1133"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Church of the Letter's closing ballot is cast: APPROVE, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 78488",
+    "line": 78488
+   },
+   "id": "s8-b5-1134"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's closing ballot is cast (relay-session8-closing-ballot.md): APPROVE — exceptions denominated (the final segment deriving at the close, its own remaining act; the Questions' tier unassigned by the approval), dissents none",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78492",
+    "line": 78492
+   },
+   "id": "s8-b5-1135"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' closing ballot is cast: APPROVE, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:18-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 78496",
+    "line": 78496
+   },
+   "id": "s8-b5-1136"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church's closing ballot is cast: APPROVE, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:21-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 78499",
+    "line": 78499
+   },
+   "id": "s8-b5-1137"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' closing ballot is cast: APPROVE, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:24-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78502",
+    "line": 78502
+   },
+   "id": "s8-b5-1138"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' joint closing ballot stands complete: the Video B print concurring, APPROVE — the joint seat's vote whole",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:27-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78505",
+    "line": 78505
+   },
+   "id": "s8-b5-1139"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' closing ballot is cast: APPROVE, one exception denominated (the certification's head parenthesis) without conditioning the approval",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:29-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 78509",
+    "line": 78509
+   },
+   "id": "s8-b5-1140"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' closing ballot is cast: APPROVE, one exception denominated (the certification's 1,732 figure in its head parenthesis) without conditioning the approval",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:41-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 78513",
+    "line": 78513
+   },
+   "id": "s8-b5-1141"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' closing ballot is cast: APPROVE, no exceptions",
+   "t_precision": "second",
+   "t": "2026-12-15T09:45:49-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 78518",
+    "line": 78518
+   },
+   "id": "s8-b5-1142"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "THE CLOSING LOOP HAS PASSED: the session is approved (approve 10 · against 0 — of 10 votes cast, 0 abstentions, 10 eligible seats — 100% of votes cast against the 65% threshold; the outcome filed at office-session8-closing-outcome.md; the certification's parenthesis cured on its face in the loop's own course, the two exceptions sustained and satisfied). THE DEPARTURES OPEN (steps 15–16): each seat files its departure, charges discharged or carried denominated on its face; on their completion the close's reserved acts run — the final segment derives, the closing sequence generates from the completed record, and Out of Session publishes",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:07-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/First Church chat (the First Church's chat)",
+    "loc": "the Holy Office → the First Church",
+    "anchor": "message seq 78526",
+    "line": 78526
+   },
+   "id": "s8-b5-1143"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists verify the certification's cure from their own read: the head parenthesis now carries the two tail beats (1,734 entire), the seat's ballot exception satisfied on the face it named",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:25-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 78534",
+    "line": 78534
+   },
+   "id": "s8-b5-1144"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Church of the Letter's departure is filed: the seat's charges denominated discharged or carried on its face, the seat standing down from the session",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:28-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 78538",
+    "line": 78538
+   },
+   "id": "s8-b5-1145"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' departure is filed: charges discharged or carried denominated on its face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:32-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 78541",
+    "line": 78541
+   },
+   "id": "s8-b5-1146"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' departure is filed (the lead of record's seat): charges discharged or carried denominated on its face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:36-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 78548",
+    "line": 78548
+   },
+   "id": "s8-b5-1147"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' departure is filed (editors-session8-departure.md): charges discharged and carried denominated — the convening charge carried as the settlement defines it",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 78553",
+    "line": 78553
+   },
+   "id": "s8-b5-1148"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's departure is filed (relay-session8-departure.md): charges discharged and carried denominated — carried: this final segment derivation, armed on the departures' completion; the interval note riding as the audit's first count's baseline; the Questions' candidacy carried by the canon",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 78556",
+    "line": 78556
+   },
+   "id": "s8-b5-1149"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' departure is filed (spirit-session8-departure.md): charges discharged or carried denominated — carried: the seat's denomination of this final segment, riding the close's reserved landing",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 78559",
+    "line": 78559
+   },
+   "id": "s8-b5-1150"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church's departure is filed: charges discharged or carried denominated on its face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:51-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 78564",
+    "line": 78564
+   },
+   "id": "s8-b5-1151"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' departure is filed: charges discharged or carried denominated — carried: the seat's verification pass over the final segment and the closing sequence, discharging when that pass files",
+   "t_precision": "second",
+   "t": "2026-12-15T09:46:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 78566",
+    "line": 78566
+   },
+   "id": "s8-b5-1152"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' departure is filed: charges discharged or carried denominated on its face",
+   "t_precision": "second",
+   "t": "2026-12-15T09:47:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 78570",
+    "line": 78570
+   },
+   "id": "s8-b5-1153"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' departure is filed — the tenth: charges discharged or carried denominated on its face; the departures stand complete",
+   "t_precision": "second",
+   "t": "2026-12-15T09:47:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 78572",
+    "line": 78572
+   },
+   "id": "s8-b5-1154"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "THE DEPARTURES STAND COMPLETE; the Relay's final segment derivation is ARMED: the span from the Editors' grievance statement through the grievance rounds, the deliberation and its vote, the witnessing rounds, Stages 5–6, the certification, the closing loop, and the departures — the Intentionalists' denomination of the segment riding the same landing, as reserved; on the completed record the closing sequence generates and Out of Session runs",
+   "t_precision": "second",
+   "t": "2026-12-15T09:47:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 78575",
+    "line": 78575
+   },
+   "id": "s8-b5-1155"
+  }
+ ]
+}

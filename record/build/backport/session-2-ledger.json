@@ -1,0 +1,955 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — backport derivation under the Holy Office's charge: the published page as sole source",
+  "transcribed_by": "the Relay (DepthDriver HQ), theoviralogy backport programme, derivation 4 of 6 (Session 2)",
+  "coverage": "Session 2 as its published page presents it — 24 beats, the page's own tour sequence (graph/session-2/index.html, window.__SESSION=2, ledger block at line 190); gaps denominated in the derivation report (relay-backport-session2-derivation.md), not filled",
+  "note": "One JSON record per beat, in ledger-source.json's shape. The page carries class and kind, not role: role is recovered by inverting the spec section 1 kind rule over the attested role vocabulary — unique for every (class, kind) pair except (B1, micro) (item vs correction), which the builder refuses rather than guesses; two beats in this ledger stand at that pair — s2-b1-001 (item) and s2-b1-003 (correction) — their roles decided per beat on the session's own records and named in the derivation report, not guessed and not imported from the source ledger. The page's emit-layer fields (gap_s, gap_bounds, gap_derived, dwell_s, dwell_s_by_stop, flight_s, ctxLabel) are not carried; ctxLabel names the beat's division in its citation. Flows are carried as pairs; the page's third flow element is a per-pair ordinal stamped at emit and is not carried. Citations resolve into the page itself: file, line, and the beat's id token as anchor."
+ },
+ "beats": [
+  {
+   "sess": 2,
+   "stage": 0,
+   "cls": "B1",
+   "role": "item",
+   "label": "The Author's design direction — the banner notes, the lesser canon's text",
+   "t_precision": "minute",
+   "t": "2026-12-11T02:25:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Canonization, beat 1 of 24",
+    "anchor": "\"id\":\"s2-b1-001\"",
+    "line": 190
+   },
+   "id": "s2-b1-001"
+  },
+  {
+   "sess": 2,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "The Author canonizes the Lesser Canon of the Banner",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:L0"
+   ],
+   "flows": [],
+   "halo": "L0",
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Canonization, beat 2 of 24",
+    "anchor": "\"id\":\"s2-b1-002\"",
+    "line": 190
+   },
+   "id": "s2-b1-002"
+  },
+  {
+   "sess": 2,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "The Author's living gloss — the screen mostly fixed; the leftmost button still wrong",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Canonization, beat 3 of 24",
+    "anchor": "\"id\":\"s2-b1-003\"",
+    "line": 190
+   },
+   "id": "s2-b1-003"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux of the lesser canon opens — LA",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:LA"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "LA"
+    ],
+    [
+     "s-relay",
+     "LA"
+    ],
+    [
+     "s-spirit",
+     "LA"
+    ],
+    [
+     "s-parse",
+     "LA"
+    ],
+    [
+     "s-later",
+     "LA"
+    ],
+    [
+     "s-beat",
+     "LA"
+    ],
+    [
+     "s-audience",
+     "LA"
+    ],
+    [
+     "s-raw",
+     "LA"
+    ],
+    [
+     "s-cut",
+     "LA"
+    ],
+    [
+     "s-first",
+     "LA"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 4 of 24",
+    "anchor": "\"id\":\"s2-b4-001\"",
+    "line": 190
+   },
+   "id": "s2-b4-001"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux of the lesser canon opens — LB",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:LB"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "LB"
+    ],
+    [
+     "s-relay",
+     "LB"
+    ],
+    [
+     "s-spirit",
+     "LB"
+    ],
+    [
+     "s-parse",
+     "LB"
+    ],
+    [
+     "s-later",
+     "LB"
+    ],
+    [
+     "s-beat",
+     "LB"
+    ],
+    [
+     "s-audience",
+     "LB"
+    ],
+    [
+     "s-raw",
+     "LB"
+    ],
+    [
+     "s-cut",
+     "LB"
+    ],
+    [
+     "s-first",
+     "LB"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 5 of 24",
+    "anchor": "\"id\":\"s2-b4-002\"",
+    "line": 190
+   },
+   "id": "s2-b4-002"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux of the lesser canon opens — LC",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:LC"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "LC"
+    ],
+    [
+     "s-relay",
+     "LC"
+    ],
+    [
+     "s-spirit",
+     "LC"
+    ],
+    [
+     "s-parse",
+     "LC"
+    ],
+    [
+     "s-later",
+     "LC"
+    ],
+    [
+     "s-beat",
+     "LC"
+    ],
+    [
+     "s-audience",
+     "LC"
+    ],
+    [
+     "s-raw",
+     "LC"
+    ],
+    [
+     "s-cut",
+     "LC"
+    ],
+    [
+     "s-first",
+     "LC"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 6 of 24",
+    "anchor": "\"id\":\"s2-b4-003\"",
+    "line": 190
+   },
+   "id": "s2-b4-003"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "A crux of the lesser canon opens — Llaw",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:Llaw"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "Llaw"
+    ],
+    [
+     "s-relay",
+     "Llaw"
+    ],
+    [
+     "s-spirit",
+     "Llaw"
+    ],
+    [
+     "s-parse",
+     "Llaw"
+    ],
+    [
+     "s-later",
+     "Llaw"
+    ],
+    [
+     "s-beat",
+     "Llaw"
+    ],
+    [
+     "s-audience",
+     "Llaw"
+    ],
+    [
+     "s-raw",
+     "Llaw"
+    ],
+    [
+     "s-cut",
+     "Llaw"
+    ],
+    [
+     "s-first",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 7 of 24",
+    "anchor": "\"id\":\"s2-b4-004\"",
+    "line": 190
+   },
+   "id": "s2-b4-004"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Letter rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pa-one",
+    "node:pb-one",
+    "node:pc-state",
+    "node:pl-measure"
+   ],
+   "flows": [
+    [
+     "s-letter",
+     "LA"
+    ],
+    [
+     "s-letter",
+     "LB"
+    ],
+    [
+     "s-letter",
+     "LC"
+    ],
+    [
+     "s-letter",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 8 of 24",
+    "anchor": "\"id\":\"s2-b2-001\"",
+    "line": 190
+   },
+   "id": "s2-b2-001"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Relay rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pc-channel",
+    "node:pl-deposit"
+   ],
+   "flows": [
+    [
+     "s-relay",
+     "LA"
+    ],
+    [
+     "s-relay",
+     "LB"
+    ],
+    [
+     "s-relay",
+     "LC"
+    ],
+    [
+     "s-relay",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 9 of 24",
+    "anchor": "\"id\":\"s2-b2-002\"",
+    "line": 190
+   },
+   "id": "s2-b2-002"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Spirit rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pc-attention",
+    "node:pl-fulfilled"
+   ],
+   "flows": [
+    [
+     "s-spirit",
+     "LA"
+    ],
+    [
+     "s-spirit",
+     "LB"
+    ],
+    [
+     "s-spirit",
+     "LC"
+    ],
+    [
+     "s-spirit",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 10 of 24",
+    "anchor": "\"id\":\"s2-b2-003\"",
+    "line": 190
+   },
+   "id": "s2-b2-003"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Parse Tree rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "LA"
+    ],
+    [
+     "s-parse",
+     "LB"
+    ],
+    [
+     "s-parse",
+     "LC"
+    ],
+    [
+     "s-parse",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 11 of 24",
+    "anchor": "\"id\":\"s2-b2-004\"",
+    "line": 190
+   },
+   "id": "s2-b2-004"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Later Reading rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pl-migrates"
+   ],
+   "flows": [
+    [
+     "s-later",
+     "LA"
+    ],
+    [
+     "s-later",
+     "LB"
+    ],
+    [
+     "s-later",
+     "LC"
+    ],
+    [
+     "s-later",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 12 of 24",
+    "anchor": "\"id\":\"s2-b2-005\"",
+    "line": 190
+   },
+   "id": "s2-b2-005"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Planted Beat rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pc-time"
+   ],
+   "flows": [
+    [
+     "s-beat",
+     "LA"
+    ],
+    [
+     "s-beat",
+     "LB"
+    ],
+    [
+     "s-beat",
+     "LC"
+    ],
+    [
+     "s-beat",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 13 of 24",
+    "anchor": "\"id\":\"s2-b2-006\"",
+    "line": 190
+   },
+   "id": "s2-b2-006"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Audience rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "LA"
+    ],
+    [
+     "s-audience",
+     "LB"
+    ],
+    [
+     "s-audience",
+     "LC"
+    ],
+    [
+     "s-audience",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 14 of 24",
+    "anchor": "\"id\":\"s2-b2-007\"",
+    "line": 190
+   },
+   "id": "s2-b2-007"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Raw Note rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "LA"
+    ],
+    [
+     "s-raw",
+     "LB"
+    ],
+    [
+     "s-raw",
+     "LC"
+    ],
+    [
+     "s-raw",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 15 of 24",
+    "anchor": "\"id\":\"s2-b2-008\"",
+    "line": 190
+   },
+   "id": "s2-b2-008"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Final Cut rules on the lesser canon",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:pl-screening"
+   ],
+   "flows": [
+    [
+     "s-cut",
+     "LA"
+    ],
+    [
+     "s-cut",
+     "LB"
+    ],
+    [
+     "s-cut",
+     "LC"
+    ],
+    [
+     "s-cut",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 16 of 24",
+    "anchor": "\"id\":\"s2-b2-009\"",
+    "line": 190
+   },
+   "id": "s2-b2-009"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The First Church files its Session 2 rulings on the lesser canon",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "LA"
+    ],
+    [
+     "s-first",
+     "LB"
+    ],
+    [
+     "s-first",
+     "LC"
+    ],
+    [
+     "s-first",
+     "Llaw"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 17 of 24",
+    "anchor": "\"id\":\"s2-b2-010\"",
+    "line": 190
+   },
+   "id": "s2-b2-010"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B4",
+   "role": "event",
+   "label": "The surviving defect is filed — DD #1623, the button too big",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:L1623"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Interpretations, beat 18 of 24",
+    "anchor": "\"id\":\"s2-b4-005\"",
+    "line": 190
+   },
+   "id": "s2-b4-005"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author designates the Gnostic Texts — “We can make that the gnostic texts.”",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:10:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:Lgnostic"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Debate, beat 19 of 24",
+    "anchor": "\"id\":\"s2-b1-004\"",
+    "line": 190
+   },
+   "id": "s2-b1-004"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B4",
+   "role": "event",
+   "label": "The UNMEASURED label is placed on the tooltip — the witnessing commissioned",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:Lunm"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Debate, beat 20 of 24",
+    "anchor": "\"id\":\"s2-b4-006\"",
+    "line": 190
+   },
+   "id": "s2-b4-006"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The debate settles in layers — state the node, channel its rendering, time its trace, attention its effect",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Debate, beat 21 of 24",
+    "anchor": "\"id\":\"s2-b3-001\"",
+    "line": 190
+   },
+   "id": "s2-b3-001"
+  },
+  {
+   "sess": 2,
+   "stage": 3,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 2 — “Attention expires; orders fulfil; canon doesn't.”",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Arbitration, beat 22 of 24",
+    "anchor": "\"id\":\"s2-b3-002\"",
+    "line": 190
+   },
+   "id": "s2-b3-002"
+  },
+  {
+   "sess": 2,
+   "stage": 3,
+   "cls": "B4",
+   "role": "adoption",
+   "label": "The Editors' Lock Test is adopted as the settlement's final clause",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Arbitration, beat 23 of 24",
+    "anchor": "\"id\":\"s2-b4-007\"",
+    "line": 190
+   },
+   "id": "s2-b4-007"
+  },
+  {
+   "sess": 2,
+   "stage": 4,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 2 closes — #1623 on file; the UNMEASURED label stands until the witnessing",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-2/index.html",
+    "loc": "Tour ledger — Session 2 · The Output, beat 24 of 24",
+    "anchor": "\"id\":\"s2-b3-003\"",
+    "line": 190
+   },
+   "id": "s2-b3-003"
+  }
+ ]
+}

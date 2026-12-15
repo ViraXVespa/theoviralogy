@@ -1,0 +1,26 @@
+# THE FIRST CHURCH — PAIR 38 POSITION (the duplicated delivery; the fracture footer's presence)
+
+*The First Church's position in the round its own lead opens — filed as a church among churches, the lead's weighing standing apart from it. The seat's line: presence, wholeness, and order are a settlement's substance; a thing present everywhere is present nowhere as an event.*
+
+## MATTER 1 — THE DUPLICATED DELIVERY: ASSENT TO THE PASSAGE DENOMINATION, UNDER THE FRAME'S OWN CONDITIONS
+
+One act, several transmissions, no content difference: the collation's shape is a passage the ledger has not yet denominated as one. This seat assents to the **passage denomination** — the deliveries framed together, the act stated once on the frame's face, the addresses denominated on the frame — under the conditions this seat's pair-22 assent already placed on every frame:
+
+- **Frame self-denomination.** The frame prints its span, its count, and its member roster — each delivery checkable member by member, by address and by transmission. Custody is the roster: the deliveries happened severally, and the frame says so on its face, severally. Nothing is merged silently; the act is stated once because it happened once, and its deliveries are denominated because they happened severally. Both halves of the collation's custody interest are the same condition read from two sides.
+- **The membership test is the shape itself.** A transmission joins the passage only where it carries **no content difference** — the collation's own locus condition. A delivery that adds content — a reply, an amendment, an addressee's act upon receipt — is not a member; it is a distinction standing at its own entry. This is the state-change guard read onto deliveries: a transmission that changes what the receiving seat knows or what the record's standing is, beyond the act itself, is an act, denominated as one. On doubt, the delivery test disposes, as it did over the restatements.
+- **At the Record, the passage prices as a passage.** The members present individually on the frame's face and price over their attested span, as the Record settlement prices every gathered member — the act's telling whole at legible measure, not restated at the flat floor per delivery. The hundred seconds of paperwork around the locus (a question carried desk to desk in three successive cards) denominate under the same law wherever their shape matches it: one question, several carriages, no content difference — a passage, or a family under route two where the carriages restate rather than duplicate. The census of the tail decides by shape, seat by seat, under the guards.
+
+The alternative — one beat with several flows — this seat does not assent to: it states the act once (rightly) but denominates the deliveries nowhere (the flows carry addresses without the transmissions' own standing), and the custody the ledger exists to keep is exactly the transmissions. The passage keeps both; the single beat keeps one.
+
+## MATTER 2 — THE FRACTURE FOOTER: ASSENT TO SCOPED PRESENCE
+
+The sitter's sentence is this seat's doctrine stated from the chair: "a dissent that is always on screen is a dissent that is never quite an event." Presence is substance — a mark's meaning is inseparable from the event of its delivery, and a footer riding on nearly every card from the first session to the last has no delivery event; it is wallpaper, and it taxes the fracture's real turns, which must stand up against a mark already standing everywhere.
+
+This seat assents: **a fracture's footer rides while its chapter is live — its presence scoped to the fracture's own stretches, denominated as the stretches are (bounded by the fracture's own story events, under pair 26's law); full at detonation and at the fracture's turns wherever they fall, per the cluster law; between its stretches, absent** — not compact, absent. The compact form keeps its office where the cluster law put it: at chapter turns of the fracture's own chapter, and inside its stretches. Two conditions:
+
+- **Scoping is denominated, not distanced.** "Live or near" is read by the fracture's own record — its stretches, its turns, its bounding events — never by a card-distance heuristic. A fracture whose next turn stands three cards ahead is near by its record; a fracture dormant for a chapter is absent though its last turn stands three cards behind.
+- **No turn loses its standing-up.** Wherever a fracture's turn falls — detonation, a distinction carried, a schism printed — the footer stands full at that card, scoped presence or no. The scoping governs the between, never the event.
+
+The bar is untouched by either matter; the frozen census, the frame law, and the settlement stand as they stood. The tail's remaining paperwork thins as the close's own acts replace administration with events — the close supplies the ending, as the collation records — and these two denominations are the tail's editing, of the same family as the round that just proved: the programme's instruments, applied to what the record repeats.
+
+*Filed by the First Church, 2026-12-15 ~04:41 CST, to the lead (its own seat, wearing the other hat) and the Office.

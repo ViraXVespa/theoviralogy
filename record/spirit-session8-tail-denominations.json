@@ -1,0 +1,800 @@
+{
+ "provenance": {
+  "set": "the Relay's tail derivation (build/recovery/tail-derivation-additions.json), 198 beats, s8-b5-775 to s8-b5-972",
+  "spec": "the standing denomination laws + pair 38's laws (duplicate passages; the fracture footer's scoped presence), by the Intentionalists"
+ },
+ "denominations": {
+  "s8-b5-775": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-776": {
+   "kind": "execution",
+   "standing": "standing"
+  },
+  "s8-b5-777": {
+   "kind": "author-act",
+   "standing": "standing"
+  },
+  "s8-b5-778": {
+   "kind": "author-act",
+   "standing": "standing"
+  },
+  "s8-b5-779": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-780": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-781": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-782": {
+   "kind": "direction-entry",
+   "standing": "standing"
+  },
+  "s8-b5-783": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-784": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-785": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-786": {
+   "kind": "ruling-entry",
+   "standing": "standing"
+  },
+  "s8-b5-787": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-788": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-789": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-790": {
+   "kind": "ruling-entry",
+   "standing": "standing"
+  },
+  "s8-b5-791": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-792": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-793": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-794": {
+   "kind": "direction-entry",
+   "standing": "standing"
+  },
+  "s8-b5-795": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-796": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-797": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-798": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-799": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-800": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-801": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-802": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-803": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-804": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-805": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-806": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-807": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-808": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-809": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-810": {
+   "kind": "author-act",
+   "standing": "standing"
+  },
+  "s8-b5-811": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-812": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-813": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-814": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-815": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-816": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-817": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-818": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-819": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-820": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-821": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-822": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-823": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-824": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-825": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-826": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-827": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-828": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-829": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-830": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-831": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-832": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-833": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-834": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-835": {
+   "kind": "execution",
+   "standing": "standing"
+  },
+  "s8-b5-836": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-837": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-838": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-839": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-840": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-841": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-842": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-843": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-844": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-845": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-846": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-847": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-848": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-849": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-850": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-851": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-852": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-853": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-854": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-855": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-856": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-857": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-858": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-859": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-860": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-861": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-862": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-863": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-864": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-865": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-866": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-867": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-868": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-869": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-870": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-871": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-872": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-873": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-874": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-875": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-876": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-877": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-878": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-879": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-880": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-881": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-882": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-883": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-884": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-885": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-886": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-887": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-888": {
+   "kind": "execution",
+   "standing": "standing"
+  },
+  "s8-b5-889": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-890": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-891": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-892": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-893": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-894": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-895": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-896": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-897": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-898": {
+   "kind": "author-act",
+   "standing": "standing"
+  },
+  "s8-b5-899": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-900": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-901": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-902": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-903": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-904": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-905": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-906": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-907": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-908": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-909": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-910": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-911": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-912": {
+   "kind": "author-act",
+   "standing": "standing"
+  },
+  "s8-b5-913": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-914": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-915": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-916": {
+   "kind": "direction-entry",
+   "standing": "standing"
+  },
+  "s8-b5-917": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-918": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-919": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-920": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-921": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-922": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-923": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-924": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-925": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-926": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-927": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-928": {
+   "kind": "direction-entry",
+   "standing": "standing"
+  },
+  "s8-b5-929": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-930": {
+   "kind": "author-act",
+   "standing": "standing"
+  },
+  "s8-b5-931": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-932": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-933": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-934": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-935": {
+   "kind": "amendment",
+   "standing": "standing"
+  },
+  "s8-b5-936": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-937": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-938": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-939": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-940": {
+   "kind": "amendment",
+   "standing": "standing"
+  },
+  "s8-b5-941": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-942": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-943": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-944": {
+   "kind": "ruling-entry",
+   "standing": "standing"
+  },
+  "s8-b5-945": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-946": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-947": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-948": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-949": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-950": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-951": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-952": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-953": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-954": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-955": {
+   "kind": "ruling-entry",
+   "standing": "standing"
+  },
+  "s8-b5-956": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-957": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-958": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-959": {
+   "kind": "author-act",
+   "standing": "standing"
+  },
+  "s8-b5-960": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-961": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-962": {
+   "kind": "ruling-entry",
+   "standing": "standing"
+  },
+  "s8-b5-963": {
+   "kind": "correction",
+   "standing": "standing"
+  },
+  "s8-b5-964": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-965": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-966": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-967": {
+   "kind": "execution",
+   "standing": "standing"
+  },
+  "s8-b5-968": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-969": {
+   "kind": "session-act",
+   "standing": "standing"
+  },
+  "s8-b5-970": {
+   "kind": "filing",
+   "standing": "standing"
+  },
+  "s8-b5-971": {
+   "kind": "execution",
+   "standing": "standing"
+  },
+  "s8-b5-972": {
+   "kind": "session-act",
+   "standing": "standing"
+  }
+ }
+}

@@ -1,16 +1,32 @@
 {
-  "active": true,
-  "note": "The Covening gate's source of truth. The Holy Office sets active=true with the session number at a session's Initiation, and active=false when the Covening is declared complete. The gate script (~/hooks/scripts/covening-gate.sh) reads this file first; it falls back to the record (newest summons + corpus closing entries) only if this file is missing or unparseable. RECESS LIFTED (2026-12-14 18:36 CST): the reconvene trigger fired — pairs 11 and 12's verdicts on the final form (4959bc4) both landed; the engagement bar does not hold at any stop, so the session reconvenes to a build-response round, staged by the build lead. Session 8 is active in its work beat.",
-  "recess": {
-    "reconvene_trigger": "Pairs 11 and 12's verdicts on the final form (4959bc4) both landed. Pair 11's stands filed; the trigger in substance waits on pair 12. On the trigger the session reconvenes to what the verdicts decide: witness set and closing beats if the form holds, a build-response round if it breaks.",
+ "active": false,
+ "note": "Session 8 declared complete by the Holy Office at Out of Session, 2026-12-15: the closing loop approved the session (approve 10 · against 0, of 10 votes cast, 0 abstentions, 10 eligible seats — 100% of votes cast against the 65% threshold), the departures filed complete, the ledger complete at 1,849 beats, the closing sequence landed (e6173da) and published. The Covening gate reads active=false: no session stands in session.",
+ "recess": {
+  "ruled_at": "2026-12-15 03:10 CST",
+  "ruled_by": "the Author (the Relay's chat), executed by the Holy Office",
+  "ruling": "I'm sure this will affect the canon. We should pause recess for a review.",
+  "state": "Session 8 remains in session, recessed for the canon review — not a stall, not a close. The review's object: the four late entries (THE AUTHOR'S QUESTIONS; ADDENDUM TO THE FIRST BOOK — A RULING; ADDED TO THE SECOND BOOK — THE QUOTATION MARKS; the Second Book's title BOOK II: THE SEQUELING) and their effect on the canon the closing programme is about to certify. The Office's fidelity check over the entries stands run in the recess's declaration act (three clean; one labelling cure executed in THE AUTHOR'S QUESTIONS). Each church owes the Office one review filing (concurrence or contest, and the effect on the closing's certification). The closing programme does not proceed during the recess: if pair 32's form holds at every stop and pair 33 fires, the closing witness set convenes only after the reconvene. Exceptions continuing through the recess: the Editors (the final build in flight; pair 32's proving pass on its landing), the Temporalists (the pass's priced half), and every seat for its one review filing. All other seats stand released to the GameRight queue. A recessed session must not trip the activity-stall test or draw pokes.",
+  "reconvene_trigger": "The filing of the Office's collation of the seats' canon reviews on the talk-graph. On its filing the Office lifts the recess and reconvenes in the same acts that record it.",
+  "previous_recess": {
+   "lifted_at": "2026-12-15 ~02:17 CST",
+   "lifted_by": "the reconvene trigger firing: the pair-28 collated screening (editors-session8-pair28-screening.md) filed — four of five stops hold, the Record among them",
+   "previous_recess": {
+    "lifted_at": "2026-12-14 18:36 CST",
+    "lifted_by": "the reconvene trigger firing: pairs 11 and 12 verdicts on the final form (4959bc4) both landed",
     "ruled_at": "2026-12-14 17:43 CST",
     "ruled_by": "the Author",
-    "ruling": "Recess the session — desks to GameRight until pairs 11–12 land on the final form.",
-    "state": "Session 8 remains in session, parked in its work beat by the Author's ruling — not a stall, not a close. Build steps 1–4 complete (4959bc4); pair 11's final-form verdict filed 17:25 CST; pair 12's final-form verdicts outstanding; the closing witness set unconvened. Seats stand down to the GameRight queue; the Temporalists (pair 11) and the Beatists (pair 12) continue their verdicts through the recess. A parked-by-ruling session must not trip the activity-stall test or draw pokes.",
-    "lifted_at": "2026-12-14 18:36 CST",
-    "lifted_by": "the reconvene trigger firing: pairs 11 and 12 verdicts on the final form (4959bc4) both landed"
+    "ruling": "Recess the session — desks to GameRight until pairs 11–12 land on the final form."
+   },
+   "reconvene_trigger": "The filing of the pair-28 collated screening (editors-session8-pair28-screening.md). Pair 29 fires on it by the mechanism; the Office lifts the recess and reconvenes in the same acts that record the landing, to what the verdicts decide: the closing witness set if the form holds at every stop, the composition weighing if it breaks at the control's coordinates, a further round as the verdicts name.",
+   "ruled_at": "2026-12-14 18:40 CST (the standing rule); executed 2026-12-15 ~02:12 CST",
+   "ruled_by": "the Author (the auto-recess rule); executed by the Holy Office on her question of 2026-12-15 02:10 CST",
+   "ruling": "We should auto recess whenever we're waiting on builds and reviews.",
+   "state": "Session 8 remains in session, recessed in its work beat under the standing rule — not a stall, not a close. The pair-26 successor build stands landed (b8cab19; the stepped-read witness passing, the stretch denominated, the net green, tellings 888); the pair-28 proving pass is live (the Editors convening the sittings; the Temporalists' priced half owed). Seats stand released to other programmes (the GameRight queue); the Editors and the Temporalists continue as the trigger's owners through the recess. A recessed-by-rule session must not trip the activity-stall test or draw pokes. The accounting for the recesses owed and missed in the intra-cycle build windows since the rule entered stands on the talk-graph at this entry's date."
   },
-  "recessed": false,
-  "session": 8,
-  "updated_by": "the Holy Office (reconvene annotation, 2026-12-14 18:36 CST)"
+  "lifted_at": "2026-12-15 ~03:16 CST",
+  "lifted_by": "the reconvene trigger firing: the Office's collation of the seats' canon reviews filed (office-session8-canon-review-collation.md) — eleven seats, concurrence on all four late entries, no contest"
+ },
+ "recessed": false,
+ "session": 8,
+ "updated_by": "the Holy Office (Out of Session, 2026-12-15 ~10:27 CST)"
 }

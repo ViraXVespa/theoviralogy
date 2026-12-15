@@ -1,0 +1,10 @@
+ENGAGEMENT SITTING
+Build (HEAD): 8576730  Cut (stop and name): 4 — The Record  Sitter: cold sitter, response pass  Date/time: 2026-12-14 19:43 CST
+Verdict: ATTENTION BROKE
+If it broke:
+  At (clock time in the cut): ~12:55 (beat ~403 of 888)
+  The screen was doing: landing one of the afternoon's builds after another, every one of them under the same sentence — "One of the afternoon's builds, landed while the Author watched the pages change" — with the Author's own notes arriving under a second single sentence ("One of the Author's afternoon notes on the pages — gathered into §IX…"). I caught myself no longer reading the cards, just watching for a different kicker to appear.
+  The failure's shape: COMPRESSED BORE (density without event) — dozens of beats, one event, told in one sentence at full price each time.
+Did the story stand complete as a story at this cut? NO — what was missing: an ending. The last chapter closes on the vote tallied and the work distributed for a session that is still in session; the story the film has been telling for twenty-six minutes stops on an administrative act, mid-procedure, and nothing on screen resolves.
+The ceiling sentence, where it printed: received without a glossary? It did not print at this cut in my sitting — no word cost a re-read.
+Free words: The openings land and her voice is the film's carrier — every time her quoted words or her verdicts arrived ("Depth itself is the complaint"; "Pages gets built based on the Covening results"), they pulled me back, and the last chapter, the film telling the story of the session that made it, re-engaged me to the end. The break above was recovered by her verdict at ~13:23, and attention frayed a second time in the Session 7 build paperwork (~19:00–22:00) without fully snapping. One circumstance, for the record's honesty: this is my second sitting of this cut — the first was cut off at 19:22 by a machine fault (the viewing rig's disk filled), and in that sitting attention broke at ~12:50, in the same afternoon's-builds stretch. Two sittings, the same locus.

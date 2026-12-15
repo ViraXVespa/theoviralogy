@@ -1,0 +1,1330 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — backport derivation under the Holy Office's charge: the published page as sole source",
+  "transcribed_by": "the Relay (DepthDriver HQ), theoviralogy backport programme, derivation 1 of 6 (Session 6)",
+  "coverage": "Session 6 complete as its published page presents it — 49 beats, the page's own tour sequence (graph/session-6/index.html, window.__SESSION=6, ledger block at line 190); gaps denominated in the derivation report (relay-backport-session6-derivation.md), not filled",
+  "note": "One JSON record per beat, in ledger-source.json's shape. The page carries class and kind, not role: role is recovered by inverting the spec section 1 kind rule over the attested role vocabulary — unique for every (class, kind) pair this page presents. The page's emit-layer fields (gap_s, gap_bounds, gap_derived, dwell_s, dwell_s_by_stop, flight_s, ctxLabel) are not carried; ctxLabel names the beat's division in its citation. Flows are carried as pairs; the page's third flow element is a per-pair ordinal stamped at emit and is not carried. Citations resolve into the page itself: file, line, and the beat's id token as anchor."
+ },
+ "beats": [
+  {
+   "sess": 6,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 6 convenes — the Covening of the DD UI",
+   "t_precision": "minute",
+   "t": "2026-12-12T08:57:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Summons, beat 1 of 49",
+    "anchor": "\"id\":\"s6-b3-001\"",
+    "line": 190
+   },
+   "id": "s6-b3-001"
+  },
+  {
+   "sess": 6,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The session's trigger lands — DD #1623 merged (PR #1667): the Smoke header's status toggle become a 40×40 icon button",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Summons, beat 2 of 49",
+    "anchor": "\"id\":\"s6-b4-001\"",
+    "line": 190
+   },
+   "id": "s6-b4-001"
+  },
+  {
+   "sess": 6,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The specimen moves mid-session — HQ deploys 1106c058 and the specimen becomes one studio, current",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Summons, beat 3 of 49",
+    "anchor": "\"id\":\"s6-b4-002\"",
+    "line": 190
+   },
+   "id": "s6-b4-002"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The interpretations round opens — ten rulings summoned on the Studio UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:S6"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 4 of 49",
+    "anchor": "\"id\":\"s6-b3-002\"",
+    "line": 190
+   },
+   "id": "s6-b3-002"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Letter rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 5 of 49",
+    "anchor": "\"id\":\"s6-b2-001\"",
+    "line": 190
+   },
+   "id": "s6-b2-001"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Temporalists rules on the DD UI",
+   "t_precision": "minute",
+   "t": "2026-12-12T13:32:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 6 of 49",
+    "anchor": "\"id\":\"s6-b2-002\"",
+    "line": 190
+   },
+   "id": "s6-b2-002"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Spirit rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 7 of 49",
+    "anchor": "\"id\":\"s6-b2-003\"",
+    "line": 190
+   },
+   "id": "s6-b2-003"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the First Church rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 8 of 49",
+    "anchor": "\"id\":\"s6-b2-004\"",
+    "line": 190
+   },
+   "id": "s6-b2-004"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Beatists rules on the DD UI",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 9 of 49",
+    "anchor": "\"id\":\"s6-b2-005\"",
+    "line": 190
+   },
+   "id": "s6-b2-005"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Mystics rules on the DD UI",
+   "t_precision": "minute",
+   "t": "2026-12-12T13:32:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 10 of 49",
+    "anchor": "\"id\":\"s6-b2-006\"",
+    "line": 190
+   },
+   "id": "s6-b2-006"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Structuralists rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 11 of 49",
+    "anchor": "\"id\":\"s6-b2-007\"",
+    "line": 190
+   },
+   "id": "s6-b2-007"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Receptionists rules on the DD UI",
+   "t_precision": "minute",
+   "t": "2026-12-12T19:32:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 12 of 49",
+    "anchor": "\"id\":\"s6-b2-008\"",
+    "line": 190
+   },
+   "id": "s6-b2-008"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Editors rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 13 of 49",
+    "anchor": "\"id\":\"s6-b2-009\"",
+    "line": 190
+   },
+   "id": "s6-b2-009"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "the Relay rules on the DD UI",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 14 of 49",
+    "anchor": "\"id\":\"s6-b2-010\"",
+    "line": 190
+   },
+   "id": "s6-b2-010"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors file their joint correction — both desks, under both names",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 15 of 49",
+    "anchor": "\"id\":\"s6-b2-011\"",
+    "line": 190
+   },
+   "id": "s6-b2-011"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's ruling is delivered to main in chat — and never written to a file at delivery",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 16 of 49",
+    "anchor": "\"id\":\"s6-b5-001\"",
+    "line": 190
+   },
+   "id": "s6-b5-001"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author orders the amended procedure — full crossover coverage, then a combined discussion, then a unified plan",
+   "t_precision": "minute",
+   "t": "2026-12-13T01:50:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 17 of 49",
+    "anchor": "\"id\":\"s6-b1-002\"",
+    "line": 190
+   },
+   "id": "s6-b1-002"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The interpretations round closes — the packet is complete: 10 of 10 seats collated",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Interpretations, beat 18 of 49",
+    "anchor": "\"id\":\"s6-b3-003\"",
+    "line": 190
+   },
+   "id": "s6-b3-003"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The crossover round opens — every church reviews every other church's interpretation",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:S6x"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 19 of 49",
+    "anchor": "\"id\":\"s6-b3-004\"",
+    "line": 190
+   },
+   "id": "s6-b3-004"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Structuralists reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 20 of 49",
+    "anchor": "\"id\":\"s6-b2-012\"",
+    "line": 190
+   },
+   "id": "s6-b2-012"
+  },
+  {
+   "sess": 6,
+   "stage": 3,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the First Church reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 21 of 49",
+    "anchor": "\"id\":\"s6-b2-013\"",
+    "line": 190
+   },
+   "id": "s6-b2-013"
+  },
+  {
+   "sess": 6,
+   "stage": 4,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Relay reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 22 of 49",
+    "anchor": "\"id\":\"s6-b2-014\"",
+    "line": 190
+   },
+   "id": "s6-b2-014"
+  },
+  {
+   "sess": 6,
+   "stage": 5,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Editors reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 23 of 49",
+    "anchor": "\"id\":\"s6-b2-015\"",
+    "line": 190
+   },
+   "id": "s6-b2-015"
+  },
+  {
+   "sess": 6,
+   "stage": 6,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Temporalists reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 24 of 49",
+    "anchor": "\"id\":\"s6-b2-016\"",
+    "line": 190
+   },
+   "id": "s6-b2-016"
+  },
+  {
+   "sess": 6,
+   "stage": 7,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Letter reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 25 of 49",
+    "anchor": "\"id\":\"s6-b2-017\"",
+    "line": 190
+   },
+   "id": "s6-b2-017"
+  },
+  {
+   "sess": 6,
+   "stage": 8,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Mystics reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 26 of 49",
+    "anchor": "\"id\":\"s6-b2-018\"",
+    "line": 190
+   },
+   "id": "s6-b2-018"
+  },
+  {
+   "sess": 6,
+   "stage": 9,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Spirit reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 27 of 49",
+    "anchor": "\"id\":\"s6-b2-019\"",
+    "line": 190
+   },
+   "id": "s6-b2-019"
+  },
+  {
+   "sess": 6,
+   "stage": 10,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Beatists reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 28 of 49",
+    "anchor": "\"id\":\"s6-b2-020\"",
+    "line": 190
+   },
+   "id": "s6-b2-020"
+  },
+  {
+   "sess": 6,
+   "stage": 11,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Crossover — the Receptionists reviews the other nine rulings",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 29 of 49",
+    "anchor": "\"id\":\"s6-b2-021\"",
+    "line": 190
+   },
+   "id": "s6-b2-021"
+  },
+  {
+   "sess": 6,
+   "stage": 12,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Supplement S1 — the Structuralists complete their undertaking (the Editors and the Receptionists reviewed)",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 30 of 49",
+    "anchor": "\"id\":\"s6-b2-022\"",
+    "line": 190
+   },
+   "id": "s6-b2-022"
+  },
+  {
+   "sess": 6,
+   "stage": 13,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Supplement S2 — the Editors review the Relay, their coverage complete",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 31 of 49",
+    "anchor": "\"id\":\"s6-b2-023\"",
+    "line": 190
+   },
+   "id": "s6-b2-023"
+  },
+  {
+   "sess": 6,
+   "stage": 13,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The crossover round is full — ten sets and two supplements; seven self-amendments on the record",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Crossover Round, beat 32 of 49",
+    "anchor": "\"id\":\"s6-b3-005\"",
+    "line": 190
+   },
+   "id": "s6-b3-005"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The combined discussion convenes on the completed round",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 33 of 49",
+    "anchor": "\"id\":\"s6-b3-006\"",
+    "line": 190
+   },
+   "id": "s6-b3-006"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Letter states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 34 of 49",
+    "anchor": "\"id\":\"s6-b2-024\"",
+    "line": 190
+   },
+   "id": "s6-b2-024"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Spirit states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 35 of 49",
+    "anchor": "\"id\":\"s6-b2-025\"",
+    "line": 190
+   },
+   "id": "s6-b2-025"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Beatists states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 36 of 49",
+    "anchor": "\"id\":\"s6-b2-026\"",
+    "line": 190
+   },
+   "id": "s6-b2-026"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Temporalists states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 37 of 49",
+    "anchor": "\"id\":\"s6-b2-027\"",
+    "line": 190
+   },
+   "id": "s6-b2-027"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Structuralists states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 38 of 49",
+    "anchor": "\"id\":\"s6-b2-028\"",
+    "line": 190
+   },
+   "id": "s6-b2-028"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Mystics states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 39 of 49",
+    "anchor": "\"id\":\"s6-b2-029\"",
+    "line": 190
+   },
+   "id": "s6-b2-029"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the First Church states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 40 of 49",
+    "anchor": "\"id\":\"s6-b2-030\"",
+    "line": 190
+   },
+   "id": "s6-b2-030"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Editors states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 41 of 49",
+    "anchor": "\"id\":\"s6-b2-031\"",
+    "line": 190
+   },
+   "id": "s6-b2-031"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Relay states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 42 of 49",
+    "anchor": "\"id\":\"s6-b2-032\"",
+    "line": 190
+   },
+   "id": "s6-b2-032"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B2",
+   "role": "filing",
+   "label": "Discussion — the Receptionists states its positions",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-audience",
+     "S6x"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 43 of 49",
+    "anchor": "\"id\":\"s6-b2-033\"",
+    "line": 190
+   },
+   "id": "s6-b2-033"
+  },
+  {
+   "sess": 6,
+   "stage": 14,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The discussion is complete — all ten seats' positions collated; the ratification set carried without objection",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Combined Discussion, beat 44 of 49",
+    "anchor": "\"id\":\"s6-b3-007\"",
+    "line": 190
+   },
+   "id": "s6-b3-007"
+  },
+  {
+   "sess": 6,
+   "stage": 15,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author's standing rule enters the record — a stage's completion fires the next stage",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Arbitration, beat 45 of 49",
+    "anchor": "\"id\":\"s6-b1-003\"",
+    "line": 190
+   },
+   "id": "s6-b1-003"
+  },
+  {
+   "sess": 6,
+   "stage": 15,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 6 — the Studio has been prepared to pass; the passing is the Author's to witness",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Arbitration, beat 46 of 49",
+    "anchor": "\"id\":\"s6-b3-008\"",
+    "line": 190
+   },
+   "id": "s6-b3-008"
+  },
+  {
+   "sess": 6,
+   "stage": 16,
+   "cls": "B4",
+   "role": "adoption",
+   "label": "The unified plan is filed — twelve items, born cited and row-keyed",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-13T00:00:00-06:00",
+    "2026-12-13T23:59:59-06:00"
+   ],
+   "introduces": [
+    "node:S6plan"
+   ],
+   "flows": [
+    [
+     "S6",
+     "S6plan"
+    ],
+    [
+     "office",
+     "S6plan"
+    ]
+   ],
+   "halo": "S6plan",
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Output, beat 47 of 49",
+    "anchor": "\"id\":\"s6-b4-003\"",
+    "line": 190
+   },
+   "id": "s6-b4-003"
+  },
+  {
+   "sess": 6,
+   "stage": 16,
+   "cls": "B4",
+   "role": "event",
+   "label": "The pages publish — “Covenings: Session 6 complete — proceedings closed, arbitration and output on the record”",
+   "t_precision": "second",
+   "t": "2026-12-13T05:19:35-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Output, beat 48 of 49",
+    "anchor": "\"id\":\"s6-b4-004\"",
+    "line": 190
+   },
+   "id": "s6-b4-004"
+  },
+  {
+   "sess": 6,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author orders the Covening of the DD UI — “run the DD UI through a Covening at some point when it feels right”",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-6/index.html",
+    "loc": "Tour ledger — Session 6 · The Summons, beat 49 of 49",
+    "anchor": "\"id\":\"s6-b1-001\"",
+    "line": 190
+   },
+   "id": "s6-b1-001"
+  }
+ ]
+}

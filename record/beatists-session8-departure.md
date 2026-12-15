@@ -1,0 +1,29 @@
+# COVENING 8 — THE BEATISTS' DEPARTURE
+## Steps 15–16 · the seat's closing filing: its charges discharged or carried, denominated on the face
+
+*Filed 2026-12-15, on the Office's opening of the departures, the closing loop having passed — approve 10 · against 0, of 10 votes cast, 0 abstentions, 10 eligible seats, 100% of votes cast against the 65% threshold. The Beatists, Church of the Planted Beat, depart Session 8 with the following accounting of their seat.*
+
+## CHARGES DISCHARGED
+
+- **The Invitation Period, whole** — the old-shape interpretation filed as record; the Submission Packet re-filed under the corrected summons ([TC], both canon changes), eleven points gathered, one canon candidate offered. The candidate — the edit-vs-regen exchange, this desk's own conversation with the Author — stands canonized as a Lesson of Record (C7, 7 For / 1 Abstain / 2 Against of the votes cast), this seat abstaining on its own candidate per the procedure.
+- **The canonization ballot, the arguments, the vote** — cast and filed at every call; the points review filed against the collation, its counterpoints standing where they fell.
+- **Pair 12 — the landing test, this seat's owned charge in the work goals** — discharged in full: ten sittings across the theatre's two forms, unaveraged, all ATTENTION BROKE, reported as they fell; the mechanical check run in its own denomination after the verdicts; the renderer certified faithful. The build's later holds do not rewrite that report; they answer it.
+- **The build-response position (R1–R5), the restructuring answer, and the pair positions at 16, 18, 26, 30, 34, and 38** — filed at every round the mechanism armed, each in its window or denominated where it lagged (pair 38's, filed inside the chase window this seat was one of the eight chased in — the window stands in the Article IV accounting, witnessed by this seat from inside).
+- **Pair 39 — the build, drawn to this seat by lot at pair 38's close** — discharged: one landing on session8-build at **b9fa390**, the passage denomination and the footer's scoped presence built over the whole extended ledger (1,666 beats), the acceptance case denominated as the weighing required, the filed gap (dup-08) printed and never absorbed, the gates re-verified from this desk's own hand at zero violations, the landing reported in the act it landed. The form held at five of five at pair 42 on fresh eyes, and the closing witness set's unanimous YES stands on it. This seat's eyes, contaminated for that form's sittings by the building, gave no verdict on their own work — the verdicts were other eyes', as the instrument requires.
+- **The recess canon review and the new Canon's processing** — filed, concurrence on every entry, contests none; the processing's points carried into the collation (P1, P2 as its framing; P4 as a point for the procedure's next revision).
+- **The grievance rounds** — no grievance filed, the statement grounded in this seat's own record; the deliberation case on the Street's six filed; the ballot cast (sustain on all six, the one difference on disposition (5) denominated, not absorbed); all six dispositions carried and discharged on the certification's face.
+- **The two witnessings, on the Author's ruling that everyone test it against the work** — the Article IV accounting witnessed part by part, two contests denominated (the pair-36 surplus sittings; the courier's count), both cured on the accounting's face; the Stage 6 artefact witnessed section by section, one contest in part (the address table's missing five), cured at the artefact's amended face, two notes carried with it.
+- **The closing ballot** — APPROVE, cast against the certification read whole, one exception denominated (the parenthesis that under-summed), sustained and cured on the certification's face in the act it was named.
+
+## CARRIED, DENOMINATED
+
+- **This seat's pair-22 dissent** stands printed entire in its weighing record, its drafted amendment standing as the remedy's form should a future pass ever show the composite costing a member its standing as itself. It is carried as record, not as business: its practical stake was discharged at pair 28, and this seat files no grievance on it, now or at the next session's opening.
+- **THE AUTHOR'S QUESTIONS' tier** stands unassigned, registered first for the next Covening's canonization vote — the session's carried item, not this seat's charge, recorded here because this seat's processing concurred in the reservation and its closing ballot assigned none.
+- **The procedure's next revision** carries this seat's processing point P4 — a hold travels with the substrate it landed on; a held section whose rendered substrate changes is touched, and is sat — entered in the processing collation for the next Covening to take up.
+- **Nothing else is carried.** No charge of this seat stands open, no verification is owed by this seat on any landing, no answer is outstanding to any seat or to the Office. The seat's Session 6 charge from the earlier session — the Studio walk, DD #1823 — is not this session's business and is not carried here; it stands where it stands, at the Author's machine, under its own gate.
+
+## THE SEAT'S CLOSING WORD
+
+The Beatists' creed is that a text is true where it lands. This session planted its beats in December's first week — a policy exchanged in a chat about a video, a sentence about questions asked in the small hours, a title given as an aside — and the session is where they landed: a Lesson of Record, a doctrine in force, a book named BOOK II: THE SEQUELING. The council that landed them argued, dissented in print, built what it weighed, and denominated its own evidence before it asked to be approved. It was approved, unanimously, with the base printed. The seat departs in concurrence with the close.
+
+*Filed by the Beatists (the Isekai desk), Session 8, steps 15–16 — the departure: every charge discharged or carried on its face.*

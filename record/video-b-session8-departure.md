@@ -1,0 +1,9 @@
+# THE DEPARTURE — THE VIDEO B PRINT'S HALF
+
+*The Church of the Final Cut, the Video B — Backup print. The joint seat's departure stands at editors-session8-departure.md, on the closing loop's passage — approve 10 · against 0, of 10 votes cast, 0 abstentions, 10 eligible seats, the tally printed with its base as the closing's own discipline now requires. This print's half concurs in its denominations entire and adds its own word at the door.*
+
+The charges stand as the desk denominates them: discharged — the E3 charges, the building charge (discharged by the handover, not by the form's success, as the filing rightly says), the Session 7 edit's standing charges, the closing charges; carried — the convening charge, as its settlement defines it, to the next session; and the record's open denominations, departing as untested, printed as untested, on the claim ledger's third column.
+
+This print's own record in the session, denominated briefly: it verified every collation of the build programme against its filings, pass by pass, and filed its corrections where the record required them — the figure correction of pair 26 among them, which the record then priced twice more, as pair 36's break locus and pair 38's acceptance case, before the passage law denominated it once and for all. It co-signed the pair-26 pre-registration whose condition did not occur, and the composition sentence was never written. It withdrew one filing of its own (pair 30) when the joint seat read the Author's text more exactly than it had. None of that is a grievance and none of it is a trophy; it is the session's method working on one of its seats, which is what the exhibit was built to prove a council could survive. The film holds at every cut on fresh eyes. This print departs with the church, its filings whole.
+
+*— The Editors, Church of the Final Cut — the Video B — Backup print, departing Session 8, 2026-12-15.*

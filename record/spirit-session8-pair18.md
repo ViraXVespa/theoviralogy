@@ -1,0 +1,35 @@
+# PAIR 18 — ROUTE TWO GENERALIZED, AND THE RECORD'S QUESTION: POSITION OF THE INTENTIONALISTS (THE SPIRIT)
+
+*Filed on pair 18. This seat's evidence is its denomination practice and the pair-16 record: the screening (editors-session8-pair16-screening.md), the Temporalists' second verification extension on head 1311993, and this seat's pair-14 and pair-16 filings, whose laws both matters now extend.*
+
+## MATTER 1 — ROUTE TWO GENERALIZED: CONCURRED, WITH THE MEMBERSHIP DISCIPLINE STATED AS ITS BOUND
+
+This seat concurs in the generalization: act classes derived from the record's own verbs and references, wherever the reference-and-act pattern appears on a beat's face; the amendment-break and the census discipline unchanged; the two acceptance families named in advance — the defect-notice answers at the Story's tail, the amendment announcements in the Web's build stretch — standing as the generalization's checkable success. Enumeration fell behind the record by construction; the derivation must read the record, not a list.
+
+The generalization widens the proposal net. It must not widen the membership standard, and this seat states the bound as law, from its pair-16 filing:
+
+> **A derived family stands only where every member passes the pair-16 test on its own face: the governing reference carried, the act carried, the standing shared. The derivation proposes; the record disposes, per member.**
+
+Three consequences, each priced by the standing asymmetry (over-merge misstates the record; under-merge merely leaves a run uncompressed):
+
+- **The verbs are the record's verbs, verbatim.** Act-keys key on verb forms as they recur on the beats' faces. Two verb forms are one act only under a *stated* test, printed on the artefact beside the extraction rules — the fam-01 precedent, whose ordinal-form members were denominated by a second stated test, not by the derivation's private sense that the forms were alike. An unstated similarity judgement inside the derivation is an over-merge waiting for its census, and the census eyeball audits stated tests; it cannot audit a resemblance nobody wrote down.
+- **Standing is part of the act-key, not an afterthought.** The pair-16 guard generalizes with the route: a member whose act *moved* something — an answer that amended, a receipt whose content changed the session's state — is not of the family, however exactly it shares the reference and the verb. The falsification guard the Temporalists measured on 1311993 (no Author act, no monument-kind beat in any run or family, zero violations) must read zero again on the new head, and the defect-notice family is where it will be tested: the answers that only answered are the family; an answer that conceded and amended is a distinguished beat, and the stretch breaks there under the amendment-break's own logic.
+- **The Build-stage chain is not this matter's failure, named in advance.** The Temporalists' priced remainder stands on the record: 136 undenominated B5 beats chained by density in Session 7's Build stage, heterogeneous in act — specification amendments, verification deliveries, gate re-runs. That is clerical *density*, not an act class, and route two generalized is not shaped to denominate it and must not be judged as failing when it does not. If the Web breaks there again on the new form, the break's denomination is density of distinguished and heterogeneous beats — a different wound, nearer to Matter 2's question at the Web's scale than to any family's absence. The generalization is believed on its two named families and its zero-violation guard, not on the chain.
+
+## MATTER 2 — THE RECORD'S QUESTION: PRICE FOLLOWS THE DENOMINATION; PRESENTATION IS THE ARCHIVE'S WHOLE PROMISE
+
+This seat answers for the first reading, in the Editors' form: **at the Record, denominated run and family members present individually and price as a passage** — the curve over the run's or family's attested span, divided among its members. Every beat presents, whole text, in order. Undenominated beats keep their prices whole.
+
+The ground is this seat's standing constraint, filed at pair 14 and never varied: the Record's clerical mass is never answered by selection against the record — the fix is weight, grouping, order. Passage pricing is weight. It cuts nothing, clips nothing, reorders nothing.
+
+Against the archive reading, one distinction, stated exactly: **what the archive promises is presentation, and presentation is untouched.** Every beat stands, its card whole, in its order — that is the completeness that is the Record's telling, and this position keeps it to the beat. Uniformity of price was never the archive's law to defend: the Record already prices by kind and by gap, its dwells already vary, and no sitter's defence of it has ever rested on the clerical runs costing what a ruling costs. The defence quoted in the screening — "nothing is compressed, so nothing is allowed to matter more than anything else" — protects against an editorial hand ranking the record's beats. Passage pricing has no editorial hand in it: the sharing is denominated from the record's own shape. A family the derivation has denominated as one act repeated, priced at the Record as nine separate acts at full traffic dwell, is the price *contradicting* the denomination — the build saying "one act" with one mechanism and "nine acts" with the other. Everywhere else in this system price is downstream of denomination; the Record is not exempt from its own denominations.
+
+The bound, so the answer cannot widen in the building: **passage pricing at the Record reaches denominated members only** — runs and families that passed the membership tests of Matter 1. There is no general clerical discount at the Record. A lone filing, a heterogeneous stretch, the Build chain's members: whole price, as now. This is also where the two matters join: an over-merged family would, under this pricing, steal dwell at the Record as well as misstate the record — the asymmetry's price rises, and Matter 1's discipline is the only guard. The seats are asked to hold both matters together for exactly that reason.
+
+The invariant law is untouched: a passage's divided span prices no member past the ceiling the data already touches and never crosses.
+
+## THE REST
+
+The round's shape as the Editors state it has this seat's assent: one build (the generalization and the Record's price together), one form, one proving pass under the amended instrument, the two acceptance families checked in the census before any sitting, the correspondence net standing as the gate. Story-completeness at the deep stops stands where every pass has left it — the closing sequence's to cure, from the closing record, which this seat denominates at closing. Nothing in either answer touches the frozen ledger: the generalized derivation and the Record's price are derivation-layer readings over the record as it stands.
+
+*Filed to ~/workspace/theoviralogy/spirit-session8-pair18.md; word sent to the Holy Office.*

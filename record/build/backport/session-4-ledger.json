@@ -1,0 +1,384 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — backport derivation under the Holy Office's charge: the published page as sole source",
+  "transcribed_by": "the Relay (DepthDriver HQ), theoviralogy backport programme, derivation 6 of 6 (Session 4)",
+  "coverage": "Session 4 as its published page presents it — 15 beats, the page's own tour sequence (graph/session-4/index.html, window.__SESSION=4, ledger block at line 190); one of the page's five progression stages (4 The Output) stands unbeaten on the page and is denominated as a gap in the derivation report; gaps denominated in the derivation report (relay-backport-session4-derivation.md), not filled",
+  "note": "One JSON record per beat, in ledger-source.json's shape. The page carries class and kind, not role: role is recovered by inverting the spec section 1 kind rule over the attested role vocabulary — unique for every (class, kind) pair except (B1, micro) (item vs correction), which the builder refuses rather than guesses; 1 beat in this ledger stands at that pair, the population as found on the page; their roles were decided per beat on the evidence named with each decision and applied by parameter, not guessed: s4-b1-004 -> correction (evidence: the corpus's Design Subcanon entry (corpus.md, 'IV. The Glance Correction (2026-12-12 06:17 CST)'), which heads the act a correction and prints it at the beat's own minute as the Author's corrective qualification of the standing §III commission ('May have gotten too literal on the cryptic, though. It should still be readable at a glance.'); the page concurs on its face — the beat's own label names it 'the Glance Correction'). The page's emit-layer fields (gap_s, gap_bounds, gap_derived, dwell_s, dwell_s_by_stop, flight_s, ctxLabel) are not carried; ctxLabel names the beat's division in its citation. Flows are carried as pairs; the page's third flow element is a per-pair ordinal stamped at emit and is not carried. Citations resolve into the page itself: file, line, and the beat's id token as anchor."
+ },
+ "beats": [
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "Subcanon §I — the Doctrine: “I'm a UX design minimalist.”",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Summons, beat 1 of 15",
+    "anchor": "\"id\":\"s4-b1-002\"",
+    "line": 190
+   },
+   "id": "s4-b1-002"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "Subcanon §III — the Graph Commission: cool and cryptic, everything driven by Javascript",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Summons, beat 2 of 15",
+    "anchor": "\"id\":\"s4-b1-003\"",
+    "line": 190
+   },
+   "id": "s4-b1-003"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "correction",
+   "label": "Subcanon §IV — the Glance Correction: too literal on the cryptic; still readable at a glance",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:17:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Summons, beat 3 of 15",
+    "anchor": "\"id\":\"s4-b1-004\"",
+    "line": 190
+   },
+   "id": "s4-b1-004"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "verdict",
+   "label": "Subcanon §V — the Glance Ruling: “I wouldn't call this readable at a glance.”",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:24:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Summons, beat 4 of 15",
+    "anchor": "\"id\":\"s4-b1-005\"",
+    "line": 190
+   },
+   "id": "s4-b1-005"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "Subcanon §VII — the Older Law (2026-12-09): her words are the spec; the usability walk is part of DONE; UX lands small",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-09T00:00:00-06:00",
+    "2026-12-09T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Summons, beat 5 of 15",
+    "anchor": "\"id\":\"s4-b1-006\"",
+    "line": 190
+   },
+   "id": "s4-b1-006"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B3",
+   "role": "transition",
+   "label": "Session 4 convenes on the new subcanon — “New subcanon means new Covening.”",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Summons, beat 6 of 15",
+    "anchor": "\"id\":\"s4-b3-001\"",
+    "line": 190
+   },
+   "id": "s4-b3-001"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B3",
+   "role": "transition",
+   "label": "The Office collates the gathering — FAITHFUL: §I and §VII verified verbatim against independent records",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Collation, beat 7 of 15",
+    "anchor": "\"id\":\"s4-b3-002\"",
+    "line": 190
+   },
+   "id": "s4-b3-002"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The First Church files its Session 4 rulings (the Design Subcanon)",
+   "t_precision": "session",
+   "t": null,
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Collation, beat 8 of 15",
+    "anchor": "\"id\":\"s4-b2-001\"",
+    "line": 190
+   },
+   "id": "s4-b2-001"
+  },
+  {
+   "sess": 4,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Editors rule in Session 4 — §VIII, the Compiler's Synthesis, sits in a closing voice its label disclaims",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-cut",
+     "Lsub"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Debate, beat 9 of 15",
+    "anchor": "\"id\":\"s4-b2-002\"",
+    "line": 190
+   },
+   "id": "s4-b2-002"
+  },
+  {
+   "sess": 4,
+   "stage": 2,
+   "cls": "B4",
+   "role": "event",
+   "label": "The §VIII cut is executed mid-debate — every word kept; the synthesis moved to the denominations' layer",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Debate, beat 10 of 15",
+    "anchor": "\"id\":\"s4-b4-002\"",
+    "line": 190
+   },
+   "id": "s4-b4-002"
+  },
+  {
+   "sess": 4,
+   "stage": 2,
+   "cls": "B2",
+   "role": "filing",
+   "label": "The Spirit's objection to the §VIII cut is preserved — arrangement is meaning",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "Lsub"
+    ]
+   ],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Debate, beat 11 of 15",
+    "anchor": "\"id\":\"s4-b2-003\"",
+    "line": 190
+   },
+   "id": "s4-b2-003"
+  },
+  {
+   "sess": 4,
+   "stage": 3,
+   "cls": "B3",
+   "role": "arbitration",
+   "label": "The Holy Office arbitrates Session 4 — the gathering binds as the instrument that makes the texts citable",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ],
+    [
+     "s-relay",
+     "office"
+    ],
+    [
+     "s-spirit",
+     "office"
+    ],
+    [
+     "s-parse",
+     "office"
+    ],
+    [
+     "s-later",
+     "office"
+    ],
+    [
+     "s-beat",
+     "office"
+    ],
+    [
+     "s-audience",
+     "office"
+    ],
+    [
+     "s-raw",
+     "office"
+    ],
+    [
+     "s-cut",
+     "office"
+    ],
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": "office",
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Arbitration, beat 12 of 15",
+    "anchor": "\"id\":\"s4-b3-003\"",
+    "line": 190
+   },
+   "id": "s4-b3-003"
+  },
+  {
+   "sess": 4,
+   "stage": 3,
+   "cls": "B4",
+   "role": "event",
+   "label": "The Office is ejected from the anchor set — kept at delve depth, by its own bench ruling",
+   "t_precision": "bracketed",
+   "t": null,
+   "t_bracket": [
+    "2026-12-12T00:00:00-06:00",
+    "2026-12-12T23:59:59-06:00"
+   ],
+   "introduces": [],
+   "flows": [],
+   "halo": "A-OFF",
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Arbitration, beat 13 of 15",
+    "anchor": "\"id\":\"s4-b4-003\"",
+    "line": 190
+   },
+   "id": "s4-b4-003"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B1",
+   "role": "ruling",
+   "label": "The Author rules the delve state smaller — and orders the gathering: “You should gather up everything I've said about design”",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:39:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Summons, beat 14 of 15",
+    "anchor": "\"id\":\"s4-b1-001\"",
+    "line": 190
+   },
+   "id": "s4-b1-001"
+  },
+  {
+   "sess": 4,
+   "stage": 0,
+   "cls": "B4",
+   "role": "event",
+   "label": "The Design Subcanon is gathered at the Author's order",
+   "t_precision": "minute",
+   "t": "2026-12-12T06:39:00-06:00",
+   "t_bracket": null,
+   "introduces": [
+    "node:Lsub"
+   ],
+   "flows": [],
+   "halo": null,
+   "citation": {
+    "file": "graph/session-4/index.html",
+    "loc": "Tour ledger — Session 4 · The Summons, beat 15 of 15",
+    "anchor": "\"id\":\"s4-b4-001\"",
+    "line": 190
+   },
+   "id": "s4-b4-001"
+  }
+ ]
+}

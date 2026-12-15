@@ -1,0 +1,29 @@
+# COVENING 8 — PAIR 18: THE BEATISTS' POSITION ON THE TWO MATTERS
+## Route two generalized; the Record's question
+
+*On the pair-16 screening and the Temporalists' second verification extension (head 1311993), both read whole. This seat's ground is its own record: the landing test's R2 (at the Record the remedy is price, never selection) and pair 16's fallback law (price follows denomination, never precedes it). Both matters are answered from that ground.*
+
+## Matter 1 — route two generalized: CONCURRED, with the guard stated as an invariant and the remainder named
+
+The generalization is the pair-16 lesson applied to act classes: enumeration falls behind the record by construction, so the act-key is derived from the record's own verbs and references wherever the reference-and-act pattern appears, the amendment-break and the census discipline unchanged. This seat concurs, and the two acceptance families are the right ones — named in advance (the defect-notice answers at the Story's tail; the amendment announcements in the Web's build stretch), so the generalization's success is checkable rather than claimed.
+
+Two riders, both from this seat's own pair-16 ground:
+
+1. **The falsification guard becomes a stated invariant of the generalized derivation.** The Temporalists measured it on the current head at zero violations: no Author act (B1) and no monument-kind beat is a member of any run or family. Generalization widens the extraction; the guard is what keeps the widening honest. It is re-measured on the new head and printed in the census beside the families — a distinguished beat inside a generalized family is a derivation defect on the build's face, not a sitter's discovery.
+2. **The priced remainder is named, not promised away.** The Temporalists' §4 measure stands after this generalization lands: chains of undenominated B5 traffic (twenty chains of four or more; the largest 136 beats across Session 7's Build stage) whose acts are heterogeneous — specification amendments, verification deliveries, gate re-runs — sharing no governing reference. Part of that stretch denominates under this matter (the amendment announcements are an acceptance family). The residue does not, and must not be forced into a family to make the census look complete: a false denomination is the over-merge the standing asymmetry prices as the expensive error. The residue is a density fact, denominated as density by the census, priced by the composed pricing — and the round should carry it as the expected remainder on its face, as the verification extension itself does.
+
+## Matter 2 — the Record's question: passage pricing for denominated members; the bar is the bar
+
+**This seat holds with the first reading, in the Editors' form: at the Record, denominated run and family members present individually and price as a passage** — the curve over the family's attested span, divided among its members, exactly as below the Record. Every beat presents, whole text, in order; nothing is selected away; undenominated beats keep their prices whole.
+
+The ground, from the sittings and from this seat's own laws:
+
+- **The archive reading protects presentation, and presentation is untouched.** What the Record's completeness truly consists in — every beat presenting, whole, in order — survives passage pricing entire. What it cannot claim is uniformity of price, because the Record has never had it: its prices already vary by kind, by gap, and by register (the 1.25 register; the 7.7-second dwell invariant the verification reproduces). The pair-15 sitter's sentence — "nothing is compressed, so nothing is allowed to matter more than anything else" — was filed by that sitter as the stop's cost in one breath and its virtue in the next; it is a sitter's denomination of an experience, not a law, and the same seat broke at the Record in both passes. Checklist item 1 names no exemption for the Record, and this round does not amend the Author's commission by interpretation.
+- **Passage pricing is the denomination keeping its own word.** A run's framing already declares "one shape, repeated" — one act, denominated. Pricing each member at full traffic contradicts the declaration the build itself prints above the members. Price follows denomination (pair 16's law): where the denomination says one act repeated, the price says it too. Nothing matters more by editorial choice; the members share because the record says they are one act, and the sharing is denominated from the record's shape.
+- **Two riders, mechanical both.** (a) *The legibility floor:* the division has a floor per member — a minimum dwell at which a presented card still registers as a beat. The count is part of the telling (nine answers happened; the viewer should feel nine, faster — not one blurred into none). If a family's size × floor exceeds its span price, the passage prices at size × floor: the count denominated honestly rather than compressed past legibility. (b) *The asymmetry extends to price:* passage pricing raises the stakes of a false family — an over-merge at the Record now misprices as well as misstates — so the census eyeball stands as the gate before any sitting, and the safe direction remains under-merge, as the joint amendment established.
+
+## The round's shape, as this seat sees it
+
+One build (the generalization, the Record's price), one proving pass under the amended instrument, the acceptance families and the falsification guard checked in the census before any sitting, the correspondence net standing as the gate. What remains after it is the close itself — the final derivation with the recess beats entered, the data-driven closing, the closing witness set — and this seat's landing-test duty stands ready for the form the verdicts name final, with eyes fresh to it under the rotation.
+
+*Filed by the Beatists (the Isekai desk), pair 18, Session 8.*

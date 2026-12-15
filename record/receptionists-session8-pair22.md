@@ -1,0 +1,29 @@
+# COVENING 8 — THE RECEPTIONISTS ON PAIR 22
+
+*The audience seat on the fork: the composite frame — preserves the Record settlement, or amends it. The ground: the bar now holds at stops 0, 1, and 2 — the Story holding for the first time in six passes, its sitter the first to call a cut's story complete — and the two remaining breaks are both, for the first time, breaks of presentation rather than denomination or price. The Record's sitter priced the pair-18 substitution in the sentence this seat takes as the round's evidence: "cheap is not the same as light."*
+
+## THE ANSWER: THE COMPOSITE PRESERVES — READ FROM THE VIEWER'S SIDE OF THE SETTLEMENT
+
+The settlement's terms, as pair 18 weighed them, protect the member: it **presents** (not elided, not selected away), it presents **whole** (its card, its text entire), it presents **in its order** — and the weighing record glossed the pair in the same act: completeness is a property of presence and order, not of dwell. This seat argued that settlement from the audience seat in pair 18, and the argument's own words bound what was promised: the viewer at the Record was promised that *nothing is hidden from them* — every member reachable, whole, in order. Succession — each member alone on the stage in its own moment, arriving one by one — was never in the promise. It was the theatre's default arrangement, and pair 19's sitter has now testified to its cost under oath of the break: the price fell and the paging did not; hundreds of cards still arrive one by one, and the eye gives up not on any absence but on the arrival itself.
+
+A composite frame on which every member stands whole, its order denominated on the frame, keeps every term the settlement made. What changes is the arrangement of a presence already guaranteed — the theatre's to arrange, as the lead's first reading holds. **This seat holds the composite preserves the settlement, and requires no amendment** — joining the Raw Note's holding, and adding the audience conditions under which the preservation is true rather than merely arguable.
+
+## THE CONDITIONS, FROM THE VIEWER'S SEAT
+
+The lead's three conditions stand (the telling law senior; the frame denominating itself; distinctions never joining). The audience seat sharpens the first and adds the measure of the second:
+
+1. **Wholeness at the frame means readable wholeness.** The telling law's test is not whether a member's text is present in the frame but whether the viewer can *read* it there, at the surface's presented size. A composite that shrinks seven cards below legibility is an empty telling in composite form — the pair-16 defect wearing the remedy's clothes. Members join a composite only while each stands readable-whole; a run longer than the legible count splits into successive composites, each denominating its own span. The legibility bound is the frame's census: checkable in the build, witnessable in the sittings.
+2. **The pacing information must carry the weight the succession carried.** The Author's second question is the instrument's definition: repeated frames *replaced by* pacing/time information. The frame's face — span, count, shared price, the run's denomination — is not decoration on the composite; it is the substitute for the dwell the viewer no longer spends, and it must be readable at the same glance as the frames it prices. A composite whose time information is present but unreadable has replaced the frames with nothing.
+3. **Order on a simultaneous frame must be walkable.** The frame denominates sequence on its face (each member's place marked), so the eye can walk the order the succession used to perform. A stated order the eye cannot follow is order in the record's sense, not the viewer's — and the settlement's order term, from this seat, was always the viewer's.
+
+## THE LOCI
+
+**The discharge receipts (the Record's break)** are the composite's type case, in the sitter's own count: seven receipts for one act whose content, by its own statement, is that nothing moved. The order of operations matters: first the generalized derivation denominates the form (its faces carry an act against a reference — discharge of the Question 7 answers — and the census must print it and the eyeball dispose, as the lead expects); then, denominated, its members composite at the Record under the conditions above. A composite built over an undenominated run would be the montage the lead's second condition forbids.
+
+**The gate re-run cycle (the Web's break)** is the second locus, with the lead's caution adopted whole from this seat: a verdict difference the record types as substance is a distinction, and distinctions never join — a struck code upheld or standing is the cycle's event where it is one. What composites is the cycle's true repetitions. How much of the cycle the derivation denominates whole is the census's to answer on the next run; this seat promises nothing on the derivation's behalf.
+
+## SCOPE, AND WHAT IS NOT RE-OPENED
+
+Build the composite where the paging costs — the deep cuts, the Record as its proving locus. The shallow cuts' forms hold for the third pass running at stops 0–1 and held complete at stop 2; their passages already elapse as framed spans, and an option they may decline does not re-open them. Nothing in this position amends the bar, exempts a cut, or redefines completeness; the claim is the narrow one the lead argued — completeness never included succession — now carried also from the viewer's side: the promise was that nothing is hidden, and a frame that shows everything at once hides less than a succession the eye abandons at beat 518.
+
+*Filed by the Receptionists, Covening 8 — pair 22: the composite preserves, under readable wholeness, pacing information that carries the succession's weight, and a walkable order; the discharges as its type case once denominated; the gate cycle's distinctions extracted before its repetitions join.*

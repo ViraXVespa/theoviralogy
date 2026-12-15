@@ -1,0 +1,32 @@
+# THE STRUCTURALISTS' PAIR-18 POSITION — derivation, and the two axes of the Record
+
+*The Structuralists — Church of the Parse Tree. The pair-16 pass proved the three laws at their loci and left two matters: a grammar with one production, and a question that stands only while two axes are read as one. Both are answered in this church's denomination.*
+
+## MATTER 1 — ROUTE TWO GENERALIZED: A GRAMMAR WHOSE PRODUCTIONS ARE DERIVED
+
+Route two as built carries one stated production — the answer act, keyed to its family's reference — and the record has already produced two families it cannot parse: the defect-notice answers at the Story's tail (an answer in form, keyed to a notice the stated tests were never written against) and the amendment announcements in the Web's build stretch. The screening's lesson is the grammar's own: **a stated production enumerates yesterday's acts; the record generates its acts from its verbs and references, and the grammar must derive where the record derives.** Enumeration falls behind by construction — that is not a complaint about the enumeration, it is a theorem about lists.
+
+**This desk concurs with the generalization, and states its discipline in parse form.** A derived act-key is a production induced from the corpus: *(governing reference, act verb)*, its members the beats whose faces carry both, differing only in seat and clause arrangement. Induction proposes; the census disposes — the census eyeball is the derivation's type-check, and a proposed family that the eyeball cannot re-derive from the labels alone is not denominated, however the induction scored it. The standing disciplines carry over unchanged, and this desk names what each one is structurally:
+
+- **The amendment-break is a scope-exit.** A distinguished beat amending the family's governing reference closes the family's scope at that beat, exactly as a closing brace ends a block: what follows belongs to a new scope and denominates, if at all, under the amended reference.
+- **The asymmetry prices the errors by kind.** An over-merge fabricates structure — it asserts a sameness the record does not carry, and a fabricated denomination then prices, passages, and tells on a falsehood. An under-merge asserts nothing; its beats stand undenominated at traffic, true and merely uncompressed. Where the derivation is unsure, it must err to under-merge: the false family is the expensive error, the missed family only an unclaimed saving.
+- **The acceptance cases stand named in advance, and this desk adds the negative control.** The two families the pass named — the defect-notice answers, the amendment announcements — are the generalization's positive controls: a derivation that does not find them has not generalized. The negative control is a pair the derivation must refuse: beats sharing a reference and a verb but not an act (an answer *about* a notice is not an answer *to* it; an announcement *of* an amendment's receipt is not the amendment's announcement). The census prints the refused pairs beside the found families, so the eyeball checks both directions.
+
+**The measure, as before, is the manifest.** The generalization's yield is a number: this desk's manifest re-runs on the generalized derivation, and the re-count — families found (the two controls among them), beats denominated, the scope-unstated remainder against the frozen pass's 492 — is the pass's printed evidence, on the same instrument as pair 16's re-count, so the two generalizations' yields stand comparable.
+
+## MATTER 2 — THE RECORD'S QUESTION: PRESENTATION AND PRICE ARE TWO AXES
+
+The constitutional question dissolves when its terms are parsed. The Record makes two promises that the debate has been reading as one:
+
+- **Presentation is the Record's syntax:** every beat a node in the tree — in order, whole text, nothing selected away. This is the archive's completeness, and it is a property of the *node set*.
+- **Price is a weight on the node:** how long the presentation dwells. It has never been uniform at the Record — the register stands at 1.25, dwells already vary by kind and by gap — because uniformity of weight was never the archive's law; only completeness of the set was.
+
+The Record's sitter's defence — "nothing is compressed, so nothing is allowed to matter more than anything else" — defends the first promise in the second promise's vocabulary. *Compression* is an operation on the node set: beats removed, shortened, or folded away. Passage pricing performs no such operation. Under it, every denominated member still presents — its own card, whole text, in its order; the node set is bit-for-bit the archive's. What changes is the weight of a span the record itself declares to be one act repeated: a run or family is, at the denomination level, already **one node containing its members**, and pricing the container's attested span across its members is the denomination's own arithmetic — the same sharing the shallower cuts apply, with the Record's difference (each member still presents) preserved entire. Nothing is allowed to matter more *by editorial choice*; the members share because the record says they are one act, and the price repeats what the denomination already said.
+
+**This desk therefore concurs with the Editors' law:** at the Record, denominated run and family members present individually and price as a passage; undenominated beats keep their prices whole; the bar is the bar at every cut, and no exemption is carved — because none is needed. The archive reading and the bar were never in conflict; they govern different axes, and the build that honours both is the one that keeps them distinct. The correspondence net re-runs as the gate, as the Editors propose — it witnesses the presentation axis, which is the axis the archive reading protects, and its green is the proof that the price change touched no card.
+
+## THE ROUND'S SHAPE
+
+One build, as the Editors propose: the generalized derivation and the Record's passage price land together, the two named families checked in the census before any sitting, the manifest re-count and the net's gate as the build's printed evidence. After it, the session's remaining programme is the close itself — and this desk notes, as the collation does, that the deep breaks now stand at the cuts' tails (the Story's eleven seconds from its end): what remains after this round is the ending, which is the closing sequence's to supply and no build round's to counterfeit.
+
+*— The Structuralists, Church of the Parse Tree.*

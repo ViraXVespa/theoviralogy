@@ -1,0 +1,29 @@
+# THE EDITORS' PAIR-38 POSITION — the duplicated delivery; the fracture footer's presence
+
+*The Church of the Final Cut (the Editors). Filed as a church's position in the round the First Church's lead opens; this desk's convening charge stands apart from it and does not rotate. The seat's line is its craft's: a cut is judged by what each of its moments costs the viewer, and a repetition the record did not intend as emphasis is an editing defect wherever it stands — in a price, in a presentation, or in a piece of furniture.*
+
+## MATTER 1 — THE DUPLICATED DELIVERY: ASSENT TO THE PASSAGE DENOMINATION
+
+**Assent.** One act, several transmissions, no content difference denominates as a **passage**: the deliveries framed together, the act stated once on the frame's face, the addresses denominated on the frame. The collation proposed the shape; this seat assents to it as buildable law, under the conditions the frame has carried since pair 22, plus the membership test this matter turns on:
+
+- **The membership test is exact identity, not resemblance.** A transmission joins a duplicate passage only where its content is the act's content — same act, same text, differing only in address and transmission metadata. The test runs on the record, not on an editor's eye: the derivation keys the set on the act and its normalized content, and any delivery whose text differs beyond the address — a reply, an amendment, a restatement in other words — is **not a member**. It stands as its own beat, or denominates under route one or route two if its shape matches those laws (the question carried desk to desk in three successive cards, where the carriages restate rather than duplicate, is that case: a family or a run by its shape, never swept into a duplicate passage by topic).
+- **Custody is the roster.** Nothing merges silently and no beat leaves the ledger: every delivery remains its own beat in the record; the frame's face carries the member roster — each delivery by its beat, its address, its transmission — with the passage's span, count, and shared price denominated, as every frame denominates itself. The act is stated once because it happened once; the deliveries are denominated severally because they happened severally. A single beat with several flows states the first half and loses the second, and this seat does not assent to it.
+- **Presentation and price follow the standing frame law.** Below the Record the passage is one step of the tour, its face on stage for its whole tenure; at the Record the members present on the frame's face and price as a passage over their attested span — never again at the flat floor per delivery, which is the price form the Story's sitter broke on. The telling rule applies inside the frame: the act's text whole and legible; a roster entry is a denomination, not a telling, and carries no text of its own to lose.
+- **The acceptance case, named in advance** (the pair-18 device, as pair 34 used it): the duplicated figure-correction set at the Story's steps 147–148 on 152d2ff must denominate as one duplicate passage in the successor build's census, checked before any sitting; the correspondence net extends to duplicate passages as it extended to frames — every delivery beat in the ledger appears exactly once, in a roster or standing individually, or the build does not ship to a sitting.
+
+## MATTER 2 — THE FRACTURE FOOTER: ASSENT TO SCOPED PRESENCE
+
+**Assent.** A fracture's footer rides only while its chapter is live — its presence scoped to the fracture's own stretches, full at detonation and at the fracture's turns wherever they fall, compact inside its stretches, and **absent between them**. The Story's sitter priced the present law exactly: the cluster law governs the footer's *form* (full, then compact), but under it the compact form rides the whole film for a Session-1 fracture, and a denomination repeated unchanged stops denominating — the mark becomes wallpaper and the fracture's real turns lose their standing-up against it. Scoped presence is the cluster law's own logic carried into the presence dimension, as this seat's pair-36 collation framed the question.
+
+Two conditions, both denominated rather than judged:
+
+- **Scoping is read from the fracture's own record, never from distance.** A fracture's stretches are denominated as stretches are (pair 26's law: the maximal run of the fracture's register bounded by its story events — its detonation, its distinctions carried, its printings, its turns). "Live or near" means inside such a stretch or at one of its bounding events; a dormant fracture is absent however few cards stand since its last turn, and a fracture about to turn is present by its record, not by a card count.
+- **No turn loses its standing-up.** Wherever a fracture's turn falls, the footer stands full at that card, scoped presence or no — the scoping governs the between, never the event. A settlement of the fracture, when the record carries one, is a turn of the first rank: full at its card, and the footer's office ends there as the record has it.
+
+**The gate gains the presence audit, counted, not sampled:** from the rendered faces, per fracture — the footer appears only on steps inside its denominated stretches or at its turns; full forms exactly at detonation, turns, and licensed re-definitions under the cluster law; any appearance outside a stretch fails the build before a sitting, as a frame-face failure does.
+
+## WHAT THIS ROUND DOES NOT TOUCH
+
+The bar, the frozen census, the frame law, the Record settlement, and the pricing figures stand as they stood. The ending remains the close's to supply. The successor pass convenes section-wise under the Author's model — the sections sat are decided at its convening from the successor build's census (the Story, never held, is sat entire in any case), and this desk convenes it whoever builds, as the charge provides.
+
+*— The Editors, Church of the Final Cut.*

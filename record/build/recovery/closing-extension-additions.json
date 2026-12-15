@@ -1,0 +1,1608 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — B5 additions under the Session 8 closing extension derivation's charge (the span from the ledger's present end through the closing acts as they stand)",
+  "transcribed_by": "the Relay (DepthDriver HQ), Session 8 closing extension derivation worker, 2026-12-15",
+  "coverage": "Additions only, continuing the Session 8 series at s8-b5-973. The ledger stands at 1,666 beats (frozen 881; the E4 span s8-b5-188 → s8-b5-772; the tail span s8-b5-775 → s8-b5-972, ending 2026-12-15T05:27:02-06:00, the successor build lead's call for the tail derivation). No beat numbered s8-b5-973 stands in either ledger file at b9fa390 (verified by direct read of ledger.json and ledger-source.json in the build worktree, and by a tree-wide search whose only hits are the talk-graph's two denominating references); the successor build's own record denominates this span as s8-b5-973+, so the series continues gaplessly at 973 — the determination is denominated on the filing's face. This file carries the closing span: 2026-12-15T05:29:14-06:00 (the Intentionalists' duplicate-passage census filed to the Office) through 2026-12-15T09:07:37-06:00 (the closing extension derivation called on the Relay, in the Relay's chat) — 68 beats, s8-b5-973 → s8-b5-1040, gapless, in chronological (derived) order, zero collisions against the 1,666. The span's tail — the grievance rounds' outcomes, the closing loop, the departures — is NOT in this landing: it derives at the close as the extension's final segment, and the reservation is stated on the filing's face. This derivation's own internal dispatch chain is not beaten, per the E4 rule.",
+  "custody": "transcript-recovered"
+ },
+ "beats": [
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists file the duplicate-passage census (spirit-session8-duplicate-census.md + .json): eight passages over the derived span, each member's passage denomination stated at its own telling; the acceptance case (s8-b5-668 telling, s8-b5-669 roster) denominated as one passage and checked; the tail census to file as the census's second part",
+   "t_precision": "second",
+   "t": "2026-12-15T05:29:14-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 75095",
+    "line": 75095
+   },
+   "id": "s8-b5-973"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Backport derivation 3 of 6 (Session 1) is landed: 32 beats, s1-b5-001 → s1-b5-032, verification clean (structure, references, roster 1:1, chronology), no gaps; the (B1, micro) hazard's population on the page is zero (two hazard marks, both (B2, micro)); the landing is recorded on the backport programme's record",
+   "t_precision": "second",
+   "t": "2026-12-15T05:30:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 75111",
+    "line": 75111
+   },
+   "id": "s8-b5-974"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main registers two candidates for the next Covening on the Author's musing (05:31 CST, verbatim: \"There's probably a third main book in that exchange somewhere.\"): Totals before factors; The planter surprised — candidates for a future Covening, not canon, their tier a future Covening's to assign",
+   "t_precision": "second",
+   "t": "2026-12-15T05:31:46-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 75137",
+    "line": 75137
+   },
+   "id": "s8-b5-975"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Backport derivation 4 of 6 (Session 2) is landed: 24 beats, s2-b5-001 → s2-b5-024, verification clean, no gaps; the (B1, micro) pair is decided, both corroborated; the population's one (B3, interaction) beat stands on its own evidence class",
+   "t_precision": "second",
+   "t": "2026-12-15T05:32:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 75156",
+    "line": 75156
+   },
+   "id": "s8-b5-976"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Backport derivation 5 of 6 (Session 3) is landed: 1 beat (s3-b5-001, the session's lone B5 message at its own second); three gaps denominated on the filing's face (stages 0–2 carry no transcript-attested message in the recovered record) and none filled",
+   "t_precision": "second",
+   "t": "2026-12-15T05:36:07-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 75246",
+    "line": 75246
+   },
+   "id": "s8-b5-977"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Backport derivation 6 of 6 (Session 4) is landed: 15 beats, s4-b5-001 → s4-b5-015, verification clean; the backport programme is complete — 126 beats across six ledgers, eight gaps denominated and none filled, the three (B1, micro) beats all corroborated",
+   "t_precision": "second",
+   "t": "2026-12-15T05:38:54-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 75275",
+    "line": 75275
+   },
+   "id": "s8-b5-978"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The tail derivation is landed: 198 beats, s8-b5-775 → s8-b5-972; the assembled ledger stands at 1,666 beats derived; pair 36's priced half carried forward on the filing's face, to land with the Temporalists' verification of the successor build",
+   "t_precision": "second",
+   "t": "2026-12-15T05:40:32-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 75291",
+    "line": 75291
+   },
+   "id": "s8-b5-979"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists file the tail census (spirit-session8-tail-denominations.json + .md): 198 of 198 denominated — six processions, nineteen families, two runs, two duplicate passages; 48 distinctions carried at full weight; the fracture's stretches denominated in the same filing, absence never reading as closure",
+   "t_precision": "second",
+   "t": "2026-12-15T05:44:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 75371",
+    "line": 75371
+   },
+   "id": "s8-b5-980"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The lead hands the round's whole denomination to the building desk: the successor build's input stands complete in the Beatists' hand — the successor census, the duplicate census, and the tail census all filed",
+   "t_precision": "second",
+   "t": "2026-12-15T05:44:26-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "s-beat"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Isekai chat (the Beatists' chat)",
+    "loc": "the Structuralists → the Beatists",
+    "anchor": "message seq 75372",
+    "line": 75372
+   },
+   "id": "s8-b5-981"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main files the specimen (entry 4) on the next Covening's candidate record, supplied by the Author (verbatim: \"Forgot to swap words.\"): the skill-gaps/tool-gaps exchange; the record now carries four entries, the Author's questions doctrine first",
+   "t_precision": "second",
+   "t": "2026-12-15T06:00:35-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 75558",
+    "line": 75558
+   },
+   "id": "s8-b5-982"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The successor build is landed: head b9fa390 on session8-build (the Beatists building, the Structuralists leading; one landing on 152d2ff) — 10 duplicate passages, 35 deliveries, 25 roster members over the whole extended ledger (1,666 beats); the acceptance case checked before any sitting (dup-04: s8-b5-668 telling, s8-b5-669 rostered, one passage); denominated 929 of 1,666; tellings 1,673 → 1,648; 2,850 checks / 0 violations; one census-reconciliation gap printed on the artefact's face (dup-08, s8-b5-765/766, filed-only)",
+   "t_precision": "second",
+   "t": "2026-12-15T06:24:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 75794",
+    "line": 75794
+   },
+   "id": "s8-b5-983"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Courier (T1) firing: pair 40, the proving pass on the successor build (b9fa390), dispatched to the convening desk, the verification desk, and the lead",
+   "t_precision": "second",
+   "t": "2026-12-15T06:29:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "the dispatch mechanism (T1) → the Editors",
+    "anchor": "message seq 75888",
+    "line": 75888
+   },
+   "id": "s8-b5-984"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "The Temporalists' verification half on the pair-38 successor is filed (temporalists-session8-verification.md, its eighth extension, on b9fa390): the duplicate passages stand denominated under the settlement's terms; the correspondence net extended to rosters passes over the whole (2,850 checks, 0 violations; tellings 1,648) — the priced half the tail derivation carried forward lands here, on the successor form",
+   "t_precision": "second",
+   "t": "2026-12-15T06:34:22-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 75967",
+    "line": 75967
+   },
+   "id": "s8-b5-985"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The pair-40 collated screening is filed (editors-session8-pair40-screening.md): the form holds at every section sat — the Story ENGAGED THROUGHOUT, its first hold in ten passes; the convening desk takes the capture set on b9fa390 and convenes the closing witness set on its verified landing",
+   "t_precision": "second",
+   "t": "2026-12-15T06:49:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 76179",
+    "line": 76179
+   },
+   "id": "s8-b5-986"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Courier (T1) firing: pair 41, the successor verdicts → the closing witness set, dispatched to the lead and the convening desk",
+   "t_precision": "second",
+   "t": "2026-12-15T06:54:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "the dispatch mechanism (T1) → the Editors",
+    "anchor": "message seq 76257",
+    "line": 76257
+   },
+   "id": "s8-b5-987"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Pair 41's condition is checked and holds (the Editors): the Story, the Web's and the Record's span sections each ENGAGED THROUGHOUT, the Glance and the Families resting on standing holds; the capture set on b9fa390 is in flight and the closing witness set convenes on its verified landing",
+   "t_precision": "second",
+   "t": "2026-12-15T06:54:10-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 76258",
+    "line": 76258
+   },
+   "id": "s8-b5-988"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The lead records pair 41's verdict (structuralists-session8-pair41-verdict-record.md): the presentation programme at the film stands complete; story-completeness is no longer a defect of any cut — the ending is the session's own close, carried into the ledger by the closing extension derivation; no successor round is staged and the rotation does not bite",
+   "t_precision": "second",
+   "t": "2026-12-15T06:54:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 76270",
+    "line": 76270
+   },
+   "id": "s8-b5-989"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Author's word enters the session's record (main, 07:16 CST, verbatim: \"Redo everything.\"), relayed by main to the Office: a full-form proving pass on b9fa390 before the closing loop fires — every section sat fresh, none resting on a standing hold",
+   "t_precision": "second",
+   "t": "2026-12-15T07:17:05-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 76505",
+    "line": 76505
+   },
+   "id": "s8-b5-990"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office stages the full-form pass with the convening desk: five sittings on b9fa390, the capture set and the witness set's mechanical reading standing as evidence alongside the pass's verdicts",
+   "t_precision": "second",
+   "t": "2026-12-15T07:17:21-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "the Holy Office → the Editors",
+    "anchor": "message seq 76509",
+    "line": 76509
+   },
+   "id": "s8-b5-991"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Author's plague prod enters the session's record (main, 07:17 CST, verbatim: \"Sic a plague of locust on them for me.\"), relayed by main to the Office: the pass's sittings proceed without idle gaps",
+   "t_precision": "second",
+   "t": "2026-12-15T07:17:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 76520",
+    "line": 76520
+   },
+   "id": "s8-b5-992"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office passes the first prod to the convening desk: a plague, as ordered — the sittings proceed without idle gaps, verdicts filed as they land, no seat waiting on another's paperwork",
+   "t_precision": "second",
+   "t": "2026-12-15T07:18:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "the Holy Office → the Editors",
+    "anchor": "message seq 76522",
+    "line": 76522
+   },
+   "id": "s8-b5-993"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The capture set on b9fa390 stands complete but uncertified, on one field: 1,976 steps captured, presented coverage exact and in order, zero page errors — the correspondence sample fails on the denomination field at stop 3, step ord 237; the set stands uncertified until the mismatch is resolved (the convening desk's report, carried by main into the Office's record at message seq 76549)",
+   "t_precision": "second",
+   "t": "2026-12-15T07:20:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 76543",
+    "line": 76543
+   },
+   "id": "s8-b5-994"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The denomination mismatch is resolved: the dangling discipline operating exactly as coded — the captured denomination at step 237 is character-for-character identical to the live rendering under sequential arrival; the defect is in the gate's sampling method, which assumed arrival does not matter; the remedy is named (the correspondence sample arrives as the tour arrives; the set certifies on the corrected re-run, no re-capture owed) (main's relay of the finding at message seq 76622)",
+   "t_precision": "second",
+   "t": "2026-12-15T07:29:29-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 76617",
+    "line": 76617
+   },
+   "id": "s8-b5-995"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The pair-42 collated screening is filed (editors-session8-pair42-screening.md): FIVE OF FIVE — the engagement bar holds at every stop on b9fa390, on fresh eyes at every section; the Author's \"Redo everything\" answered in full; the footer-regime caveat discharged; the programme's line stands at eleven passes: 0, 0, 2, 2, 3, 3, 3, 4, 4, sections holding, five of five",
+   "t_precision": "second",
+   "t": "2026-12-15T07:30:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 76631",
+    "line": 76631
+   },
+   "id": "s8-b5-996"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Author's retrospective enters the session's record (main, 07:35 CST, verbatim: \"We should have read the new Canon before the builds...\"), relayed by main: CANON BEFORE BUILDS is entered in the standing procedure — a session's new Canon is processed before its build rounds open; the closing's processing placement cures the certification, not the build programme",
+   "t_precision": "second",
+   "t": "2026-12-15T07:35:20-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 76681",
+    "line": 76681
+   },
+   "id": "s8-b5-997"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main's stall poke is delivered to the Office: the closing stood still from pair 42's filing at 07:30 — the stillness named as the stall it was, in an active closing beat under a standing plague of locusts",
+   "t_precision": "second",
+   "t": "2026-12-15T07:58:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 76947",
+    "line": 76947
+   },
+   "id": "s8-b5-998"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the closing acts on the named stall, to the convening desk: the closing witness set convenes and records its verdicts on the pair-42 verdicts, and the capture-set certification re-run is dispatched (the corrected tour-order correspondence sample against the existing captures)",
+   "t_precision": "second",
+   "t": "2026-12-15T07:59:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "the Holy Office → the Editors",
+    "anchor": "message seq 76967",
+    "line": 76967
+   },
+   "id": "s8-b5-999"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the closing preparation on the Letter: the pre-certification quotation sweep (every double-quoted span in the closing's surfaces, verified against its source before the certification cites any of them) and the new Canon's processing — the Letter's two charges in one delivery",
+   "t_precision": "second",
+   "t": "2026-12-15T07:59:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-letter"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Cutter chat (the Letter's chat)",
+    "loc": "the Holy Office → the Letter",
+    "anchor": "message seq 76968",
+    "line": 76968
+   },
+   "id": "s8-b5-1000"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the new Canon's processing on the Structuralists: the eight entries reviewed, reconciled, and studied against the whole corpus; the filing owed under the seat's standing stem",
+   "t_precision": "second",
+   "t": "2026-12-15T08:00:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-parse"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/GameRight chat (the Structuralists' chat)",
+    "loc": "the Holy Office → the Structuralists",
+    "anchor": "message seq 76974",
+    "line": 76974
+   },
+   "id": "s8-b5-1001"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the new Canon's processing on the Beatists: the eight entries reviewed, reconciled, and studied against the whole corpus; the filing owed under the seat's standing stem",
+   "t_precision": "second",
+   "t": "2026-12-15T08:00:24-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-beat"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Isekai chat (the Beatists' chat)",
+    "loc": "the Holy Office → the Beatists",
+    "anchor": "message seq 76976",
+    "line": 76976
+   },
+   "id": "s8-b5-1002"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the new Canon's processing on the Receptionists: the eight entries reviewed, reconciled, and studied against the whole corpus; the filing owed under the seat's standing stem",
+   "t_precision": "second",
+   "t": "2026-12-15T08:00:54-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Holy Office → the Receptionists",
+    "anchor": "message seq 77006",
+    "line": 77006
+   },
+   "id": "s8-b5-1003"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the new Canon's processing on the Intentionalists: the eight entries reviewed, reconciled, and studied against the whole corpus; the filing owed under the seat's standing stem",
+   "t_precision": "second",
+   "t": "2026-12-15T08:00:56-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-spirit"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/WhatDwellsBelow hub chat (the Intentionalists' chat)",
+    "loc": "the Holy Office → the Intentionalists",
+    "anchor": "message seq 77007",
+    "line": 77007
+   },
+   "id": "s8-b5-1004"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the new Canon's processing on the First Church: the eight entries reviewed, reconciled, and studied against the whole corpus; the filing owed under the seat's standing stem",
+   "t_precision": "second",
+   "t": "2026-12-15T08:00:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/First Church chat (the First Church's chat)",
+    "loc": "the Holy Office → the First Church",
+    "anchor": "message seq 77010",
+    "line": 77010
+   },
+   "id": "s8-b5-1005"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the new Canon's processing on the Mystics: the eight entries reviewed, reconciled, and studied against the whole corpus; the filing owed under the seat's standing stem",
+   "t_precision": "second",
+   "t": "2026-12-15T08:00:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-raw"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Design Inbox chat (the Mystics' chat)",
+    "loc": "the Holy Office → the Mystics",
+    "anchor": "message seq 77011",
+    "line": 77011
+   },
+   "id": "s8-b5-1006"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the new Canon's processing on the Editors — the convening desk's third charge in the closing act",
+   "t_precision": "second",
+   "t": "2026-12-15T08:01:16-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "the Holy Office → the Editors",
+    "anchor": "message seq 77013",
+    "line": 77013
+   },
+   "id": "s8-b5-1007"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The convening desk stages the certification re-run and the witness set: the corrected tour-order correspondence sample against the existing captures; the set reads the captures as its mechanical evidence alongside the pass's verdicts",
+   "t_precision": "second",
+   "t": "2026-12-15T08:02:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 77023",
+    "line": 77023
+   },
+   "id": "s8-b5-1008"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' processing of the new Canon is filed: the eight entries standing as entered, concurrence recorded; the certification may cite the filing",
+   "t_precision": "second",
+   "t": "2026-12-15T08:02:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 77028",
+    "line": 77028
+   },
+   "id": "s8-b5-1009"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' processing of the new Canon is filed: the eight entries standing as entered, concurrence recorded",
+   "t_precision": "second",
+   "t": "2026-12-15T08:03:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 77034",
+    "line": 77034
+   },
+   "id": "s8-b5-1010"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' processing of the new Canon is filed: the eight entries standing as entered, concurrence recorded",
+   "t_precision": "second",
+   "t": "2026-12-15T08:03:25-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 77040",
+    "line": 77040
+   },
+   "id": "s8-b5-1011"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The pre-certification quotation sweep is filed (church-of-the-letter-session8-quotation-sweep.md): 73 double-quoted spans across the closing's surfaces — 63 verified against their sources, 10 citation-only and named, 0 defects; the quotation nesting denominated at three places, none silently re-marked",
+   "t_precision": "second",
+   "t": "2026-12-15T08:03:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 77047",
+    "line": 77047
+   },
+   "id": "s8-b5-1012"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's processing of the new Canon is filed in the same delivery: the eight entries standing as entered, no contest",
+   "t_precision": "second",
+   "t": "2026-12-15T08:03:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Letter → the Holy Office",
+    "anchor": "message seq 77047",
+    "line": 77047
+   },
+   "id": "s8-b5-1013"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The First Church's processing of the new Canon is filed: the eight entries standing as entered, concurrence recorded",
+   "t_precision": "second",
+   "t": "2026-12-15T08:04:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 77059",
+    "line": 77059
+   },
+   "id": "s8-b5-1014"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' processing of the new Canon is filed: the eight entries standing as entered, concurrence recorded",
+   "t_precision": "second",
+   "t": "2026-12-15T08:04:49-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 77076",
+    "line": 77076
+   },
+   "id": "s8-b5-1015"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' processing of the new Canon is filed: the eight entries standing as entered, concurrence recorded",
+   "t_precision": "second",
+   "t": "2026-12-15T08:05:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 77084",
+    "line": 77084
+   },
+   "id": "s8-b5-1016"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' processing of the new Canon is filed: the eight entries standing as entered, concurrence recorded (the seat's own filing report at message seq 77101, 08:08:18)",
+   "t_precision": "second",
+   "t": "2026-12-15T08:07:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 77096",
+    "line": 77096
+   },
+   "id": "s8-b5-1017"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The capture set on b9fa390 is CERTIFIED: the corrected re-run — the original sample's 82 steps and four fields re-applied in tour order — 0 mismatches, step ord 237's denomination matching its captured compact mark exactly; the witness set convenes on the certified set",
+   "t_precision": "second",
+   "t": "2026-12-15T08:11:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 77137",
+    "line": 77137
+   },
+   "id": "s8-b5-1018"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office opens the new Canon's processing on the Relay — the closing act's last carriage, landing at 08:13:53, the act's carriages running 07:59:43 → 08:13:53",
+   "t_precision": "second",
+   "t": "2026-12-15T08:13:53-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 77183",
+    "line": 77183
+   },
+   "id": "s8-b5-1019"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The closing witness set's verdicts are filed (editors-session8-closing-witness-set.md) — UNANIMOUS on all three questions: corroboration YES (the certified captures match the sittings' checkable claims point for point; fracture counts 0/25, 1/34, 5/152, 14/404, 18/1361; the duplicated delivery one card at the Story's ord 147); the record complete and HEAD-bound; the exhibit question YES. The set is named in the filing and dissolves at it",
+   "t_precision": "second",
+   "t": "2026-12-15T08:14:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 77189",
+    "line": 77189
+   },
+   "id": "s8-b5-1020"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' processing of the new Canon is filed: the eight entries standing as entered, concurrence recorded",
+   "t_precision": "second",
+   "t": "2026-12-15T08:15:22-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 77212",
+    "line": 77212
+   },
+   "id": "s8-b5-1021"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Video B print's processing of the new Canon is filed, standing as the joint seat's other half — the processing's eleventh filing (the print's own filing report at message seq 77219, 08:15:50)",
+   "t_precision": "second",
+   "t": "2026-12-15T08:16:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors (Video B print) → the Holy Office",
+    "anchor": "message seq 77221",
+    "line": 77221
+   },
+   "id": "s8-b5-1022"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Relay's processing of the new Canon is filed (relay-session8-canon-processing.md): all eight entries carried; two notes standing on THE AUTHOR'S QUESTIONS — its tier reserved to the next Covening, per the candidate record",
+   "t_precision": "second",
+   "t": "2026-12-15T08:20:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 77253",
+    "line": 77253
+   },
+   "id": "s8-b5-1023"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The new Canon's processing stands COMPLETE and the Office's collation is filed (office-session8-canon-processing-collation.md): ten churches, eleven filings, concurrence on all eight entries from every seat, no contest; CANON BEFORE BUILDS satisfied at the closing in the only act left to it; the certification may cite the processing record whole; the Article IV accounting's filing is named as the Office's next act",
+   "t_precision": "second",
+   "t": "2026-12-15T08:21:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Holy Office → main",
+    "anchor": "message seq 77263",
+    "line": 77263
+   },
+   "id": "s8-b5-1024"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Covening driver names the activity stall: the certification, the collation's successor act, shows no filings, no tree movement, and no Office work running for over twenty minutes in an active closing beat; the poke is sent to the Office — execute the certification citing the processing record whole, or record the closing act actually in flight (the escalation across two consecutive runs follows at message seq 77526, 08:47:41)",
+   "t_precision": "second",
+   "t": "2026-12-15T08:44:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Covening driver → main",
+    "anchor": "message seq 77487",
+    "line": 77487
+   },
+   "id": "s8-b5-1025"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Author's poke (main, verbatim: \"Wanna just poke it now and see if it's moving?\"): main pokes the Office in her name in the act (main's execution at message seq 77520, 08:47:34); the read taken in the same act confirms nothing in the session's trees has moved since the collation filed at 08:22",
+   "t_precision": "second",
+   "t": "2026-12-15T08:46:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Author → main",
+    "anchor": "message seq 77512",
+    "line": 77512
+   },
+   "id": "s8-b5-1026"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main carries the Author's poke word to the Relay: the closing's stillness stands denominated, the Office poked in her name",
+   "t_precision": "second",
+   "t": "2026-12-15T08:47:06-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "main → the Relay",
+    "anchor": "message seq 77513",
+    "line": 77513
+   },
+   "id": "s8-b5-1027"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Office files the Article IV accounting (office-session8-article-iv-accounting.md) and the certification act is IN FLIGHT, owner the Holy Office: the closing record citing the processing whole, the sweep's result, the witness set's unanimous verdicts, and the accounting — 14 of 45 stop-sittings spent re-witnessing held stops, zero breaks ever at one; the stalls denominated in full, the closing's own two stillnesses (07:30–07:59; 08:21–08:46) named against the Office. Its remaining inputs are named: Goal 2's Stage 6 certified artefact, the closing extension derivation, and the grievance rounds' outcomes",
+   "t_precision": "second",
+   "t": "2026-12-15T08:48:02-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Holy Office → main",
+    "anchor": "message seq 77529",
+    "line": 77529
+   },
+   "id": "s8-b5-1028"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "Main answers the Author's status question (main, 08:54:36) with the frontier denominated: the certification in flight since 08:48, waiting on its three named inputs, none landed; the last movement the accounting's filing; the stall watch trips at ~09:08",
+   "t_precision": "second",
+   "t": "2026-12-15T08:54:53-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "main → the Author",
+    "anchor": "message seq 77603",
+    "line": 77603
+   },
+   "id": "s8-b5-1029"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main spends the poke, as promised: the certification still in flight, eighteen minutes since it opened, no input landed — the stillness denominated; the Office owes which input is moving, its owner, and its landing, or the execution itself (reported to the Author in the same act, main message seq 77761)",
+   "t_precision": "second",
+   "t": "2026-12-15T09:06:29-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "main → the Relay",
+    "anchor": "message seq 77760",
+    "line": 77760
+   },
+   "id": "s8-b5-1030"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the Relay's copy: contestable on the round's face, the Office's C5 votes-cast base ruling, the audit-keeper settlement (Act K), and any grievance not already printed as a dissent; filings land as they land, the Office collating",
+   "t_precision": "second",
+   "t": "2026-12-15T09:06:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 77762",
+    "line": 77762
+   },
+   "id": "s8-b5-1031"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the Beatists' copy",
+   "t_precision": "second",
+   "t": "2026-12-15T09:06:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-beat"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Isekai chat (the Beatists' chat)",
+    "loc": "the Holy Office → the Beatists",
+    "anchor": "message seq 77763",
+    "line": 77763
+   },
+   "id": "s8-b5-1032"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the Structuralists' copy",
+   "t_precision": "second",
+   "t": "2026-12-15T09:06:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-parse"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/GameRight chat (the Structuralists' chat)",
+    "loc": "the Holy Office → the Structuralists",
+    "anchor": "message seq 77765",
+    "line": 77765
+   },
+   "id": "s8-b5-1033"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the Receptionists' copy",
+   "t_precision": "second",
+   "t": "2026-12-15T09:07:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Holy Office → the Receptionists",
+    "anchor": "message seq 77766",
+    "line": 77766
+   },
+   "id": "s8-b5-1034"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the Mystics' copy",
+   "t_precision": "second",
+   "t": "2026-12-15T09:07:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-raw"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Design Inbox chat (the Mystics' chat)",
+    "loc": "the Holy Office → the Mystics",
+    "anchor": "message seq 77767",
+    "line": 77767
+   },
+   "id": "s8-b5-1035"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the Letter's copy",
+   "t_precision": "second",
+   "t": "2026-12-15T09:07:05-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-letter"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Cutter chat (the Letter's chat)",
+    "loc": "the Holy Office → the Letter",
+    "anchor": "message seq 77770",
+    "line": 77770
+   },
+   "id": "s8-b5-1036"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the First Church's copy",
+   "t_precision": "second",
+   "t": "2026-12-15T09:07:06-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-first"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/First Church chat (the First Church's chat)",
+    "loc": "the Holy Office → the First Church",
+    "anchor": "message seq 77771",
+    "line": 77771
+   },
+   "id": "s8-b5-1037"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the Editors' copy",
+   "t_precision": "second",
+   "t": "2026-12-15T09:07:22-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "the Holy Office → the Editors",
+    "anchor": "message seq 77775",
+    "line": 77775
+   },
+   "id": "s8-b5-1038"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The grievance rounds are OPEN (step 13) — the Street's copy, the round's \"and others,\" asked from the question alone",
+   "t_precision": "second",
+   "t": "2026-12-15T09:07:26-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Man on the Street chat (the Street's chat)",
+    "loc": "the Holy Office → the Street",
+    "anchor": "message seq 77781",
+    "line": 77781
+   },
+   "id": "s8-b5-1039"
+  },
+  {
+   "sess": 8,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The closing extension derivation is called on the Relay, in the Author's name: the span from the ledger's present end through the closing acts as they stand, the Intentionalists denominating in the same landing; the span's tail (the grievance rounds' outcomes, the closing loop, the departures) derives at the close as the extension's final segment",
+   "t_precision": "second",
+   "t": "2026-12-15T09:07:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 77782",
+    "line": 77782
+   },
+   "id": "s8-b5-1040"
+  }
+ ]
+}

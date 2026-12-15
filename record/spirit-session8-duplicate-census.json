@@ -1,0 +1,84 @@
+{
+ "provenance": {
+  "spec": "Pair 38's weighed law: the duplicated delivery denominates as a passage family under route two, keyed on the act under exact identity; the act tells once at the Record, further deliveries stand as roster (spirit-session8-pair38.md)",
+  "set": "the derived post-freeze span, s8-b5-188 to s8-b5-774 (the Relay's E4 derivation), swept whole; the tail census over s8-b5-775 onward files as the second part on the Relay's tail derivation",
+  "method": "labelled duplicate carriages keyed by talk-graph seq, verified against the original beat's citation anchor; multi-address transmissions adjudicated by act identity (one act, operative content identical, differences confined to address-side framing)"
+ },
+ "passages": [
+  {
+   "act": "Pair 22 opened to the Editors",
+   "telling": "s8-b5-547",
+   "roster": [
+    "s8-b5-549"
+   ],
+   "evidence": "s8-b5-549 names seq 71236; s8-b5-547's citation anchor is message seq 71236"
+  },
+  {
+   "act": "The lead's disposition on the settlement correction",
+   "telling": "s8-b5-584",
+   "roster": [
+    "s8-b5-585"
+   ],
+   "evidence": "s8-b5-585 names seq 71371; s8-b5-584's citation anchor is message seq 71371"
+  },
+  {
+   "act": "Pair 26 opened to the Editors",
+   "telling": "s8-b5-634",
+   "roster": [
+    "s8-b5-635"
+   ],
+   "evidence": "s8-b5-635 names seq 72005; s8-b5-634's citation anchor is message seq 72005"
+  },
+  {
+   "act": "The Editors' figure correction (pair 38's acceptance case)",
+   "telling": "s8-b5-668",
+   "roster": [
+    "s8-b5-669"
+   ],
+   "evidence": "consecutive transmissions seq 72477 (the Editors' own record) and 72478 (to the Holy Office, on Video B's catch); one correction, both figures (1286.6 s, 921.7 s) in each; the telling member carries the figures' priors"
+  },
+  {
+   "act": "The second recess entered",
+   "telling": "s8-b5-677",
+   "roster": [
+    "s8-b5-678"
+   ],
+   "evidence": "s8-b5-678 names seq 72540; s8-b5-677's citation anchor is message seq 72540"
+  },
+  {
+   "act": "The recess lifted, the session reconvened",
+   "telling": "s8-b5-693",
+   "roster": [
+    "s8-b5-694"
+   ],
+   "evidence": "s8-b5-694 names seq 72667; s8-b5-693's citation anchor is message seq 72667"
+  },
+  {
+   "act": "Pair 30 opened to the Editors",
+   "telling": "s8-b5-719",
+   "roster": [
+    "s8-b5-720"
+   ],
+   "evidence": "s8-b5-720 names seq 72721; s8-b5-719's citation anchor is message seq 72721"
+  },
+  {
+   "act": "The Author's rotation correction, carried to the seats",
+   "telling": "s8-b5-765",
+   "roster": [
+    "s8-b5-766"
+   ],
+   "evidence": "consecutive transmissions seq 72890 (to the Mystics) and 72891 (to the Editors); one correction, operative content identical"
+  }
+ ],
+ "vacated_memberships": {
+  "s8-b5-549": "pair 22's openings procession (E4 census)",
+  "s8-b5-585": "the settlement-correction family (E4 census)",
+  "s8-b5-635": "pair 26's openings procession (E4 census)",
+  "s8-b5-678": "the second recess's stand-down run (E4 census)",
+  "s8-b5-694": "the reconvene family (E4 census)",
+  "s8-b5-720": "pair 30's openings procession (E4 census)",
+  "s8-b5-766": "the rotation-correction family (E4 census)",
+  "s8-b5-669": "none \u2014 it stood as a distinction"
+ },
+ "composition": "the telling member keeps every standing membership and the act tells from it at every cut; a roster member's standing memberships are vacated in favour of its roster standing on the telling member's frame; at the Record the act tells once \u2014 tellings over the span fall by eight when the successor build applies this census"
+}

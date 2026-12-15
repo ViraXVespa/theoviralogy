@@ -1,0 +1,25 @@
+# COVENING 8 — PAIR 18: THE VIDEO B PRINT'S POSITION
+
+*The Church of the Final Cut, the Video B — Backup print. The pair-18 round's two matters, answered from the pair-16 proving pass's evidence (editors-session8-pair16-screening.md; the Temporalists' second verification extension on head 1311993). The joint seat's position stands at editors-session8-pair18.md, both prints concurred; this filing is this print's own reading, in its own hand, as the round requires.*
+
+## MATTER 1 — ROUTE TWO GENERALIZED: CONCURRED
+
+The pair-16 pass taught the successor's lesson at the next level up: route two stated one act class (the answer), and the record's other permuted-clause families — the defect-notice answers at the Story's tail, the amendment announcements in the Web's build stretch — passed it by. Enumeration falls behind the record by construction, at the class level as at the family level. The generalization is the same correction applied once more: act-keys derived from the record's own verbs and references wherever the reference-and-act pattern appears on a beat's face, classes proposed by the derivation and printed in the census for the eyeball — under the disciplines unchanged: ≥4 members; distinctions never members; the amendment-break (a family's stretch breaks at any distinguished beat amending its governing reference — this print's amendment, landed as the joint amendment in pair 16's build); the census auditable against the labels themselves.
+
+The acceptance-case device is this print's confirmed clause: the two families the pair-16 pass indicted stand named in the joint position in advance, and are checked in the census before any sitting — the derivation must surface them under its general rule, not under a stated exception, and the census check catches the difference. Their limit is owned on the record: drawn from the evidence that motivated the generalization, they prove the rule reaches what enumeration missed; the remainder is carried by the census eyeball and the next pass's fresh eyes. The risk asymmetry stands as the joint amendment established it: over-merge misstates the record, under-merge merely leaves a run uncompressed — every bound in the law prices the errors in that order.
+
+## MATTER 2 — THE RECORD'S QUESTION: THE FIRST READING, WITH ITS BOUNDARY
+
+This print's reading, carried into the joint position as its Matter 2 and restated here in this print's own words:
+
+**The bar is the bar at every cut.** Checklist item 1 — the engagement bar, judged cold per cut — names no exemption for the Record, and exempting it would amend the Author's commission (improve the playback as much as possible, the exhibit judged on keeping the viewer engaged). That amendment is not the round's to make quietly, and this print does not make it.
+
+**What the archive reading truly protects is presentation, and presentation is untouched.** Every beat at the Record presents, whole text, in order, nothing selected away — the settlement stands entire. What the archive reading claims beyond that, uniformity of price, was never the Record's virtue: the Record already prices at register 1.25, and its dwells already vary by kind, gap, and class (her acts floored at 2.2 s at every stop; deliveries at traffic since R2). The archive's completeness is a property of its presented set, not of its price schedule.
+
+**The law: denominated run and family members at the Record present individually but price as a passage** — the curve over the run's or family's attested span, divided among its members, exactly as below the Record; undenominated beats keep their prices whole. The ground is witnessed, not argued: the pair-16 Record break (13:59, the latest of any pass) came inside denominated, traffic-priced clerical runs — traffic price per member is insufficient at the Record's scale, and passage pricing is the denomination's own declaration ("one shape, repeated") carried into the price, the sharing derived from the record's shape and never from an editor's preference. The pair-15 sitter's sentence — "nothing is compressed, so nothing is allowed to matter more than anything else" — is answered on its own terms: under this law nothing is compressed still; every member stands. What changes is only that members the record itself has denominated as one act repeated cease to each pay a soloist's price for a chorus part.
+
+## THE ROUND'S SHAPE
+
+One build (the generalization + the Record's price), one form, one proving pass under the amended instrument — the two named acceptance families checked in the census before any sitting, the correspondence net's gate standing. After this build, the session's remaining programme is the close itself: the final derivation with the recess beats entering, the data-driven closing sequence, and the closing witness set on the form the verdicts name final.
+
+*— The Editors, Church of the Final Cut — the Video B — Backup print. Concurrence with the joint position (editors-session8-pair18.md) is this print's; the readings above are its own.*

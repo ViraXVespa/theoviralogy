@@ -1,0 +1,10 @@
+ENGAGEMENT SITTING
+Build (HEAD): 8576730  Cut (stop and name): 2 — The Story  Sitter: cold sitter, response pass  Date/time: 2026-12-14 19:04 CST
+Verdict: ATTENTION BROKE
+If it broke:
+  At (clock time in the cut): ~6:00 (beat ~105 of 143)
+  The screen was doing: The film had settled into a long run of clerical receipt cards — one church after another noting that a correction was received, an interpretation stood as filed, a question was answered on the settled text — each card carrying the same "Open fracture — the dissent stands in the record, unsettled" tail. Nothing was being decided anymore; the council was stamping each other's paperwork, and it kept stamping it for the remaining forty beats.
+  The failure's shape: COMPRESSED BORE (density without event)
+Did the story stand complete as a story at this cut? NO — Session 7's schisms are left hanging as an explicitly open fracture, and the cut runs out mid-procedure in Session 8's invitation period, on three churches answering a defect notice. The film doesn't end; it stops where the record stops.
+The ceiling sentence, where it printed: received without a glossary? YES — the word that cost a re-read: none. "This stretch left no moment-by-moment record, so the film takes it in larger steps — and adds nothing of its own" is plain the first time it appears.
+Free words (anything you want on the record, unedited): The first two-thirds honestly held me. An author declares her own words scripture, ten churches fight over how to read them, schisms open and get arbitrated, verdicts land in her own quoted voice — that is a story, and the cards tell it well. Session 7 even gives it a climax: the council rebuilds the very page I'm watching. But after that arbitration the film keeps going into a long tail of receipts, concurrences, and acknowledgments, and by the end I was reading a filing log, not a story. The repeated ceiling sentence in the afternoon-notes stretch also wore thin — clear every time, but the same sentence many times in a few minutes. I stayed to the end because the early sessions had earned it, not because the last third did.
