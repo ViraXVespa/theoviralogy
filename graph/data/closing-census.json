@@ -1,0 +1,262 @@
+{
+ "provenance": {
+  "spec": "the standing denomination laws + pair 38's laws, applied over the closing span by this build's census: the closing extension (s8-b5-973 → s8-b5-1040) denominated per-beat by the Intentionalists as filed (spirit-session8-closing-extension-denomination-pass.md; kinds and standings at spirit-session8-closing-extension-denominations.json, 68 of 68, all standing), its objects adjudicated from that pass's shape account; the final segment (s8-b5-1041 → s8-b5-1155) denominated by the standing routes in this build — the Intentionalists' denomination of the final segment had not landed when the census was taken (the staging tree checked 2026-12-15: no spirit-session8-final-segment file stands), its objects adjudicated from the Relay's final-segment derivation (relay-session8-final-segment-derivation.md §3) and the beats' own faces",
+  "set": "the Relay's closing extension derivation (build/recovery/closing-extension-additions.json, 68 beats, s8-b5-973 → s8-b5-1040) + the Relay's final segment derivation (build/recovery/final-segment-additions.json, 115 beats, s8-b5-1041 → s8-b5-1155); the ledger whole stands at 1,849",
+  "named_items": "the grievance rounds' opening act is beaten in two spans — nine deliveries in the closing extension, the tenth (the Intentionalists' copy, s8-b5-1051) in the final segment — and denominates as one passage across the seam; pair 36's priced half, carried forward on the tail census's face, stands discharged in this span at s8-b5-985; the grievance outcome's own filing (office-session8-grievance-outcome.md) carries no beat — no transcript attestation stands for the Office's collation message (the Relay's final-segment derivation §5) — a named gap, carried on the artefact's face"
+ },
+ "objects": [
+  {
+   "type": "procession",
+   "name": "the new Canon's processing — its filings",
+   "members": [
+    "s8-b5-1009",
+    "s8-b5-1010",
+    "s8-b5-1011",
+    "s8-b5-1013",
+    "s8-b5-1014",
+    "s8-b5-1015",
+    "s8-b5-1016",
+    "s8-b5-1017",
+    "s8-b5-1021",
+    "s8-b5-1022",
+    "s8-b5-1023"
+   ]
+  },
+  {
+   "type": "duplicate",
+   "name": "duplicate passage: the new Canon's processing, opened on the seats in turn",
+   "telling": "s8-b5-1001",
+   "roster": [
+    "s8-b5-1002",
+    "s8-b5-1003",
+    "s8-b5-1004",
+    "s8-b5-1005",
+    "s8-b5-1006",
+    "s8-b5-1007",
+    "s8-b5-1019"
+   ],
+   "head": "The new Canon's processing is opened — the eight entries reviewed, reconciled, and studied against the whole corpus; the filing owed by each seat in its own denomination",
+   "riders": {}
+  },
+  {
+   "type": "duplicate",
+   "name": "duplicate passage: the grievance rounds, opened on the seats and the Street",
+   "telling": "s8-b5-1031",
+   "roster": [
+    "s8-b5-1032",
+    "s8-b5-1033",
+    "s8-b5-1034",
+    "s8-b5-1035",
+    "s8-b5-1036",
+    "s8-b5-1037",
+    "s8-b5-1038",
+    "s8-b5-1039",
+    "s8-b5-1051"
+   ],
+   "head": "The grievance rounds are OPEN (step 13) — contestable on the round's face: the Office's C5 votes-cast base ruling, the audit-keeper settlement, and every act of the closing as it stands",
+   "riders": {}
+  },
+  {
+   "type": "procession",
+   "name": "the grievance round — its statements",
+   "members": [
+    "s8-b5-1041",
+    "s8-b5-1042",
+    "s8-b5-1043",
+    "s8-b5-1044",
+    "s8-b5-1045",
+    "s8-b5-1046",
+    "s8-b5-1047",
+    "s8-b5-1048",
+    "s8-b5-1049",
+    "s8-b5-1052"
+   ]
+  },
+  {
+   "type": "procession",
+   "name": "the deliberation on the Street's six — its cases",
+   "members": [
+    "s8-b5-1056",
+    "s8-b5-1057",
+    "s8-b5-1058",
+    "s8-b5-1060",
+    "s8-b5-1061",
+    "s8-b5-1062",
+    "s8-b5-1063",
+    "s8-b5-1066",
+    "s8-b5-1067",
+    "s8-b5-1071",
+    "s8-b5-1072",
+    "s8-b5-1099"
+   ]
+  },
+  {
+   "type": "procession",
+   "name": "the Article IV witnessing — its filings and answers",
+   "members": [
+    "s8-b5-1059",
+    "s8-b5-1068",
+    "s8-b5-1069",
+    "s8-b5-1070",
+    "s8-b5-1073",
+    "s8-b5-1075",
+    "s8-b5-1076",
+    "s8-b5-1079",
+    "s8-b5-1080",
+    "s8-b5-1083",
+    "s8-b5-1090",
+    "s8-b5-1093",
+    "s8-b5-1095",
+    "s8-b5-1101",
+    "s8-b5-1103"
+   ]
+  },
+  {
+   "type": "procession",
+   "name": "the Stage 6 witnessing — its filings",
+   "members": [
+    "s8-b5-1082",
+    "s8-b5-1085",
+    "s8-b5-1086",
+    "s8-b5-1087",
+    "s8-b5-1088",
+    "s8-b5-1089",
+    "s8-b5-1091",
+    "s8-b5-1092",
+    "s8-b5-1094",
+    "s8-b5-1097",
+    "s8-b5-1098",
+    "s8-b5-1109"
+   ]
+  },
+  {
+   "type": "procession",
+   "name": "the grievance vote — its ballots",
+   "members": [
+    "s8-b5-1104",
+    "s8-b5-1105",
+    "s8-b5-1106",
+    "s8-b5-1107",
+    "s8-b5-1108",
+    "s8-b5-1110",
+    "s8-b5-1111",
+    "s8-b5-1112",
+    "s8-b5-1113",
+    "s8-b5-1114",
+    "s8-b5-1124"
+   ]
+  },
+  {
+   "type": "procession",
+   "name": "the closing loop — its ballots",
+   "members": [
+    "s8-b5-1132",
+    "s8-b5-1133",
+    "s8-b5-1134",
+    "s8-b5-1135",
+    "s8-b5-1136",
+    "s8-b5-1137",
+    "s8-b5-1138",
+    "s8-b5-1139",
+    "s8-b5-1140",
+    "s8-b5-1141",
+    "s8-b5-1142"
+   ]
+  },
+  {
+   "type": "procession",
+   "name": "the departures",
+   "members": [
+    "s8-b5-1145",
+    "s8-b5-1146",
+    "s8-b5-1147",
+    "s8-b5-1148",
+    "s8-b5-1149",
+    "s8-b5-1150",
+    "s8-b5-1151",
+    "s8-b5-1152",
+    "s8-b5-1153",
+    "s8-b5-1154"
+   ]
+  }
+ ],
+ "distinctions": [
+  "s8-b5-973",
+  "s8-b5-974",
+  "s8-b5-975",
+  "s8-b5-976",
+  "s8-b5-977",
+  "s8-b5-978",
+  "s8-b5-979",
+  "s8-b5-980",
+  "s8-b5-981",
+  "s8-b5-982",
+  "s8-b5-983",
+  "s8-b5-984",
+  "s8-b5-985",
+  "s8-b5-986",
+  "s8-b5-987",
+  "s8-b5-988",
+  "s8-b5-989",
+  "s8-b5-990",
+  "s8-b5-991",
+  "s8-b5-992",
+  "s8-b5-993",
+  "s8-b5-994",
+  "s8-b5-995",
+  "s8-b5-996",
+  "s8-b5-997",
+  "s8-b5-998",
+  "s8-b5-999",
+  "s8-b5-1000",
+  "s8-b5-1008",
+  "s8-b5-1012",
+  "s8-b5-1018",
+  "s8-b5-1020",
+  "s8-b5-1024",
+  "s8-b5-1025",
+  "s8-b5-1026",
+  "s8-b5-1027",
+  "s8-b5-1028",
+  "s8-b5-1029",
+  "s8-b5-1030",
+  "s8-b5-1040",
+  "s8-b5-1050",
+  "s8-b5-1053",
+  "s8-b5-1054",
+  "s8-b5-1055",
+  "s8-b5-1064",
+  "s8-b5-1065",
+  "s8-b5-1074",
+  "s8-b5-1077",
+  "s8-b5-1078",
+  "s8-b5-1081",
+  "s8-b5-1084",
+  "s8-b5-1096",
+  "s8-b5-1100",
+  "s8-b5-1102",
+  "s8-b5-1115",
+  "s8-b5-1116",
+  "s8-b5-1117",
+  "s8-b5-1118",
+  "s8-b5-1119",
+  "s8-b5-1120",
+  "s8-b5-1121",
+  "s8-b5-1122",
+  "s8-b5-1123",
+  "s8-b5-1125",
+  "s8-b5-1126",
+  "s8-b5-1127",
+  "s8-b5-1128",
+  "s8-b5-1129",
+  "s8-b5-1130",
+  "s8-b5-1131",
+  "s8-b5-1143",
+  "s8-b5-1144",
+  "s8-b5-1155"
+ ],
+ "fracture_stretches": {
+  "fracture": "none in this span",
+  "note": "no beat of the closing span cites a fracture's key (the glosses schism, §6.1); the fractures census is unchanged by this span and no stretch stands in it"
+ }
+}

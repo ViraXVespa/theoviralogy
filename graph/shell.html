@@ -73,6 +73,51 @@ a.famrow{text-decoration:none}
 #storyKicker{font-size:9.5px;letter-spacing:.22em;color:var(--dim);margin-bottom:5px}
 #storyText{margin:0;font-size:13.5px;line-height:1.55;color:var(--ink)}
 #storyAttr{margin-top:6px;font-size:10.5px;letter-spacing:.06em;color:var(--dim)}
+/* custody in texture, never in a label (delivery draft §2 as weighed):
+   a recovered beat's card is a different KIND of card — a dashed edge
+   and a cooler ground at the same weight — never a dimmer one */
+#storycard.recovered{border-left-style:dashed;background:rgba(7,20,22,.9)}
+#storycard.stepdown{border:1px dashed rgba(255,255,255,.35);border-left:3px dashed rgba(255,255,255,.5)}
+#storyCanon{margin-top:7px;font-size:10.5px;letter-spacing:.05em;color:var(--gold)}
+#storyCanon[hidden]{display:none}
+/* ---- Stage 2, steps 3–4: the treatments (edit §§7–8, 10; the delivery
+   draft as weighed) — the card's denominations. A beat's denomination
+   line states, in plain words, what the staging is doing and why: a
+   correction's pair, a direction taking effect, the F-A ceiling. The
+   fracture band rides the card while a schism's fracture stands open. */
+#storyDenom{margin-top:7px;font-size:10.5px;letter-spacing:.05em;color:#cbb26a}
+#storyDenom[hidden]{display:none}
+#storyRoster{margin-top:8px;border-top:1px solid rgba(255,255,255,.13);padding-top:7px}
+#storyRoster[hidden]{display:none}
+#storyRoster .frow{margin-top:5px;font-size:11.5px;line-height:1.5;color:var(--ink);padding-left:8px;border-left:2px solid rgba(255,255,255,.14)}
+#storyRoster .frow .fidx{color:#cbb26a;font-size:10.5px;letter-spacing:.04em}
+#storyRoster .frow.on{border-left-color:var(--gold);background:rgba(232,200,116,.07)}
+#storyProc{margin-top:8px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#b7a6e8}
+#storyProc[hidden]{display:none}
+#storyFracture{margin-top:8px;height:5px;border-radius:2px;background:repeating-linear-gradient(115deg,#e86a5c 0 7px,rgba(232,106,92,.25) 7px 11px,#e86a5c 11px 14px,transparent 14px 19px)}
+#storyFracture[hidden]{display:none}
+#storycard.author-ruling{border-left:3px solid var(--gold);box-shadow:inset 0 0 0 1px rgba(232,200,116,.25)}
+#storycard.author-verdict{border-left:5px solid var(--gold);box-shadow:inset 0 0 0 1px rgba(232,200,116,.4)}
+#storycard.author-correction{border-left:3px solid #e8a35c}
+#storycard.author-canonization{border-left:3px solid var(--gold);box-shadow:0 0 22px rgba(232,200,116,.35),inset 0 0 0 1px rgba(232,200,116,.45)}
+#storycard.author-word{border-left:3px solid rgba(232,200,116,.55)}
+#storycard.schism{border-left:3px solid #e86a5c}
+#storycard.acted{border-left-style:dotted}
+/* the recess treatment (the Author's direction, 2026-12-14 19:00 CST):
+   while the tour's position stands inside a recess span the card
+   carries the recess line — the span denominated in plain words
+   composed from the artefact's recess data — and the card's frame
+   eases to the recess register: a softer light than any act's */
+#storyRecess{margin-top:7px;font-size:10.5px;letter-spacing:.05em;color:#8fd8c8}
+#storyRecess[hidden]{display:none}
+#storycard.recess{box-shadow:inset 0 0 0 1px rgba(94,214,190,.28)}
+#canonPanel{position:fixed;right:12px;top:76px;width:min(430px,calc(100vw - 24px));max-height:calc(100vh - 220px);overflow:auto;z-index:9;background:rgba(10,10,16,.93);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);border-left:3px solid var(--gold);border-radius:12px;padding:13px 16px 14px}
+#canonPanel[hidden]{display:none}
+#canonPanel .cpKicker{font-size:9.5px;letter-spacing:.22em;color:var(--dim);margin-bottom:5px}
+#canonPanel .cpTitle{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:7px}
+#canonPanel .cpText{margin:0;font-size:13px;line-height:1.6;color:var(--ink);white-space:pre-wrap}
+#canonPanel .cpBeat{margin-top:9px;font-size:10.5px;letter-spacing:.05em;color:var(--dim)}
+#canonPanel .cpClose{position:absolute;top:8px;right:10px;background:none;border:none;color:var(--dim);font-size:16px;cursor:pointer;padding:2px 6px}
 @media(max-width:600px){#storyText{font-size:12px;line-height:1.45}#beatrow .timeEnd{display:none}#storyKicker{margin-bottom:3px}}
 #beatCaption b{color:#cfc4f5;font-weight:400;display:block;line-height:1.5;overflow-wrap:break-word}
 #beatCaption span{display:block;color:var(--dim);line-height:1.5;overflow-wrap:break-word}
@@ -148,7 +193,7 @@ a.famrow{text-decoration:none}
   </div>
   <div class="dcol">
     <span class="dlab">0</span>
-    <input id="depthSlider" type="range" min="0" max="3" step="1" value="1" aria-label="Depth — how far into the canon you are looking, from the glance to the record">
+    <input id="depthSlider" type="range" min="0" max="4" step="1" value="1" aria-label="Depth — how far into the canon you are looking, from the glance to the record">
     <span class="dlab">3</span>
   </div>
 </div>
@@ -182,9 +227,11 @@ a.famrow{text-decoration:none}
     <span id="beatCaption" aria-live="polite"></span>
     <span class="timeEnd">Last beat</span>
   </div>
-<div id="storycard" hidden><div id="storyKicker"></div><p id="storyText"></p><div id="storyAttr"></div></div>
+<div id="storycard" hidden><div id="storyKicker"></div><p id="storyText"></p><div id="storyAttr"></div><div id="storyDenom" hidden></div><div id="storyRoster" hidden></div><div id="storyRecess" hidden></div><div id="storyProc" hidden></div><div id="storyFracture" hidden></div><div id="storyCanon" hidden></div></div>
 
 <aside id="detail" aria-live="polite" hidden><div id="detailBody"></div></aside>
+
+<aside id="canonPanel" aria-live="polite" hidden><button class="cpClose" id="canonClose" type="button" aria-label="Close the canon passage">×</button><div class="cpKicker">THE GREATER CANON — IN CONTEXT</div><div class="cpTitle"></div><p class="cpText"></p><div class="cpBeat"></div></aside>
 
 <!--SLOT:session-->
 <!--SLOT:ledger-->
@@ -660,8 +707,9 @@ let depthEngaged=false, depthIdx=1;
 const DEPTH_STOPS=[
  {name:"The Glance",full:"Depth 0 · The Glance — the anchors alone, as of this stop"},
  {name:"The Families",full:"Depth 1 · The Families — every family open, as of this stop"},
- {name:"The Web",full:"Depth 2 · The Web — positions, relations and threads: the argument's full weave"},
- {name:"The Record",full:"Depth 3 · The Record — the apparatus layer: tallies, spans and state on the map"}];
+ {name:"The Story",full:"Depth 2 · The Story — the record's events and its conversations, told beat by beat"},
+ {name:"The Web",full:"Depth 3 · The Web — positions, relations and threads: the argument's full weave"},
+ {name:"The Record",full:"Depth 4 · The Record — the apparatus layer: tallies, spans and state on the map"}];
 function depthStop(){return depthIdx} /* THE ceiling: the configured stop,
    in force in every scope at all times — rest, fan, focus, deep, and the
    tour alike. Nothing raises it (the playback floor is struck) and nothing
@@ -724,7 +772,7 @@ function scopeRoles(){
      Convening is placed from the stop its stamp admits it at, and in its
      own delve at any stop; its station is the table's, at every stop */
   if(expanded)byId[expanded].children.forEach(id=>vis.set(id,"child"));
-  if(expanded&&depthStop()>=2)NODES.forEach(p=>{if(p.type==="position"&&byId[expanded].children.indexOf(p.crux)>=0&&!vis.has(p.id))vis.set(p.id,"delve")});
+  if(expanded&&depthStop()>=3)NODES.forEach(p=>{if(p.type==="position"&&byId[expanded].children.indexOf(p.crux)>=0&&!vis.has(p.id))vis.set(p.id,"delve")});
   /* at depth 2 the family's delve content — each crux's positions —
      stands in the family map, ringing its crux at scoped size; below
      depth 2 it stays at delve depth, reached by focusing the crux itself */
@@ -778,7 +826,11 @@ function scopeRoles(){
 let tourStatePos=-1, tourShown=null;
 function stateMember(n){
   if(n.type==="anchor")return (ANCHOR_INTRO[n.id]||0)<=timeIdx&&!(n.id==="A-OFF"&&officeEjected());
-  if(window.__playLive)return n.evPos!==undefined&&n.evPos<=tourStatePos;
+  if(window.__playLive)return timeVis(n.id); /* THE THEATRE (the edit,
+     §9): while the play is live, existence is LOCKED — membership reads
+     the locked stage state (the whole record standing at the tour's
+     canon time), never the ledger position. The tour adds, removes and
+     rescopes nothing as beats advance; only attention moves. */
   return timeVis(n.id);
 }
 function castHold(n){
@@ -888,15 +940,15 @@ function labelLines(n){
     }
   }
   if(ambientOn()&&!expanded&&!focusId&&n.type==="anchor")return[{t:n.label,f:FS.al}];
-  if(ambientOn()&&!expanded&&!focusId&&depthStop()<3&&n.type!=="anchor"){
+  if(ambientOn()&&!expanded&&!focusId&&depthStop()<4&&n.type!=="anchor"){
     if(n.type==="position")return[{t:n.label+" · "+n.n+"/10",f:FS.pos}];
     if(n.type==="relation")return[{t:n.label,f:FS.rel}];
     return[{t:n.label||"",f:FS.label}];
   }
   if(n.type==="anchor")return n.receded?((VW<430&&panelTopY>0)?[]:[{t:n.label,f:VW<430?12:FS.al}]):(((regionBot()-regionTop())<430)?[{t:n.label,f:FS.al}]:[{t:n.label,f:FS.al},{t:n.sub,f:FS.as}]);
-  if(n.type==="position"&&expanded&&!focusId&&depthStop()===2)return[{t:n.n+"/10",f:FS.pos}];
-  if(n.type==="position"){if(depthStop()>=3)return[{t:n.label,f:FS.pos},{t:n.n+"/10 · "+(byId[n.crux].title||"").split(" — ")[0],f:FS.as}];return[{t:n.label+" · "+n.n+"/10",f:FS.pos}]}
-  if(n.type==="relation"){const L=[{t:n.label,f:FS.rel}];if(depthStop()>=3){const sp=[...relAdj[n.id]].filter(x=>byId[x]&&byId[x].type==="verse").map(x=>byId[x].glyph);if(sp.length)L.push({t:sp.join(" · "),f:FS.as})}return L}
+  if(n.type==="position"&&expanded&&!focusId&&depthStop()===3)return[{t:n.n+"/10",f:FS.pos}];
+  if(n.type==="position"){if(depthStop()>=4)return[{t:n.label,f:FS.pos},{t:n.n+"/10 · "+(byId[n.crux].title||"").split(" — ")[0],f:FS.as}];return[{t:n.label+" · "+n.n+"/10",f:FS.pos}]}
+  if(n.type==="relation"){const L=[{t:n.label,f:FS.rel}];if(depthStop()>=4){const sp=[...relAdj[n.id]].filter(x=>byId[x]&&byId[x].type==="verse").map(x=>byId[x].glyph);if(sp.length)L.push({t:sp.join(" · "),f:FS.as})}return L}
   const L=[{t:n.label||"",f:FS.label}]; if(n.sub&&!(VW<430&&(panelTopY>0||focusId===n.id)))L.push({t:n.sub,f:FS.tally}); return L; /* at phone width the focus node's sub-line yields while its ring is open — the ring's members carry the tallies it would repeat */
 }
 const _twCache=new Map();
@@ -1086,7 +1138,7 @@ function solve(){
       }
     }
   }
-  if(expanded&&!focusId&&depthStop()>=2){
+  if(expanded&&!focusId&&depthStop()>=3){
     const byCruxP={};NODES.forEach(p=>{if(p.type==="position"&&vis.get(p.id)==="delve")(byCruxP[p.crux]=byCruxP[p.crux]||[]).push(p.id)});
     Object.keys(byCruxP).forEach(cid=>{const c=P[cid];if(!c)return;const mem=byCruxP[cid];const R=Math.max(42,mem.length*9.5);
       mem.forEach((id,i)=>{const n=byId[id];const ang=-Math.PI/2+i*(Math.PI*2/mem.length);put(id,c.x+Math.cos(ang)*R,c.y+Math.sin(ang)*R,baseR(n)*sizeF(n),"below",.96)})});
@@ -1249,9 +1301,15 @@ function nodeColor(n){return n.type==="anchor"?n.color:n.type==="position"?(n.fa
 function edgeOn(e){
   if(e.tIntro!==undefined&&e.tIntro>timeIdx)return 0; /* a thread introduced after the selected stop does not exist yet at that stop */
   if(e.iStage!==undefined&&sessionView!==null&&e.tIntro===sessionView&&effProg()<e.iStage)return 0; /* nor before its stage in the session's progression */
-  if(window.__playLive&&e.evPos!==undefined&&e.evPos>tourStatePos)return 0; /* nor before its beat in the tour: the ledger position is the state, read directly — no gate stands between it and the frame, and nothing outranks it */
+  if(!window.__playLive&&e.evPos!==undefined&&e.evPos>tourStatePos)return 0; /* (outside the theatre only) before its beat in the tour */
   const A=byId[e.a],B=byId[e.b]; if(!A||!B||A.ta<.05||B.ta<.05)return 0;
   const m=Math.min(A.ta,B.ta);
+  if(window.__playLive&&theatreCast){ /* the theatre's threads: an edge
+     between two of the beat's cast stands lit at near-full weight; in a
+     ceiling step-down every other edge falls with the non-endpoints */
+    if(theatreCast.has(e.a)&&theatreCast.has(e.b))return m*.85;
+    if(play.stepDown)return 0;
+  }
   switch(e.kind){
     case "spoke": return expanded&&e.a===expanded?.5:0;
     case "chain": case "pos": case "vr": case "rc": case "lesser": case "gnostic": return m*.8;
@@ -1304,7 +1362,7 @@ let stillMs=0; const drawSnap=[];
 let forcePaint=true, paintSnap=null, paintEdges=null, paintView=null, paintFlags="", lastPaintT=0;
 function paintFlagStr(){
   let shed=0; for(const n of ALL)if(n.type==="anchor"&&n.tx!==undefined&&Math.hypot(n.cx-n.tx,n.cy-n.ty)>25)shed++;
-  return [hovered?hovered.id:"",selected?selected.id:"",showLabels?"L":"",expanded||"",focusId||"",deepId||"",timeIdx,sessionView||"",progStage,depthIdx,depthEngaged?"E":"",panelTopY,W(),H(),shed].join("|");
+  return [hovered?hovered.id:"",selected?selected.id:"",showLabels?"L":"",expanded||"",focusId||"",deepId||"",timeIdx,sessionView||"",progStage,depthIdx,depthEngaged?"E":"",panelTopY,W(),H(),shed,window.__playLive?("T"+play.idx+(play.stepDown?"S":"")+(recessActive()?"R":"")):""].join("|"); /* the theatre's paint-only state rides the flags: a beat change (its cast with it) or a step-down engaging must repaint even when no node moved */
 }
 function paintDirty(nowT){
   if(forcePaint)return true;
@@ -1314,6 +1372,17 @@ function paintDirty(nowT){
      the clock, never from the array's length */
   if(flows.some(f=>{const p=(nowT-f.t0)/f.dur;return p>=0&&p<=1}))return true;
   if(halos.some(h=>nowT-h.t0<2000))return true;
+  if(arrivals.some(h=>nowT-h.t0<(h.dur||950)))return true;
+  /* the treatments' weather (steps 3–4): a fanfare in flight, a paired
+     beat's staging, an Arrival's ease-in, a schism's detonation pulse —
+     each alive only on the clock, like the flows above */
+  if(fanfares.some(h=>nowT-h.t0<h.dur))return true;
+  if(pairFx&&nowT-pairFx.t0<pairFx.dur)return true;
+  if(authorGlow&&nowT-authorGlow.t0<900)return true;
+  if(play.fracturePulse&&nowT-play.fracturePulse<900)return true;
+  if(fanfareWash&&nowT-fanfareWash.t0<1400)return true;
+  if(window.__playLive&&recessActive())return true; /* the recess
+     play layer is continuous motion for as long as it stands */
   if(!paintSnap)return true;
   if(nowT-lastPaintT>2000)return true;
   if(paintFlagStr()!==paintFlags)return true;
@@ -1444,12 +1513,46 @@ function relaxFrame(finalPass){
     const rec=layoutCache.get(curKey); if(rec)vis.forEach(n=>{const rp=rec.P[n.id];if(rp){rp[0]=n.tx;rp[1]=n.ty}}); forcePaint=true; }
 }
 let lastT=0;
+function playPhase(id){let h=0;for(let i=0;i<id.length;i++)h=(h*31+id.charCodeAt(i))%997;return h/997*Math.PI*2}
+function recessOffsets(nowT){
+  /* the AT PLAY register (the recess treatment): every church
+     seat's node but the working seats' and the standing beat's own
+     cast — a slow bob, a small drift around its station, an
+     occasional hop, each seat on its own phase so the play reads
+     as members amusing themselves, never as a chorus in step.
+     Amplitudes are world units: a few units against a seat's own
+     radius — present, gentle, and beneath attention. The motion
+     is ambient by construction: it changes no emphasis, flies no
+     camera, and claims no beat. Reduced motion and the browse
+     state stand outside the treatment entirely. */
+  if(REDUCED||!window.__playLive)return null;
+  const win=play.recessForce||play.recess;if(!win)return null;
+  const work=new Set((win.working_seats||[]).map(s=>s.node));
+  const out=new Map();
+  for(const n of ALL){
+    if(n.type!=="sect"||n.ca<.05)continue;
+    if(work.has(n.id))continue;
+    if(theatreCast&&theatreCast.has(n.id))continue;
+    const ph=playPhase(n.id);
+    const bob=Math.sin(nowT/880+ph)*2.6;
+    const orb=nowT/6900+ph*1.7;
+    const hp=((nowT/1000+ph*2.3)%5.2+5.2)%5.2;
+    const hop=hp<0.5?Math.sin(Math.PI*hp/0.5)*4.5:0;
+    out.set(n.id,[Math.cos(orb)*3.4,Math.sin(orb)*2.4+bob-hop]);
+  }
+  return out.size?out:null}
 function draw(){
   /* easing is time-based, not per-frame: the remap takes the same wall-clock
      time at 30fps as at 120fps, instead of stretching when frames drop */
   const nowT=performance.now(), dt=lastT?Math.min(100,nowT-lastT):16.7; lastT=nowT;
   const rate=REDUCED?1:1-Math.pow(0.845,dt/16.667);
-  view.x+=(viewT.x-view.x)*rate; view.y+=(viewT.y-view.y)*rate; view.k+=(viewT.k-view.k)*rate;
+  /* the camera's flight is a TREATMENT, tuned per cut (the per-cut
+     table): nodes keep the standing rate — their motion is the
+     record's — while the camera flies at the cut's own pace, terse
+     at the Glance, deliberate at the Record. At rest the camera
+     keeps the standing rate; the treatment governs the tour only. */
+  const rateV=(window.__playLive&&!REDUCED)?1-Math.pow(treatment().flightRetain,dt/16.667):rate;
+  view.x+=(viewT.x-view.x)*rateV; view.y+=(viewT.y-view.y)*rateV; view.k+=(viewT.k-view.k)*rateV;
   if(Math.abs(viewT.x-view.x)<.1)view.x=viewT.x; if(Math.abs(viewT.y-view.y)<.1)view.y=viewT.y; if(Math.abs(viewT.k-view.k)<.001)view.k=viewT.k;
   let arrived=true;
   ALL.forEach(n=>{ if(n.tx===undefined){n.cx=0;n.cy=0;n.cr=10;n.ca=0}
@@ -1553,6 +1656,16 @@ function draw(){
      skipped and the frame costs its arithmetic only. */
   if(!paintDirty(nowT))return;
   forcePaint=false;
+  /* the recess play layer (the recess treatment): render-only
+     offsets for the seats at play, laid over the paint positions
+     AFTER the paint gate and lifted again before draw returns —
+     the solver, the lerp, the settle gate, the stillness adoption
+     and the hit test all read the true positions only, and no
+     node is anywhere but its staged position when the frame
+     closes. The locked stage is untouched; the play is weather
+     over it, and when the span ends the offsets simply stop. */
+  const po=recessOffsets(nowT);
+  if(po)ALL.forEach(n=>{const o=po.get(n.id);if(o){n.cx+=o[0];n.cy+=o[1]}});
   ctx.clearRect(0,0,W(),H());
   ctx.fillStyle="rgba(255,255,255,.25)";
   for(let i=0;i<60;i++){const x=(i*197.3)%W(),y=(i*311.7)%H();ctx.fillRect(x,y,1,1)}
@@ -1600,11 +1713,67 @@ function draw(){
       ctx.globalAlpha=(1-p)*.5;ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+6+p*48,0,7);ctx.strokeStyle=nodeColor(n);ctx.lineWidth=2/view.k;ctx.stroke();
       ctx.globalAlpha=(1-p)*.28;ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+3+p*30,0,7);ctx.stroke()}
     ctx.globalAlpha=1}
+  /* custody arrivals — a recovered beat's cast arrives as a MESSAGE
+     arrives: a quick dashed ring, closed inside a second, against the
+     artefact cast's staged bloom. A difference of KIND (delivery draft
+     §2 as weighed): the ring is dashed and fast, the presence it marks
+     is full — no alpha is discounted anywhere for custody. */
+  if(typeof arrivals!=="undefined"&&arrivals.length){const nowA=performance.now();
+    arrivals=arrivals.filter(h=>nowA-h.t0<(h.dur||950));
+    for(const h of arrivals){const n=byId[h.id];if(!n||n.ca<.05)continue;const p=(nowA-h.t0)/(h.dur||950);if(p<0)continue;
+      ctx.globalAlpha=(1-p)*.85;ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+2+p*15,0,7);ctx.strokeStyle=nodeColor(n);ctx.lineWidth=1.5/view.k;ctx.setLineDash([4,3]);ctx.stroke();ctx.setLineDash([])}
+    ctx.globalAlpha=1}
+  /* canonization fanfares (edit §7; the delivery draft §3 as
+     weighed): where the record types canonization-class the fanfare
+     is OWED — the canon's representation gains the entry in gold
+     rings, scaled by the cut's fanfare treatment and bounded by the
+     beat's own price, and the gained set stays gilded below (the
+     node pass reads canonGained): the cascade's consequence is the
+     changed stage, not a longer celebration */
+  if(typeof fanfares!=="undefined"&&fanfares.length){const nowF=performance.now();
+    fanfares=fanfares.filter(h=>nowF-h.t0<h.dur);
+    for(const h of fanfares){const p=(nowF-h.t0)/h.dur;if(p<0)continue;
+      for(const id of h.ids){const n=byId[id];if(!n||n.ca<.05)continue;
+        ctx.globalAlpha=(1-p)*.55*h.inten;ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+4+p*44*h.inten,0,7);ctx.strokeStyle="#e8c874";ctx.lineWidth=2/view.k;ctx.stroke();
+        ctx.globalAlpha=(1-p)*.3*h.inten;ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+2+p*26*h.inten,0,7);ctx.stroke()}
+    }
+    ctx.globalAlpha=1}
+  /* a schism's fracture (edit §7): a seam in the stage itself, drawn
+     across the record's extent while the fracture stands open — its
+     weight is the cut's fracture treatment; at its detonation it
+     pulses once. It is the stage that fractures, along the schism's
+     own line: the seam rides at the map's mid-height, jagged, and
+     every beat it touches plays with it standing */
+  if(window.__playLive&&play.fracture){const T=treatment();
+    let fx0=1e9,fx1=-1e9,fy0=1e9,fy1=-1e9;
+    ALL.forEach(n=>{if(n.ta>.05){fx0=Math.min(fx0,n.cx);fx1=Math.max(fx1,n.cx);fy0=Math.min(fy0,n.cy);fy1=Math.max(fy1,n.cy)}});
+    if(fx1>fx0){const midY=(fy0+fy1)/2,SEG=14,JAG=[0,-13,7,-4,11,-9,3,-15,8,-6,12,-3,6,-11,2,-8];
+      const pulse=play.fracturePulse?(1-Math.min(1,(nowT-play.fracturePulse)/900))*.35:0;
+      ctx.globalAlpha=.34*T.fracture+pulse;ctx.strokeStyle="#e86a5c";ctx.lineWidth=(1.5*T.fracture)/view.k;
+      ctx.beginPath();
+      for(let s=0;s<=SEG;s++){const x=fx0-30+(fx1-fx0+60)*s/SEG,y=midY+JAG[s%JAG.length]/view.k*(0.7+0.3*T.fracture);if(s===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)}
+      ctx.stroke();ctx.globalAlpha=1}}
+  /* paired stagings (edit §7's correction pairs; §8's acted
+     moments): the pair's cast re-presented under its treatment while
+     the paired beat lands — a correction's cast rings counter-sweep
+     (the rewind), a withdrawal's cast is struck through, a false
+     start's cast disperses (theatreAlpha carries the dispersal) */
+  if(pairFx){const nowP2=performance.now(),p=(nowP2-pairFx.t0)/pairFx.dur;
+    if(p>=1)pairFx=null;
+    else if(p>=0){pairFx.cast.forEach(id=>{const n=byId[id];if(!n||n.ca<.05)return;
+      if(pairFx.mode==="rewind"){ctx.globalAlpha=(1-p)*.9;ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+4+p*12,0,7);ctx.strokeStyle="#e8c874";ctx.lineWidth=1.6/view.k;ctx.setLineDash([5,4]);ctx.lineDashOffset=p*26;ctx.stroke();ctx.setLineDash([]);ctx.lineDashOffset=0}
+      else if(pairFx.mode==="strike"){ctx.globalAlpha=.85;ctx.beginPath();ctx.moveTo(n.cx-n.cr-4,n.cy+n.cr+4);ctx.lineTo(n.cx+n.cr+4,n.cy-n.cr-4);ctx.strokeStyle="#e86a5c";ctx.lineWidth=1.8/view.k;ctx.stroke()}
+    });ctx.globalAlpha=1}}
   ALL.forEach(n=>{
     if(n.ca<.02)return;
     const isSel=selected&&selected.id===n.id, isHov=hovered&&hovered.id===n.id;
     const col=nodeColor(n);
-    ctx.globalAlpha=n.ca;
+    const emph=theatreAlpha(n); /* the theatre's attention, folded into
+       the node's own alpha: 1 at rest and for the beat's cast, ambient
+       for the standing graph outside the cast, near-absent for non-
+       endpoints inside a ceiling step-down */
+    const na=n.ca*emph;
+    ctx.globalAlpha=na;
     if(isSel||isHov){ctx.shadowColor=col;ctx.shadowBlur=22}
     if(n.id==="A-CH"){ /* the churches enter as ONE KNOT — three interlaced rings, not ten names */
       for(let k=0;k<3;k++){const a=-Math.PI/2+k*Math.PI*2/3,kx=n.cx+Math.cos(a)*n.cr*.36,ky=n.cy+Math.sin(a)*n.cr*.36;
@@ -1621,6 +1790,10 @@ function draw(){
       ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+6,0,7);ctx.strokeStyle="rgba(232,200,116,.95)";ctx.lineWidth=1.6;ctx.stroke();
       ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+10.5,0,7);ctx.strokeStyle="rgba(232,200,116,.35)";ctx.lineWidth=1;ctx.stroke()}
     if(n.inflight){ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+3.5,0,7);ctx.strokeStyle="rgba(245,242,232,.55)";ctx.lineWidth=1;ctx.setLineDash([3,4]);ctx.stroke();ctx.setLineDash([])}
+    if(window.__playLive&&canonGained.has(n.id)){ /* the canon's
+       gained entries stand gilded for the rest of the performance:
+       the stage itself has changed under the cascade (edit §7) */
+      ctx.beginPath();ctx.arc(n.cx,n.cy,n.cr+2.5,0,7);ctx.strokeStyle="rgba(232,200,116,.5)";ctx.lineWidth=1.1;ctx.stroke()}
     ctx.fillStyle=n.type==="position"?"#0b0b10":col;
     let gf=n.type==="position"?n.cr*.85:(n.glyph&&n.glyph.length>2?Math.min(10,n.cr*.55):n.cr*.5);
     /* a glyph may claim only the width its shape actually offers at the
@@ -1630,7 +1803,7 @@ function draw(){
     ctx.font=(n.type==="position"?"bold ":"")+gf+"px ui-monospace,monospace";
     ctx.textAlign="center";ctx.textBaseline="middle";
     if(n.glyph)ctx.fillText(n.glyph,n.cx,n.cy+1+((n.type==="crux"||n.type==="lcrux")?n.cr*.15:0));
-    if((n.type==="anchor"?n.ca>.4:n.ca>.72)&&(showLabels||isSel||isHov||n.type==="anchor")){
+    if((n.type==="anchor"?(emph<1?na:n.ca)>.4:(emph<1?na:n.ca)>.72)&&(showLabels||isSel||isHov||n.type==="anchor")){
       const lines=frameLines(n), dir=n.dir||"below";
       ctx.shadowColor="rgba(0,0,0,.92)";ctx.shadowBlur=4;
       lines.forEach((L,i)=>{
@@ -1650,7 +1823,19 @@ function draw(){
     ctx.globalAlpha=1;
   });
   ctx.restore();
+  /* the register shifts, in screen space: a canonization's lift
+     (bright, decaying — the stage rises as the canon gains) and the
+     Author's Arrival (warm, sustained at low alpha while her beat
+     stands, easing in over its first moments). Presence by
+     consequence: no figure, no avatar — the light changes because
+     her act arrived (the presence design's grammar) */
+  if(fanfareWash){const p=(nowT-fanfareWash.t0)/1400;
+    if(p>=1)fanfareWash=null;
+    else if(p>=0){ctx.fillStyle="rgba(232,200,116,"+((1-p)*.10*fanfareWash.inten)+")";ctx.fillRect(0,0,W(),H())}}
+  if(authorGlow&&window.__playLive){const age=nowT-authorGlow.t0;
+    ctx.fillStyle="rgba(232,190,110,"+(authorGlow.inten*.075*Math.min(1,age/700))+")";ctx.fillRect(0,0,W(),H())}
   paintSnap=ALL.map(n=>[n.cx,n.cy,n.cr,n.ca]); paintEdges=EDGES.map(e=>e._a||0); paintView=[view.x,view.y,view.k]; paintFlags=paintFlagStr(); lastPaintT=nowT;
+  if(po)ALL.forEach(n=>{const o=po.get(n.id);if(o){n.cx-=o[0];n.cy-=o[1]}}); /* the play layer lifts: the frame closes on the staged positions, exactly as it opened */
 }
 function loop(){draw();requestAnimationFrame(loop)}
 
@@ -1845,6 +2030,7 @@ const btnTimeEl=document.getElementById("btnTime"), btnDepthEl=document.getEleme
 const DEPTH_TIPS=[
  "The anchors alone — the canon's shape at a look. Families open only by your tap, and what lives at delve depth stays there.",
  "Every family stands open on the map. Positions, relations, and the apparatus wait at delve depth.",
+ "The record's events and the conversations between the churches, told beat by beat. Positions and the full weave wait at the web.",
  "Positions ring their cruxes, the relations stand between their verses, and the threads show — the argument's full weave, at tally scale.",
  "Everything, at full record: complete headings, tallies, provenance lines, and the apparatus riding along."];
 let depthHover=null;
@@ -1853,8 +2039,8 @@ let depthFlyOpen=false;
 function setDepthFly(open){depthFlyOpen=open;depthFlyEl.hidden=!open;btnDepthEl.setAttribute("aria-expanded",String(open));if(open)updateDepthUI()}
 document.getElementById("depthRelease").onclick=function(){depthEngaged=false;depthHover=null;btnDepthEl.setAttribute("aria-pressed","false");btnDepthEl.classList.remove("on");setDepthFly(false);if(window.__playDepthChanged)window.__playDepthChanged();updateDepthUI();solve()}; /* release disengages the ambient scope and closes the control — a scope act, like collapsing an anchor. The stop itself is untouched: the ceiling stays in force at its configured step in every scope, released or not. */
 function syncBarRows(){timeRowEl.hidden=btnTimeEl.getAttribute("aria-pressed")!=="true"||!!window.__playLive;syncTimeh()} /* the time row has exactly ONE absence route: its hidden property. The Time toggle withdraws it, and while the tour is live it is absent by the same property — the play drives the time axis itself. There is no third, collapsed state: the property, the rendered box, and the keyboard's reach agree, because the bar that carries the row collapses on that same property in the stylesheet (below), never on a second mechanism of its own. */
-depthSliderEl.addEventListener("input",function(){depthHover=null;depthIdx=+depthSliderEl.value;updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()});
-depthSliderEl.addEventListener("pointermove",function(e){const r=depthSliderEl.getBoundingClientRect();if(r.height<10)return;const f=Math.max(0,Math.min(1,(e.clientY-r.top)/r.height));const v=Math.round(f*3);if(v!==depthHover){depthHover=v;updateDepthUI()}});
+depthSliderEl.addEventListener("input",function(){depthHover=null;depthIdx=+depthSliderEl.value;resetFrameFaceView();updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()});
+depthSliderEl.addEventListener("pointermove",function(e){const r=depthSliderEl.getBoundingClientRect();if(r.height<10)return;const f=Math.max(0,Math.min(1,(e.clientY-r.top)/r.height));const v=Math.round(f*4);if(v!==depthHover){depthHover=v;updateDepthUI()}});
 depthSliderEl.addEventListener("pointerleave",function(){if(depthHover!==null){depthHover=null;updateDepthUI()}});
 btnTimeEl.onclick=function(){const on=btnTimeEl.getAttribute("aria-pressed")!=="true";btnTimeEl.setAttribute("aria-pressed",String(on));btnTimeEl.classList.toggle("on",on);syncBarRows();solve()};
 btnDepthEl.onclick=function(){if(!depthEngaged){depthEngaged=true;btnDepthEl.setAttribute("aria-pressed","true");btnDepthEl.classList.add("on");if(window.__playDepthChanged)window.__playDepthChanged()}setDepthFly(!depthFlyOpen);updateDepthUI();solve()};
@@ -1905,16 +2091,22 @@ function buildLedger(){
      constructions and the LEDGER6 constant retired in the same build
      that first emitted the derived ledger — at no point do two ledgers
      live in the tree. */
-  const L=LEDGER_BEATS.map(b=>({sess:b.sess,stage:b.stage,time:b.sess,kind:b.kind,label:b.label,ctxLabel:b.ctxLabel,gap:b.gap_s||0,dwellMs:(b.dwell_s!=null?Math.round(b.dwell_s*1000):null),dwellsMs:(Array.isArray(b.dwell_s_by_stop)?b.dwell_s_by_stop.map(v=>v!=null?Math.round(v*1000):null):null),intro:(b.introduces||[]).map(s=>s.indexOf("node:")===0?s.slice(5):s),flows:(b.flows||[]).map(f=>[f[0],f[1],f[2]?1:0]),halo:b.halo||null}));
+  const L=LEDGER_BEATS.map(b=>({id:b.id||null,cls:b.class||null,sess:b.sess,stage:b.stage,time:b.sess,kind:b.kind,label:b.label,ctxLabel:b.ctxLabel,gap:b.gap_s||0,dwellMs:(b.dwell_s!=null?Math.round(b.dwell_s*1000):null),dwellsMs:(Array.isArray(b.dwell_s_by_stop)?b.dwell_s_by_stop.map(v=>v!=null?Math.round(v*1000):null):null),intro:(b.introduces||[]).map(s=>s.indexOf("node:")===0?s.slice(5):s),flows:(b.flows||[]).map(f=>[f[0],f[1],f[2]?1:0]),halo:b.halo||null,grain:(b.grain!=null?b.grain:null),custody:b.custody||null,prec:b.t_precision||null,proc:b.procession||null,seat:b.seat||null,procLabel:b.proc_label||null,run:b.run||null,runLabel:b.run_label||null,runSlot:b.run_slot||null,runSize:b.run_size||0,runSpanS:(b.run_span_s!=null?b.run_span_s:null),fam:b.family||null,famLabel:b.family_label||null,famSlot:b.family_slot||null,famSize:b.family_size||0,famSpanS:(b.family_span_s!=null?b.family_span_s:null),recP:(b.record_price_s!=null?Math.round(b.record_price_s*1000):null),stretch:b.stretch||null,stretchLabel:b.stretch_label||null,stretchEvent:!!b.stretch_event,recess:!!b.recess,recessWin:b.recess_window||null}));
   L.forEach((e,i)=>{e.idx=i});
   /* ---- canon chapters: after each Covening, the canon as it now stands ---- */
   const seq=[];const bySess={};L.forEach(e=>{(bySess[e.sess]=bySess[e.sess]||[]).push(e)});
   (bySess[0]||[]).forEach(e=>seq.push(e));
   for(let s=1;s<=6;s++){(bySess[s]||[]).forEach(e=>seq.push(e));
-    seq.push({sess:0,stage:0,time:s,kind:"stage",label:EVENTS[s].full,ctxLabel:"The Canon",gap:0,intro:[],flows:[],halo:null})}
+    seq.push({sess:0,stage:0,time:s,kind:"stage",label:EVENTS[s].full,ctxLabel:"The Canon",gap:0,intro:[],flows:[],halo:null,grain:0,custody:"artefact-native",prec:null})}
   (bySess[7]||[]).forEach(e=>seq.push(e));
-  seq.push({sess:0,stage:0,time:7,kind:"stage",label:EVENTS[7].full,ctxLabel:"The Canon",gap:0,intro:[],flows:[],halo:null});
-  seq.forEach(e=>{if(!e.ctxLabel)e.ctxLabel=e.sess?("Session "+e.sess+" · "+PROG[e.sess].stages[e.stage]):"The Greater Canon"});
+  seq.push({sess:0,stage:0,time:7,kind:"stage",label:EVENTS[7].full,ctxLabel:"The Canon",gap:0,intro:[],flows:[],halo:null,grain:0,custody:"artefact-native",prec:null});
+  /* Session 8's beats close the sequence with no separator after them:
+     the chapter has not closed, so nothing seals it. The synthetic
+     chapter beats above carry grain 0 — the old kind-rule's answer for
+     a canon chapter beat — and artefact custody, matching the counts
+     the derivation printed for them. */
+  (bySess[8]||[]).forEach(e=>seq.push(e));
+  seq.forEach(e=>{if(!e.ctxLabel)e.ctxLabel=e.sess?("Session "+e.sess+" · "+((PROG[e.sess]&&PROG[e.sess].stages[e.stage])||("Stage "+(e.stage+1)))):"The Greater Canon"});
   /* ---- the explanation layer: every beat carries its meaning ----
      The ledger enumerated the proceedings' events; this layer restores
      their prose. Headline beats carry a story sentence — what just
@@ -2007,7 +2199,7 @@ function buildLedger(){
       if(L.indexOf("The pages publish — ")===0){e.x="The session's chart is published: proceedings closed, arbitration and output on the record — the graph now carries this Covening beside the councils that came before it.";return}
       for(const [k,v] of SUB_X)if(L.indexOf(k)>=0){e.x=v;return}
       if(e.kind==="stage"&&STAGE_X[e.sess+":"+e.stage]){e.x=STAGE_X[e.sess+":"+e.stage];return}
-      if(L.indexOf(" files on ")>=0&&e.flows.length){const p=byId[e.flows[0][1]];if(p){e.x=fs(p.text,2,320);e.xa=SECTNAME[e.flows[0][0]]+" · filing on "+byId[p.crux].label}return}
+      if(L.indexOf(" files on ")>=0&&e.flows.length){const p=byId[e.flows[0][1]];if(p&&p.crux&&byId[p.crux]){e.x=fs(p.text,2,320);e.xa=SECTNAME[e.flows[0][0]]+" · filing on "+byId[p.crux].label;return}} /* the pattern is a filing on a crux; a beat whose flow lands elsewhere (Session 8's traffic runs seat to seat) falls through to the general rules below */
       if(L.indexOf("The position stands")===0&&e.flows.length){const p=byId[e.flows[0][0]];if(p)e.x="The count closes: "+p.n+" of the ten churches stand on this reading. "+fs(p.text,1,200);return}
       if(L.indexOf("The debate — a rebuttal")===0&&e.flows.length){const a=byId[e.flows[0][0]],b=byId[e.flows[0][1]];if(a&&b)e.x="Two readings of the same words collide, and the record keeps both: “"+a.label+"” struck against “"+b.label+".”";return}
       if(e.sess===6&&L.indexOf("rules on the DD UI")>=0){const ch=e.flows&&e.flows.length?e.flows[0][0]:null;if(ch&&RULING_X[ch]){e.x=RULING_X[ch];e.xa=SECTNAME[ch]+" · its interpretation of the Studio";return}}
@@ -2022,7 +2214,16 @@ function buildLedger(){
     });
   }
   explain(seq);
-  seq.forEach(e=>{if(e.x&&e.x.length>290){const c=e.x.slice(0,290);const s=Math.max(c.lastIndexOf(". "),c.lastIndexOf(".” "),c.lastIndexOf("! "),c.lastIndexOf("? "));e.x=s>120?c.slice(0,s+1):c.replace(/\s+\S*$/,"")+"…"}});
+  /* the telling rule (pair 16) binds where the text is cut: no
+     trimming stands in this layer between the explanation and the
+     card. The 290-char clamp that once cut story texts here — at
+     a sentence boundary where it could, at a word boundary
+     wearing an ellipsis where it could not — is struck: a card
+     carries its story text whole, or the beat does not present
+     as a card (see cardTextFor / overMeasure). The layer's own
+     fs() excerpts, whole sentences under the excerpt law, are
+     the only shortenings that remain, and they are the layer's,
+     stated at their own site. */
   function stampLedger(list){
     /* one stamp set for the tour's state: each record's introduction
        position in the ledger it will be played from — the first beat
@@ -2047,6 +2248,24 @@ function buildLedger(){
     });
   }
   if(window.__SESSION){const f=seq.filter(e=>e.sess===window.__SESSION);stampLedger(f);return f}
+  /* ---- THE CLOSING SEQUENCE (the closing build) ----
+     The derivation generates the playback's closing sequence from
+     the completed closing record (the certification, the grievance
+     rounds' outcome, the closing loop's outcome — parsed at build
+     time; see derive_ledger.py, parse_closing_record) and emits it
+     as LEDGER_CLOSING. The cards stand here, after the record's
+     last beat and after the explanation layer has run, so their
+     texts stand exactly as the derivation composed them — no
+     closing narration is written in this shell. They play at the
+     end of each cut's tour as that cut's ending, under the
+     standing laws entire (grain selects them per stop; the Record
+     carries them whole; their prices are the derivation's printed
+     dwells). The session pages never reach this append: their
+     filter returned above, and their tours end at their own last
+     beats, as the closing_note on the artefact's face states. */
+  (typeof LEDGER_CLOSING!=="undefined"&&Array.isArray(LEDGER_CLOSING)?LEDGER_CLOSING:[]).forEach(c=>{
+    seq.push({id:c.id||null,cls:null,sess:c.sess,stage:c.stage,time:c.time,kind:c.kind,label:c.label,ctxLabel:c.ctxLabel,gap:0,dwellMs:(Array.isArray(c.dwellsMs)&&c.dwellsMs[1]!=null)?c.dwellsMs[1]:null,dwellsMs:(Array.isArray(c.dwellsMs)?c.dwellsMs:null),intro:[],flows:[],halo:null,grain:(c.grain!=null?c.grain:null),custody:"closing-record",prec:null,proc:null,seat:null,procLabel:null,run:null,runLabel:null,runSlot:null,runSize:0,runSpanS:null,fam:null,famLabel:null,famSlot:null,famSize:0,famSpanS:null,recP:null,stretch:null,stretchLabel:null,stretchEvent:false,recess:false,recessWin:null,x:c.text,xa:null});
+  });
   stampLedger(seq);
   return seq;
 }
@@ -2054,32 +2273,365 @@ function buildLedger(){
 const LEDGER=buildLedger();
 window.__ledgerReady=true;
 let BEATS=LEDGER;
-const play={live:false,playing:false,idx:0,run:0,shown:null,skipAdvance:false};
+const play={live:false,playing:false,idx:0,run:0,shown:null,skipAdvance:false,stepDown:false,canon:null,recess:null,recessSpan:false,recessForce:null};
+let theatreCast=null; /* the current beat's cast — the only nodes at
+   full emphasis while the theatre is live (theatreAlpha, in draw) */
+let arrivals=[]; /* custody arrivals: a recovered beat's cast rings
+   dashed and quick as it stages (draw sweeps them by the clock) */
+let fanfares=[]; /* canonization fanfares in flight: {ids, t0, dur,
+   inten} — gold rings on the entry the canon gains, swept by draw */
+let pairFx=null; /* a paired beat's staging (a correction, a false
+   start, a withdrawal): {cast, mode, t0, dur} — the pair's cast
+   re-presented under its treatment while the paired beat lands */
+let authorGlow=null; /* the Author's Arrival register shift for the
+   standing beat: {t0, inten} — a warm wash the draw sustains while
+   her beat stands; a register shift, never a figure */
+let fanfareWash=null; /* a canonization's register lift: {t0, inten} —
+   the stage's light rises as the canon gains its entry, then settles
+   at the new law (the gained set stays gilded; the wash decays) */
+let canonGained=new Set(); /* the canon's representation as it stands
+   at the tour's position: every node a canonization-class beat has
+   introduced up to here, gilded for the rest of the performance —
+   the cascade's consequence is the changed stage */
+/* ============ THE TREATMENTS — denominations and per-cut tuning ====
+   (Stage 2, steps 3–4; edit §§7–8, 10; the delivery draft as weighed
+   in session8-build-weighing-record.md.)
+   Cascade class and presence signature key to a beat's DENOMINATION
+   KIND; texture keys to custody; the two keys never substitute for
+   each other (the weighing, on §2). The typing below reads only what
+   the derived ledger emits — class, kind, and the label's own words —
+   and was checked against the ledger source's roles on every beat it
+   types: exact, save the two canonization beats whose source role is
+   "verdict" and whose act is a canonization, which take the
+   canonization signature as the presence design denominates it. */
+/* the per-cut treatment table (the Author's amendment: effects and
+   animations custom-tuned per depth, INSIDE the pricing law — the
+   floor, the 7.7 s ceiling, the 3.5 s flight cap, the captions and
+   each cut's completeness do not vary; what varies is the treatment):
+   flightRetain — the camera's easing retention per frame at 60 fps
+     (lower flies faster: the Glance is terse, the Record deliberate);
+   fanfare — the canonization fanfare's scale at this stop;
+   fracture — the schism seam's weight at this stop;
+   arrivalMs — a recovered cast's arrival-ring life at this stop;
+   ambient — the standing graph's alpha outside a beat's cast;
+   holdMs — the Arrival's hold: the beat's flows wait this long
+     while the stage acknowledges an Author act (inside the price —
+     the hold rides the beat's own dwell, never extends it). */
+const TREATMENTS=[
+ {flightRetain:0.80,fanfare:0.7,fracture:0.8,arrivalMs:700,ambient:0.14,holdMs:250},
+ {flightRetain:0.845,fanfare:1.0,fracture:1.0,arrivalMs:950,ambient:0.22,holdMs:400},
+ {flightRetain:0.86,fanfare:1.0,fracture:1.1,arrivalMs:950,ambient:0.24,holdMs:400},
+ {flightRetain:0.875,fanfare:1.15,fracture:1.3,arrivalMs:1100,ambient:0.27,holdMs:500},
+ {flightRetain:0.89,fanfare:1.3,fracture:1.6,arrivalMs:1300,ambient:0.30,holdMs:650}];
+function treatment(){return TREATMENTS[Math.max(0,Math.min(4,depthStop()))]}
+function cascadeClass(e){
+  /* the record's typing of the class: B4 beats are canon events —
+     where the record types canonization-class, the fanfare is OWED,
+     not merely permitted (the weighing, on §3) */
+  return e&&e.cls==="B4"?"canonization":null}
+function authorAct(e){
+  /* an Author beat's act class (the presence design's signatures),
+     read from the record's denominations: a beat that canonizes or
+     designates the canon takes the canonization signature; a
+     monument-kind Author beat is a verdict; a standard-kind is a
+     ruling or direction; a micro-kind correction — denominated by
+     its label's own words, by its §IX place among the afternoon's
+     notes, or as her living gloss — is a correction; the rest are
+     her words entering the record, the smallest signature. Where a
+     denomination is missing the staging defaults to the smallest
+     signature — a missing denomination is never upgraded by guess
+     (the presence design, the data side). */
+  if(!e||e.cls!=="B1")return null;
+  const L=e.label||"";
+  if(/canonizes|designates the canon/.test(L))return "canonization";
+  if(e.kind==="monument")return "verdict";
+  if(e.kind==="standard")return "ruling";
+  if(/correct/i.test(L)||L.indexOf("living gloss")>=0||(e.sess===7&&e.stage===0))return "correction";
+  return "word"}
+function directionEntry(e){
+  /* a beat denominated direction-entry: the record's carriers of the
+     Author's directions and findings (deliveries of her direction,
+     her direct orders, her approval) — the direction TAKING EFFECT.
+     It stages under the issuing act's signature at the smallest
+     register and never with an author-act signature of its own
+     (the weighing, on §5). */
+  if(!e||e.cls!=="B5")return false;
+  return /Author's (direction|direct order|findings|playback direction)|Vira's (approval|framing extension)|Author's direction of/.test(e.label||"")}
+const SCHISMS={
+  /* the record's denominated schisms, by beat id, in the record's own
+     phrases: the detonation beats and what their fractures are
+     called downstream. The dissent prints as filed — the dissenting
+     seat's own words, denominated as that seat's (the weighing,
+     on §3) — and a fracture closes only where a later beat
+     denominates ITS settlement by name; in this ledger none does,
+     so both fractures stand open through the cut's end (the
+     Temporalists' A3). Their FOOTER's presence is scoped since
+     pair 39 (§2): it stands only inside the fracture's
+     denominated stretches or at its turns (the derivation's
+     fractures census; fractureFooterAt) — the standing fracture
+     computed here still drives the stage's seam, which keeps its
+     own law. */
+  "s1-b2-021":{name:"the glosses schism",dissent:"the Temporalists",key:"glosses"},
+  "s7-b3-004":{name:"Session 7's two schisms",dissent:null,key:"§6.1"}};
+  /* the settlement key is the schism's own denomination (§6.1, not
+     §6 entire): the edit's §6 pricing settlement is a different
+     section's business and does not settle these schisms; and the
+     Session 8 beats that record §6.1/§6.3 closing UNEXERCISED —
+     superseded, not settled — carry no settlement word, so the
+     fracture stands through them, as A3 carries it */
+function schismOf(e){return e&&e.id&&SCHISMS[e.id]?SCHISMS[e.id]:null}
+function fractureAt(list,i){
+  /* the fracture standing at a presented beat: the last schism
+     denominated at or before it in THIS cut's list, less any later
+     beat that denominates that schism's settlement by name and a
+     settlement word. A schism a cut does not present never opens
+     in it. Computed from the list each time a beat stages, so a
+     scrub lands the same fracture a play-through reaches. */
+  let open=null;
+  for(let j=0;j<=i&&j<list.length;j++){const e=list[j],s=schismOf(e);
+    if(s){open={schism:s,beat:e};continue}
+    if(open&&e.label&&e.label.indexOf(open.schism.key)>=0&&/settle|withdraw|dissent.*withdrawn|closes/i.test(e.label)&&!/left open/i.test(e.label))open=null}
+  return open}
+const FA_ELEVEN=new Set(["s1-b2-001","s1-b2-002","s1-b2-003","s1-b2-005","s1-b2-006","s1-b2-007","s1-b2-008","s1-b2-010","s2-b2-001","s2-b2-002","s2-b2-003"]);
+/* the F-A eleven: the cast scan's multi-crux filing beats of
+   Sessions 1–2, denominated rescope-absent under the Office's
+   interim ruling (session7-fa-ruling.md) and carried as the build's
+   obligation (the Relay's verification, §5): their absences are
+   recorded, never silent. In the theatre the locked stage frames
+   each one's whole cast; its card prints the denomination below. */
+function beatScope(e){const s=new Set();(e.intro||[]).forEach(id=>s.add(id));(e.flows||[]).forEach(f=>{s.add(f[0]);s.add(f[1])});return s}
+function scopeUnstated(e){return beatScope(e).size===0} /* the
+   manifest's scope-unstated denomination, computed as the manifest
+   computes it (introduces ∪ flows endpoints, empty): over the
+   derived ledger's 881 beats it reproduces the manifest's own 492
+   exactly; the page's seven synthetic chapter separators are
+   furniture the ledger does not count, and they read unstated too */
+const CEILING_CELLS=new Set(["3:0","3:1","3:2","8:0","8:1","8:2","8:3","8:4","1:2","1:4","2:0","2:2","2:3","2:4","3:3","4:0","4:1","5:0","5:1","5:5","6:0","6:5","6:13","6:15","7:0","7:1","7:2"]);
+/* the manifest's enumerated ceiling occasions, and no others (the
+   weighing, on §4; structuralists-session8-manifest-ledger-pass):
+   the recovered-only spans (Session 3 entire; Session 8 entire) and
+   the spans whose scope-unstated share exceeds half their beats,
+   keyed session:stage. A span of the tour steps down only where
+   its hidden beats stand in these cells — the theatre's earlier
+   six-hour / session-precision heuristic is REPLACED by this set,
+   as data. */
+function ceilingOccasion(e){return !!e&&CEILING_CELLS.has(e.sess+":"+e.stage)}
+/* the span's ceiling plan (the build response, R3): the occasion
+   stretches of the span between presented beats a and b (ledger
+   positions), each priced by the span's own schedule — a stretch
+   carries its hidden beats' share of the span's priced time
+   (spanMs × the stretch's attested gap / the span's whole attested
+   gap). A step-down stages only on a stretch that carries priced
+   record time; a stretch priced at zero stages no darkening — its
+   marker denominates on the framing beat's card instead. Returns
+   {on: the set of ledger positions inside priced stretches,
+   zero: whether any occasion stretch of the span is zero-priced}. */
+function spanOccPlan(a,b,spanMs){
+  let G=0;for(let j=a+1;j<b;j++)G+=LEDGER[j].gap||0;
+  const on=new Set();let zero=false,j=a+1;
+  while(j<b){
+    if(!ceilingOccasion(LEDGER[j])){j++;continue}
+    let k=j,g=0;while(k<b&&ceilingOccasion(LEDGER[k])){g+=LEDGER[k].gap||0;k++}
+    if(G>0&&spanMs*g/G>0){for(let m=j;m<k;m++)on.add(m)}else zero=true;
+    j=k;
+  }
+  return{on:on,zero:zero};
+}
+/* a beat the tour presents at the stop in force (the build
+   response, R1): presented by grain, and — below the Record — not
+   a procession member. A denominated round's members elapse as a
+   passage inside the framing beat's span, priced by the curve
+   over the round's real span like hidden spans today; the Record
+   (stop 4) presents every member whole. Pair 15 adds the runs:
+   below the Record a run member elapses as a passage the same
+   way, and where a beat is both a procession member and a run
+   member the run governs — the procession keeps it only in its
+   census, not in this cut's passage. Pair 16 adds route two's
+   families: below the Record a family member elapses as a
+   passage on the same terms (the derivation denominates families
+   only on beats no run or procession holds, so a beat passages
+   under exactly one denomination). Pair 16's telling rule adds
+   the last exclusion: below the Record, a beat whose card text
+   cannot be carried whole at the card's measure (cardTextFor,
+   with CARD_MEASURE below) does not present as a card — it
+   elapses inside its neighbours' span, denominated on the
+   framing card (applyBeat's span denominations). */
+let _gateRunId;
+function gateRunIdOf(){
+  /* the gate cycle's run id, read from the artefact's census
+     (the run whose entry carries the gate differences) */
+  if(_gateRunId===undefined){_gateRunId=null;
+    const runs=(typeof FRAME_CENSUS!=="undefined"&&FRAME_CENSUS.runs)||{};
+    for(const rid in runs)if(runs[rid]&&runs[rid].gate)_gateRunId=rid}
+  return _gateRunId}
+function tourPresented(e){
+  /* pair 39 (§1): a passage's roster member presents nowhere — it
+     appears exactly once, as a roster entry on its telling
+     member's face */
+  if(e.dupRoster)return false;
+  if(grainOf(e)>grainDepth())return false;
+  if(depthStop()>=4)return true;
+  /* the gate cycle at the Web (pair 22): its members present at
+     stop 3 — in composite frames, under the weighing's scope —
+     where every other denominated member still elapses as a
+     passage below the Record */
+  if(depthStop()===3&&e.run&&e.run===gateRunIdOf())return true;
+  /* the stretch at the Web (pair 26): its members present at
+     stop 3 — in the stretch's chapter-scale passage-frames, its
+     events standing individually inside its span — where every
+     other denominated member still elapses as a passage below
+     the Record. (The cycle's members are the stretch's members;
+     the stretch's clause is the wider one and stands beside it.) */
+  if(depthStop()===3&&e.stretch)return true;
+  return !(e.proc||e.run||e.fam||overMeasure(e))}
+/* the ceiling in miniature (pair 15): consecutive occasion spans
+   separated by fewer than three presented beats form one stretch
+   cluster, and the ceiling marker's denomination line prints on
+   the cluster's FIRST framing card only — later framing cards in
+   the cluster carry no marker line, though their spans still
+   denominate in the tour's data (spanOccPlan is untouched) and a
+   priced step-down still engages on them. The marker sentence
+   itself is never altered. Cached per (tour, stop): the plan is
+   a pure function of the presented list. */
+let _ceilCache=null;
+function ceilingClusterFirst(i){
+  const key=BEATS.length+"|"+depthStop()+"|"+(BEATS[0]?BEATS[0].id:"")+"|"+(BEATS[BEATS.length-1]?BEATS[BEATS.length-1].id:"");
+  if(!_ceilCache||_ceilCache.key!==key){
+    const first=new Set();let lastOcc=-10;
+    for(let s=0;s+1<BEATS.length;s++){
+      const la=LEDGER.indexOf(BEATS[s]),lb=LEDGER.indexOf(BEATS[s+1]);
+      const plan=spanOccPlan(la,lb,spanAfter(s));
+      if(plan.on.size>0||plan.zero){if(s-lastOcc>3)first.add(s);lastOcc=s}
+    }
+    _ceilCache={key:key,first:first};
+  }
+  return _ceilCache.first.has(i);
+}
+/* ============ THE RECESS TREATMENT (the Author's direction,
+   2026-12-14 19:00 CST: "I really hope you animate the inactive
+   church members playing around during recess while the others
+   work.") — edit §8's idle-wait, staged on the record. A recess is
+   a span the LEDGER denominates (the derivation's recess windows:
+   a beat whose attested time falls wholly inside a window of
+   record carries recess: true), and while the tour's position
+   stands inside such a span the stage plays in two registers at
+   once. AT WORK: the window's working seats — the trigger-owning
+   churches — and the standing beat's own cast stage exactly as
+   normal. AT PLAY: every other church seat's node animates at
+   play (recessOffsets, in draw): gentle, continuous, ambient
+   motion that claims no attention — no flights, no emphasis
+   change, and render-only, so no node's staged position ever
+   moves. The span's card denominates what the viewer is seeing,
+   in plain words composed from the artefact's recess data
+   (LEDGER_RECESS: the window, its ruling, its working seats) —
+   the shell composes the sentence from those fields and holds no
+   narrative of its own. */
+const RECESS_WINDOWS=(typeof LEDGER_RECESS!=="undefined"&&Array.isArray(LEDGER_RECESS))?LEDGER_RECESS:[];
+function recessWindowOf(e){
+  if(!e||!e.recess)return null;
+  if(e.recessWin){const w=RECESS_WINDOWS.find(x=>x.id===e.recessWin);if(w)return w}
+  return RECESS_WINDOWS[0]||null}
+function recessText(win){
+  if(!win)return "";
+  const names=(win.working_seats||[]).map(s=>s.name);
+  const who=names.length>1?names.slice(0,-1).join(", ")+" and "+names[names.length-1]:(names[0]||"");
+  return "Recess — the session stands recessed on "+(win.ruling||"the record's ruling")+"; "+who+" work on, the rest are at play."}
+function recessActive(){return !!(play.recess||play.recessForce)}
+function showRecessLine(win){
+  /* the recess line joins the standing card beneath its
+     denominations; while a ceiling step-down borrows the card the
+     line stays withdrawn (the step-down's card is the marker's,
+     whole) and the disengage restores the state applyBeat saved */
+  const el=document.getElementById("storyRecess");if(!el||!win)return;
+  if(play.stepDown)return;
+  el.textContent=recessText(win);el.hidden=false;syncTimeh()}
+function hideRecessLine(){
+  const el=document.getElementById("storyRecess");if(!el)return;
+  el.hidden=true;el.textContent="";syncTimeh()}
+function engageRecessSpan(win){
+  /* the span crossing into a recess stretch, mid-tenure: the
+     recess state engages and its line joins the framing beat's
+     card — the framing card itself is NOT borrowed (where the
+     step-down replaces the card, the recess denominates beside
+     the beat): the beat that framed the span keeps its own
+     telling while the stage plays around it */
+  play.recessSpan=true;play.recess=win||play.recess;
+  if(play.recess)showRecessLine(play.recess)}
+function disengageRecessSpan(){
+  /* the span crossing out of the recess stretch: the play state
+     withdraws — unless the standing beat is itself a recess beat
+     (its own denomination carries the state to its tenure's end)
+     or the probe has forced the state over this position */
+  play.recessSpan=false;
+  const e=BEATS[play.idx];
+  if(e&&e.recess){play.recess=recessWindowOf(e);return}
+  if(play.recessForce){play.recess=play.recessForce;return}
+  play.recess=null;hideRecessLine()}
+const ACTED_KEYS=["crossover","strikes","resumption","acknowledgment","summons","settlement"];
+function actedKind(e){
+  /* an acted moment (edit §8): a beat the record itself denominates
+     a false start, or a withdrawal / replacement / vacating — the
+     record played as it stands. Only beats the ledger carries are
+     staged; a moment that is not a beat is not staged. */
+  if(!e)return null;const L=e.label||"";
+  if(/false start/i.test(L))return "false-start";
+  if(/withdraws|withdrawn|replaces|does not stand|vacated/i.test(L))return "revert";
+  return null}
+function actedPair(e,kind){
+  /* the beat an acted moment undoes, read from the record: the
+     nearest earlier beat in the same session whose label shares the
+     acted beat's denominated subject (its crossover, its strikes,
+     its resumption) — preferring the beat that denominates the act
+     itself (the filing, "is filed") over the receipts and
+     preparations that cluster around it, since the false start's
+     object is the filing, not the correspondence about it; where
+     no subject is shared, the record's own adjacency — its
+     predecessor in the ledger. */
+  const L=e.label||"";const li=LEDGER.indexOf(e);if(li<0)return null;
+  const keys=ACTED_KEYS.filter(k=>L.toLowerCase().indexOf(k)>=0);
+  for(const k of keys){
+    for(let j=li-1;j>=0;j--){const p=LEDGER[j];if(p.sess!==e.sess)break;
+      if((p.label||"").toLowerCase().indexOf(k)>=0&&/is filed|files its|is issued/.test(p.label||""))return p}
+    for(let j=li-1;j>=0;j--){const p=LEDGER[j];if(p.sess!==e.sess)break;
+      if((p.label||"").toLowerCase().indexOf(k)>=0)return p}}
+  return li>0?LEDGER[li-1]:null}
+function correctionPair(e){
+  /* a correction stages together with the beat it corrects, neither
+     term without the other (the weighing, on §3): the beat it
+     corrects is its predecessor in the record — the convening order
+     the shape-correction answers, the canonization the living gloss
+     glosses, the published build each §IX note corrects. */
+  const li=LEDGER.indexOf(e);return li>0?LEDGER[li-1]:null}
 /* depth's third job (the Author's addition): in playback, depth gates
    the NUMBER of beats — it selects the grain the tour plays at. The
-   ledger is hierarchical: canon chapters and monuments at the glance;
-   session stages at the families; the structural events at the web;
-   the full event stream — every filing, every review — at the record.
-   The configured depth chooses; unconfigured plays at the default
-   step, the families. */
-function grainOf(e){if(e.kind==="monument")return 0;if(e.kind==="stage")return e.ctxLabel==="The Canon"?0:1;if(e.kind==="standard")return 2;return 3}
+   ledger is hierarchical, and the derivation prints each beat's grain
+   (the first stop at which it is presented): canon chapters and
+   monuments at the glance; session stages at the families; the
+   record's events and its conversations at the story; the weave
+   whole at the web; the full event stream — every filing, every
+   transfer — at the record. The configured depth chooses;
+   unconfigured plays at the default step, the families. */
+function grainOf(e){if(e.grain!=null)return e.grain;if(e.kind==="monument")return 0;if(e.kind==="stage")return e.ctxLabel==="The Canon"?0:1;if(e.kind==="standard")return 2;return 3} /* the presentation grain is the ledger's printed field (the derivation's model, Session 8's staging): the first stop at which the beat is presented. The kind-rule stands only as the fallback for a beat that carries no printed grain. */
 function grainDepth(){return depthStop()} /* the tour's grain IS the depth stop — the same configured value the ceiling renders by, spoken by the same function. There is no separate play fallback: an unconfigured depth is not a state this page has. */
 function refreshPlayList(){
   /* the tour's STEPS are the configured depth's presented beats;
      the full ledger supplies the PACING between them (spanAfter) —
-     steps from the depth, time from the record */
+     steps from the depth, time from the record. Below the Record,
+     a denominated procession's members are not steps: they elapse
+     as a passage inside the framing beat's span (R1). */
   const shown=play.shown;
-  BEATS=LEDGER.filter(e=>grainOf(e)<=grainDepth());
-  beatSliderEl.max=Math.max(0,BEATS.length-1);
+  BEATS=LEDGER.filter(tourPresented);
+  beatSliderEl.max=Math.max(0,computeSteps().length-1);
   if(!play.live||!shown)return;
   const i=BEATS.indexOf(shown);
   if(play.playing){play.idx=i>=0?i:Math.min(play.idx,Math.max(0,BEATS.length-1));play.skipAdvance=true}
-  else if(i>=0){play.idx=i;applyBeat(i,false)}
-  else{const li=LEDGER.indexOf(shown);let j=BEATS.findIndex(e=>LEDGER.indexOf(e)>li);if(j<0)j=BEATS.length-1;play.idx=Math.max(0,j);if(BEATS[play.idx])applyBeat(play.idx,false)}
+  else if(i>=0){play.idx=i;applyBeatOrFrame(i,false)}
+  else{const li=LEDGER.indexOf(shown);let j=BEATS.findIndex(e=>LEDGER.indexOf(e)>li);if(j<0)j=BEATS.length-1;play.idx=Math.max(0,j);if(BEATS[play.idx])applyBeatOrFrame(play.idx,false)}
 }
 window.__playDepthChanged=function(){if(play.live)refreshPlayList()};
 const btnPlayEl=document.getElementById("btnPlay"), beatRowEl=document.getElementById("beatrow"), beatSliderEl=document.getElementById("beatSlider"), beatCaptionEl=document.getElementById("beatCaption");
-beatSliderEl.max=BEATS.length-1;
+beatSliderEl.max=BEATS.length-1; /* refreshPlayList re-measures it
+   in steps (pair 26) on every live path */
 const PLAY_SVG='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>', PAUSE_SVG='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 5h3.2v14H7.5zM13.3 5h3.2v14h-3.2z"/></svg>';
 function setPlayIcon(state){btnPlayEl.innerHTML=state==="pause"?PAUSE_SVG:PLAY_SVG;btnPlayEl.setAttribute("aria-label",state==="pause"?"Pause the play":(state==="resume"?"Resume the play":"Play the evolution"))}
 /* ---- transfer flows: derived from the proceedings, never invented ---- */
@@ -2101,35 +2653,150 @@ function clearFlows(){flows=[]}
    its positions gather — while stage and monument beats hold the wide
    fit: stillness is reserved for the landmarks. */
 function famOf(id){const n=byId[id];if(!n)return null;if(n.type==="anchor")return id;const p=parentOf[id];if(!p)return null;const pn=byId[p];if(pn&&(pn.type==="crux"||pn.type==="lcrux"||pn.type==="llaw"))return parentOf[p]||p;return p}
-function playScope(e){
-  /* the play steps the scope axis as it steps the others: each beat
-     opens onto the area where its work is happening, and the expansion
-     itself is the motion. A beat whose introduced record belongs to
-     one family opens that family — a position's filing focuses its
-     crux, so the ring visibly gathers the position. A beat whose work
-     is the whole council (an arbitration's convergence, a summons)
-     stays on the wide map, and a cross-family event keeps the wide
-     map too: half the actors must never be scoped out of their own
-     event. Scope is all this function decides — where the beat's work
-     is framed. It carries no depth: the old returns' floor, which
-     raised the ceiling to whatever the beat's subject needed to
-     exist, is struck (plan §2); what of the beat's state the frame
-     holds is the render set's question, answered by the one ceiling. */
-  if(e.halo==="office")return{expanded:null,focusId:null};
-  const intro=e.intro||[];
-  const iFams=new Set(intro.map(famOf).filter(Boolean));
-  if(iFams.size===1){const F=[...iFams][0];
-    const posN=intro.map(id=>byId[id]).find(n=>n&&n.type==="position");
-    if(posN)return{expanded:F,focusId:posN.crux};
-    return{expanded:F,focusId:null}}
-  const subj=new Set(intro);(e.flows||[]).forEach(f=>{subj.add(f[0]);subj.add(f[1])});
-  if(subj.has("S6plan")||subj.has("S6x"))return{expanded:"A-LC",focusId:null};
-  const fams=new Set([...subj].map(famOf).filter(Boolean));
-  if(fams.size===1){const F=[...fams][0];
-    const poss=[...subj].map(id=>byId[id]).filter(n=>n&&n.type==="position");
-    if(poss.length&&poss.every(p=>p.crux===poss[0].crux))return{expanded:F,focusId:poss[0].crux};
-    return{expanded:F,focusId:null}}
-  return{expanded:null,focusId:null};
+/* ---- THE THEATRE (the edit, §9 — the build's governing architecture).
+   Session 7's play stepped the scope, the session view and the canon
+   time with every beat: the map rescoped around each beat's work, and
+   existence itself accreted along the ledger. That machinery is
+   struck. In the theatre the graph is LOCKED for the whole
+   performance — the whole record stands on stage (lockStage below),
+   and a beat stages its cast by the camera's flight and by emphasis
+   alone. What follows is the theatre's working set. */
+function beatCast(e){
+  /* a beat's cast: the records it introduces and its flows' endpoints,
+     with their family anchors standing beside them, so a church is
+     staged with its fan and its name never leaves the frame */
+  const s=new Set();(e.intro||[]).forEach(id=>s.add(id));(e.flows||[]).forEach(f=>{s.add(f[0]);s.add(f[1])});
+  [...s].forEach(id=>{const f=famOf(id);if(f)s.add(f)});return s;
+}
+function theatreAlpha(n){
+  /* the theatre's attention, read by draw(): at rest, and for the
+     beat's cast, full presence; outside the cast, ambient — present,
+     dimmed, never removed; inside a ceiling step-down, near-absent
+     for everything but the span's endpoints. A node the visitor is
+     inspecting or hovering stands at full presence in any state:
+     the intermission's exploration is the visitor's own staging. */
+  if(!window.__playLive||!theatreCast)return 1;
+  if(selected&&selected.id===n.id)return 1;
+  if(hovered&&hovered.id===n.id)return 1;
+  if(pairFx&&pairFx.mode==="disperse"&&pairFx.cast.has(n.id)&&!theatreCast.has(n.id)){
+    /* an acted moment's dispersal: the false start's cast stands
+       down as the record's correction of it lands — its presence
+       drains toward the ambient across the paired beat's opening,
+       workers dispersing from business the record does not carry
+       forward (edit §8). A node the standing beat stages itself is
+       not dispersed: it is re-staged, not stood down. */
+    const p=Math.min(1,(performance.now()-pairFx.t0)/pairFx.dur);
+    return 1-(1-treatment().ambient)*p}
+  if(theatreCast.has(n.id))return 1;
+  if(play.stepDown)return 0.05;
+  if(!theatreCast.size)return 1; /* a beat with no cast stages nothing
+     over anything else: the stage stands at full presence — a chapter
+     carried by cast-less beats (Session 8's flow-less deliveries)
+     never plays dimmer for having no graph subjects to light */
+  return treatment().ambient; /* the ambient level is the cut's own
+     treatment (the per-cut table): the Glance holds the standing
+     graph faintest, the Record keeps the most of it in view */
+}
+/* the type-in is RETIRED (pair 16, the telling rule): a recovered
+   beat's card once typed its text in — the message arriving — but
+   while it typed, the card carried a strict prefix of its text,
+   and at the amended instrument's compute speed a reader stepping
+   the tour met recovered cards blank or half-written, in runs —
+   the pair-15 sittings' wound at the Web and the Record. A card
+   now carries its text whole from the beat's first frame, artefact
+   and recovered alike. Custody keeps its texture where texture
+   does not eat the telling: the recovered card's dashed border
+   (the .recovered class) and the arrival rings on the stage. */
+function canonPassageFor(e){
+  /* the Greater Canon in context (delivery draft §6, decided build
+     scope): a beat turns on the canon when its cast holds a verse —
+     the passage is the verse node's own text, which the page already
+     carries — or a relation binding verses, whose first verse stands
+     for the passage. Session 0's beats ARE the canon's own record.
+     A beat whose cast holds neither offers nothing; no canon text is
+     ever supplied from anywhere but the page's own nodes. */
+  if(!e)return null;
+  const ids=[];(e.intro||[]).forEach(id=>ids.push(id));(e.flows||[]).forEach(f=>{ids.push(f[0]);ids.push(f[1])});
+  for(const id of ids){const n=byId[id];if(n&&n.type==="verse"&&n.text)return n}
+  for(const id of ids){const n=byId[id];if(n&&n.type==="relation"){const vs=[...relAdj[n.id]].map(x=>byId[x]).filter(x=>x&&x.type==="verse"&&x.text);if(vs.length)return vs[0]}}
+  return null;
+}
+function showCanonPanel(){
+  const panel=document.getElementById("canonPanel");const cp=play.canon;
+  if(!cp){panel.hidden=true;return}
+  panel.querySelector(".cpTitle").textContent=cp.title||cp.label;
+  panel.querySelector(".cpText").textContent=cp.text;
+  const e=BEATS[play.idx];
+  panel.querySelector(".cpBeat").textContent=e?("The beat that turns on it — "+e.ctxLabel+": "+e.label):"";
+  panel.hidden=false;
+}
+function engageStepDown(){
+  /* the ceiling step-down (delivery draft §4 as weighed; the Editors'
+     D4 review's priced rule): at a manifest ceiling occasion the
+     stage empties to the span's endpoints — the standing beat's cast
+     and the far side's first cast — and everything else falls to
+     near-absent while the marker prints in the story card's place.
+     The step-down is the span's own emptiness carrying the crossing's
+     cost; the neighbours keep their full register weight (the
+     weighing, on §4), so the standing beat's card is saved whole by
+     applyBeat (play.cardState) and restored on the disengage. */
+  play.stepDown=true;
+  const keep=beatCast(BEATS[play.idx]);
+  const nx=BEATS[play.idx+1];if(nx)beatCast(nx).forEach(id=>keep.add(id));
+  theatreCast=keep;
+  const scEl=document.getElementById("storycard");
+  scEl.hidden=false;scEl.className="stepdown";
+  document.getElementById("storyKicker").textContent=BEATS[play.idx].ctxLabel;
+  document.getElementById("storyText").textContent="This stretch left no moment-by-moment record, so the film takes it in larger steps — and adds nothing of its own.";
+  /* the stretch is named by its neighbouring beats (the build
+     response, R3): the framing beat's context and the far beat's,
+     on the marker card's face — the marker sentence itself stands
+     verbatim above, untouched */
+  document.getElementById("storyAttr").textContent="— between "+BEATS[play.idx].ctxLabel+" and "+(BEATS[play.idx+1]?BEATS[play.idx+1].ctxLabel:"the record's end");
+  document.getElementById("storyProc").hidden=true;
+  document.getElementById("storyDenom").hidden=true;
+  document.getElementById("storyRoster").hidden=true;
+  document.getElementById("storyRecess").hidden=true;
+  document.getElementById("storyFracture").hidden=true;
+  document.getElementById("storyCanon").hidden=true;
+  syncTimeh();
+}
+function disengageStepDown(){
+  /* the passage out of a ceiling occasion, mid-span: the record
+     resumes its stated grain before the next presented beat lands,
+     so the standing beat's card and cast return exactly as staged —
+     the far side's first presented beat still re-stages the world
+     when it lands (applyBeat), as before */
+  if(!play.stepDown)return;
+  play.stepDown=false;
+  const e=BEATS[play.idx];if(e)theatreCast=beatCast(e);
+  const cs=play.cardState;if(!cs)return;
+  const scEl=document.getElementById("storycard");
+  scEl.className=cs.className;
+  document.getElementById("storyKicker").textContent=cs.kicker;
+  document.getElementById("storyText").textContent=cs.text;
+  document.getElementById("storyAttr").textContent=cs.attr;
+  const dnEl=document.getElementById("storyDenom");
+  dnEl.hidden=cs.denomHidden;dnEl.textContent=cs.denom;
+  const roEl=document.getElementById("storyRoster");
+  roEl.hidden=cs.rosterHidden!==false;roEl.innerHTML=cs.roster||"";
+  const rcEl=document.getElementById("storyRecess");
+  rcEl.hidden=cs.recessHidden;rcEl.textContent=cs.recessText||"";
+  document.getElementById("storyFracture").hidden=cs.fractureHidden;
+  document.getElementById("storyCanon").hidden=cs.canonHidden;
+  syncTimeh();
+}
+function clearStepDown(){play.stepDown=false}
+function lockStage(){
+  /* the performance's locked stage. On the main graph: the whole
+     record standing — canon time at its final stop, no session view,
+     no expansion — for the whole performance; endPlaySession restores
+     the browse state the session saved. On a session page the page's
+     own standing state IS its stage and is left exactly as it
+     stands. */
+  if(window.__SESSION)return;
+  sessionView=null;timeIdx=EVENTS.length-1;progStage=0;expanded=null;focusId=null;deepId=null;
+  window.__tourLedgerPos=-1;tourStatePos=-1;tourShown=null;applyTime();
 }
 function directCamera(e){
   if(e.kind==="monument"||e.kind==="stage")return;
@@ -2173,26 +2840,314 @@ function directCamera(e){
    whole card, as landed; the caption is the record's voice and does
    not vary between cuts. */
 function firstSentence(t){const parts=String(t).replace(/\s+/g," ").split(/(?<=[.!?])\s+/);return (parts[0]||"").trim()}
+/* ---- THE TELLING RULE (pair 16): whole story text, or no card ----
+   Every presented beat's card carries its story text whole — the
+   full story text the explanation layer gives it, or its full
+   label where the label serves — never clipped, never a strict
+   prefix of its source. The layer's own verbatim excerpts (its
+   fs() trims, whole sentences under the excerpt law) and the
+   Glance's first-sentence headline (edit §6) are the standing
+   lawful shortenings, and they are the only ones: the 290-char
+   clamp that once trimmed story texts in this layer — at a word
+   boundary, wearing an ellipsis — is struck. A beat whose text
+   cannot be carried whole at the card's measure does not present
+   as a card below the Record: it elapses inside its neighbours'
+   span, denominated on the framing card. The card's measure is a
+   property of the card, stated here: at its shipped width and
+   type (a 520 px card, 13.5 px text at 1.55), 420 characters of
+   story text is what the card carries before it crowds the stage
+   it stands over. On this record no beat's text reaches it (the
+   longest stands near 330) — the route is armed, the
+   correspondence net verifies the invariant at every position,
+   and the framing denomination below states the rule on the
+   card's face wherever it ever binds. */
+const CARD_MEASURE=420;
+function cardStory(e){return e.x?e.x:e.label}
+function cardTextFor(e){
+  /* the text the standing card carries for this beat at the stop
+     in force, before the cluster law's reference form: the Glance
+     headlines a story text by its first sentence; every other
+     stop tells the story text whole; a beat with no story text
+     captions from its own label, whole at every stop */
+  return (depthStop()===0&&e.x)?firstSentence(e.x):cardStory(e)}
+function overMeasure(e){return cardTextFor(e).length>CARD_MEASURE}
+/* ---- THE CLUSTER LAW, REFERENCE FORM (pair 16) ----
+   One denomination discipline in every register: within a
+   cluster — consecutive presentations of the same denomination
+   separated by fewer than three presented beats of other matter,
+   the ceiling rule's own measure — the first presentation
+   DEFINES (the full text) and each later presentation REFERS
+   (the mark). A mark whose definition has fallen out of the
+   cluster is a dangling reference: the next presentation defines
+   again in full. The ceiling marker has obeyed this since pair
+   15 (ceilingClusterFirst); pair 16 extends it to the chapter
+   card and the fracture footer.
+   THE CHAPTER CARD: a chapter whose beats present repeatedly
+   under one identical denomination — the same story text and the
+   same attribution, the card word-for-word the same while the
+   beats differ (the §IX card is the type case: one sentence
+   standing for twenty-eight of the Author's notes) — defines
+   once per cluster; a reference presentation carries the
+   chapter's name as its heading (the beat's own context) and the
+   beat's OWN matter as its story text: its label, whole. A card
+   whose attribution differs (the interpretation filings, one
+   generic sentence under ten seats' names) is a different
+   denomination and always defines — the reference form governs
+   denominations, not resemblances. */
+let _chapCache=null;
+function chapterReference(i){
+  const key=BEATS.length+"|"+depthStop()+"|"+(BEATS[0]?BEATS[0].id:"")+"|"+(BEATS[BEATS.length-1]?BEATS[BEATS.length-1].id:"");
+  if(!_chapCache||_chapCache.key!==key){
+    const refs=new Set(),lastSeen={};
+    for(let s=0;s<BEATS.length;s++){const e=BEATS[s];
+      const dk=cardTextFor(e)+"\x00"+((grainOf(e)>=2&&e.xa)?e.xa:"");
+      if(lastSeen[dk]!==undefined&&s-lastSeen[dk]<=3)refs.add(s);
+      lastSeen[dk]=s}
+    _chapCache={key:key,refs:refs};
+  }
+  return _chapCache.refs.has(i);
+}
+function fullArrival(act){
+  /* the Arrival's fullness by cut (the presence design's per-cut
+     tuning): at the Glance only rulings and canonization-class acts
+     take the full Arrival — lesser acts take the register shift
+     alone; at the Record every Author act takes it, her smallest
+     included; between, the full grammar. Her smallest signature
+     (her words entering the record) never takes the hold except at
+     the Record, whose register dwells because the record does. */
+  const stop=depthStop();
+  if(act==="word")return stop===4;
+  if(stop===0)return act==="ruling"||act==="canonization";
+  return true}
 function applyBeat(i,withFlows){
   const e=BEATS[i];if(!e)return;play.idx=i;clearFlows();halos=[];
+  faceArrive(stepOrdinalOf(i)); /* the viewer's last arrival
+    (pair 30): the dangling discipline's leap test reads it */
   play.shown=e;window.__tourLedgerPos=LEDGER.indexOf(e);tourStatePos=window.__tourLedgerPos;tourShown=e;
   {syncBarRows()}
-  const sc=playScope(e);expanded=sc.expanded;focusId=sc.focusId;deepId=null;
-  if(e.sess){sessionView=e.sess;timeIdx=e.sess;progStage=e.stage}else{sessionView=null;timeIdx=e.time;progStage=0}
+  /* THE THEATRE: nothing here moves the stage. The scope, the session
+     view and the canon time stay where the performance locked them
+     (lockStage); the beat stages its cast by emphasis and the camera
+     alone, and a step-down left standing by the span before it is
+     cleared — this beat re-stages the world. */
+  expanded=null;focusId=null;deepId=null;
+  clearStepDown();
+  /* the recess state reconciles at every beat (the recess
+     treatment): a recess beat carries the state for its whole
+     tenure — its line on its own card, its window the stage's —
+     and a span-engaged state left standing by the span before is
+     withdrawn here, unless this beat is itself recess or the
+     probe has forced the state over this position */
+  play.recessSpan=false;
+  if(e.recess){play.recess=recessWindowOf(e);if(play.recess)showRecessLine(play.recess)}
+  else if(play.recessForce){play.recess=play.recessForce;showRecessLine(play.recessForce)}
+  else{play.recess=null;hideRecessLine()}
+  theatreCast=beatCast(e);
+  const T=treatment(), nowB=performance.now();
+  if(e.custody==="transcript-recovered")theatreCast.forEach(id=>{if(byId[id])arrivals.push({id:id,t0:nowB,dur:T.arrivalMs})});
+  /* ---- the beat's denominations (steps 3–4) ---- */
+  const casc=cascadeClass(e), act=authorAct(e), dirE=directionEntry(e),
+        sch=schismOf(e), acted=actedKind(e);
+  const fracture=fractureAt(BEATS,i);
+  play.fracture=fracture?fracture.schism:null;
+  play.fractureBeat=fracture?fracture.beat:null;
+  if(sch)play.fracturePulse=nowB;
+  play.act=act;play.cascade=casc;play.acted=acted;play.direction=dirE;
+  /* the canon's gained set at this position, recomputed from the
+     record (a scrub lands the same stage a play-through reaches):
+     every node a canonization-class beat — a canon event, or an
+     Author beat whose act is a canonization — has introduced at or
+     before this beat in the full ledger */
+  canonGained=new Set();
+  {const li=window.__tourLedgerPos;
+   for(let j=0;j<=li&&j<LEDGER.length;j++){const b=LEDGER[j];
+     if(cascadeClass(b)||authorAct(b)==="canonization")(b.intro||[]).forEach(id=>canonGained.add(id))}}
+  /* the fanfare, owed where typed: gold rings on the entry gained,
+     the stage's register lifted (fanfareWash), its scale the cut's
+     fanfare treatment, its life bounded by the beat's own price */
+  fanfareWash=null;
+  if(casc||act==="canonization"){
+    const ids=[...(e.intro||[])];if(byId["A-GC"])ids.push("A-GC");
+    fanfares.push({ids:ids,t0:nowB+150,dur:Math.min(2400*T.fanfare,Math.max(900,dwellFor(e))),inten:T.fanfare*(e.kind==="monument"?1:0.7)});
+    fanfareWash={t0:nowB,inten:T.fanfare};
+  }
+  /* the Author's presence: the Arrival's register shift, sized to
+     the act's denomination; a direction-entry takes the shift at
+     the smallest register and no signature of its own */
+  const ACT_INTEN={canonization:1,verdict:0.85,correction:0.8,ruling:0.65,word:0.3};
+  authorGlow=(act||dirE)?{t0:nowB,inten:act?ACT_INTEN[act]:0.3}:null;
+  /* paired staging: a correction re-presents the beat it corrects
+     (rewind-and-replay); an acted moment re-presents the beat it
+     undoes — a false start's cast disperses, a withdrawal's cast is
+     struck. Neither term stages without the other. */
+  pairFx=null;play.pair=null;let pairBeat=null;
+  if(act==="correction"){pairBeat=correctionPair(e);
+    if(pairBeat){pairFx={cast:beatCast(pairBeat),mode:"rewind",t0:nowB,dur:950};play.pair=pairBeat.id}}
+  else if(acted){pairBeat=actedPair(e,acted);
+    if(pairBeat){pairFx={cast:beatCast(pairBeat),mode:acted==="false-start"?"disperse":"strike",t0:nowB,dur:1150};play.pair=pairBeat.id}}
   const scEl=document.getElementById("storycard");
-  if(e.x){scEl.hidden=false;const g=grainOf(e);scEl.className=g<=1?"story":(g===2?"record":"filing");document.getElementById("storyKicker").textContent=g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING");document.getElementById("storyText").textContent=depthStop()===0?firstSentence(e.x):e.x;document.getElementById("storyAttr").textContent=(g>=2&&e.xa)?e.xa:""}else scEl.hidden=true;
+  /* the caption (the telling rule, pair 16): caption, title, and
+     cast all derive from THIS beat object in this same commit —
+     the caption-lag species (caption n under title n+1) has no
+     second object to come from. The artefact beats keep the
+     explanation layer's story text; a beat with no story text
+     captions from its own label — the record's own words, under
+     its own context. Caption text is never invented, and it is
+     carried WHOLE: the full story text at every stop but the
+     Glance, whose headline is the story's first sentence (the
+     edit §6) — a label stands whole at every stop, as one breath
+     of the record. For an Author beat the caption is her words as
+     the record carries them, whole sentences only: the Glance's
+     first-sentence rule never cuts inside one of her sentences,
+     and what the register cannot fit, the denomination carries
+     instead (the weighing, on §1). A chapter reference (the
+     cluster law, pair 16) carries the chapter's name as its
+     heading and the beat's own label as its text: the chapter
+     defined once, this beat's matter told in its own words. */
+  const chapRef=chapterReference(i);
+  const txt=chapRef?e.label:cardTextFor(e);
+  scEl.hidden=false;
+  const g=grainOf(e);
+  scEl.className=(g<=1?"story":(g===2?"record":"filing"))+(e.custody==="transcript-recovered"?" recovered":"")
+    +(act?" author-"+act:(casc?" author-canonization":""))+(sch?" schism":"")+(acted?" acted":"")+(recessActive()?" recess":"");
+  const kickerEl=document.getElementById("storyKicker");
+  /* the heading's precedence: a schism's detonation carries its
+     own heading by its own law; below that, a chapter REFERENCE
+     carries the chapter's name as its heading (the reference
+     form's mark — the weighing record's build text) ahead of the
+     act and cascade signatures, which a definition presentation
+     carries as before. The signatures' treatments are keyed on
+     the card's class, not its heading, and stand either way. */
+  if(sch)kickerEl.textContent=e.id==="s7-b3-004"?"SCHISMS CARRIED INTO THE DISCUSSION":"THE SCHISM — THE DISSENT, AS FILED";
+  else if(chapRef)kickerEl.textContent=e.ctxLabel;
+  else if(act)kickerEl.textContent="THE AUTHOR — "+({canonization:"A CANONIZATION",verdict:"A VERDICT",correction:"A CORRECTION",ruling:"A RULING",word:"HER WORDS"})[act];
+  else if(casc)kickerEl.textContent="THE CANON GAINS AN ENTRY";
+  else kickerEl.textContent=e.x?(g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING")):e.ctxLabel;
+  const stEl=document.getElementById("storyText");
+  stEl.textContent=txt;
+  document.getElementById("storyAttr").textContent=(g>=2&&e.xa)?e.xa:"";
+  /* the denomination lines, in plain words: what the staging is
+     doing, stated on the card's face */
+  const denom=[];
+  if(act==="correction"&&pairBeat)denom.push("Corrects — "+pairBeat.label);
+  if(acted&&pairBeat)denom.push(acted==="false-start"
+    ?"A false start, played as it stands — the record denominates it; it undoes: "+pairBeat.label
+    :"The record reverts — this beat undoes: "+pairBeat.label);
+  if(dirE)denom.push("Her direction, taking effect — carried by the record, under her act's signature.");
+  if(e.id&&FA_ELEVEN.has(e.id))denom.push("Staged as the record carries it — this beat's scope, and no more.");
+  /* the fracture footer, in the cluster law's reference form
+     (pair 16): the full line DEFINES at the fracture's detonation
+     and at each chapter turn (a new context standing at this
+     presented beat), and between those it REFERS — the compact
+     mark, the schism's name alone — so the fracture's presence is
+     continuous on every card it rides, while its words print on
+     arrival and on change, never as wallpaper. The full sentence
+     itself is never altered. PAIR 39 (§2) scopes the presence
+     itself: the continuous ride was the wallpaper the Story's
+     sitter priced — the footer now stands only inside the
+     fracture's denominated stretches or at its turns (below). */
+  /* the fracture footer, scoped (pair 39, §2): present only
+     inside the fracture's denominated stretches or at its turns —
+     full at a stretch's head, on jump-entry, and at any turn;
+     compact inside a stretch after its head; absent between */
+  const footer=fractureFooterAt(BEATS,i);
+  if(footer){
+    denom.push(footer.form==="full"
+      ?"Open fracture — "+footer.schism.name+": the dissent stands in the record, unsettled."
+      :"Open fracture — "+footer.schism.name+".");}
+  noteFooter(footer);
+  /* the span's denominations (the build response, R1 and R3): the
+     hidden beats between this beat and the next presented one may
+     carry a procession — a denominated round whose members elapse
+     as a passage inside this beat's span — and a ceiling occasion
+     whose stretch prices no record time. The procession
+     denominates HERE, on the framing beat's card, in the round's
+     own denomination; its members' names flow in the strip as the
+     passage passes. A zero-priced occasion stages no darkening
+     (R3): the marker's words stand here instead, as a denomination
+     line, verbatim. Pair 15: a run denominates the same way, in
+     its template rendered readable, and governs the members it
+     shares with a procession — the procession's line stands only
+     where the span carries procession members the run does not
+     govern. The ceiling marker's line prints on the first framing
+     card of a stretch-cluster only (ceilingClusterFirst); the
+     marker sentence itself is never altered. Pair 16: a family
+     (route two) denominates the same way again, in its act
+     denominated in plain words — one act, seat by seat — and a
+     beat routed into this span by the telling rule (its text
+     over the card's measure) denominates here too. */
+  if(i+1<BEATS.length){
+    const la=LEDGER.indexOf(e),lb=LEDGER.indexOf(BEATS[i+1]);
+    const seenProc=new Set(),seenRun=new Set(),seenFam=new Set();
+    for(let j=la+1;j<lb;j++){const h=LEDGER[j];
+      if(h.run&&grainOf(h)<=grainDepth()&&!seenRun.has(h.run)){seenRun.add(h.run);denom.push("A run of one shape passes — "+h.runLabel+".")}
+      if(h.fam&&grainOf(h)<=grainDepth()&&!seenFam.has(h.fam)){seenFam.add(h.fam);denom.push("One act, seat by seat — "+h.famLabel+".")}
+      if(h.proc&&!h.run&&grainOf(h)<=grainDepth()&&!seenProc.has(h.proc)){seenProc.add(h.proc);denom.push("A procession passes — "+h.procLabel+".")}
+      /* the telling rule's span route (pair 16): a beat whose text
+         exceeds the card's measure presents no card of its own at
+         this stop — it elapses inside this span, and this framing
+         card denominates it, in plain words, once per beat */
+      if(depthStop()<4&&overMeasure(h)&&grainOf(h)<=grainDepth()&&!h.proc&&!h.run&&!h.fam)denom.push("A beat passes within this span — its telling exceeds the card's measure, and stands whole in the record.")}
+    if(spanOccPlan(la,lb,spanAfter(i)).zero&&ceilingClusterFirst(i))denom.push("This stretch left no moment-by-moment record, so the film takes it in larger steps — and adds nothing of its own.");
+  }
+  /* pair 39 (§1): a telling member's card carries its passage's
+     roster in its denomination — the act tells once, from this
+     card; the other deliveries stand as roster entries (beat,
+     address, transmission), a denomination, not a telling */
+  for(const line of passageRosterLines(e))denom.push(line);
+  const dnEl=document.getElementById("storyDenom");
+  dnEl.hidden=!denom.length;dnEl.textContent=denom.join(" ");
+  /* an individual beat's card carries no roster: the composite
+     frame's member list belongs to the frame alone (pair 22) */
+  const roEl=document.getElementById("storyRoster");
+  roEl.hidden=true;roEl.innerHTML="";
+  document.getElementById("storyFracture").hidden=!footer;
+  const spEl=document.getElementById("storyProc");spEl.hidden=true;spEl.textContent="";
+  /* the canon affordance: a beat that turns on the Greater Canon
+     carries the plain-words marker on its card; the passage itself
+     opens at the intermission (pausePlay shows the panel). */
+  play.canon=canonPassageFor(e);
+  const scMark=document.getElementById("storyCanon");
+  if(play.canon){scMark.hidden=false;scMark.textContent="This beat turns on the Greater Canon — pause the play to read the passage in context."}else scMark.hidden=true;
   syncTimeh();
-  applyTime();
-  directCamera(e);
-  beatSliderEl.value=i;
+  /* the standing card, saved whole: a ceiling step-down inside this
+     beat's span borrows the card for its marker, and the disengage
+     restores this card exactly — the neighbours keep their weight
+     (the weighing, on §4) */
+  play.cardState={className:scEl.className,kicker:kickerEl.textContent,text:stEl.textContent,
+    attr:document.getElementById("storyAttr").textContent,denom:dnEl.textContent,denomHidden:dnEl.hidden,
+    roster:roEl.innerHTML,rosterHidden:roEl.hidden,
+    fractureHidden:!footer,canonHidden:!play.canon,
+    recessHidden:document.getElementById("storyRecess").hidden,recessText:document.getElementById("storyRecess").textContent};
+  if(pairFx&&pairFx.mode==="rewind"&&pairBeat){
+    /* the rewind: the camera first re-frames the beat being
+       corrected — the motion she corrected, re-presented — then
+       flies to the correction's own framing as the correction
+       lands. Guarded on this beat still standing. */
+    directCamera(pairBeat);
+    const shownE=e,runT=play.run;
+    setTimeout(()=>{if(play.shown===shownE&&play.run===runT){if(e.kind==="monument"||e.kind==="stage")fitView();else directCamera(e)}},560);
+  }
+  else if(e.kind==="monument"||e.kind==="stage")fitView();else directCamera(e);
+  beatSliderEl.value=stepOrdinalOf(i);
   beatCaptionEl.innerHTML="<b>Beat "+(i+1)+" of "+BEATS.length+" — "+esc(e.ctxLabel)+"</b><span>"+esc(e.label)+"</span>";
   beatCaptionEl.className=e.kind==="monument"?"monument":"";
   syncTimeh(); /* re-measure now the caption has landed — the story card's seat and the camera's region both read this measure */
   if(e.halo)halos.push({id:e.halo,t0:performance.now()+400});
-  if(withFlows)launchFlows((e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]})));
+  if(withFlows){
+    const fl=(e.flows||[]).map(f=>({a:f[0],b:f[1],arc:!!f[2]}));
+    if(act&&fullArrival(act)){
+      /* the Arrival's hold: the workers' motion holds for a
+         fraction of the beat while the stage acknowledges her act —
+         the hold is denominated in the beat's own timing and rides
+         inside its price; the flows land within the same dwell */
+      const runT=play.run;
+      setTimeout(()=>{if(play.run===runT&&play.shown===e)launchFlows(fl)},T.holdMs);
+    }else launchFlows(fl);
+  }
 }
 function mapSettled(){for(const n of ALL){if(n.ca<=.05&&n.ta<=.05)continue;if(Math.abs(n.cx-n.tx)>1.5||Math.abs(n.cy-n.ty)>1.5||Math.abs(n.ca-n.ta)>.02)return false}return true}
-function waitSettle(run,needCam){return new Promise(res=>{let quiet=0;const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);const camOk=!needCam||(Math.abs(view.x-viewT.x)<2&&Math.abs(view.y-viewT.y)<2&&Math.abs(view.k-viewT.k)<.01);if(mapSettled()&&camOk){if(++quiet>=18)return res(true)}else quiet=0;if(performance.now()-t0>6000)return res(true);requestAnimationFrame(chk)};chk()})}
+function waitSettle(run,needCam,capMs){return new Promise(res=>{let quiet=0;const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);const camOk=!needCam||(Math.abs(view.x-viewT.x)<2&&Math.abs(view.y-viewT.y)<2&&Math.abs(view.k-viewT.k)<.01);if(mapSettled()&&camOk){if(++quiet>=18)return res(true)}else quiet=0;if(performance.now()-t0>(capMs||6000))return res(true);requestAnimationFrame(chk)};chk()})}
 function waitMs(ms,run){return new Promise(res=>{const t0=performance.now();const chk=()=>{if(run!==play.run)return res(false);if(performance.now()-t0>=ms)return res(true);requestAnimationFrame(chk)};requestAnimationFrame(chk)})}
 function setTourState(pos){
   /* the state advances to a hidden beat inside a presented beat's span:
@@ -2207,7 +3162,8 @@ function setTourState(pos){
   viewT.x=vx;viewT.y=vy;viewT.k=vk;
   ALL.forEach(n=>{if(n.ta>0)n._hold=0});
 }
-async function waitSpan(run,t0){
+async function waitSpan(run,t0){return _spanWalk(run,t0,dwellFor(BEATS[play.idx]))}
+async function _spanWalk(run,t0,dwell){
   /* a presented beat's tenure: its own dwell, then its span — the
      ledger beats between it and the next presented beat, elapsing
      inside the span's priced time, each one moving the state as its
@@ -2225,21 +3181,118 @@ async function waitSpan(run,t0){
      not a prelude — a schedule that waited for the settle before its
      clock started would defer every arrival inside the span to the
      tenure's final instant, and the state would teleport at the next
-     beat instead of growing across the span. */
+     beat instead of growing across the span. The walk is keyed on
+     play.idx with the dwell handed in, so a composite frame (pair
+     22) walks the span after its last member on the same machinery,
+     priced by the frame's own dwell. */
   const e=BEATS[play.idx]; if(!e)return true;
   const a=LEDGER.indexOf(e), b=play.idx+1<BEATS.length?LEDGER.indexOf(BEATS[play.idx+1]):LEDGER.length;
-  const dwell=dwellFor(e);
   const span=spanAfter(play.idx);
   let G=0; for(let j=a+1;j<b;j++)G+=LEDGER[j].gap||0;
-  let cum=0;
+  /* the ceiling test (delivery draft §4 as weighed; the manifest's
+     enumeration, and no others): a stretch of the span steps down
+     exactly where its hidden beats stand in the manifest's ceiling
+     occasion cells (CEILING_CELLS — the recovered-only spans and
+     the scope-unstated concentrations), and restores where they
+     leave them. The earlier heuristic — a summed gap over six
+     hours, or any session-precision beat — is replaced by the
+     enumerated set: a long attested silence between stated beats
+     is the record's own time and elapses at its price with the
+     neighbours at full weight; the step-down belongs to the
+     stretches the record itself denominates as its ceiling. The
+     transitions ride the span's own schedule: the step-down
+     engages as the position reaches the occasion stretch, inside
+     the span's priced time, and adds nothing. */
+  /* the step-down discipline (the build response, R3): an occasion
+     stretch stages its darkening only where it carries priced
+     record time on this span's own schedule (spanOccPlan); a
+     zero-priced stretch stages nothing — its marker denominates
+     on the framing beat's card (applyBeat) and the passage crosses
+     it at full register, unnamed on the stage. */
+  const occPlan=spanOccPlan(a,b,span);
+  let sdOn=false;
+  /* the recess crossing (the recess treatment): the span's hidden
+     beats carry the denomination too — the position entering a
+     recess stretch engages the two registers, and leaving it
+     withdraws them, on the span's own schedule like the step-down
+     above: the play begins as the position reaches the recess's
+     first beat, not at the framing beat's application */
+  let recOn=false;
+  const recTrack=hb=>{const r=!!hb.recess;
+    if(r&&!recOn){recOn=true;engageRecessSpan(recessWindowOf(hb))}
+    else if(!r&&recOn){recOn=false;disengageRecessSpan()}};
+  /* a procession passage inside the span (the build response, R1):
+     a denominated round's members elapse as a passage, priced by
+     the curve over the round's real span. The record attests these
+     rounds at session precision — a round's real span is its
+     session's span — and the curve over any such span stands at
+     its maximum: the passage prices MAX_GAP, divided evenly among
+     the round's members at this stop, each member's name standing
+     in the strip for its share, in ledger order. The passage rides
+     inside the tenure beside the span term; the presented beats'
+     dwells and the span's own price are untouched. A member the
+     cut does not present (its grain beyond the stop) is not of
+     this cut's passage: it passes as an ordinary hidden beat. */
+  const stopNow=depthStop();
+  const isMember=j=>{const h=LEDGER[j];return stopNow<4&&!!h.proc&&!h.run&&grainOf(h)<=grainDepth()};
+  const roundTotal={};
+  LEDGER.forEach(h=>{if(h.proc&&grainOf(h)<=stopNow)roundTotal[h.proc]=(roundTotal[h.proc]||0)+1});
+  /* a run passage inside the span (pair 15 — the successor): a
+     denominated run's members elapse as a passage the same way,
+     priced by the curve over the run's attested span (the
+     artefact's run_span_s), divided evenly among the run's
+     members at this stop, each member's varying part — its seat,
+     its title — standing in the strip for its share, in ledger
+     order. Where the run's span is unattested (a session-precision
+     endpoint) the processions' convention prices it: the curve at
+     its maximum. Where a beat is both a procession member and a
+     run member, the run governs its passage (isMember above
+     yields it), and the procession's strip denomination in
+     applyBeat stands only for members not in a run. */
+  const isRunMember=j=>{const h=LEDGER[j];return stopNow<4&&!!h.run&&grainOf(h)<=grainDepth()};
+  const runTotal={};
+  LEDGER.forEach(h=>{if(h.run&&grainOf(h)<=stopNow)runTotal[h.run]=(runTotal[h.run]||0)+1});
+  const runShareMs=h=>{let p=h.runSpanS!=null?curveMs(h.runSpanS):0;if(!(p>0))p=MAX_GAP_MS;return p/(runTotal[h.run]||1)};
+  /* a family passage inside the span (pair 16 — route two): an
+     act-shape family's members elapse as a passage on the run's
+     own terms — the curve over the family's attested span
+     (family_span_s), divided evenly among its members at this
+     stop, each member's varying part standing in the strip for
+     its share, in ledger order; the session-precision convention
+     prices an unattested span at the curve's maximum, as before */
+  const isFamMember=j=>{const h=LEDGER[j];return stopNow<4&&!!h.fam&&grainOf(h)<=grainDepth()};
+  const famTotal={};
+  LEDGER.forEach(h=>{if(h.fam&&grainOf(h)<=stopNow)famTotal[h.fam]=(famTotal[h.fam]||0)+1});
+  const famShareMs=h=>{let p=h.famSpanS!=null?curveMs(h.famSpanS):0;if(!(p>0))p=MAX_GAP_MS;return p/(famTotal[h.fam]||1)};
+  const waitUntil=async off=>{const remain=off-(performance.now()-t0);if(remain>0&&!await waitMs(remain,run))return false;return play.playing};
+  let inserted=0, cum=0;
   for(let j=a+1;j<b;j++){
-    const at=dwell+(G>0?span*cum/G:0); cum+=LEDGER[j].gap||0;
-    const remain=at-(performance.now()-t0);
-    if(remain>0&&!await waitMs(remain,run))return false;
-    if(!play.playing)return false;
+    const hb=LEDGER[j];
+    const runMem=isRunMember(j), famMem=isFamMember(j);
+    if(runMem||famMem||isMember(j)){
+      const start=dwell+inserted+(G>0?span*cum/G:0);
+      if(!await waitUntil(start))return false;
+      const occM=occPlan.on.has(j);
+      if(occM&&!sdOn){sdOn=true;engageStepDown()}
+      else if(!occM&&sdOn){sdOn=false;disengageStepDown()}
+      setTourState(j);
+      recTrack(hb);
+      if(!play.stepDown){
+        const spEl=document.getElementById("storyProc");
+        spEl.hidden=false;spEl.textContent=runMem?hb.runSlot:(famMem?hb.famSlot:hb.seat);
+      }
+      inserted+=runMem?runShareMs(hb):(famMem?famShareMs(hb):MAX_GAP_MS/(roundTotal[hb.proc]||1));
+      continue;
+    }
+    const at=dwell+inserted+(G>0?span*cum/G:0); cum+=hb.gap||0;
+    if(!await waitUntil(at))return false;
+    const occ=occPlan.on.has(j);
+    if(occ&&!sdOn){sdOn=true;engageStepDown()}
+    else if(!occ&&sdOn){sdOn=false;disengageStepDown()}
     setTourState(j);
+    recTrack(hb);
   }
-  const remain=dwell+span-(performance.now()-t0);
+  const remain=dwell+inserted+span-(performance.now()-t0);
   if(remain>0&&!await waitMs(remain,run))return false;
   return play.playing;
 }
@@ -2262,7 +3315,7 @@ async function waitSpan(run,t0){
    quote two prices for one beat. Each depth stop is a different
    cut of the same record and carries its own register (edit §6):
    one multiplier on (base + curve(gap)) — the Glance 0.75, the
-   Families 1.0, the Web 1.0, the Record 1.25 — applied in the
+   Families 1.0, the Story 1.0, the Web 1.0, the Record 1.25 — applied in the
    order register, floor, flight, ceiling, the floor, the ceiling
    and the flight cap cut-invariant; the derivation prints the
    beat's dwell at every stop (dwell_s_by_stop, carried through
@@ -2304,19 +3357,608 @@ function spanAfter(i){const a=LEDGER.indexOf(BEATS[i]);const b=i+1<BEATS.length?
    ledger's first beat carries gap 0; what the ledger does not
    contain, the cut does not screen. */
 function spanBeforeFirst(){return 0}
+/* ---- THE COMPOSITE FRAME (pair 22 — the Author's question,
+   weighed in session8-pair22-weighing-record.md) ----
+   At the Record (stop 4), and at the Web (stop 3) for the gate
+   cycle alone, a denominated passage's members present TOGETHER
+   in one composite frame instead of arriving one by one. The
+   weighing settled that the composite PRESERVES the pair-18
+   Record settlement — its terms were presence, wholeness, and
+   order; succession never was — under five conditions, which are
+   this block's law:
+   1. THE TELLING LAW IS SENIOR, IN TEXT AND IN PRICE. A member
+      whose text cannot stand whole and legible in the frame does
+      not join (it presents individually); the frame's layout
+      holds a stated maximum of members at legible measure
+      (FRAME_MAX_MEMBERS), a longer passage takes successive
+      frames, and no frame's reading time exceeds the ceiling —
+      a member whose own reading time exceeds it does not join.
+      The frame's price is the passage's shared price, but never
+      below the time its printed texts take to read: the reading
+      time of a text is its length at the stated rate
+      (FRAME_READ_CPS characters per second — the narration
+      floor's own implied rate: the floor prices a whole story
+      card at 2.2 s, and the record's median story card stands
+      near 110 characters). Where the reading time exceeds the
+      share, THE PRICE YIELDS, NOT THE TEXT — the frame stands
+      longer, and says so on its face.
+   2. THE FRAME DENOMINATES ITSELF, on its face: the passage's
+      framing denomination, its attested span, its member count,
+      its shared price, and the member roster — each member
+      identified, its index in the passage printed with it. The
+      gate cycle's frame carries its differences too: the span of
+      commits it covers and the verdict sequence it gathered,
+      read from the artefact's census (LEDGER_CENSUS), never from
+      a narrative held in the shell.
+   3. DISTINCTIONS NEVER JOIN: a member the record types with a
+      distinction — an Author act, a canonization-class beat, a
+      monument, a schism's detonation, an acted moment, a
+      direction-entry — presents individually, as do the gate
+      cycle's extracted verdicts by the derivation's own test.
+   4. DENOMINATION FIRST: no undenominated member composites.
+   5. THE NET EXTENDS: the correspondence net reads every
+      member's text inside its frame (see __graph.correspondence).
+   Presented sets and order are untouched: a frame's members are
+   consecutive presented beats of one denomination, and the tour
+   steps from the frame to the beat after its last member. Below
+   the Web, and at the Web for every passage but the gate cycle,
+   the standing passage machinery (waitSpan) is untouched — the
+   composite as every passage's general form was NOT carried by
+   the weighing and is not built here.
+
+   PAIR 26 — THE FRAME AS ONE STEP, AND THE STRETCH. Pair 24's
+   sittings established that the composite operated and was not
+   experienced: the frame's members staged in sequence inside
+   its tenure, so a stepped read met the members in succession
+   and never met the gathering. The correction (the pair-26
+   weighing, Matter i): a frame occupies exactly ONE step of
+   the tour — the tour's step list (computeSteps, below) holds
+   the frame once and no member as a step of its own; the
+   frame's face is on stage for its whole tenure with its
+   members standing TOGETHER in it from its arrival (their
+   animation is the frame's arrival and their in-place life,
+   never re-staged succession). And the penumbra (Matter ii):
+   at the Web the gate chapter's clerical STRETCH — denominated
+   whole in the derivation — takes the composite treatment, its
+   members framing under the stretch's key, its events standing
+   individually inside its span; at the Record the stretch is
+   price only and frames nothing of its own. The gate gains the
+   stepped-read witness (__graph.steppedRead): a mechanical
+   stepped read of the tour at the two deep cuts, reading the
+   rendered state from the DOM at each step.
+
+   PAIR 30 — THE CLUSTER LAW ON THE FRAME FACE (the final
+   build, Act 1, on the extended ledger). Pair 28's sittings
+   held at four of five stops; the Web broke inside the gate
+   stretch: its FULL denomination block — the attested span
+   and the stretch's whole events list — printed identically
+   on all nineteen of its frames, a queue of identical blocks
+   where the cluster law's whole doctrine is define once, then
+   refer. The remedy (the pair-30 weighing, Matter i, under
+   pair 16's general form — the law declaratory, the build
+   carrying it onto this surface): a denomination block stands
+   in FULL on its passage's first frame as the viewer meets
+   it; every later frame of the same passage in unbroken
+   succession carries the COMPACT denomination — the passage's
+   name, this frame's own member count and its span-share, and
+   NOTHING of the extracted members' or events' text. The
+   blocks under the discipline are the ones that repeat
+   identically: a stretch's denomination (its span line and
+   its events, denominated once at the stretch's head, their
+   individual cards standing as they stand) and the gate
+   cycle's differences (its commits span and its extracted
+   verdicts, on the cycle's frames at the Record). A passage
+   frame's own two lines — its member count against the whole
+   company, its shared price — are the frame's
+   self-denomination under pair 22's condition 2 and stand on
+   every frame, compact or full, untouched.
+   THE DANGLING DISCIPLINE, denominated in steps
+   (FRAME_DANGLE_STEPS): a frame RE-DEFINES IN FULL when it
+   is arrived at by a LEAP — a discontinuous arrival, the
+   tour's position leaping — that lands past the stated
+   threshold of steps since the block last stood in full, or
+   at or before that standing. In unbroken succession a
+   passage's frames never re-define, however long the
+   passage runs: the viewer has not left it, and its head
+   stood at its head. A leap landing within the threshold
+   past the standing keeps the compact mark — its head is
+   within reach behind the landing. A depth change begins a
+   new view, every block unstood. The threshold stands at
+   24 steps: beyond any short hop a viewer makes while
+   staying with a passage's neighbourhood, and inside the
+   distance at which a leap has plainly left the head
+   behind. The gate gains the frame-face check
+   (__graph.frameFace): counted, not sampled — every block
+   frame at the deep cuts read from its rendered face in
+   succession state, its form checked against the licence the
+   step list grants (one full standing per block per view,
+   plus one per licensed re-definition); a full denomination
+   without a licence fails, a licensed separation without a
+   re-definition fails, a compact face carrying extracted text
+   fails. A failure of the frame-face check is a DELIVERY
+   failure, recorded in those terms. */
+const FRAME_MAX_MEMBERS=6, FRAME_READ_CPS=50, FRAME_CEILING_MS=7700;
+/* THE DANGLING THRESHOLD (pair 30): a leap landing more
+   than this many tour steps past a denomination block's
+   last full standing re-defines the block in full (as does
+   a leap landing at or before the standing); in succession
+   no separation re-defines. Stated on the build's face
+   here and printed by the frame-face check. */
+const FRAME_DANGLE_STEPS=24;
+/* the frame-face state (pair 30): per viewing of the tour,
+   the step at which each denomination block last stood in
+   full, and the step of the viewer's last arrival (the two
+   together denominate a leap). A new view — a depth change,
+   a tour session's start — resets it: no block has stood in
+   the new view yet. */
+let frameFaceFull={}, facePrevOrd=null;
+function resetFrameFaceView(){frameFaceFull={};facePrevOrd=null;
+  /* pair 39 (§2): a new view re-opens the fracture footer's
+     resumption licence — the first footer the view meets
+     re-defines in full */
+  footerView={fid:null,present:false}}
+function faceArrive(stepOrd){facePrevOrd=stepOrd}
+function frameBlockKey(fr){
+  /* the frames that carry a denomination block under the
+     cluster law's discipline: a stretch's frames (its block
+     is the span line and the events list) and the gate
+     cycle's frames (its block is the commits span and the
+     extracted verdicts). Every other passage frame carries
+     only its own self-denomination and stands outside the
+     discipline, its pair-22 face untouched. */
+  if(fr.kind==="stretch")return "stretch:"+fr.denomId;
+  if(fr.gate)return fr.kind+":"+fr.denomId;
+  return null}
+function frameBlockForm(fr,stepOrd){
+  /* the form this frame's block takes, by the dangling
+     discipline: full at the block's first standing in this
+     view; compact in succession — an arrival from the
+     neighbouring step never re-defines, however long the
+     passage runs, because the viewer has not left it; and
+     full again on a LEAP (an arrival from a step not its
+     neighbour) that lands past the threshold of steps since
+     the block last stood in full, or at or before that
+     standing — a scrub, a delve, or the intermission's
+     exploration returning from elsewhere lands the viewer
+     where the compact mark's head is out of reach or behind
+     them, and the denomination stands again. A leap landing
+     within the threshold past the standing keeps the compact
+     mark: its head is within reach. Returns null for frames
+     carrying no block. Rendering a full form re-stands the
+     block at this step. */
+  const jump=facePrevOrd!=null&&Math.abs(stepOrd-facePrevOrd)>1;
+  faceArrive(stepOrd);
+  const key=frameBlockKey(fr);
+  if(!key)return null;
+  const last=frameFaceFull[key];
+  const full=last==null
+    ||(jump&&((stepOrd-last)>FRAME_DANGLE_STEPS||stepOrd<=last));
+  if(full)frameFaceFull[key]=stepOrd;
+  return full?"full":"compact"}
+const FRAME_CENSUS=(typeof LEDGER_CENSUS!=="undefined"&&LEDGER_CENSUS)?LEDGER_CENSUS:{processions:{},runs:{},families:{},stretches:{},passages:{},fractures:{}};
+/* PAIR 39 (§1): the passage denomination rides on the census, not
+   on the beats — the derivation stamps no dup field (the frozen
+   beats stand byte-identical in the ledger), so the shell
+   annotates from the census the derivation printed: the TELLING
+   member (e.dup — it presents under the standing laws and its
+   face carries the roster) and the ROSTER members (e.dupRoster —
+   they present nowhere; tourPresented excludes them, and they
+   stand on their telling member's face as roster entries) */
+(function(){const P=FRAME_CENSUS.passages||{};
+  const byId={};LEDGER.forEach(e=>{byId[e.id]=e});
+  for(const pid in P){const p=P[pid];if(!p)continue;
+    const t=byId[p.telling];if(t)t.dup=pid;
+    (p.roster||[]).forEach(r=>{const e=byId[r.beat];
+      if(e)e.dupRoster=pid})}})();
+/* PAIR 39 (§1): the roster lines a telling member's face carries —
+   one per roster delivery: its beat, its address, its transcript
+   anchor, and its rider where the census denominates one (the
+   tail collation's riders, verbatim on the census). A roster
+   entry is a denomination, not a telling (the Editors, pair 38) */
+function passageRosterLines(e){
+  if(!e||!e.dup)return[];
+  const p=FRAME_CENSUS.passages[e.dup];
+  if(!p||!p.roster)return[];
+  return p.roster.map(r=>"Roster — "+r.beat+" · "+r.address+" · "+r.anchor
+    +(r.rider?(" · rider: "+r.rider):""))}
+/* PAIR 39 (§2) — THE FRACTURE FOOTER'S SCOPED PRESENCE (the
+   pair-38 settlement, composed as one law: presence the outer
+   gate, form the inner). The footer stands only inside the
+   fracture's denominated stretches or at its turns: FULL at a
+   stretch's head, on jump-entry (a mark resuming after absence
+   re-defines where it resumes), and at any turn wherever it
+   falls; COMPACT inside a stretch after its head; ABSENT between
+   stretches — not compact, absent. The scoping is read off the
+   derivation's fractures census (stretches denominated in the
+   derivation, bounded by the fracture's own story events), never
+   off card distance. The stage's fracture seam keeps its own law
+   (edit §7) and is not the footer. The Mystics' closure caution
+   stands on the artefact's face (fracture_note): the footer's
+   absence never reads as the fracture's closure. */
+const FRACTURE_INDEX={};
+(function(){const li={};LEDGER.forEach((e,x)=>{li[e.id]=x});
+  const FC=FRAME_CENSUS.fractures||{};
+  for(const det in FC){const f=FC[det];
+    FRACTURE_INDEX[det]={turns:new Set(f.turns||[]),
+      stretches:(f.stretches||[]).map(s=>({first:li[s.first],last:li[s.last]}))}}})();
+let footerView={fid:null,present:false};
+function noteFooter(footer){
+  footerView={fid:footer?footer.fid:null,present:!!footer}}
+function fractureFooterAt(list,i){
+  const f=fractureAt(list,i);
+  if(!f)return null;
+  const fx=FRACTURE_INDEX[f.beat.id];
+  if(!fx)return null;
+  const e=list[i],li=LEDGER.indexOf(e);
+  const isTurn=fx.turns.has(e.id);
+  let head=false,inside=isTurn;
+  for(const s of fx.stretches){
+    if(li>=s.first&&li<=s.last){inside=true;if(li===s.first)head=true}}
+  if(!inside)return null;
+  const resumes=footerView.fid!==f.beat.id||!footerView.present;
+  return{schism:f.schism,fid:f.beat.id,
+    form:(isTurn||head||resumes)?"full":"compact"}}
+function fractureFooterForFrame(fr){
+  const f=fractureAt(BEATS,fr.firstIdx);
+  if(!f)return null;
+  const fx=FRACTURE_INDEX[f.beat.id];
+  if(!fx)return null;
+  let isTurn=false,inside=false,head=false;
+  for(const mi of fr.members){const e=BEATS[mi],li=LEDGER.indexOf(e);
+    if(fx.turns.has(e.id))isTurn=true;
+    for(const s of fx.stretches){
+      if(li>=s.first&&li<=s.last){inside=true;if(li===s.first)head=true}}}
+  if(!inside&&!isTurn)return null;
+  const resumes=footerView.fid!==f.beat.id||!footerView.present;
+  return{schism:f.schism,fid:f.beat.id,
+    form:(isTurn||head||resumes)?"full":"compact"}}
+function frameDenomOf(e){
+  /* at the Web the stretch denominates its members for framing
+     (pair 26): the stretch overlays the denominations it
+     contains there — the cycle's members group under the
+     stretch's key, so the chapter's clerical register frames as
+     one stretch, its events breaking the groups as they stand.
+     At the Record the stretch is price only and denominates
+     nothing for framing: the standing order below governs,
+     untouched */
+  if(depthStop()===3&&e.stretch)return{kind:"stretch",id:e.stretch,label:e.stretchLabel};
+  /* a beat's governing denomination, in the pricing's own order
+     (the derivation's record price: the run governs, then the
+     family, then the procession) */
+  if(e.run)return{kind:"run",id:e.run,label:e.runLabel};
+  if(e.fam)return{kind:"fam",id:e.fam,label:e.famLabel};
+  if(e.proc)return{kind:"proc",id:e.proc,label:e.procLabel};
+  return null}
+function frameDistinguished(e){
+  /* the record's distinctions, in the shell's own tests: a beat
+     typed with one never joins a frame */
+  return e.cls==="B1"||e.kind==="monument"||!!cascadeClass(e)||!!authorAct(e)
+    ||!!schismOf(e)||!!actedKind(e)||directionEntry(e)}
+function frameMemberText(e,i){
+  /* the text the laws assign this member's card at this stop —
+     the correspondence net's own assignment (the chapter
+     reference form where the cluster law refers, else the card
+     text whole) */
+  return chapterReference(i)?e.label:cardTextFor(e)}
+function frameReadMs(text){return Math.round(text.length*1000/FRAME_READ_CPS)}
+let _frameCache=null;
+function computeFrames(){
+  const stop=depthStop();
+  const key=BEATS.length+"|"+stop+"|"+(BEATS[0]?BEATS[0].id:"")+"|"+(BEATS[BEATS.length-1]?BEATS[BEATS.length-1].id:"");
+  if(_frameCache&&_frameCache.key===key)return _frameCache.frames;
+  const frames=[];
+  if(stop===3||stop===4){
+    const buckets={run:FRAME_CENSUS.runs||{},fam:FRAME_CENSUS.families||{},proc:FRAME_CENSUS.processions||{},stretch:FRAME_CENSUS.stretches||{}};
+    let gateRunId=null;
+    for(const rid in buckets.run)if(buckets.run[rid]&&buckets.run[rid].gate)gateRunId=rid;
+    /* the denominations' totals over the whole ledger: member
+       counts, ordinals, and (at the Record) the passage's total
+       price — the sum of its members' printed passage shares */
+    const totals={},ordinals={};
+    LEDGER.forEach(e=>{const d=frameDenomOf(e);if(!d)return;
+      const k=d.kind+":"+d.id;
+      if(!totals[k])totals[k]={members:0,totalMs:0,spanS:null};
+      totals[k].members++;ordinals[e.id]=totals[k].members;
+      if(e.recP!=null)totals[k].totalMs+=e.recP;
+      const cen=buckets[d.kind][d.id];
+      if(cen){const rp=cen.record_passage;
+        totals[k].spanS=(rp&&rp.span_s!=null)?rp.span_s:(cen.span_s!=null?cen.span_s:null)}});
+    if(stop===3){
+      /* below the Record a passage's price is the curve over its
+         attested span (the session-precision convention at its
+         maximum), as waitSpan prices it */
+      for(const k in totals){const t=totals[k];
+        t.totalMs=t.spanS!=null?Math.round(curveMs(t.spanS)):0;
+        if(!(t.totalMs>0))t.totalMs=MAX_GAP_MS}
+    }
+    const eligible=i=>{const e=BEATS[i];const d=frameDenomOf(e);
+      if(!d||frameDistinguished(e))return null;
+      if(stop===3&&!(d.kind==="stretch"||(d.kind==="run"&&d.id===gateRunId)))return null;
+      const text=frameMemberText(e,i);
+      if(text.length>CARD_MEASURE)return null;
+      return{d:d,text:text}};
+    let i=0;
+    while(i<BEATS.length){
+      const first=eligible(i);
+      if(!first){i++;continue}
+      const group=[{i:i,text:first.text}];
+      let j=i+1;
+      while(j<BEATS.length){const nx=eligible(j);
+        if(!nx||nx.d.kind!==first.d.kind||nx.d.id!==first.d.id)break;
+        group.push({i:j,text:nx.text});j++}
+      /* pack the group into frames: at most FRAME_MAX_MEMBERS at
+         legible measure, and no frame's reading time over the
+         ceiling; a member whose own reading time exceeds the
+         ceiling stands individually and breaks the packing */
+      let cur=[],curRead=0;
+      const flush=()=>{if(cur.length>=2){
+          const d=first.d,k=d.kind+":"+d.id,t=totals[k];
+          const shareMs=t?t.totalMs*cur.length/t.members:0;
+          const readMs=cur.reduce((s,m)=>s+frameReadMs(m.text),0);
+          const cen=buckets[d.kind][d.id];
+          frames.push({firstIdx:cur[0].i,lastIdx:cur[cur.length-1].i,
+            members:cur.map(m=>m.i),kind:d.kind,denomId:d.id,label:d.label,
+            spanS:t?t.spanS:null,totalMembers:t?t.members:cur.length,
+            totalMs:t?t.totalMs:0,
+            shareMs:Math.round(shareMs),readMs:readMs,
+            dwellMs:Math.round(Math.max(shareMs,readMs)),
+            readBound:readMs>shareMs,
+            ordinals:cur.map(m=>ordinals[BEATS[m.i].id]),
+            gate:(cen&&cen.gate)?cen.gate:null,
+            stretchEv:(d.kind==="stretch"&&cen)?(cen.events||[]):null})}
+        cur=[];curRead=0};
+      for(const m of group){
+        const r=frameReadMs(m.text);
+        if(r>FRAME_CEILING_MS){flush();continue}
+        if(cur.length&&(cur.length>=FRAME_MAX_MEMBERS||curRead+r>FRAME_CEILING_MS))flush();
+        cur.push(m);curRead+=r}
+      flush();
+      i=j}
+  }
+  _frameCache={key:key,frames:frames};
+  return frames}
+function frameAt(idx){
+  const frs=computeFrames();
+  for(const f of frs)if(f.firstIdx===idx)return f;
+  return null}
+function frameContaining(idx){
+  const frs=computeFrames();
+  for(const f of frs)if(idx>=f.firstIdx&&idx<=f.lastIdx)return f;
+  return null}
+/* ---- THE TOUR'S STEPS (pair 26 — the frame as one step) ----
+   The tour's canonical step list at the standing cut: each step
+   is a presented beat standing alone, or a composite frame —
+   ONE step, its members no steps of their own. Every surface
+   that moves through the tour moves through this list: the
+   play loop (which snaps any position inside a frame to its
+   head), the beat slider (whose range is the step count), the
+   probe's playTo (which lands on the step containing its beat),
+   and the stepped-read witness (which reads the list as a
+   sitter meets it). A framed member appearing as a step of its
+   own would be a node with two parents — the step map and the
+   presentation's node set are the same set under this
+   traversal, by construction here and by witness in the gate. */
+let _stepCache=null;
+function computeSteps(){
+  const stop=depthStop();
+  const key=BEATS.length+"|"+stop+"|"+(BEATS[0]?BEATS[0].id:"")+"|"+(BEATS[BEATS.length-1]?BEATS[BEATS.length-1].id:"");
+  if(_stepCache&&_stepCache.key===key)return _stepCache.steps;
+  const byFirst={};
+  computeFrames().forEach(f=>{byFirst[f.firstIdx]=f});
+  const steps=[];let i=0;
+  while(i<BEATS.length){const f=byFirst[i];
+    if(f){steps.push({frame:f,beat:i,last:f.lastIdx});i=f.lastIdx+1}
+    else{steps.push({frame:null,beat:i,last:i});i++}}
+  _stepCache={key:key,steps:steps};
+  return steps}
+function stepOrdinalOf(idx){
+  const steps=computeSteps();
+  for(let o=0;o<steps.length;o++)if(idx>=steps[o].beat&&idx<=steps[o].last)return o;
+  return Math.max(0,steps.length-1)}
+function applyStep(ord,withFlows){
+  const s=computeSteps()[ord];if(!s)return;
+  if(s.frame)applyFrame(s.frame);else applyBeat(s.beat,withFlows)}
+function applyBeatOrFrame(i,withFlows){
+  const f=frameContaining(i);
+  if(f)applyFrame(f);else applyBeat(i,withFlows)}
+function applyFrame(fr){
+  /* THE FRAME AS ONE STEP (pair 26): the frame is applied ONCE,
+     whole. Its members stand together in it from its arrival —
+     the union of their casts staged at once, the state standing
+     at the passage's close (its last member's position), the
+     camera framing the members' subjects together, the roster
+     whole on the card — and nothing inside the tenure stages in
+     sequence: no member's moment is re-staged, no roster row
+     lights in turn. The members' animation is the frame's
+     arrival and their in-place life on the standing stage. */
+  const first=BEATS[fr.firstIdx], last=BEATS[fr.lastIdx];
+  play.idx=fr.firstIdx;clearFlows();halos=[];
+  play.shown=first;window.__tourLedgerPos=LEDGER.indexOf(last);tourStatePos=window.__tourLedgerPos;
+  const introU=new Set(),flowsU=[];
+  fr.members.forEach(mi=>{const e=BEATS[mi];
+    (e.intro||[]).forEach(id=>introU.add(id));
+    (e.flows||[]).forEach(f=>flowsU.push(f))});
+  tourShown={intro:[...introU]};
+  {syncBarRows()}
+  expanded=null;focusId=null;deepId=null;
+  clearStepDown();
+  play.recessSpan=false;
+  if(first.recess){play.recess=recessWindowOf(first);if(play.recess)showRecessLine(play.recess)}
+  else if(play.recessForce){play.recess=play.recessForce;showRecessLine(play.recessForce)}
+  else{play.recess=null;hideRecessLine()}
+  /* the frame's cast is its members' casts together */
+  theatreCast=new Set();
+  fr.members.forEach(mi=>{beatCast(BEATS[mi]).forEach(id=>theatreCast.add(id))});
+  const nowB=performance.now();
+  fr.members.forEach(mi=>{const e=BEATS[mi];
+    if(e.custody==="transcript-recovered")beatCast(e).forEach(id=>{if(byId[id])arrivals.push({id:id,t0:nowB,dur:treatment().arrivalMs})})});
+  /* the state stands at the passage's close, solved once, the
+     camera preserved — then the camera frames the members'
+     subjects together, as one neighbourhood */
+  setTourState(window.__tourLedgerPos);
+  if(first.kind==="monument"||first.kind==="stage")fitView();
+  else if(introU.size||flowsU.length)directCamera({kind:"standard",intro:[...introU],flows:flowsU});
+  const flU=[];{const seenF=new Set();
+    flowsU.forEach(f=>{const k=f[0]+">"+f[1];if(!seenF.has(k)){seenF.add(k);flU.push({a:f[0],b:f[1],arc:!!f[2]})}})}
+  if(flU.length)launchFlows(flU);
+  /* a frame stages no beat's own treatments: its members are
+     non-distinguished by the frame's law, and the passage's
+     staging is the frame's */
+  play.act=null;play.cascade=null;play.acted=null;play.direction=false;play.pair=null;
+  pairFx=null;authorGlow=null;fanfareWash=null;fanfares=[];
+  canonGained=new Set();
+  {const li=window.__tourLedgerPos;
+   for(let j=0;j<=li&&j<LEDGER.length;j++){const b=LEDGER[j];
+     if(cascadeClass(b)||authorAct(b)==="canonization")(b.intro||[]).forEach(id=>canonGained.add(id))}}
+  const fracture=fractureAt(BEATS,fr.firstIdx);
+  play.fracture=fracture?fracture.schism:null;
+  play.fractureBeat=fracture?fracture.beat:null;
+  const scEl=document.getElementById("storycard");
+  scEl.hidden=false;
+  const g=grainOf(first);
+  scEl.className=(g<=1?"story":(g===2?"record":"filing"))+" composite"+(first.custody==="transcript-recovered"?" recovered":"");
+  const kickerEl=document.getElementById("storyKicker");
+  kickerEl.textContent=first.ctxLabel;
+  const stEl=document.getElementById("storyText");
+  stEl.textContent=fr.label;
+  document.getElementById("storyAttr").textContent=(g>=2&&first.xa)?first.xa:"";
+  /* the frame denominates itself (condition 2): the passage's
+     count against its whole company, its attested span, its
+     shared price — and, where the price is the reading price,
+     that the price yielded to the text. The gate cycle's frame
+     carries its differences: the span of commits it covers and
+     the verdict sequence it gathered, its extracted verdicts
+     standing individually in the tour at their own positions. */
+  const denom=[];
+  denom.push("A composite frame — "+fr.members.length+" of the passage's "+fr.totalMembers
+    +" members present together, in the record's order.");
+  /* THE CLUSTER LAW ON THE FRAME FACE (pair 30): the frame's
+     denomination block — the span line, and the gate's or the
+     stretch's differences below — stands in full at the
+     passage's head as the viewer meets it, and in compact
+     form in unbroken succession after: the compact mark
+     carries the passage's name, this frame's own member
+     count and its span-share, and nothing of the extracted
+     members' or events' text. A discontinuous arrival
+     re-defines in full, under the dangling discipline
+     (FRAME_DANGLE_STEPS, stated in the frame law above). */
+  const blockForm=frameBlockForm(fr,stepOrdinalOf(fr.firstIdx));
+  if(blockForm==="compact"){
+    denom.push(fr.label+" — the compact mark: members "
+      +fr.ordinals[0]+"–"+fr.ordinals[fr.ordinals.length-1]
+      +" of the passage's "+fr.totalMembers+" (this frame "+fr.members.length
+      +") · passage share "+(fr.shareMs/1000).toFixed(2)+" s of the passage's "
+      +(fr.totalMs/1000).toFixed(2)+" s. The passage's denomination stands "
+      +"in full at its head; the compact mark refers — it does not repeat.");
+  }else{
+  denom.push(fr.spanS!=null
+    ?("Attested span "+fr.spanS+" s · shared price "+(fr.dwellMs/1000).toFixed(2)+" s"
+      +(fr.readBound?" — the reading price: the members' texts at "+FRAME_READ_CPS+" characters a second; the price yields to the text, never the reverse":""))
+    :"Span unattested — priced at the curve's maximum · shared price "+(fr.dwellMs/1000).toFixed(2)+" s"
+      +(fr.readBound?" — the reading price: the members' texts at "+FRAME_READ_CPS+" characters a second; the price yields to the text, never the reverse":""));
+  if(fr.gate){
+    denom.push("Commits "+fr.gate.commits[0]+"…"+fr.gate.commits[fr.gate.commits.length-1]
+      +" ("+fr.gate.commits.length+") — the span of commits the cycle covers.");
+    if(!fr.stretchEv)denom.push("Verdicts extracted, standing individually: "
+      +fr.gate.extracted.map(v=>v.beat+" — "+v.verdict).join("; ")+".")}
+  if(fr.stretchEv&&fr.stretchEv.length){
+    /* the stretch's face (pair 26): its events stand inside it,
+       at full weight and full price — denominated here, on the
+       frame that presents within their span */
+    denom.push("The stretch's events stand inside it, at full weight and full price: "
+      +fr.stretchEv.map(ev=>ev.beat+" — "+(ev.kind==="verdict"
+        ?("a verdict that changed standing: "+(ev.verdict||""))
+        :"a correction")).join("; ")+".")}
+  }
+  /* the fracture footer, scoped (pair 39, §2), on the frame's
+     face: present only where the frame's tenure meets the
+     fracture's denominated stretches or its turns */
+  const footer=fractureFooterForFrame(fr);
+  if(footer){
+    denom.push(footer.form==="full"
+      ?"Open fracture — "+footer.schism.name+": the dissent stands in the record, unsettled."
+      :"Open fracture — "+footer.schism.name+".")}
+  noteFooter(footer);
+  /* pair 39 (§1): a telling member inside this frame carries its
+     passage's roster on the frame's face */
+  for(const mi of fr.members){
+    for(const line of passageRosterLines(BEATS[mi]))denom.push(line)}
+  const dnEl=document.getElementById("storyDenom");
+  dnEl.hidden=false;dnEl.textContent=denom.join(" ");
+  const roEl=document.getElementById("storyRoster");
+  roEl.hidden=false;
+  roEl.innerHTML=fr.members.map((mi,k)=>{
+    const e=BEATS[mi];
+    return '<div class="frow"><span class="fidx">'+fr.ordinals[k]+" · "+esc(e.id||"")+'</span> <span class="ftext">'+esc(frameMemberText(e,mi))+"</span></div>"}).join("");
+  document.getElementById("storyFracture").hidden=!footer;
+  const spEl=document.getElementById("storyProc");spEl.hidden=true;spEl.textContent="";
+  play.canon=canonPassageFor(first);
+  const scMark=document.getElementById("storyCanon");
+  if(play.canon){scMark.hidden=false;scMark.textContent="This beat turns on the Greater Canon — pause the play to read the passage in context."}else scMark.hidden=true;
+  syncTimeh();
+  play.cardState={className:scEl.className,kicker:kickerEl.textContent,text:stEl.textContent,
+    attr:document.getElementById("storyAttr").textContent,denom:dnEl.textContent,denomHidden:dnEl.hidden,
+    roster:roEl.innerHTML,rosterHidden:roEl.hidden,
+    fractureHidden:!footer,canonHidden:!play.canon,
+    recessHidden:document.getElementById("storyRecess").hidden,recessText:document.getElementById("storyRecess").textContent};
+  beatSliderEl.value=stepOrdinalOf(fr.firstIdx);
+  beatCaptionEl.innerHTML="<b>Beats "+(fr.firstIdx+1)+"–"+(fr.lastIdx+1)+" of "+BEATS.length+" — "+esc(first.ctxLabel)+"</b><span>"+esc(fr.label)+"</span>";
+  beatCaptionEl.className="";
+  syncTimeh()}
+async function waitFrame(run,t0,fr){
+  /* a composite frame's tenure (pair 26): ONE step of the tour.
+     Its members stand together from its arrival for the whole
+     tenure — nothing stages in sequence inside it. The tenure is
+     the frame's dwell, and the span after its last member walks
+     on the standing machinery beside it, priced from the frame's
+     dwell — the two schedules run concurrently, as a beat's
+     settle and span do */
+  play.idx=fr.lastIdx;
+  const spanP=_spanWalk(run,t0,fr.dwellMs);
+  const dwellP=waitMs(fr.dwellMs,run);
+  const ok=await Promise.all([dwellP,spanP]);
+  return ok[0]&&ok[1]&&play.playing}
 async function playLoop(){const run=play.run;
   if(play.leadWait){const lw=play.leadWait;play.leadWait=0;if(!await waitMs(lw,run)||!play.playing){if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}return}}
   while(play.playing&&play.idx<BEATS.length){
+    /* the step law (pair 26): the tour never stands on a frame's
+       member — a position inside a frame snaps to its head, and
+       the frame applies as the one step it is */
+    const frSnap=frameContaining(play.idx);
+    if(frSnap&&play.idx!==frSnap.firstIdx)play.idx=frSnap.firstIdx;
+    const fr=frameAt(play.idx);
+    if(fr){
+      /* a composite frame step (pair 22): the passage's members
+         present together; the tenure is the frame's dwell plus
+         the span after its last member, and the tour steps past
+         the whole passage at its close */
+      applyFrame(fr);
+      const advF=waitFrame(run,performance.now(),fr);
+      if(!await waitSettle(run,false,fr.dwellMs+spanAfter(fr.lastIdx)+3000)||!play.playing)break;
+      if(!await advF||!play.playing)break;
+      if(play.skipAdvance)play.skipAdvance=false;else play.idx=fr.lastIdx+1;
+      continue}
     applyBeat(play.idx,true);
     const adv=waitSpan(run,performance.now()); /* the span's schedule
       starts on the beat's own clock, concurrent with the settle below */
-    if(!await waitSettle(run,BEATS[play.idx].kind==="monument"||BEATS[play.idx].kind==="stage")||!play.playing)break;
+    /* a monument's or a canonization's dwell, once begun, COMPLETES
+       before the following beat stages (the Beatists' amendment,
+       landed in the weighing): the settle gate's cap is lifted past
+       the beat's full price for those beats, so their frames finish
+       inside their own tenure — no mechanism of the build cuts a
+       landmark's dwell short (the visitor's own pause and scrub
+       remain the visitor's) */
+    const e0=BEATS[play.idx];
+    const cap0=(e0.kind==="monument"||cascadeClass(e0)||authorAct(e0)==="canonization")
+      ?dwellFor(e0)+spanAfter(play.idx)+3000:6000;
+    if(!await waitSettle(run,e0.kind==="monument"||e0.kind==="stage",cap0)||!play.playing)break;
     if(!await adv||!play.playing)break;
     if(play.skipAdvance)play.skipAdvance=false;else play.idx++}
   if(play.playing&&play.idx>=BEATS.length)endPlaySession();
   else if(play.playing){play.playing=false;setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}}
 function timeLock(){const locked=play.live&&play.playing;timeSliderEl.disabled=locked;document.getElementById("timerow").classList.toggle("locked",locked);syncBarRows()}
 function startPlay(){
+  document.getElementById("canonPanel").hidden=true; /* the intermission's panel closes when the play resumes */
   if(depthFlyOpen)setDepthFly(false); /* Play closes the depth flyout:
      while the tour runs, the time furniture is absent by its hidden
      property, and the flyout is furniture of the same kind — the
@@ -2346,25 +3988,26 @@ function startPlay(){
   forcePaint=true;
   refreshPlayList();
   document.getElementById("btnStop").hidden=false; /* the stop belongs to the session, not to a beat: it stands from the moment playback starts — the lead-in included — not from the first beat's application (plan §5 step 4) */
-  if(!play.live){play.live=true;window.__playLive=true;play.idx=0;beatRowEl.hidden=false;syncTimeh();
+  if(!play.live){play.live=true;window.__playLive=true;play.idx=0;resetFrameFaceView();beatRowEl.hidden=false;syncTimeh();
     play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};
     expanded=null;focusId=null;deepId=null;if(selected)closeDetail();
-    /* pre-roll: the stage is set to the tour's opening moment at
-       once — the first presented beat's context with nothing yet
-       introduced — and the lead-in span (the record's beats before
-       it) elapses on that empty stage before the beat lands */
-    const e0=BEATS[0];
-    if(e0){const sc0=playScope(e0);expanded=sc0.expanded;focusId=sc0.focusId;deepId=null;
-      if(e0.sess){sessionView=e0.sess;timeIdx=e0.sess;progStage=e0.stage}else{sessionView=null;timeIdx=e0.time;progStage=0}
-      window.__tourLedgerPos=-1;tourStatePos=-1;tourShown=null;applyTime()}
+    /* THE THEATRE's stage is set at once: the whole record standing,
+       locked for the performance (lockStage). There is no pre-roll
+       state to elapse on an empty stage — the opening cut stands:
+       the first presented beat lands when Play is pressed. */
+    lockStage();
     play.leadWait=spanBeforeFirst()}
   if(play.idx>=BEATS.length)play.idx=0;
   play.playing=true;play.run++;
   setPlayIcon("pause");btnPlayEl.setAttribute("aria-pressed","true");timeLock();
   playLoop()}
 function pausePlay(){if(!play.playing)return;play.playing=false;play.run++;clearFlows();
-  setPlayIcon("resume");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}
-function endPlaySession(){play.playing=false;play.live=false;window.__playLive=false;play.run++;clearFlows();halos=[];tourShown=null;
+  setPlayIcon("resume");btnPlayEl.setAttribute("aria-pressed","false");timeLock();
+  showCanonPanel() /* PAUSE IS AN INTERMISSION: the film freezes at
+     the beat's start state, exploration unlocks (the canvas handlers
+     never gated on the play), and a beat that turns on the canon
+     offers its passage here, in context */}
+function endPlaySession(){play.playing=false;play.live=false;window.__playLive=false;play.run++;clearFlows();halos=[];tourShown=null;theatreCast=null;arrivals=[];fanfares=[];pairFx=null;authorGlow=null;fanfareWash=null;play.fracture=null;play.fracturePulse=0;play.stepDown=false;play.canon=null;play.recess=null;play.recessSpan=false;play.recessForce=null;document.getElementById("storyRecess").hidden=true;document.getElementById("canonPanel").hidden=true;
   if(play.saved){timeIdx=play.saved.timeIdx;sessionView=play.saved.sessionView;progStage=play.saved.progStage;expanded=play.saved.expanded;focusId=play.saved.focusId;deepId=play.saved.deepId;play.saved=null}
   applyTime();beatRowEl.hidden=true;document.getElementById("storycard").hidden=true;document.getElementById("btnStop").hidden=true;syncTimeh();
   setPlayIcon("play");btnPlayEl.setAttribute("aria-pressed","false");timeLock()}
@@ -2372,9 +4015,10 @@ window.__playPause=pausePlay;
 btnPlayEl.onclick=()=>{play.playing?pausePlay():startPlay()};
 document.getElementById("btnStop").onclick=()=>{endPlaySession()};
 beatSliderEl.addEventListener("input",function(){if(play.playing)pausePlay();
-  if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};refreshPlayList();beatRowEl.hidden=false;document.getElementById("btnStop").hidden=false;syncTimeh()}
-  applyBeat(+beatSliderEl.value,false)});
-beatSliderEl.addEventListener("change",function(){applyBeat(+beatSliderEl.value,true)});
+  if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};refreshPlayList();lockStage();beatRowEl.hidden=false;document.getElementById("btnStop").hidden=false;syncTimeh()}
+  applyStep(+beatSliderEl.value,false)});
+document.getElementById("canonClose").onclick=function(){document.getElementById("canonPanel").hidden=true};
+beatSliderEl.addEventListener("change",function(){applyStep(+beatSliderEl.value,true)});
 cv.addEventListener("pointerdown",()=>{if(play.playing)pausePlay()});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&play.playing)pausePlay()});
 const btnCovEl=document.getElementById("btnCov");
@@ -2410,9 +4054,510 @@ window.__graph={
   settle:function(){ALL.forEach(n=>{n.cx=n.tx;n.cy=n.ty;n.cr=n.tr;n.ca=n.ta});EDGES.forEach(e=>{e._a=edgeOn(e)})},
   tick:function(n){for(let i=0;i<(n||1);i++)draw()},
   frameBoxes:function(){return ALL.filter(n=>n.ca>(n.type==="anchor"?.4:.72)).map(n=>{const b=labelBox(n,n.cx,n.cy,n.cr,n.dir,frameLines(n));return{id:n.id,x0:Math.round(b.x0),y0:Math.round(b.y0),x1:Math.round(b.x1),y1:Math.round(b.y1)}})},
-  playState:function(){return{live:play.live,playing:play.playing,idx:play.idx,beats:LEDGER.filter(e=>grainOf(e)<=grainDepth()).length,ledger:LEDGER.length,grain:grainDepth(),flows:flows.length,beat:BEATS[play.idx]?BEATS[play.idx].label:null,kind:BEATS[play.idx]?BEATS[play.idx].kind:null}},
-  playTo:function(i){if(!play.live){play.live=true;window.__playLive=true;play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};beatRowEl.hidden=false;document.getElementById("btnStop").hidden=false;syncTimeh()}if(play.playing)pausePlay();applyBeat(Math.max(0,Math.min(BEATS.length-1,i|0)),true)},
-  setDepth:function(i){if(!depthEngaged){depthEngaged=true;btnDepthEl.setAttribute("aria-pressed","true");btnDepthEl.classList.add("on")}depthIdx=Math.max(0,Math.min(3,i|0));depthSliderEl.value=depthIdx;updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()},
+  playState:function(){const ce=BEATS[play.idx];return{live:play.live,playing:play.playing,idx:play.idx,beats:BEATS.length,selection:LEDGER.filter(e=>grainOf(e)<=grainDepth()).length,passage:LEDGER.filter(e=>e.proc&&grainOf(e)<=grainDepth()).length,runMembers:LEDGER.filter(e=>e.run&&grainOf(e)<=grainDepth()).length,famMembers:LEDGER.filter(e=>e.fam&&grainOf(e)<=grainDepth()).length,overMeasure:LEDGER.filter(e=>overMeasure(e)&&grainOf(e)<=grainDepth()).length,ledger:LEDGER.length,grain:grainDepth(),flows:flows.length,beat:ce?ce.label:null,kind:ce?ce.kind:null,theatre:!!window.__playLive,cast:theatreCast?theatreCast.size:0,stepDown:!!play.stepDown,custody:ce?ce.custody||null:null,beatGrain:ce?grainOf(ce):null,canon:play.canon?play.canon.id:null,
+    /* steps 3–4: the standing beat's denominations and treatments,
+       read by the verification the way the build reads them */
+    beatId:ce?ce.id:null,cls:ce?ce.cls:null,act:ce?authorAct(ce):null,cascade:ce?cascadeClass(ce):null,acted:ce?actedKind(ce):null,direction:ce?directionEntry(ce):false,pair:play.pair||null,fracture:play.fracture?play.fracture.name:null,fa:ce?FA_ELEVEN.has(ce.id):false,unstated:ce?scopeUnstated(ce):false,stretch:ce?ce.stretch||null:null,stretchEvent:ce?!!ce.stretchEvent:false,scope:ce?[...beatScope(ce)]:[],gained:canonGained.size,treatment:treatment(),
+    /* the recess treatment's standing state: the window in force,
+       whether a span crossing (not the standing beat) engaged it,
+       and whether the probe's forced state is what holds it */
+    recess:recessActive(),recessSpan:!!play.recessSpan,recessForced:!!play.recessForce,recessWindow:(play.recessForce||play.recess||{}).id||null}},
+  denominations:function(){const out={cascade:{},act:{},acted:{},direction:0,fa:0,unstated:0,occasionBeats:0,procession:0,processionRounds:0,run:0,runRounds:0,family:0,familyRounds:0,stretch:0,stretchEvents:0,overMeasure:0,recess:0,recessWindows:RECESS_WINDOWS.length,passages:0,passageTellings:0,passageRoster:0};
+    /* pair 39 (§1): the passages, read off the census the shell
+       annotated from — tellings and roster members */
+    const PP=FRAME_CENSUS.passages||{};
+    for(const pid in PP){out.passages++;
+      out.passageTellings++;out.passageRoster+=(PP[pid].roster||[]).length}
+    const procRounds=new Set(),runIds=new Set(),famIds=new Set();
+    LEDGER.forEach(e=>{const c=cascadeClass(e);if(c)out.cascade[c]=(out.cascade[c]||0)+1;
+      const a=authorAct(e);if(a)out.act[a]=(out.act[a]||0)+1;
+      const k=actedKind(e);if(k)out.acted[k]=(out.acted[k]||0)+1;
+      if(directionEntry(e))out.direction++;
+      if(e.id&&FA_ELEVEN.has(e.id))out.fa++;
+      if(scopeUnstated(e))out.unstated++;
+      if(ceilingOccasion(e))out.occasionBeats++;
+      if(e.recess)out.recess++;
+      if(overMeasure(e))out.overMeasure++;
+      if(e.proc){out.procession++;procRounds.add(e.proc)}
+      if(e.run){out.run++;runIds.add(e.run)}
+      if(e.fam){out.family++;famIds.add(e.fam)}
+      if(e.stretch)out.stretch++;
+      if(e.stretchEvent)out.stretchEvents++;});
+    out.processionRounds=procRounds.size;
+    out.runRounds=runIds.size;
+    out.familyRounds=famIds.size;
+    return out},
+  correspondence:function(){
+    /* THE CORRESPONDENCE NET (pair 16): the telling rule's
+       mechanical enforcement. Exhaustive, at every cut: for every
+       presented beat, the tour is stepped to it and the RENDERED
+       card — story text, kicker, attribution, and the beat row's
+       caption — is read from the DOM and compared byte for byte
+       against the text the laws assign that beat (cardTextFor,
+       with the chapter reference form where the cluster law
+       refers). Both directions are the same equality read two
+       ways: no card text without its beat (a text belonging to
+       another beat — the caption-lag species, caption n under
+       title n+1 — mismatches at its own position), and no beat
+       presented without its text whole (an empty card, or a text
+       that is a strict prefix of its assigned text, mismatches
+       here). The Session 7 interpretation stretch — the lag's
+       named locus — is covered by construction: the Record
+       presents every one of its beats, and the net reads every
+       one. A build whose net does not pass does not ship to a
+       sitting. The probe leaves the tour at the depth and
+       position it found. */
+    const savedDepth=depthIdx;
+    if(!play.live)window.__graph.playTo(0);
+    const stops=[];let checked=0,total=0;
+    const frameCensus={};let tellings=0;let rosterCensus=null;
+    const fields=[["text","storyText"],["kicker","storyKicker"],["attr","storyAttr"],["caption","beatCaption"]];
+    for(let stop=0;stop<=4;stop++){
+      window.__graph.setDepth(stop);
+      const sv=[];let n=0,vc=0;
+      for(let i=0;i<BEATS.length;i++){
+        const e=BEATS[i];applyBeat(i,false);n++;
+        const g=grainOf(e),sch=schismOf(e),act=authorAct(e),casc=cascadeClass(e),chapRef=chapterReference(i);
+        const exp={
+          text:chapRef?e.label:cardTextFor(e),
+          kicker:sch?(e.id==="s7-b3-004"?"SCHISMS CARRIED INTO THE DISCUSSION":"THE SCHISM — THE DISSENT, AS FILED")
+            :chapRef?e.ctxLabel
+            :act?("THE AUTHOR — "+({canonization:"A CANONIZATION",verdict:"A VERDICT",correction:"A CORRECTION",ruling:"A RULING",word:"HER WORDS"})[act])
+            :casc?"THE CANON GAINS AN ENTRY"
+            :(e.x?(g<=1?"THE STORY":(g===2?"THE RECORD":"THE FILING")):e.ctxLabel),
+          attr:(g>=2&&e.xa)?e.xa:"",
+          caption:"Beat "+(i+1)+" of "+BEATS.length+" — "+e.ctxLabel+e.label};
+        for(const [f,id] of fields){
+          const got=document.getElementById(id).textContent;
+          if(got!==exp[f]){vc++;
+            if(sv.length<50)sv.push({i:i,beat:e.id||null,field:f,
+              kind:f==="text"&&!got?"empty":(f==="text"&&exp[f].indexOf(got)===0&&got.length<exp[f].length)?"prefix-clipped":"mismatch",
+              expected:exp[f].slice(0,120),got:got.slice(0,120)});
+          }
+        }
+      }
+      /* THE NET EXTENDED (pair 22, the weighing's condition 5):
+         at the stops where composite frames stand, each frame is
+         applied and every member's text is read INSIDE its frame
+         against the artefact's assignment, both directions — the
+         roster's text for the member's own text (no member
+         without its text whole on the frame), and the frame's
+         stated sequence for the record's (each roster row's
+         printed index is the member's index in its passage, and
+         the rows stand in the passage's order, so a frame whose
+         printed order misstates the record's fails here). The
+         frame's self-denomination is read too: its member count
+         stands on its face. The census counts frames and
+         tellings: at the Record every presented beat is accounted
+         exactly once — individually, or as a frame's member. */
+      if(stop===3||stop===4){
+        const frs=computeFrames();let fm=0;
+        const seen=new Set();
+        for(const fr of frs){
+          /* the net reads each frame's own face whole: every
+             application here is a fresh arrival (a new view —
+             pair 30), so the frame's denomination block stands
+             in full for the reading, as the net has always
+             read it; the tour's succession discipline is the
+             frame-face check's ground, not the net's */
+          resetFrameFaceView();
+          applyFrame(fr);
+          const rows=document.getElementById("storyRoster").children;
+          if(rows.length!==fr.members.length){vc++;
+            if(sv.length<50)sv.push({frame:fr.denomId,field:"roster",
+              kind:"count",expected:String(fr.members.length),got:String(rows.length)})}
+          fr.members.forEach((bi,k)=>{
+            const e=BEATS[bi];fm++;n++;
+            if(seen.has(bi)){vc++;
+              if(sv.length<50)sv.push({beat:e.id||null,field:"roster",kind:"twice",expected:"once",got:"twice"})}
+            seen.add(bi);
+            const row=rows[k];
+            const gotT=row?row.querySelector(".ftext").textContent:null;
+            const expT=frameMemberText(e,bi);
+            if(gotT!==expT){vc++;
+              if(sv.length<50)sv.push({i:bi,beat:e.id||null,field:"frame-text",
+                kind:!gotT?"empty":(expT.indexOf(gotT)===0&&gotT.length<expT.length)?"prefix-clipped":"mismatch",
+                expected:expT.slice(0,120),got:(gotT||"").slice(0,120)})}
+            const gotI=row?row.querySelector(".fidx").textContent:"";
+            const expI=fr.ordinals[k]+" · "+(e.id||"");
+            if(gotI!==expI){vc++;
+              if(sv.length<50)sv.push({i:bi,beat:e.id||null,field:"frame-index",
+                kind:"mismatch",expected:expI,got:gotI})}
+          });
+          const dn=document.getElementById("storyDenom").textContent;
+          if(dn.indexOf(fr.members.length+" of the passage's "+fr.totalMembers)<0){vc++;
+            if(sv.length<50)sv.push({frame:fr.denomId,field:"denom",kind:"count-missing",
+              expected:fr.members.length+" of the passage's "+fr.totalMembers,got:dn.slice(0,120)})}
+          if(fr.gate){
+            for(const v of fr.gate.extracted){
+              if(dn.indexOf(v.beat)<0){vc++;
+                if(sv.length<50)sv.push({frame:fr.denomId,field:"denom",kind:"verdict-missing",
+                  expected:v.beat,got:dn.slice(0,120)})}}}
+        }
+        frameCensus[stop]={frames:frs.length,members:fm};
+        if(stop===4)tellings=(BEATS.length-seen.size)+seen.size;
+      }
+      /* PAIR 39 (§1) — THE ROSTER ACCOUNTING, the net extended:
+         every delivery beat in the extended ledger appears
+         exactly once — a telling member as a telling (its card,
+         or its seat inside a frame), a roster member as a roster
+         entry on its telling member's face, never as a card or a
+         step of its own. Counted, not sampled, at the Record:
+         every passage's telling is found in its step, the step
+         is applied, and each roster entry (beat, address,
+         anchor) is read on the rendered face, exactly once;
+         every roster member is verified absent from the
+         presented list. */
+      if(stop===4){
+        const P=FRAME_CENSUS.passages||{};
+        const steps=computeSteps();
+        const byIdL={};LEDGER.forEach(e=>{byIdL[e.id]=e});
+        let pN=0,rN=0;
+        for(const pid in P){const p=P[pid];pN++;
+          const t=byIdL[p.telling];
+          if(!t||BEATS.indexOf(t)<0){vc++;
+            if(sv.length<50)sv.push({passage:pid,field:"roster",kind:"telling-absent",
+              expected:p.telling,got:"not presented"})}
+          const ord=steps.findIndex(s=>s.frame
+            ?s.frame.members.some(mi=>BEATS[mi]===t)
+            :BEATS[s.beat]===t);
+          if(ord<0){vc++;
+            if(sv.length<50)sv.push({passage:pid,field:"roster",kind:"telling-unstepped",
+              expected:p.telling,got:"no step"})}
+          if(ord>=0){applyStep(ord);
+            const dn=document.getElementById("storyDenom").textContent;
+            for(const r of p.roster){rN++;
+              const needle="Roster — "+r.beat+" · "+r.address+" · "+r.anchor;
+              if(dn.indexOf(needle)<0){vc++;
+                if(sv.length<50)sv.push({passage:pid,beat:r.beat,field:"roster",
+                  kind:"entry-missing",expected:needle.slice(0,120),got:dn.slice(0,120)})}
+              if(dn.split("Roster — "+r.beat).length-1!==1){vc++;
+                if(sv.length<50)sv.push({passage:pid,beat:r.beat,field:"roster",
+                  kind:"entry-twice",expected:"once",got:"twice"})}}}
+          for(const r of p.roster){
+            if(BEATS.indexOf(byIdL[r.beat])>=0){vc++;
+              if(sv.length<50)sv.push({passage:pid,beat:r.beat,field:"roster",
+                kind:"roster-presented",expected:"absent",got:"presented"})}}
+        }
+        rosterCensus={passages:pN,rosterChecked:rN};
+      }
+      stops.push({stop:stop,checked:n,violations:vc,first:sv.slice(0,5)});
+      checked+=n;total+=vc;
+    }
+    window.__graph.setDepth(savedDepth);
+    return{pass:total===0,checked:checked,violations:total,stops:stops,frames:frameCensus,tellings:tellings,roster:rosterCensus}},
+  steppedRead:function(){
+    /* THE STEPPED-READ WITNESS (pair 26 — the pair-26 weighing's
+       gate, and the round's standing lesson: a settlement about
+       presentation that ships without a witness able to see its
+       experienced form is a settlement about data wearing
+       presentation's name). A mechanical stepped read of the
+       built tour at the two deep cuts, as a sitter meets it:
+       the tour's step list is walked in order, each step applied
+       as the stepping surfaces apply it, and the rendered state
+       read FROM THE DOM at the step — not from the artefact's
+       layout data. It verifies the step map (the tour's step
+       sequence and the presentation's node set the same set
+       under the traversal: every frame occupies exactly one
+       step; every presented beat is covered exactly once, as a
+       step or as a frame's member; no framed member appears as
+       a step elsewhere — a node with two parents, a malformed
+       tree), the stepping interface's agreement (the slider's
+       range is the step count), and at each frame's step the
+       gathering itself: the roster stands unhidden with every
+       member's text present SIMULTANEOUSLY in the rendered
+       frame, and the frame's self-denomination on its face.
+       A build whose stepped read fails does not ship to a
+       sitting — and its failure is a DELIVERY failure, not a
+       data failure: the census of what a build contains and
+       the witness of what it delivers are two records. The
+       probe leaves the tour at the depth it found. */
+    const savedDepth=depthIdx;
+    if(!play.live)window.__graph.playTo(0);
+    const stops=[];let total=0;
+    for(const stop of [3,4]){
+      window.__graph.setDepth(stop);
+      const steps=computeSteps(),frs=computeFrames();
+      const sv=[];let vc=0;
+      const bad=(kind,detail)=>{vc++;if(sv.length<50)sv.push(Object.assign({kind:kind},detail))};
+      const covered=new Map();
+      steps.forEach(s=>{if(s.frame)s.frame.members.forEach(mi=>covered.set(mi,(covered.get(mi)||0)+1));
+        else covered.set(s.beat,(covered.get(s.beat)||0)+1)});
+      for(let i=0;i<BEATS.length;i++){const c=covered.get(i)||0;
+        if(c!==1)bad("coverage",{i:i,beat:BEATS[i].id||null,got:c})}
+      const frameSteps=steps.filter(s=>s.frame);
+      if(frameSteps.length!==frs.length)bad("frame-count",{expected:frs.length,got:frameSteps.length});
+      frs.forEach(fr=>{const n=frameSteps.filter(s=>s.frame===fr).length;
+        if(n!==1)bad("frame-once",{denom:fr.denomId,got:n});
+        fr.members.forEach(mi=>{if(steps.some(s=>!s.frame&&s.beat===mi))bad("member-step",{beat:BEATS[mi].id||null})})});
+      if(+beatSliderEl.max!==steps.length-1)bad("slider",{expected:steps.length-1,got:+beatSliderEl.max});
+      steps.forEach((s,ord)=>{
+        applyStep(ord,false);
+        if(s.frame){
+          const roEl=document.getElementById("storyRoster");
+          if(roEl.hidden)bad("roster-hidden",{step:ord,denom:s.frame.denomId});
+          const rows=roEl.children;
+          if(rows.length!==s.frame.members.length)bad("roster-count",{step:ord,expected:s.frame.members.length,got:rows.length});
+          s.frame.members.forEach((mi,k)=>{
+            const row=rows[k];
+            const got=row?row.querySelector(".ftext").textContent:null;
+            if(got!==frameMemberText(BEATS[mi],mi))bad("member-text",{step:ord,beat:BEATS[mi].id||null,kind:!got?"empty":"mismatch"})});
+          const dn=document.getElementById("storyDenom").textContent;
+          if(dn.indexOf(s.frame.members.length+" of the passage's "+s.frame.totalMembers)<0)bad("denom",{step:ord,denom:s.frame.denomId});
+        }else{
+          const e=BEATS[s.beat];
+          const got=document.getElementById("storyText").textContent;
+          const exp=chapterReference(s.beat)?e.label:cardTextFor(e);
+          if(got!==exp)bad("beat-text",{step:ord,beat:e.id||null});
+        }
+      });
+      stops.push({stop:stop,steps:steps.length,frames:frs.length,violations:vc,first:sv.slice(0,5)});
+      total+=vc;
+    }
+    window.__graph.setDepth(savedDepth);
+    return{pass:total===0,violations:total,stops:stops}},
+  frameFace:function(){
+    /* THE FRAME-FACE CHECK (pair 30 — the pair-30 weighing's
+       gate, Act 1 condition: the frame-face check counted, not
+       sampled, in the gate). At each deep cut the tour's step
+       list is walked in succession, as the stepped-read
+       witness walks it, and every frame carrying a
+       denomination block (a stretch's frames; the gate
+       cycle's frames) is read FROM ITS RENDERED FACE: the
+       face's form — full or compact — is read from the
+       denomination text the DOM carries, and checked against
+       the licence the step list grants, simulated here
+       independently of the shell's own state: in succession,
+       one full standing per block per view; on a leap, a
+       re-definition licensed exactly where the dangling rule
+       licenses it (a landing past FRAME_DANGLE_STEPS since
+       the block's last full standing, or at or before it).
+       A full denomination without a licence fails; a
+       licensed separation without a re-definition fails; a
+       compact face carrying any extracted member's or
+       event's text fails. After the walk, the leap licence
+       is exercised directly: from the tour's head, leaps to
+       each block's first and last frames, each rendered form
+       checked against its licence. A failure of this check
+       is a DELIVERY failure —
+       the census of what a build contains and the witness of
+       what it delivers are two records — and it is recorded
+       in those terms in the result (deliveryFailure). The
+       probe leaves the tour at the depth it found. */
+    const savedDepth=depthIdx;
+    if(!play.live)window.__graph.playTo(0);
+    const stops=[];let total=0;
+    for(const stop of [3,4]){
+      window.__graph.setDepth(stop);
+      const steps=computeSteps();
+      const sv=[];let vc=0;
+      const bad=(kind,detail)=>{vc++;if(sv.length<50)sv.push(Object.assign({kind:kind},detail))};
+      /* the licence simulation, the check's own: the walk is
+         unbroken succession, so in the walk a block is
+         licensed full exactly once — at its first frame; the
+         leaps below are simulated under the dangling rule
+         itself. Kept independently of the shell's frame-face
+         state and read against the faces the DOM renders. */
+      const simFull={};
+      const blocks={};
+      steps.forEach((s,ord)=>{
+        applyStep(ord,false);
+        if(!s.frame)return;
+        const key=frameBlockKey(s.frame);
+        if(!key)return;
+        const dn=document.getElementById("storyDenom").textContent;
+        const rendered=dn.indexOf("the compact mark")>=0?"compact":"full";
+        const licensed=simFull[key]==null;
+        if(licensed)simFull[key]=ord;
+        const b=blocks[key]||(blocks[key]={frames:0,full:0,compact:0,firstFrameStep:ord,lastFrameStep:-1});
+        b.frames++;b[rendered]++;b.lastFrameStep=ord;
+        if(rendered==="full"&&!licensed)bad("full-without-license",{step:ord,block:key});
+        if(rendered==="compact"&&licensed)bad("redefinition-missing",{step:ord,block:key});
+        if(rendered==="compact"){
+          if(s.frame.stretchEv)for(const ev of s.frame.stretchEv)
+            if(dn.indexOf(ev.beat)>=0)bad("compact-carries-events",{step:ord,block:key,beat:ev.beat});
+          if(s.frame.gate&&!s.frame.stretchEv)for(const v of s.frame.gate.extracted)
+            if(dn.indexOf(v.beat)>=0)bad("compact-carries-verdicts",{step:ord,block:key,beat:v.beat});
+        }
+      });
+      /* the dangling licence, exercised: for each block, two
+         leaps from the tour's head — to the block's first
+         frame (a landing at the standing: re-defines), and to
+         its last frame (re-defines iff the landing is past
+         the threshold from the standing the first leap left).
+         Each rendered form is checked against the licence the
+         rule grants that landing, exactly as simulated here. */
+      const jumps={checked:0,licensed:0,violations:0};
+      for(const key in blocks){
+        const b=blocks[key];
+        for(const targetOrd of [b.firstFrameStep,b.lastFrameStep]){
+          const target=steps[targetOrd];
+          if(!target||!target.frame)continue;
+          applyStep(0,false);
+          applyBeatOrFrame(target.frame.firstIdx,false);
+          const dn=document.getElementById("storyDenom").textContent;
+          const rendered=dn.indexOf("the compact mark")>=0?"compact":"full";
+          const last=simFull[key];
+          const licensed=last==null||(targetOrd-last)>FRAME_DANGLE_STEPS||targetOrd<=last;
+          if(licensed){simFull[key]=targetOrd;jumps.licensed++}
+          jumps.checked++;
+          if(rendered!==(licensed?"full":"compact")){jumps.violations++;
+            bad("jump-form-wrong",{block:key,step:targetOrd,licensed:licensed,rendered:rendered})}
+        }
+      }
+      stops.push({stop:stop,steps:steps.length,violations:vc,blocks:blocks,jumps:jumps,first:sv.slice(0,5)});
+      total+=vc;
+    }
+    window.__graph.setDepth(savedDepth);
+    return{pass:total===0,violations:total,deliveryFailure:total!==0,
+      thresholdSteps:FRAME_DANGLE_STEPS,stops:stops}},
+  frames:function(){const stop=depthStop();const frs=computeFrames();
+    /* the composite census at the standing stop: the frames the
+       stage shows in succession, and the tellings standing whole
+       upon them (pair 22, the weighing's audit figure) */
+    const framed=new Set();frs.forEach(f=>f.members.forEach(i=>framed.add(i)));
+    return{stop:stop,frames:frs.length,members:framed.size,
+      steps:computeSteps().length,
+      tellings:(BEATS.length-framed.size)+framed.size,
+      list:frs.map(f=>({denom:f.label,kind:f.kind,members:f.members.length,
+        first:BEATS[f.firstIdx].id,last:BEATS[f.lastIdx].id,
+        dwellMs:f.dwellMs,shareMs:f.shareMs,readMs:f.readMs,readBound:f.readBound}))}},
+  presenceAudit:function(){
+    /* THE PRESENCE AUDIT (pair 39, §2 — the pair-38 gate): from
+       the rendered faces, counted not sampled. The built tour is
+       stepped at every stop; at each step the fracture footer's
+       rendered presence and form are read against an expectation
+       computed here, independently, from the derivation's
+       fractures census and the standing-fracture computation:
+       the footer appears only on steps inside the fracture's
+       denominated stretches or at its turns; full forms exactly
+       at detonation, turns, stretch heads, and licensed
+       re-definitions (a resumption after absence — in succession,
+       and on the leap exercises: a leap into a stretch's middle
+       re-defines in full). Any appearance outside a stretch
+       fails the build before a sitting. The per-stop counts are
+       the footer census the Temporalists' verification carries. */
+    if(!play.live)window.__graph.playTo(0);
+    const savedDepth=grainDepth();
+    const stops=[];let total=0;
+    const liOf={};LEDGER.forEach((e,x)=>{liOf[e.id]=x});
+    const FC=FRAME_CENSUS.fractures||{};
+    const idx={};
+    for(const det in FC){const f=FC[det];
+      idx[det]={turns:new Set(f.turns||[]),
+        stretches:(f.stretches||[]).map(s=>({first:liOf[s.first],last:liOf[s.last]}))}}
+    function expect(beats,prevPresent){
+      const f=fractureAt(BEATS,beats[0]);
+      if(!f)return null;
+      const fx=idx[f.beat.id];if(!fx)return null;
+      let isTurn=false,inside=false,head=false;
+      for(const bi of beats){const e=BEATS[bi],li=liOf[e.id];
+        if(fx.turns.has(e.id))isTurn=true;
+        for(const s of fx.stretches){
+          if(li>=s.first&&li<=s.last){inside=true;if(li===s.first)head=true}}}
+      if(!inside&&!isTurn)return null;
+      return(isTurn||head||!prevPresent)?"full":"compact"}
+    function readFooter(){
+      const dn=document.getElementById("storyDenom").textContent;
+      const m=/Open fracture — ([^.:]+)(: the dissent stands in the record, unsettled\.)?/.exec(dn);
+      const band=!document.getElementById("storyFracture").hidden;
+      if(!m)return{present:false,form:null,band:band};
+      return{present:true,form:m[2]?"full":"compact",band:band}}
+    for(let stop=0;stop<=4;stop++){
+      window.__graph.setDepth(stop);
+      resetFrameFaceView();
+      const steps=computeSteps();
+      let present=0,full=0,compact=0,vc=0,leaps=0;const sv=[];
+      let prevPresent=false;
+      for(let ord=0;ord<steps.length;ord++){
+        const st=steps[ord];
+        const beats=st.frame?st.frame.members:[st.beat];
+        const exp=expect(beats,prevPresent);
+        applyStep(ord);
+        const got=readFooter();
+        const expP=!!exp;
+        if(got.present!==expP){vc++;
+          if(sv.length<10)sv.push({stop:stop,beat:BEATS[beats[0]].id,
+            kind:expP?"missing":"outside-stretch",
+            expected:expP?"present":"absent",
+            got:got.present?"present":"absent"})}
+        else if(expP){
+          if(got.form!==exp){vc++;
+            if(sv.length<10)sv.push({stop:stop,beat:BEATS[beats[0]].id,
+              kind:"form",expected:exp,got:got.form})}
+          if(!got.band){vc++;
+            if(sv.length<10)sv.push({stop:stop,beat:BEATS[beats[0]].id,
+              kind:"band",expected:"shown",got:"hidden"})}}
+        if(got.present){present++;if(got.form==="full")full++;else compact++}
+        prevPresent=expP;
+      }
+      /* the leap licences: the resumption licence is absence-
+         gated (§2's own parenthesis: a mark RESUMING AFTER
+         ABSENCE re-defines) — so each exercise leaps first to
+         the tour's head, where no footer stands, then into a
+         stretch's middle (a step whose succession form is
+         compact), and the landed card must re-define in full.
+         A leap from a card already wearing the mark is no
+         resumption and licenses nothing. playTo lands the
+         step's card itself; the audit reads the landed card,
+         it does not re-apply it */
+      const midSteps=steps.map((st,ord)=>({st:st,ord:ord})).filter(x=>{
+        const beats=x.st.frame?x.st.frame.members:[x.st.beat];
+        return expect(beats,true)==="compact"});
+      for(const x of midSteps.slice(0,2)){
+        const beats=x.st.frame?x.st.frame.members:[x.st.beat];
+        window.__graph.playTo(0);
+        window.__graph.playTo(beats[0]);leaps++;
+        const got=readFooter();
+        if(!got.present||got.form!=="full"){vc++;
+          if(sv.length<10)sv.push({stop:stop,beat:BEATS[beats[0]].id,
+            kind:"leap-form",expected:"full",
+            got:got.present?got.form:"absent"})}}
+      stops.push({stop:stop,steps:steps.length,footerSteps:present,
+        full:full,compact:compact,leaps:leaps,violations:vc,first:sv});
+      total+=vc;
+    }
+    window.__graph.setDepth(savedDepth);
+    return{pass:total===0,violations:total,stops:stops}},
+  tourStats:function(){const stop=depthStop();const frs=computeFrames();
+    /* the tour's priced tenure at the standing stop, with the
+       composite frames and without: steps and durations, before
+       and after (pair 22's landing figures) */
+    const framed=new Set();frs.forEach(f=>f.members.forEach(i=>framed.add(i)));
+    let before=0,after=0;
+    for(let i=0;i<BEATS.length;i++)before+=dwellFor(BEATS[i])+spanAfter(i);
+    for(let i=0;i<BEATS.length;i++)if(!framed.has(i))after+=dwellFor(BEATS[i])+spanAfter(i);
+    frs.forEach(f=>{after+=f.dwellMs+spanAfter(f.lastIdx)});
+    return{stop:stop,presented:BEATS.length,
+      stepsBefore:BEATS.length,stepsAfter:computeSteps().length,
+      frames:frs.length,frameMembers:framed.size,
+      durationBeforeMs:before,durationAfterMs:after}},
+  forceRecess:function(on){ /* the probe's recess: forces the
+     treatment's state over the standing position, so the two
+     registers can be witnessed at any position. On the
+     extended ledger the Session 8 window denominates its
+     beats (24), which present in the recess register at the
+     Record by the treatment's own rule; the force remains
+     the probe's way of witnessing the register where no
+     recess beat stands. A forced state is the probe's own,
+     denominated as such wherever it is read (playState's
+     recessForced). */
+    if(on){play.recessForce=RECESS_WINDOWS[0]||null;if(play.recessForce){showRecessLine(play.recessForce);document.getElementById("storycard").classList.add("recess")}}
+    else{play.recessForce=null;if(!play.recess){hideRecessLine();document.getElementById("storycard").classList.remove("recess")}}
+    forcePaint=true;return recessActive()},
+  recessSample:function(){const o=recessOffsets(performance.now());
+    return o?[...o.entries()].map(([id,v])=>({id:id,dx:Math.round(v[0]*10)/10,dy:Math.round(v[1]*10)/10})):[]},
+  manifestFor:function(i){const e=BEATS[i];if(!e)return null;
+    /* the manifest's build-side data (the Structuralists' A1, as
+       landed): the beat's scope from its own record, the set the
+       theatre stages for it, and the family anchors the staging
+       adds beside the scope — every staged element carries the
+       beat it serves, so the rendered-state diff is computable */
+    const scope=beatScope(e),cast=beatCast(e);
+    return{id:e.id,scope:[...scope],staged:[...cast],anchors:[...cast].filter(id=>!scope.has(id)),unstated:scope.size===0}},
+  treatments:function(){return TREATMENTS.map((t,i)=>({stop:i,...t}))},
+  playTo:function(i){if(!play.live){play.live=true;window.__playLive=true;resetFrameFaceView();play.saved={timeIdx:timeIdx,sessionView:sessionView,progStage:progStage,expanded:expanded,focusId:focusId,deepId:deepId};refreshPlayList();lockStage();beatRowEl.hidden=false;document.getElementById("btnStop").hidden=false;syncTimeh()}if(play.playing)pausePlay();applyBeatOrFrame(Math.max(0,Math.min(BEATS.length-1,i|0)),true)},
+  setDepth:function(i){if(!depthEngaged){depthEngaged=true;btnDepthEl.setAttribute("aria-pressed","true");btnDepthEl.classList.add("on")}depthIdx=Math.max(0,Math.min(4,i|0));depthSliderEl.value=depthIdx;resetFrameFaceView();updateDepthUI();if(window.__playDepthChanged)window.__playDepthChanged();solve()},
   depthState:function(){return{depthOn:depthEngaged,depthIdx:depthIdx,depthName:DEPTH_STOPS[depthIdx].name}},
   setTime:function(i){sessionView=null;progStage=0;timeIdx=Math.max(0,Math.min(EVENTS.length-1,i|0));applyTime()},
   session:function(s){if(s===null||s===undefined){leaveSession()}else enterSession(s)},
