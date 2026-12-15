@@ -1,0 +1,321 @@
+{
+ "head": "658d241",
+ "office_axis": [
+  {
+   "t": 0,
+   "focus": {
+    "ok": true
+   },
+   "painted_focused": 1,
+   "office_named": true,
+   "ids": [
+    "A-OFF"
+   ]
+  },
+  {
+   "t": 1,
+   "focus": {
+    "ok": true
+   },
+   "painted_focused": 1,
+   "office_named": true,
+   "ids": [
+    "A-OFF"
+   ]
+  },
+  {
+   "t": 2,
+   "focus": {
+    "ok": true
+   },
+   "painted_focused": 1,
+   "office_named": true,
+   "ids": [
+    "A-OFF"
+   ]
+  },
+  {
+   "t": 3,
+   "focus": {
+    "ok": true
+   },
+   "painted_focused": 6,
+   "office_named": true,
+   "ids": [
+    "A-OFF",
+    "c1",
+    "c2",
+    "c3",
+    "cg",
+    "office"
+   ]
+  },
+  {
+   "t": 4,
+   "focus": {
+    "ok": true
+   },
+   "painted_focused": 1,
+   "office_named": true,
+   "ids": [
+    "A-CRUX"
+   ]
+  },
+  {
+   "t": 5,
+   "focus": {
+    "ok": true
+   },
+   "painted_focused": 2,
+   "office_named": true,
+   "ids": [
+    "A-CRUX",
+    "office"
+   ]
+  },
+  {
+   "t": 6,
+   "focus": {
+    "ok": true
+   },
+   "painted_focused": 2,
+   "office_named": true,
+   "ids": [
+    "A-CRUX",
+    "office"
+   ]
+  },
+  {
+   "t": 7,
+   "focus": {
+    "ok": true
+   },
+   "painted_focused": 2,
+   "office_named": true,
+   "ids": [
+    "A-CRUX",
+    "office"
+   ]
+  }
+ ],
+ "flyout_struct": {
+  "release": {
+   "text": "Release",
+   "visible": true,
+   "box": [
+    82,
+    25
+   ]
+  },
+  "tip": {
+   "len": 97,
+   "hasTimingWords": false,
+   "hasLevelWords": true
+  }
+ },
+ "tours": {
+  "grain0": {
+   "opening_ms": 671,
+   "open_state": {
+    "play": {
+     "live": true,
+     "playing": true,
+     "idx": 0,
+     "beats": 25,
+     "ledger": 266,
+     "grain": 0,
+     "flows": 0,
+     "beat": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+     "kind": "monument"
+    },
+    "caption": "Beat 1 of 25 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "story_leaves": [
+     {
+      "id": "depthTipText",
+      "len": 123
+     },
+     {
+      "id": "storyText",
+      "len": 152
+     },
+     {
+      "id": "delveBtn",
+      "len": 29
+     }
+    ],
+    "stopHidden": false,
+    "timerow": {
+     "hidden": true,
+     "display": "none",
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  "grain1": {
+   "opening_ms": 602,
+   "open_state": {
+    "play": {
+     "live": true,
+     "playing": true,
+     "idx": 0,
+     "beats": 45,
+     "ledger": 266,
+     "grain": 1,
+     "flows": 0,
+     "beat": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+     "kind": "monument"
+    },
+    "caption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "story_leaves": [
+     {
+      "id": "depthTipText",
+      "len": 97
+     },
+     {
+      "id": "storyText",
+      "len": 152
+     },
+     {
+      "id": "delveBtn",
+      "len": 29
+     }
+    ],
+    "stopHidden": false,
+    "timerow": {
+     "hidden": true,
+     "display": "none",
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  "grain2": {
+   "opening_ms": 1126,
+   "open_state": {
+    "play": {
+     "live": true,
+     "playing": true,
+     "idx": 0,
+     "beats": 177,
+     "ledger": 266,
+     "grain": 2,
+     "flows": 0,
+     "beat": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+     "kind": "monument"
+    },
+    "caption": "Beat 1 of 177 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "story_leaves": [
+     {
+      "id": "depthTipText",
+      "len": 136
+     },
+     {
+      "id": "storyText",
+      "len": 152
+     },
+     {
+      "id": "delveBtn",
+      "len": 29
+     }
+    ],
+    "stopHidden": false,
+    "timerow": {
+     "hidden": true,
+     "display": "none",
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  "grain3": {
+   "opening_ms": 418,
+   "open_state": {
+    "play": {
+     "live": true,
+     "playing": true,
+     "idx": 0,
+     "beats": 266,
+     "ledger": 266,
+     "grain": 3,
+     "flows": 0,
+     "beat": "The Author speaks \u2014 scripture, text 1 of the canon",
+     "kind": "micro"
+    },
+    "caption": "Beat 1 of 266 \u2014 The Greater CanonThe Author speaks \u2014 scripture, text 1 of the canon",
+    "story_leaves": [
+     {
+      "id": "depthTipText",
+      "len": 105
+     },
+     {
+      "id": "storyText",
+      "len": 127
+     },
+     {
+      "id": "delveBtn",
+      "len": 29
+     }
+    ],
+    "stopHidden": false,
+    "timerow": {
+     "hidden": true,
+     "display": "none",
+     "w": 0,
+     "h": 0
+    }
+   }
+  }
+ },
+ "phone_rest": {
+  "sigilCount": 1,
+  "sigilVisible": [
+   false
+  ]
+ },
+ "phone_tour": {
+  "opening_ms": 1128,
+  "play": {
+   "live": true,
+   "playing": true,
+   "idx": 0,
+   "beats": 45,
+   "ledger": 266,
+   "grain": 1,
+   "flows": 0,
+   "beat": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+   "kind": "monument"
+  },
+  "caption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+  "story_leaves": [
+   {
+    "id": "depthTipText",
+    "len": 97
+   },
+   {
+    "id": "storyText",
+    "len": 152
+   }
+  ]
+ },
+ "phone_geometry": {
+  "story": [
+   12,
+   596,
+   366,
+   115
+  ],
+  "canvas": [
+   0,
+   0,
+   390,
+   844
+  ],
+  "svg": [
+   100,
+   20,
+   16,
+   16
+  ]
+ }
+}

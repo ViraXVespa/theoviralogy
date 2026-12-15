@@ -1,0 +1,290 @@
+{
+ "width": "phone",
+ "head": "658d241",
+ "rest_painted": 5,
+ "furniture": {
+  "buttons": [
+   {
+    "id": "btnLabels",
+    "text": "",
+    "hidden": false,
+    "aria": "Toggle labels"
+   },
+   {
+    "id": "btnReset",
+    "text": "",
+    "hidden": false,
+    "aria": "Reset view"
+   },
+   {
+    "id": "btnAll",
+    "text": "",
+    "hidden": false,
+    "aria": "Fit all"
+   },
+   {
+    "id": "btnTime",
+    "text": "",
+    "hidden": false,
+    "aria": "Time \u2014 show or hide the time slider"
+   },
+   {
+    "id": "btnDepth",
+    "text": "",
+    "hidden": false,
+    "aria": "Depth \u2014 show or hide the depth slider"
+   },
+   {
+    "id": "btnCov",
+    "text": "",
+    "hidden": false,
+    "aria": "Navigation \u2014 the exhibit's pages"
+   },
+   {
+    "id": "btnPlay",
+    "text": "",
+    "hidden": false,
+    "aria": "Play the evolution"
+   },
+   {
+    "id": "btnStop",
+    "text": "",
+    "hidden": true,
+    "aria": "Stop the play"
+   },
+   {
+    "id": "depthRelease",
+    "text": "Release",
+    "hidden": false,
+    "aria": "Release the axis"
+   },
+   {
+    "id": "snClose",
+    "text": "\u00d7",
+    "hidden": false,
+    "aria": "Close navigation"
+   }
+  ],
+  "bodyHead": "\u00a0\nThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed"
+ },
+ "time_stations": [
+  {
+   "t": 0,
+   "painted": 1,
+   "office": false
+  },
+  {
+   "t": 1,
+   "painted": 4,
+   "office": false
+  },
+  {
+   "t": 2,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "t": 3,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "t": 4,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "t": 5,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "t": 6,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "t": 7,
+   "painted": 5,
+   "office": false
+  }
+ ],
+ "drag_blink": [
+  {
+   "step": 0,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 1,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 2,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 3,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 4,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 5,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 6,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 7,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 8,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 9,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 10,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 11,
+   "painted": 5,
+   "office": false
+  },
+  {
+   "step": 12,
+   "painted": 5,
+   "office": false
+  }
+ ],
+ "flyout_err": "Page.click: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"#btnDepth\")\n    - locator resolved to <button id",
+ "depth_stops": [
+  {
+   "depth": 0,
+   "beatSliderMax": 265,
+   "presented": 266,
+   "painted": 5
+  },
+  {
+   "depth": 1,
+   "beatSliderMax": 265,
+   "presented": 266,
+   "painted": 38
+  },
+  {
+   "depth": 2,
+   "beatSliderMax": 265,
+   "presented": 266,
+   "painted": 76
+  },
+  {
+   "depth": 3,
+   "beatSliderMax": 265,
+   "presented": 266,
+   "painted": 76
+  }
+ ],
+ "tours": {
+  "grain0": {
+   "opening_ms": null,
+   "open_state": null,
+   "mid": {
+    "caption": "Beat 8 of 25 \u2014 The CanonSession 3 \u00b7 The Implementation Council",
+    "story": null,
+    "stopHidden": false,
+    "timerow": {
+     "hidden": true,
+     "display": "none",
+     "w": 0,
+     "h": 0
+    },
+    "play": {
+     "live": true,
+     "playing": true,
+     "idx": 7,
+     "beats": 25,
+     "ledger": 266,
+     "grain": 0,
+     "flows": 0,
+     "beat": "Session 3 \u00b7 The Implementation Council",
+     "kind": "stage"
+    }
+   }
+  },
+  "grain1": {
+   "opening_ms": null,
+   "open_state": null,
+   "paused": {
+    "caption": "Beat 6 of 45 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Ba",
+    "story": null,
+    "stopHidden": false,
+    "timerow": {
+     "hidden": true,
+     "display": "none",
+     "w": 0,
+     "h": 0
+    },
+    "play": {
+     "live": true,
+     "playing": false,
+     "idx": 5,
+     "beats": 45,
+     "ledger": 266,
+     "grain": 1,
+     "flows": 0,
+     "beat": "The Author canonizes the Lesser Canon of the Banner",
+     "kind": "monument"
+    }
+   }
+  },
+  "grain2": {
+   "opening_ms": null,
+   "open_state": null
+  },
+  "grain3": {
+   "opening_ms": null,
+   "open_state": null,
+   "mid": {
+    "caption": "Beat 11 of 266 \u2014 The Greater CanonThe gathering surfaces an embedded relation \u2014 the self-d",
+    "story": null,
+    "stopHidden": false,
+    "timerow": {
+     "hidden": true,
+     "display": "none",
+     "w": 0,
+     "h": 0
+    },
+    "play": {
+     "live": true,
+     "playing": true,
+     "idx": 10,
+     "beats": 266,
+     "ledger": 266,
+     "grain": 3,
+     "flows": 0,
+     "beat": "The gathering surfaces an embedded relation \u2014 the self-demonstration",
+     "kind": "micro"
+    }
+   }
+  }
+ }
+}

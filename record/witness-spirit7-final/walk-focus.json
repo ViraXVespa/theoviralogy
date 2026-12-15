@@ -1,0 +1,136 @@
+{
+ "head": "658d241",
+ "s4": [
+  {
+   "stage": 0,
+   "focused_settled": [
+    "A-OFF",
+    "c1",
+    "c2",
+    "c3",
+    "cg",
+    "office"
+   ],
+   "office": true
+  },
+  {
+   "stage": 1,
+   "focused_settled": [
+    "A-OFF"
+   ],
+   "office": false
+  },
+  {
+   "stage": 2,
+   "focused_settled": [
+    "A-OFF",
+    "c1",
+    "c2",
+    "c3",
+    "cg",
+    "office"
+   ],
+   "office": true
+  },
+  {
+   "stage": 3,
+   "focused_settled": [
+    "A-CRUX"
+   ],
+   "office": false
+  },
+  {
+   "stage": 4,
+   "focused_settled": [
+    "A-CRUX"
+   ],
+   "office": false
+  }
+ ],
+ "main_axis": [
+  {
+   "t": 0,
+   "focused_settled": [
+    "A-OFF",
+    "office"
+   ],
+   "office": true,
+   "area_off": true
+  },
+  {
+   "t": 1,
+   "focused_settled": [
+    "A-OFF",
+    "c1",
+    "c2",
+    "c3",
+    "cg",
+    "office"
+   ],
+   "office": true,
+   "area_off": true
+  },
+  {
+   "t": 2,
+   "focused_settled": [
+    "A-OFF",
+    "c1",
+    "c2",
+    "c3",
+    "cg",
+    "office"
+   ],
+   "office": true,
+   "area_off": true
+  },
+  {
+   "t": 3,
+   "focused_settled": [
+    "A-OFF",
+    "c1",
+    "c2",
+    "c3",
+    "cg",
+    "office"
+   ],
+   "office": true,
+   "area_off": true
+  },
+  {
+   "t": 4,
+   "focused_settled": [
+    "A-CRUX",
+    "office"
+   ],
+   "office": true,
+   "area_off": false
+  },
+  {
+   "t": 5,
+   "focused_settled": [
+    "A-CRUX",
+    "office"
+   ],
+   "office": true,
+   "area_off": false
+  },
+  {
+   "t": 6,
+   "focused_settled": [
+    "A-CRUX",
+    "office"
+   ],
+   "office": true,
+   "area_off": false
+  },
+  {
+   "t": 7,
+   "focused_settled": [
+    "A-CRUX",
+    "office"
+   ],
+   "office": true,
+   "area_off": false
+  }
+ ]
+}

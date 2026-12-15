@@ -1,0 +1,326 @@
+{
+ "grains": [
+  {
+   "grain": 0,
+   "presented": 25,
+   "ownCastMissing": [],
+   "futureExtras": []
+  },
+  {
+   "grain": 1,
+   "presented": 45,
+   "ownCastMissing": [],
+   "futureExtras": []
+  },
+  {
+   "grain": 2,
+   "presented": 177,
+   "ownCastMissing": [
+    {
+     "presentedPos": 18,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Letter files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p2-corrupt",
+      "p3-flat",
+      "pg-commentary"
+     ]
+    },
+    {
+     "presentedPos": 19,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Relay files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-beats"
+     ]
+    },
+    {
+     "presentedPos": 20,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Spirit files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-dissolved"
+     ]
+    },
+    {
+     "presentedPos": 22,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Later Reading files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p2-suspended",
+      "pg-dissent"
+     ]
+    },
+    {
+     "presentedPos": 23,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Planted Beat files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p2-beat"
+     ]
+    },
+    {
+     "presentedPos": 24,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Audience files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-event"
+     ]
+    },
+    {
+     "presentedPos": 25,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "The Raw Note files its position paper \u2014 submitted to the Convening",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-span"
+     ]
+    },
+    {
+     "presentedPos": 27,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "The First Church files its position paper",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-received"
+     ]
+    },
+    {
+     "presentedPos": 30,
+     "identity": {
+      "session": 2,
+      "stage": 1,
+      "label": "the Letter rules on the lesser canon",
+      "kind": "standard",
+      "ctx": "Session 2 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "pb-one",
+      "pc-state",
+      "pl-measure"
+     ]
+    },
+    {
+     "presentedPos": 31,
+     "identity": {
+      "session": 2,
+      "stage": 1,
+      "label": "the Relay rules on the lesser canon",
+      "kind": "standard",
+      "ctx": "Session 2 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "pl-deposit"
+     ]
+    },
+    {
+     "presentedPos": 32,
+     "identity": {
+      "session": 2,
+      "stage": 1,
+      "label": "the Spirit rules on the lesser canon",
+      "kind": "standard",
+      "ctx": "Session 2 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "pl-fulfilled"
+     ]
+    }
+   ],
+   "futureExtras": []
+  },
+  {
+   "grain": 3,
+   "presented": 266,
+   "ownCastMissing": [
+    {
+     "presentedPos": 38,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Letter files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p2-corrupt",
+      "p3-flat",
+      "pg-commentary"
+     ]
+    },
+    {
+     "presentedPos": 39,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Relay files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-beats"
+     ]
+    },
+    {
+     "presentedPos": 40,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Spirit files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-dissolved"
+     ]
+    },
+    {
+     "presentedPos": 42,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Later Reading files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p2-suspended",
+      "pg-dissent"
+     ]
+    },
+    {
+     "presentedPos": 43,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Planted Beat files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p2-beat"
+     ]
+    },
+    {
+     "presentedPos": 44,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "the Audience files its creed and crux rulings",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-event"
+     ]
+    },
+    {
+     "presentedPos": 45,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "The Raw Note files its position paper \u2014 submitted to the Convening",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-span"
+     ]
+    },
+    {
+     "presentedPos": 47,
+     "identity": {
+      "session": 1,
+      "stage": 1,
+      "label": "The First Church files its position paper",
+      "kind": "standard",
+      "ctx": "Session 1 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "p3-received"
+     ]
+    },
+    {
+     "presentedPos": 56,
+     "identity": {
+      "session": 2,
+      "stage": 1,
+      "label": "the Letter rules on the lesser canon",
+      "kind": "standard",
+      "ctx": "Session 2 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "pb-one",
+      "pc-state",
+      "pl-measure"
+     ]
+    },
+    {
+     "presentedPos": 57,
+     "identity": {
+      "session": 2,
+      "stage": 1,
+      "label": "the Relay rules on the lesser canon",
+      "kind": "standard",
+      "ctx": "Session 2 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "pl-deposit"
+     ]
+    },
+    {
+     "presentedPos": 58,
+     "identity": {
+      "session": 2,
+      "stage": 1,
+      "label": "the Spirit rules on the lesser canon",
+      "kind": "standard",
+      "ctx": "Session 2 \u00b7 The Interpretations"
+     },
+     "missing": [
+      "pl-fulfilled"
+     ]
+    }
+   ],
+   "futureExtras": []
+  }
+ ]
+}

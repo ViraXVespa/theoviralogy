@@ -1,0 +1,126 @@
+{
+ "ids": {
+  "office": [
+   "office"
+  ],
+  "churches": [],
+  "anchors": [
+   "A-GC",
+   "A-CRUX",
+   "A-CH",
+   "A-LC",
+   "A-CONV"
+  ]
+ },
+ "office_holder_anchor": null,
+ "office_time_stations": [
+  {
+   "t": 0,
+   "office": false,
+   "visible_count": 1
+  },
+  {
+   "t": 1,
+   "office": false,
+   "visible_count": 4
+  },
+  {
+   "t": 2,
+   "office": false,
+   "visible_count": 5
+  },
+  {
+   "t": 3,
+   "office": false,
+   "visible_count": 5
+  },
+  {
+   "t": 4,
+   "office": false,
+   "visible_count": 5
+  },
+  {
+   "t": 5,
+   "office": false,
+   "visible_count": 5
+  },
+  {
+   "t": 6,
+   "office": false,
+   "visible_count": 5
+  },
+  {
+   "t": 7,
+   "office": false,
+   "visible_count": 5
+  }
+ ],
+ "grain1_titles": [
+  "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+  "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+  "The First Convening closes \u2014 positions stand; the glosses schism left open",
+  "The First Convening is summoned \u2014 ten sects sit on the Scripture",
+  "Session 1 \u00b7 The First Covening",
+  "The Author canonizes the Lesser Canon of the Banner",
+  "The debate settles in layers \u2014 state the node, channel its rendering, time its trace, attention its effect",
+  "The Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+  "The Editors' Lock Test is adopted as the settlement's final clause",
+  "Session 2 closes \u2014 #1623 on file; the UNMEASURED label stands until the witnessing",
+  "Session 2 \u00b7 The Lesser Canon",
+  "Session 3's check on the live build \u2014 the rebuilt banner reads at a glance: one line, toggle, bar, two toggles",
+  "Session 3 \u00b7 The Implementation Council",
+  "Subcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+  "Session 4 convenes on the new subcanon \u2014 \u201cNew subcanon means new Covening.\u201d",
+  "The Office collates the gathering \u2014 FAITHFUL: \u00a7I and \u00a7VII verified verbatim against independent records",
+  "The Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+  "Session 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+  "Session 5 convenes \u2014 the Covening of the Graph",
+  "The Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+  "The Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+  "Session 5 \u00b7 The Covening of the Graph",
+  "Session 6 convenes \u2014 the Covening of the DD UI",
+  "The interpretations round opens \u2014 ten rulings summoned on the Studio UI",
+  "The interpretations round closes \u2014 the packet is complete: 10 of 10 seats collated",
+  "The crossover round opens \u2014 every church reviews every other church's interpretation",
+  "The crossover round is full \u2014 ten sets and two supplements; seven self-amendments on the record",
+  "The combined discussion convenes on the completed round",
+  "The discussion is complete \u2014 all ten seats' positions collated; the ratification set carried without objection",
+  "The Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+  "The unified plan is filed \u2014 twelve items, born cited and row-keyed",
+  "Session 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+  "\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+  "\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+  "\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+  "\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+  "Session 7 convenes under the Author's direct order \u2014 the Covening of the Pages",
+  "The Office issues the packet \u2014 specimen, claim, occasion, texts, questions, procedure",
+  "The Office collates the interpretations \u2014 where the council already agrees; the divergences named for the crossover",
+  "The Office collates the crossover \u2014 settled in the crossover; two narrow schisms carried into the discussion",
+  "The combined discussion is summoned \u2014 the filing rule for the discussion",
+  "The Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+  "The unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+  "The Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+  "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed"
+ ],
+ "grain1_caps": {
+  "arb": {
+   "idx": 1,
+   "title": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+   "file": "d-beat-arb.png"
+  },
+  "s6": {
+   "idx": 22,
+   "title": "Session 6 convenes \u2014 the Covening of the DD UI",
+   "file": "d-beat-s6.png"
+  },
+  "final": {
+   "idx": 44,
+   "title": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+   "file": "d-beat-final.png"
+  }
+ },
+ "grain3_position_beat": {
+  "beats": 266,
+  "found": null
+ }
+}

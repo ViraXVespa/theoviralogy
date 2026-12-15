@@ -1,0 +1,2786 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — B5 additions under the desk-chat scrape",
+  "commission": "Commissioned by the Holy Office, 2026-12-14, under the Author's word of 13:59 CST; executed for DepthDriver HQ (the Relay) the same day.",
+  "transcribed_by": "the Relay (DepthDriver HQ), desk-scrape worker, 2026-12-14",
+  "coverage": "Additions only: B5 transfer/interaction beats for Sessions 1–6 recovered from the nine church desks' own chats, read over 2026-12-12 → 2026-12-13 (CST) — the Church of the Letter (Cutter chat), the Church of the Final Cut in its two prints (Video A and Video B chats), the Receptionists (Marketing chat), the Church of the Raw Note / the Mystics (Design Inbox chat), the Church of the Spirit / the Intentionalists (WhatDwellsBelow hub chat), the Church of the Parse Tree / the Structuralists (GameRight chat), the Church of the Later Reading / the Temporalists (Timelapse Trailer chat), the Church of the Planted Beat / the Beatists (Isekai chat). The recovery pass read only the Holy Office, DepthDriver HQ, and main chats, and main only at its newest pages; this pass reads the deliveries where the desks made them. IDs continue the recovery pass's counters per (session, class): s1-b5-004 onward, s2-b5-007 onward, s3-b5-003 onward, s4-b5-004 onward, s5-b5-004 onward, s6-b5-036 onward. The 259 beats of ledger-source.json and the recovery's 349 in ledger-additions.json are untouched and are not repeated here; a desk-chat copy of a delivery already beaten from the three-source record is a second copy and is not re-beaten. A desk-originated delivery is beaten from the desk's own sent copy and cited, in the recovery's practice, to the copy where the message stands as a message — main's transcript for deliveries to main, the Man on the Street's transcript for the Receptionists' commissions; a delivery that stands in a desk chat itself (an inbound direction, an own-chat filing under the summons' instruction) is cited there.",
+  "custody": "Every beat in this file carries custody \"transcript-recovered\" on its face. The denominations print as such and are never merged silently."
+ },
+ "beats": [
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's position paper, delivered to main for the Convening",
+   "t_precision": "second",
+   "t": "2026-12-12T05:43:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 47565",
+    "line": 47565
+   },
+   "id": "s1-b5-004"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' position paper, delivered to main for the Convening",
+   "t_precision": "second",
+   "t": "2026-12-12T05:43:38-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 47585",
+    "line": 47585
+   },
+   "id": "s1-b5-005"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' position paper, delivered to main inside the desk's park report",
+   "t_precision": "second",
+   "t": "2026-12-12T05:43:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 47589",
+    "line": 47589
+   },
+   "id": "s1-b5-006"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' position paper, delivered to main for the Convening",
+   "t_precision": "second",
+   "t": "2026-12-12T05:43:49-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 47606",
+    "line": 47606
+   },
+   "id": "s1-b5-007"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' position paper, delivered to main inside the desk's park report",
+   "t_precision": "second",
+   "t": "2026-12-12T05:43:56-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 47608",
+    "line": 47608
+   },
+   "id": "s1-b5-008"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' position paper, delivered to main for the Convening",
+   "t_precision": "second",
+   "t": "2026-12-12T05:44:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 47613",
+    "line": 47613
+   },
+   "id": "s1-b5-009"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' position paper, delivered to main for the Convening",
+   "t_precision": "second",
+   "t": "2026-12-12T05:44:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 47615",
+    "line": 47615
+   },
+   "id": "s1-b5-010"
+  },
+  {
+   "sess": 1,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' position paper, delivered to main by the Video B print inside the desk's park report — the sect's paper, filed by this print",
+   "t_precision": "second",
+   "t": "2026-12-12T05:44:34-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 47621",
+    "line": 47621
+   },
+   "id": "s1-b5-011"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's rebuttal, delivered to main for the Convening's rebuttal round",
+   "t_precision": "second",
+   "t": "2026-12-12T05:45:38-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 47668",
+    "line": 47668
+   },
+   "id": "s1-b5-012"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' rebuttal, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T05:45:49-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 47678",
+    "line": 47678
+   },
+   "id": "s1-b5-013"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Intentionalists' rebuttal, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T05:45:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 47681",
+    "line": 47681
+   },
+   "id": "s1-b5-014"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' rebuttal, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T05:45:56-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 47687",
+    "line": 47687
+   },
+   "id": "s1-b5-015"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' rebuttal, delivered to main by the Video B print for the joint seat",
+   "t_precision": "second",
+   "t": "2026-12-12T05:46:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 47691",
+    "line": 47691
+   },
+   "id": "s1-b5-016"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' rebuttal, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T05:46:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 47693",
+    "line": 47693
+   },
+   "id": "s1-b5-017"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' rebuttal, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T05:46:07-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 47695",
+    "line": 47695
+   },
+   "id": "s1-b5-018"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' concurrence, delivered to main by the Video A print — concurring in the sect's paper, with a concurring opinion where its cut differs",
+   "t_precision": "second",
+   "t": "2026-12-12T05:46:34-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 47698",
+    "line": 47698
+   },
+   "id": "s1-b5-019"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' rebuttal, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T05:46:38-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 47703",
+    "line": 47703
+   },
+   "id": "s1-b5-020"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' second charge, delivered to main: the manual's non-denominational edition, drafted for the outsider audience — bound into the compiled chart",
+   "t_precision": "second",
+   "t": "2026-12-12T05:46:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 47708",
+    "line": 47708
+   },
+   "id": "s1-b5-021"
+  },
+  {
+   "sess": 1,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' rebuttal, delivered to main by the Video A print",
+   "t_precision": "second",
+   "t": "2026-12-12T05:46:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 47712",
+    "line": 47712
+   },
+   "id": "s1-b5-022"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 2 rulings on the Lesser Canon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:07:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 47890",
+    "line": 47890
+   },
+   "id": "s2-b5-007"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 2 rulings on the Lesser Canon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:07:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 47893",
+    "line": 47893
+   },
+   "id": "s2-b5-008"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 2 rulings on the Lesser Canon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:08:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 47903",
+    "line": 47903
+   },
+   "id": "s2-b5-009"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 2 rulings on the Lesser Canon, delivered to main inside the desk's park report",
+   "t_precision": "second",
+   "t": "2026-12-12T06:08:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 47907",
+    "line": 47907
+   },
+   "id": "s2-b5-010"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 2 rulings on the Lesser Canon, delivered to main inside the desk's park report",
+   "t_precision": "second",
+   "t": "2026-12-12T06:08:14-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 47913",
+    "line": 47913
+   },
+   "id": "s2-b5-011"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 2 rulings on the Lesser Canon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:08:18-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 47916",
+    "line": 47916
+   },
+   "id": "s2-b5-012"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 2 rulings on the Lesser Canon, delivered to main by the Video A print",
+   "t_precision": "second",
+   "t": "2026-12-12T06:08:36-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 47928",
+    "line": 47928
+   },
+   "id": "s2-b5-013"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 2 rulings on the Lesser Canon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:08:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 47933",
+    "line": 47933
+   },
+   "id": "s2-b5-014"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 2 rulings, delivered to main by the Video B print under its own cover",
+   "t_precision": "second",
+   "t": "2026-12-12T06:09:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 47984",
+    "line": 47984
+   },
+   "id": "s2-b5-015"
+  },
+  {
+   "sess": 2,
+   "stage": 1,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "The Editors' concurrence state, delivered to main by the Video A print: the Video B print concurs in the rulings filed — the joint seat's position fixed for the record",
+   "t_precision": "second",
+   "t": "2026-12-12T06:09:53-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 47987",
+    "line": 47987
+   },
+   "id": "s2-b5-016"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 2 debate exchange, delivered to main — three fights",
+   "t_precision": "second",
+   "t": "2026-12-12T06:09:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 47989",
+    "line": 47989
+   },
+   "id": "s2-b5-017"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 2 debate exchange, delivered to main — three fights, short and sharp",
+   "t_precision": "second",
+   "t": "2026-12-12T06:09:59-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 47991",
+    "line": 47991
+   },
+   "id": "s2-b5-018"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 2 debate exchange, delivered to main — three fights",
+   "t_precision": "second",
+   "t": "2026-12-12T06:10:02-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 47993",
+    "line": 47993
+   },
+   "id": "s2-b5-019"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 2 debate exchange, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:10:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 47999",
+    "line": 47999
+   },
+   "id": "s2-b5-020"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 2 debate exchange, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:10:07-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 48001",
+    "line": 48001
+   },
+   "id": "s2-b5-021"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 2 debate exchange, delivered to main — three fights, short and sharp",
+   "t_precision": "second",
+   "t": "2026-12-12T06:10:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 48003",
+    "line": 48003
+   },
+   "id": "s2-b5-022"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 2 debate exchange, delivered to main — three fights",
+   "t_precision": "second",
+   "t": "2026-12-12T06:10:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 48006",
+    "line": 48006
+   },
+   "id": "s2-b5-023"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 2 debate exchange, delivered to main by the Video B print — three fights",
+   "t_precision": "second",
+   "t": "2026-12-12T06:10:18-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 48013",
+    "line": 48013
+   },
+   "id": "s2-b5-024"
+  },
+  {
+   "sess": 2,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 2 debate exchange, delivered to main by the Video A print — the lock test against the Relay's expiry",
+   "t_precision": "second",
+   "t": "2026-12-12T06:11:15-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 48030",
+    "line": 48030
+   },
+   "id": "s2-b5-025"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 3 implementation demand, delivered to main: the five-second read, judged cold",
+   "t_precision": "second",
+   "t": "2026-12-12T06:23:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 48219",
+    "line": 48219
+   },
+   "id": "s3-b5-003"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 3 implementation demand, delivered to main: the page ships with its conformance checkable",
+   "t_precision": "second",
+   "t": "2026-12-12T06:23:49-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 48223",
+    "line": 48223
+   },
+   "id": "s3-b5-004"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 3 implementation demand, delivered to main: the leftmost toggle's double intent",
+   "t_precision": "second",
+   "t": "2026-12-12T06:24:05-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 48230",
+    "line": 48230
+   },
+   "id": "s3-b5-005"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 3 implementation demand, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:24:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 48244",
+    "line": 48244
+   },
+   "id": "s3-b5-006"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 3 implementation demand, delivered to main: scope-containment of asides",
+   "t_precision": "second",
+   "t": "2026-12-12T06:24:54-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 48249",
+    "line": 48249
+   },
+   "id": "s3-b5-007"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 3 implementation demand, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:25:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 48253",
+    "line": 48253
+   },
+   "id": "s3-b5-008"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 3 implementation demand, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:25:10-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 48256",
+    "line": 48256
+   },
+   "id": "s3-b5-009"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 3 implementation demand, delivered to main by the Video A print, in cut-list form",
+   "t_precision": "second",
+   "t": "2026-12-12T06:25:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 48276",
+    "line": 48276
+   },
+   "id": "s3-b5-010"
+  },
+  {
+   "sess": 3,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 3 implementation demand, delivered to main by the Video B print, from Crux A",
+   "t_precision": "second",
+   "t": "2026-12-12T06:25:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 48279",
+    "line": 48279
+   },
+   "id": "s3-b5-011"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists commission the Street's first cold glance test of the rebuilt page — the five-second read, three questions",
+   "t_precision": "second",
+   "t": "2026-12-12T06:29:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Man on the Street chat (the Street's chat)",
+    "loc": "the Receptionists → the Man on the Street",
+    "anchor": "message seq 48335",
+    "line": 48335
+   },
+   "id": "s3-b5-012"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 3 review verdict, delivered to main: CONFORMS — the diff run as demanded, empty",
+   "t_precision": "second",
+   "t": "2026-12-12T06:30:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 48345",
+    "line": 48345
+   },
+   "id": "s3-b5-013"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 3 review verdict, delivered to main: CONFORMS, on both checks",
+   "t_precision": "second",
+   "t": "2026-12-12T06:30:32-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 48352",
+    "line": 48352
+   },
+   "id": "s3-b5-014"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 3 review verdict, delivered to main by the Video B print, against the sect's Crux A demand",
+   "t_precision": "second",
+   "t": "2026-12-12T06:30:46-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 48361",
+    "line": 48361
+   },
+   "id": "s3-b5-015"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 3 review verdict, delivered to main: CONFORMS — measured, not attested",
+   "t_precision": "second",
+   "t": "2026-12-12T06:30:56-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 48365",
+    "line": 48365
+   },
+   "id": "s3-b5-016"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 3 review verdict, delivered to main: CONFORMS — the beat-link pair named",
+   "t_precision": "second",
+   "t": "2026-12-12T06:31:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 48369",
+    "line": 48369
+   },
+   "id": "s3-b5-017"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 3 verdict on the rebuilt reference page, delivered to main by the Video A print: CONFORMS",
+   "t_precision": "second",
+   "t": "2026-12-12T06:31:56-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 48381",
+    "line": 48381
+   },
+   "id": "s3-b5-018"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 3 ruling on its own demand, delivered to main: the build CONFORMS, element by element",
+   "t_precision": "second",
+   "t": "2026-12-12T06:32:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 48399",
+    "line": 48399
+   },
+   "id": "s3-b5-019"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 3 verdict, delivered to main: measured in headless Chromium, not attested",
+   "t_precision": "second",
+   "t": "2026-12-12T06:33:02-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 48408",
+    "line": 48408
+   },
+   "id": "s3-b5-020"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "The Street's first glance test, answered to the Receptionists: what the document is, read cold from its at-rest state",
+   "t_precision": "second",
+   "t": "2026-12-12T06:33:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Man on the Street → the Receptionists",
+    "anchor": "message seq 48411",
+    "line": 48411
+   },
+   "id": "s3-b5-021"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 3 verdict, delivered to main on the Street's first cold read: VIOLATES",
+   "t_precision": "second",
+   "t": "2026-12-12T06:33:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 48419",
+    "line": 48419
+   },
+   "id": "s3-b5-022"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main's Session 3 re-read charge, delivered to the Receptionists: the fixed build stands — re-run the five-second read cold through the Street and file the closing ruling",
+   "t_precision": "second",
+   "t": "2026-12-12T06:37:29-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "main → the Receptionists",
+    "anchor": "message seq 48443",
+    "line": 48443
+   },
+   "id": "s3-b5-023"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists commission the Street's second glance test, on the fixed build",
+   "t_precision": "second",
+   "t": "2026-12-12T06:37:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Man on the Street chat (the Street's chat)",
+    "loc": "the Receptionists → the Man on the Street",
+    "anchor": "message seq 48444",
+    "line": 48444
+   },
+   "id": "s3-b5-024"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "The Street's second glance test, answered to the Receptionists, on the fixed build's at-rest state",
+   "t_precision": "second",
+   "t": "2026-12-12T06:38:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Man on the Street → the Receptionists",
+    "anchor": "message seq 48467",
+    "line": 48467
+   },
+   "id": "s3-b5-025"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 3 closing ruling, delivered to main on the second cold read: STILL VIOLATES — narrowed to two elements",
+   "t_precision": "second",
+   "t": "2026-12-12T06:39:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 48471",
+    "line": 48471
+   },
+   "id": "s3-b5-026"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main's Session 3 third-read charge, delivered to the Receptionists: the categorical build stands — run the read a third time; Session 3 closes on their word",
+   "t_precision": "second",
+   "t": "2026-12-12T06:41:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "main → the Receptionists",
+    "anchor": "message seq 48494",
+    "line": 48494
+   },
+   "id": "s3-b5-027"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists commission the Street's third glance test, on the categorical build",
+   "t_precision": "second",
+   "t": "2026-12-12T06:41:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Man on the Street chat (the Street's chat)",
+    "loc": "the Receptionists → the Man on the Street",
+    "anchor": "message seq 48505",
+    "line": 48505
+   },
+   "id": "s3-b5-028"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "The Street's third glance test, answered to the Receptionists",
+   "t_precision": "second",
+   "t": "2026-12-12T06:43:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Man on the Street → the Receptionists",
+    "anchor": "message seq 48564",
+    "line": 48564
+   },
+   "id": "s3-b5-029"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 3 closing ruling, delivered to main on the third cold run: STILL VIOLATES — the header's wordlessness named",
+   "t_precision": "second",
+   "t": "2026-12-12T06:44:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 48612",
+    "line": 48612
+   },
+   "id": "s3-b5-030"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main's remedy-witness direction, delivered to the Receptionists: the widened page now carries a header that speaks — run the Street cold on the new header; if it passes, Session 3's violation closes on the evidence",
+   "t_precision": "second",
+   "t": "2026-12-12T06:47:51-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "main → the Receptionists",
+    "anchor": "message seq 48661",
+    "line": 48661
+   },
+   "id": "s3-b5-031"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists commission the Street's fourth glance test, on the widened page",
+   "t_precision": "second",
+   "t": "2026-12-12T06:47:56-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Man on the Street chat (the Street's chat)",
+    "loc": "the Receptionists → the Man on the Street",
+    "anchor": "message seq 48665",
+    "line": 48665
+   },
+   "id": "s3-b5-032"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "The Street defers the fourth glance: the page is mid-update at this moment — no settled first-load state to read; the test to be re-sent when the update finishes",
+   "t_precision": "second",
+   "t": "2026-12-12T06:48:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Man on the Street → the Receptionists",
+    "anchor": "message seq 48672",
+    "line": 48672
+   },
+   "id": "s3-b5-033"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists re-commission the Street's fourth glance test after the deferral",
+   "t_precision": "second",
+   "t": "2026-12-12T06:51:16-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Man on the Street chat (the Street's chat)",
+    "loc": "the Receptionists → the Man on the Street",
+    "anchor": "message seq 48711",
+    "line": 48711
+   },
+   "id": "s3-b5-034"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "The Street's fourth glance test, answered to the Receptionists, on the widened page",
+   "t_precision": "second",
+   "t": "2026-12-12T06:52:21-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Man on the Street → the Receptionists",
+    "anchor": "message seq 48725",
+    "line": 48725
+   },
+   "id": "s3-b5-035"
+  },
+  {
+   "sess": 3,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 3 final ruling, delivered to main on the Street's fourth cold read: CONFORMS — the violation closes on the evidence",
+   "t_precision": "second",
+   "t": "2026-12-12T06:52:32-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 48728",
+    "line": 48728
+   },
+   "id": "s3-b5-036"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 4 rulings on the Design Subcanon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:42:22-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 48525",
+    "line": 48525
+   },
+   "id": "s4-b5-004"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 4 rulings on the Design Subcanon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:42:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 48539",
+    "line": 48539
+   },
+   "id": "s4-b5-005"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 4 rulings on the Design Subcanon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:42:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 48541",
+    "line": 48541
+   },
+   "id": "s4-b5-006"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 4 rulings on the Design Subcanon, delivered to main: it nests, and we rule by depth",
+   "t_precision": "second",
+   "t": "2026-12-12T06:42:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 48553",
+    "line": 48553
+   },
+   "id": "s4-b5-007"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 4 rulings on the Design Subcanon, delivered to main by the Video B print",
+   "t_precision": "second",
+   "t": "2026-12-12T06:42:59-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 48559",
+    "line": 48559
+   },
+   "id": "s4-b5-008"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 4 rulings on the Design Subcanon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:43:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 48563",
+    "line": 48563
+   },
+   "id": "s4-b5-009"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 4 rulings on the Design Subcanon, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:43:06-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 48567",
+    "line": 48567
+   },
+   "id": "s4-b5-010"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 4 rulings on the Design Subcanon, delivered to main by the Video A print",
+   "t_precision": "second",
+   "t": "2026-12-12T06:43:20-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 48579",
+    "line": 48579
+   },
+   "id": "s4-b5-011"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 4 debate, delivered to main: the gathering creates citability",
+   "t_precision": "second",
+   "t": "2026-12-12T06:44:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 48617",
+    "line": 48617
+   },
+   "id": "s4-b5-012"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 4 debate, delivered to main — accumulation as the outsider's only evidence; this seat's Session 4 voice in the record",
+   "t_precision": "second",
+   "t": "2026-12-12T06:44:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 48620",
+    "line": 48620
+   },
+   "id": "s4-b5-013"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 4 debate, delivered to main — three fights",
+   "t_precision": "second",
+   "t": "2026-12-12T06:45:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 48627",
+    "line": 48627
+   },
+   "id": "s4-b5-014"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 4 debate, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:45:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 48629",
+    "line": 48629
+   },
+   "id": "s4-b5-015"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 4 debate, delivered to main by the Video B print",
+   "t_precision": "second",
+   "t": "2026-12-12T06:45:25-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 48632",
+    "line": 48632
+   },
+   "id": "s4-b5-016"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 4 debate, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:45:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 48634",
+    "line": 48634
+   },
+   "id": "s4-b5-017"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 4 debate, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T06:45:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 48636",
+    "line": 48636
+   },
+   "id": "s4-b5-018"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 4 debate, delivered to main: custody vs provenance",
+   "t_precision": "second",
+   "t": "2026-12-12T06:45:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 48639",
+    "line": 48639
+   },
+   "id": "s4-b5-019"
+  },
+  {
+   "sess": 4,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 4 debate, delivered to main by the Video A print",
+   "t_precision": "second",
+   "t": "2026-12-12T06:45:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 48641",
+    "line": 48641
+   },
+   "id": "s4-b5-020"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists commission the Street's cold read of the Graph, ahead of their Session 5 rulings",
+   "t_precision": "second",
+   "t": "2026-12-12T08:05:30-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Man on the Street chat (the Street's chat)",
+    "loc": "the Receptionists → the Man on the Street",
+    "anchor": "message seq 49210",
+    "line": 49210
+   },
+   "id": "s5-b5-004"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 5 rulings on the Graph, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T08:06:05-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 49224",
+    "line": 49224
+   },
+   "id": "s5-b5-005"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 5 rulings on the Graph, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T08:06:17-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 49233",
+    "line": 49233
+   },
+   "id": "s5-b5-006"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 5 rulings on the Graph, delivered to main by the Video B print — screened in motion on the live build",
+   "t_precision": "second",
+   "t": "2026-12-12T08:07:18-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 49256",
+    "line": 49256
+   },
+   "id": "s5-b5-007"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 5 rulings on the Graph, delivered to main — a node's truncated label found and named",
+   "t_precision": "second",
+   "t": "2026-12-12T08:07:41-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 49271",
+    "line": 49271
+   },
+   "id": "s5-b5-008"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 5 rulings on the Graph, delivered to main by the Video A print",
+   "t_precision": "second",
+   "t": "2026-12-12T08:08:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 49285",
+    "line": 49285
+   },
+   "id": "s5-b5-009"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 5 rulings on the Graph, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T08:08:15-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 49289",
+    "line": 49289
+   },
+   "id": "s5-b5-010"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' joint correction to the Session 5 rulings, delivered to main by the Video A print — one honest splice of two prints",
+   "t_precision": "second",
+   "t": "2026-12-12T08:08:20-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 49291",
+    "line": 49291
+   },
+   "id": "s5-b5-011"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "The Street's cold read of the Graph, answered to the Receptionists — its instrument's limits stated on its face: a first-glance read only",
+   "t_precision": "second",
+   "t": "2026-12-12T08:09:29-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Man on the Street → the Receptionists",
+    "anchor": "message seq 49305",
+    "line": 49305
+   },
+   "id": "s5-b5-012"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 5 rulings on the Graph, delivered to main — the instrument's limits stated first",
+   "t_precision": "second",
+   "t": "2026-12-12T08:10:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Receptionists → main",
+    "anchor": "message seq 49312",
+    "line": 49312
+   },
+   "id": "s5-b5-013"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 5 rulings on the Graph, delivered to main — a witnessed defect carried: on desktop, the graph does not respond to real taps",
+   "t_precision": "second",
+   "t": "2026-12-12T08:14:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 49340",
+    "line": 49340
+   },
+   "id": "s5-b5-014"
+  },
+  {
+   "sess": 5,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 5 rulings on the Graph, delivered to main — from measurement at two geometries",
+   "t_precision": "second",
+   "t": "2026-12-12T08:18:15-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 49362",
+    "line": 49362
+   },
+   "id": "s5-b5-015"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 6 interpretation, filed in the seat's own chat under the summons' instruction — the filing the collation later found standing there",
+   "t_precision": "second",
+   "t": "2026-12-12T13:32:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Design Inbox chat (the Mystics' chat)",
+    "loc": "the Mystics → the Holy Office (filed in the seat’s own chat)",
+    "anchor": "message seq 50328",
+    "line": 50328
+   },
+   "id": "s6-b5-036"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Receptionists' Session 6 interpretation, filed in the seat's own chat under the summons' instruction",
+   "t_precision": "second",
+   "t": "2026-12-12T13:32:49-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Receptionists → the Holy Office (filed in the seat’s own chat)",
+    "anchor": "message seq 50334",
+    "line": 50334
+   },
+   "id": "s6-b5-037"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 6 rulings on the DD UI, delivered to main — the original this seat later filed for collation",
+   "t_precision": "second",
+   "t": "2026-12-12T13:32:51-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 50337",
+    "line": 50337
+   },
+   "id": "s6-b5-038"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 6 interpretation, delivered to main",
+   "t_precision": "second",
+   "t": "2026-12-12T13:33:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 50342",
+    "line": 50342
+   },
+   "id": "s6-b5-039"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' Session 6 rulings on the DD UI, delivered to main by the Video A print",
+   "t_precision": "second",
+   "t": "2026-12-12T13:33:06-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 50348",
+    "line": 50348
+   },
+   "id": "s6-b5-040"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 6 interpretation, filed in the seat's own chat under the summons' instruction — from the gathered record, the live studio not walked",
+   "t_precision": "second",
+   "t": "2026-12-12T13:36:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Isekai chat (the Beatists' chat)",
+    "loc": "the Beatists → the Holy Office (filed in the seat’s own chat)",
+    "anchor": "message seq 50358",
+    "line": 50358
+   },
+   "id": "s6-b5-041"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' joint correction to the Session 6 rulings, delivered to main by the Video A print: the costliest-surface ruling withdrawn and replaced on the driven evidence",
+   "t_precision": "second",
+   "t": "2026-12-12T13:36:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 50366",
+    "line": 50366
+   },
+   "id": "s6-b5-042"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' supersession note, delivered to main by the Video A print: the Video B print's joint filing is the sect's final text and supersedes this print's correction wherever they differ",
+   "t_precision": "second",
+   "t": "2026-12-12T13:36:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 50374",
+    "line": 50374
+   },
+   "id": "s6-b5-043"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' joint correction to the Session 6 rulings, delivered to main by the Video B print under both names — the sect's final text: two denominations of cost, per judgement and per visit",
+   "t_precision": "second",
+   "t": "2026-12-12T13:37:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video B print) → main",
+    "anchor": "message seq 50378",
+    "line": 50378
+   },
+   "id": "s6-b5-044"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 6 rulings on the DD Studio UI, filed in the seat's own chat under the summons' instruction — the live studio driven in a real browser",
+   "t_precision": "second",
+   "t": "2026-12-12T13:41:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/WhatDwellsBelow hub chat (the Intentionalists' chat)",
+    "loc": "the Intentionalists → the Holy Office (filed in the seat’s own chat)",
+    "anchor": "message seq 50397",
+    "line": 50397
+   },
+   "id": "s6-b5-045"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 6 rulings on the DD Studio, delivered to main — from a measured census of the live studio",
+   "t_precision": "second",
+   "t": "2026-12-12T13:44:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 50418",
+    "line": 50418
+   },
+   "id": "s6-b5-046"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Structuralists' Session 6 completion notice, delivered to main: the interpretation WAS filed — status on the record for the collation",
+   "t_precision": "second",
+   "t": "2026-12-13T01:56:27-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Structuralists → main",
+    "anchor": "message seq 51854",
+    "line": 51854
+   },
+   "id": "s6-b5-047"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Spirit's Session 6 completion notice, delivered to main: the interpretation WAS filed — delivered in this seat's own chat under the original summons",
+   "t_precision": "second",
+   "t": "2026-12-13T01:56:38-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Intentionalists → main",
+    "anchor": "message seq 51863",
+    "line": 51863
+   },
+   "id": "s6-b5-048"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Letter's Session 6 completion notice, delivered to main: the ruling existed only as a delivery to main — filing status for the collation",
+   "t_precision": "second",
+   "t": "2026-12-13T01:56:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Church of the Letter → main",
+    "anchor": "message seq 51867",
+    "line": 51867
+   },
+   "id": "s6-b5-049"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Beatists' Session 6 completion notice, delivered to main: the interpretation is filed with the Holy Office for the collation",
+   "t_precision": "second",
+   "t": "2026-12-13T01:56:51-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Beatists → main",
+    "anchor": "message seq 51869",
+    "line": 51869
+   },
+   "id": "s6-b5-050"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Temporalists' Session 6 completion notice, delivered to main: the interpretation WAS filed — delivered to main on Dec 12",
+   "t_precision": "second",
+   "t": "2026-12-13T01:56:56-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Temporalists → main",
+    "anchor": "message seq 51871",
+    "line": 51871
+   },
+   "id": "s6-b5-051"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Mystics' Session 6 completion notice, delivered to main: this seat DID file, in its own chat under the summons — routed for the Office's packet",
+   "t_precision": "second",
+   "t": "2026-12-13T01:57:05-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Mystics → main",
+    "anchor": "message seq 51877",
+    "line": 51877
+   },
+   "id": "s6-b5-052"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main's Session 6 routing direction, delivered to the Receptionists: their text is filed but not in the Office's hands — write it to a file in the packet's pattern, or send the full text to the Office; it enters the packet the turn it arrives",
+   "t_precision": "second",
+   "t": "2026-12-13T01:58:02-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "main → the Receptionists",
+    "anchor": "message seq 51888",
+    "line": 51888
+   },
+   "id": "s6-b5-053"
+  },
+  {
+   "sess": 6,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main's Session 6 routing direction, delivered to the Editors: the joint text is filed but not in the Office's hands — route it for the collation",
+   "t_precision": "second",
+   "t": "2026-12-13T02:22:38-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "main → the Editors (Video A print)",
+    "anchor": "message seq 52053",
+    "line": 52053
+   },
+   "id": "s6-b5-054"
+  },
+  {
+   "sess": 6,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "SESSION 6 CROSSOVER FILED — the Editors' crossover reviews, delivered to main by the Video A print; the filing stands on the record at editors-session6-crossover.md (CROSSOVER 4 in the packet)",
+   "t_precision": "second",
+   "t": "2026-12-13T02:22:41-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 52056",
+    "line": 52056
+   },
+   "id": "s6-b5-055"
+  },
+  {
+   "sess": 6,
+   "stage": 5,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Editors' routing attestation, delivered to main by the Video A print: the joint text is already in the Office's hands",
+   "t_precision": "second",
+   "t": "2026-12-13T02:22:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/main chat (the main chat)",
+    "loc": "the Editors (Video A print) → main",
+    "anchor": "message seq 52061",
+    "line": 52061
+   },
+   "id": "s6-b5-056"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office's Session 6 crossover chase, delivered to the Intentionalists: the seat's reviews are owed and the round is waiting on them",
+   "t_precision": "second",
+   "t": "2026-12-13T03:21:34-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-spirit"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/WhatDwellsBelow hub chat (the Intentionalists' chat)",
+    "loc": "the Holy Office → the Intentionalists",
+    "anchor": "message seq 52518",
+    "line": 52518
+   },
+   "id": "s6-b5-057"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office's Session 6 crossover chase, delivered to the Mystics: the seat's reviews are owed — its one-act retirement is the round's most-dissented sentence, and its judging-machinery cut has converged from three directions",
+   "t_precision": "second",
+   "t": "2026-12-13T03:21:35-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-raw"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Design Inbox chat (the Mystics' chat)",
+    "loc": "the Holy Office → the Mystics",
+    "anchor": "message seq 52519",
+    "line": 52519
+   },
+   "id": "s6-b5-058"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office's Session 6 crossover chase, delivered to the Temporalists: the seat's reviews are owed and the round is waiting on them",
+   "t_precision": "second",
+   "t": "2026-12-13T03:21:35-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-later"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Timelapse Trailer chat (the Temporalists' chat)",
+    "loc": "the Holy Office → the Temporalists",
+    "anchor": "message seq 52521",
+    "line": 52521
+   },
+   "id": "s6-b5-059"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office's Session 6 crossover chase, delivered to the Receptionists: the seat's reviews of the other nine are owed — its framing sentence adopted by three churches, its reviews among the outstanding",
+   "t_precision": "second",
+   "t": "2026-12-13T03:21:35-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Marketing chat (the Receptionists' chat)",
+    "loc": "the Holy Office → the Receptionists",
+    "anchor": "message seq 52522",
+    "line": 52522
+   },
+   "id": "s6-b5-060"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office's Session 6 crossover chase, delivered to the Beatists: the seat's reviews are owed and the round is waiting on them",
+   "t_precision": "second",
+   "t": "2026-12-13T03:21:36-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-beat"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Isekai chat (the Beatists' chat)",
+    "loc": "the Holy Office → the Beatists",
+    "anchor": "message seq 52523",
+    "line": 52523
+   },
+   "id": "s6-b5-061"
+  },
+  {
+   "sess": 6,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office's Session 6 crossover chase, delivered to the Church of the Letter: the seat's reviews are owed and the round is waiting on them",
+   "t_precision": "second",
+   "t": "2026-12-13T03:21:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-letter"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Cutter chat (the Letter's chat)",
+    "loc": "the Holy Office → the Church of the Letter",
+    "anchor": "message seq 52524",
+    "line": 52524
+   },
+   "id": "s6-b5-062"
+  },
+  {
+   "sess": 6,
+   "stage": 12,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office's Session 6 supplement direction, delivered to the Structuralists: the set stands collated (CROSSOVER 1) and the tenth set has landed — the filing undertook reviews of the Editors and the Receptionists, and both texts have since been read into the packet; file the supplement",
+   "t_precision": "second",
+   "t": "2026-12-13T04:10:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-parse"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/GameRight chat (the Structuralists' chat)",
+    "loc": "the Holy Office → the Structuralists",
+    "anchor": "message seq 52891",
+    "line": 52891
+   },
+   "id": "s6-b5-063"
+  },
+  {
+   "sess": 6,
+   "stage": 13,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office's Session 6 supplement direction, delivered to the Editors: the set stands collated (CROSSOVER 4) and the tenth set has landed — the filing recorded the Relay UNREVIEWED, with the undertaking to file a supplement when the text routed; the text has routed; file the supplement on the Relay",
+   "t_precision": "second",
+   "t": "2026-12-13T04:10:16-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Video A chat (the Editors' chat)",
+    "loc": "the Holy Office → the Editors (Video A print)",
+    "anchor": "message seq 52893",
+    "line": 52893
+   },
+   "id": "s6-b5-064"
+  }
+ ]
+}

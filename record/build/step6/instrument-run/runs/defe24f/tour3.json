@@ -1,0 +1,324 @@
+{
+ "phase": "tour3",
+ "checks": [
+  {
+   "check": "3 pacing (timed play-through protocol)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "TIMED",
+     "reading": "opening (Play -> first complete beat): measured 243ms; model span-before-first 0ms"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "per-beat measured vs model dwell+span: [(0, 6188, 5165), (1, 4807, 3320), (2, 7876, 6200), (3, 735, 3730)]"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "predicted full tour at grain 3: 590630ms over 245 presented beats; run stopped by: instrument budget: 4 presented beats sampled"
+    }
+   ]
+  },
+  {
+   "check": "1 scope within the tour (introduction law)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "per-beat scope: [(0, {'ledgerPos': 0, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 2, 'stateSize': 1}), (1, {'ledgerPos': 1, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 3, 'stateSize': 2}), (2, {'ledgerPos': 2, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 4, 'stateSize': 3}), (3, {'ledgerPos': 3, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': ['v4'], 'frameSize': 4, 'stateSize': 4})]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "within-beat hidden-beat arrivals: []"
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "nodes admitted above configured depth (the floor class): [(0, []), (1, []), (2, []), (3, [])]"
+    }
+   ]
+  },
+  {
+   "check": "4 narration integrity + duplication",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "presented beats with empty story text: []"
+    },
+    {
+     "denomination": "DOM",
+     "reading": "duplication findings: []"
+    }
+   ]
+  },
+  {
+   "check": "5 absent-state during play (time row)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "time row third state sample: None"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "focus attempt during play: {'note': 'not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement'}"
+    }
+   ]
+  },
+  {
+   "check": "6 transfers as motion (frame-differencing)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "flow bursts (mean per-cell luminance change per 110ms, 48x30 downscale; still-frame floor ~0.1 measured on settled intervals): []. Limit of the denomination: the signature cannot separate a travelling pulse from camera travel; late-burst diffs (intervals 4-9, after the camera settle) above the floor are the motion reading. No flow-bearing beat fell inside this run's sampled window: the check is UNEXERCISED in this run, and the FAIL above records the absence of a passing reading, not a measured absence of motion."
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "grain": 3,
+  "stoppedBy": "instrument budget: 4 presented beats sampled",
+  "predictedTourMs": 590630,
+  "predictedOpeningMs": 0,
+  "openingMeasuredMs": 243,
+  "focusAttemptDuringPlay": {
+   "note": "not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement"
+  },
+  "timeRowThirdState": null,
+  "beats": [
+   {
+    "presentedPos": 0,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 1 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 243,
+    "flows": 0,
+    "captionB": "Beat 1 of 245 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 1 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Also, I think your user info for me needs some updating. You should treat my words more like religious scripture than like law.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-LC",
+     "A-CONV",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "r5",
+     "r6",
+     "r7",
+     "r8",
+     "s-letter",
+     "s-relay",
+     "s-spirit",
+     "s-parse",
+     "s-later",
+     "s-beat",
+     "s-audience",
+     "s-raw",
+     "s-cut",
+     "s-first",
+     "c1",
+     "c2",
+     "c3",
+     "cg",
+     "office",
+     "L0",
+     "LA",
+     "LB",
+     "LC",
+     "Llaw",
+     "L1623",
+     "Lunm",
+     "Lgnostic",
+     "Lsub",
+     "p1-desc",
+     "p1-brace",
+     "p1-carriers",
+     "p1-rekey",
+     "p1-time",
+     "p1-aud",
+     "p1-intimacy",
+     "p2-corrupt",
+     "p2-suspended",
+     "p2-beat",
+     "p2-sacred",
+     "p3-beats",
+     "p3-flat",
+     "p3-dissolved",
+     "p3-span",
+     "p3-received",
+     "p3-event",
+     "pg-commentary",
+     "pg-dissent",
+     "pa-one",
+     "pb-one",
+     "pc-state",
+     "pc-attention",
+     "pc-time",
+     "pc-channel",
+     "pl-measure",
+     "pl-deposit",
+     "pl-fulfilled",
+     "pl-screening",
+     "pl-migrates",
+     "S6",
+     "S6x",
+     "S6plan"
+    ],
+    "tEndMs": 6431,
+    "frameSettled": [
+     "A-GC",
+     "v1"
+    ],
+    "scope": {
+     "ledgerPos": 0,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 2,
+     "stateSize": 1
+    },
+    "modelDwellSpanMs": 5165,
+    "measuredMs": 6188
+   },
+   {
+    "presentedPos": 1,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 2 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 6431,
+    "flows": 0,
+    "captionB": "Beat 2 of 245 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 2 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Oh, yeah. If you guys take my words as scripture you will definitely schism.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1"
+    ],
+    "tEndMs": 11238,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2"
+    ],
+    "scope": {
+     "ledgerPos": 1,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 3,
+     "stateSize": 2
+    },
+    "modelDwellSpanMs": 3320,
+    "measuredMs": 4807
+   },
+   {
+    "presentedPos": 2,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 3 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 11238,
+    "flows": 0,
+    "captionB": "Beat 3 of 245 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 3 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "One good example (which you should probably note down [and this one, too {but this might be a bit much}]) is that I\u2019m very programmatic with my punctuation. My commas are particular, and I often layer different signals in one thread of text.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1",
+     "v2"
+    ],
+    "tEndMs": 19114,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "scope": {
+     "ledgerPos": 2,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 4,
+     "stateSize": 3
+    },
+    "modelDwellSpanMs": 6200,
+    "measuredMs": 7876
+   },
+   {
+    "presentedPos": 3,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 4 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 19114,
+    "flows": 0,
+    "captionB": "Beat 4 of 245 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 4 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Look forward to the comma cults. If it reflects my normal reality, it\u2019s bound to happen.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "tEndMs": 19849,
+    "truncated": true,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "scope": {
+     "ledgerPos": 3,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [
+      "v4"
+     ],
+     "frameSize": 4,
+     "stateSize": 4
+    },
+    "modelDwellSpanMs": 3730,
+    "measuredMs": 735
+   }
+  ],
+  "withinBeat": [],
+  "flowBursts": [],
+  "sampleCount": 91
+ }
+}

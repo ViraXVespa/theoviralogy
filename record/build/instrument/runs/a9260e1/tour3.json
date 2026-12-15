@@ -1,0 +1,388 @@
+{
+ "phase": "tour3",
+ "checks": [
+  {
+   "check": "3 pacing (timed play-through protocol)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "TIMED",
+     "reading": "opening (Play -> first complete beat), measured on its own drive with the focus walk kept out of its clock: 2129ms; model expectation (span-before-first, cut entire): 0ms; limit 1000ms. The tour run's internal opening reading (1710ms) is superseded by this measurement."
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "per-beat measured vs model expected (base + curve of own gap + flight + span curved once over its aggregated gap), as (presentedPos, measuredMs, pointExpectedMs, rangeLoMs, rangeHiMs): the point expectation prices min(flight, cap) when the flight is attested and 0 when it is not; the range is the point when attested, [point, point + cap] when unattested \u2014 an unattested flight carried as unknown-within-cap, never as zero: [(0, 3509, 2200, 2200, 5700), (1, 5089, 2200, 2200, 5700), (2, 2481, 2200, 2200, 5700), (3, 4719, 2200, 2200, 5700)]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "departures beyond the stated tolerance \u2014 attested flight: measured > expected + 2500ms settle allowance, or measured < half the expectation; unattested flight: measured > range top + 2500ms settle allowance (base + curve + span + cap + allowance), or measured < half the minimum expectation (flight 0); each departure prints its range and where the measurement fell; the truncated last beat excluded: []"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "flight terms (the artefact's per-beat flights read as data; cap 3500ms, priced from printed in curve-params.json as flight_cap_s; the settle allowance is not widened for the class): per sampled beat (presentedPos, flightMs, attested, term min(flight, cap), carried range when unattested): [(0, None, False, 0, [0, 3500]), (1, None, False, 0, [0, 3500]), (2, None, False, 0, [0, 3500]), (3, None, False, 0, [0, 3500])]. An unattested flight is carried in the expectation as the range [0, cap], never priced as zero. The artefact carries flight terms: False."
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "flight defects (an artefact flight beyond the cap, MODEL; or a measured tenure whose implied flight clears cap + the 2500ms settle allowance entire, TIMED \u2014 each naming its beat): []"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "predicted full tour at grain 3: 652868.0ms over 266 presented beats, priced from graph/data/curve-params.json read at run time (bases {'micro': 480.0, 'monument': 4200.0, 'stage': 3000, 'standard': 850.0}, max_gap 3500.0ms, k 1800s); run stopped by: instrument budget: 4 presented beats sampled. The protocol budget-caps its sampling, so no full TIMED tour exists; the total is a MODEL reading."
+    },
+    {
+     "denomination": "ARTEFACT",
+     "reading": "the emitted ledger's printed duration at depth 3: 652868ms over 259 presented beats; the model's predicted total against it: 652868.0ms; difference 0.0ms (the printed figure prices the tour as screened, the seven reader separators counted in it; the model's sum runs over the page's presented sequence, separators included as the stage beats they are)."
+    }
+   ]
+  },
+  {
+   "check": "1 scope within the tour (introduction law)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "per-beat scope: [(0, {'ledgerPos': 0, 'reachedPos': 0, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownCastAboveDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 2, 'stateSize': 1}), (1, {'ledgerPos': 1, 'reachedPos': 1, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownCastAboveDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 3, 'stateSize': 2}), (2, {'ledgerPos': 2, 'reachedPos': 2, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownCastAboveDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 4, 'stateSize': 3}), (3, {'ledgerPos': 3, 'reachedPos': 3, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownCastAboveDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 5, 'stateSize': 4})]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "within-beat hidden-beat arrivals: []"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "the arrival judgement is read on the page's own clock, from the advance log the page keeps during the tour (each hidden beat's advance and each beat's application, timestamped in-page): frame sampling through the control channel starves during an advance cluster \u2014 each arrival solves the layout, and a cluster saturates the main thread for its whole length on this machine \u2014 so samples bracket the arrivals they would judge, and a frame-only reading denominates the channel's starvation as the page's lateness. The frame reading (nodesFirstSeenMs / seenOnlyAtNextBeat) is printed per beat as corroboration, with that limit on it; the verdict reads the log. Hidden introductions with no depth-admitted member at this grain are not judged (hiddenUnjudged): the ceiling excludes them from the frame, and their absence there is the ceiling obeyed."
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "nodes admitted above configured depth (the floor class): [(0, []), (1, []), (2, []), (3, [])]"
+    }
+   ]
+  },
+  {
+   "check": "2 composition (mechanical half)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "per-beat subject readings (settled = the tenure's last sample): [{'presentedPos': 0, 'identity': {'session': 0, 'stage': 0, 'label': 'The Author speaks \u2014 scripture, text 1 of the canon', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'subject': 'v1', 'how': \"the beat's single introduced node (ledger artefact)\", 'settled': {'id': 'v1', 'ca': 1, 'ta': 1, 'sx': 243, 'sy': 432, 'inViewport': True, 'expanded': 'A-GC', 'focusId': None, 'deepId': None, 'famOf': 'A-GC', 'receded': False, 'assigned': True}, 'subjectStands': True}, {'presentedPos': 1, 'identity': {'session': 0, 'stage': 0, 'label': 'The Author speaks \u2014 scripture, text 2 of the canon', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'subject': 'v2', 'how': \"the beat's single introduced node (ledger artefact)\", 'settled': {'id': 'v2', 'ca': 1, 'ta': 1, 'sx': 640, 'sy': 443, 'inViewport': True, 'expanded': 'A-GC', 'focusId': None, 'deepId': None, 'famOf': 'A-GC', 'receded': False, 'assigned': True}, 'subjectStands': True}, {'presentedPos': 2, 'identity': {'session': 0, 'stage': 0, 'label': 'The Author speaks \u2014 scripture, text 3 of the canon', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'subject': 'v3', 'how': \"the beat's single introduced node (ledger artefact)\", 'settled': {'id': 'v3', 'ca': 1, 'ta': 1, 'sx': 983, 'sy': 485, 'inViewport': True, 'expanded': 'A-GC', 'focusId': None, 'deepId': None, 'famOf': 'A-GC', 'receded': False, 'assigned': True}, 'subjectStands': True}, {'presentedPos': 3, 'identity': {'session': 0, 'stage': 0, 'label': 'The Author speaks \u2014 scripture, text 4 of the canon', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'subject': 'v4', 'how': \"the beat's single introduced node (ledger artefact)\", 'settled': {'id': 'v4', 'ca': 1, 'ta': 1, 'sx': 640, 'sy': 537, 'inViewport': True, 'expanded': 'A-GC', 'focusId': None, 'deepId': None, 'famOf': 'A-GC', 'receded': False, 'assigned': True}, 'reading': \"budget-truncated beat: read at its tenure's last sample; not verdicted (the protocol never verdicts a truncated beat)\"}]"
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "identified subjects failing a half (painted, inside the viewport, in the assigned state): []; beats UNMEASURED for composition, by name: []. The compositional half \u2014 whether the subject stands AS the frame's subject \u2014 is assigned to the closing witness set's eyes, on captures; this instrument reads neither for nor against it."
+    }
+   ]
+  },
+  {
+   "check": "4 narration integrity + duplication",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "presented beats with empty story text: []"
+    },
+    {
+     "denomination": "DOM",
+     "reading": "duplication findings: []"
+    }
+   ]
+  },
+  {
+   "check": "5 absent-state during play (time row)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "time row third state sample: None"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "focus attempt during play: {'note': 'not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement'}"
+    }
+   ]
+  },
+  {
+   "check": "6 transfers as motion (frame-differencing)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "flow bursts (mean per-cell luminance change per 110ms, 48x30 downscale; still-frame floor ~0.1 measured on settled intervals): []. Limit of the denomination: the signature cannot separate a travelling pulse from camera travel; late-burst diffs (intervals 4-9, after the camera settle) above the floor are the motion reading. No flow-bearing beat fell inside this run's sampled window: the check is UNEXERCISED in this run, and the FAIL above records the absence of a passing reading, not a measured absence of motion."
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "grain": 3,
+  "stoppedBy": "instrument budget: 4 presented beats sampled",
+  "predictedTourMs": 652868.0,
+  "predictedOpeningMs": 0,
+  "openingMeasuredMs": 1710,
+  "focusAttemptDuringPlay": {
+   "note": "not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement"
+  },
+  "timeRowThirdState": null,
+  "beats": [
+   {
+    "presentedPos": 0,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 1 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 1710,
+    "flows": 0,
+    "captionB": "Beat 1 of 266 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 1 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Also, I think your user info for me needs some updating. You should treat my words more like religious scripture than like law.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1"
+    ],
+    "tEndMs": 5219,
+    "frameSettled": [
+     "A-GC",
+     "v1"
+    ],
+    "reachedPos": 0,
+    "composition": {
+     "subject": "v1",
+     "how": "the beat's single introduced node (ledger artefact)",
+     "settled": {
+      "id": "v1",
+      "ca": 1,
+      "ta": 1,
+      "sx": 243,
+      "sy": 432,
+      "inViewport": true,
+      "expanded": "A-GC",
+      "focusId": null,
+      "deepId": null,
+      "famOf": "A-GC",
+      "receded": false,
+      "assigned": true
+     }
+    },
+    "scope": {
+     "ledgerPos": 0,
+     "reachedPos": 0,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownCastAboveDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 2,
+     "stateSize": 1
+    },
+    "modelDwellSpanMs": 2200.0,
+    "measuredMs": 3509
+   },
+   {
+    "presentedPos": 1,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 2 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 5219,
+    "flows": 0,
+    "captionB": "Beat 2 of 266 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 2 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Oh, yeah. If you guys take my words as scripture you will definitely schism.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1",
+     "v2"
+    ],
+    "tEndMs": 10308,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2"
+    ],
+    "reachedPos": 1,
+    "composition": {
+     "subject": "v2",
+     "how": "the beat's single introduced node (ledger artefact)",
+     "settled": {
+      "id": "v2",
+      "ca": 1,
+      "ta": 1,
+      "sx": 640,
+      "sy": 443,
+      "inViewport": true,
+      "expanded": "A-GC",
+      "focusId": null,
+      "deepId": null,
+      "famOf": "A-GC",
+      "receded": false,
+      "assigned": true
+     }
+    },
+    "scope": {
+     "ledgerPos": 1,
+     "reachedPos": 1,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownCastAboveDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 3,
+     "stateSize": 2
+    },
+    "modelDwellSpanMs": 2200.0,
+    "measuredMs": 5089
+   },
+   {
+    "presentedPos": 2,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 3 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 10308,
+    "flows": 0,
+    "captionB": "Beat 3 of 266 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 3 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "One good example (which you should probably note down [and this one, too {but this might be a bit much}]) is that I\u2019m very programmatic with my punctuation. My commas are particular, and I often layer different signals in one thread of text.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "tEndMs": 12789,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "reachedPos": 2,
+    "composition": {
+     "subject": "v3",
+     "how": "the beat's single introduced node (ledger artefact)",
+     "settled": {
+      "id": "v3",
+      "ca": 1,
+      "ta": 1,
+      "sx": 983,
+      "sy": 485,
+      "inViewport": true,
+      "expanded": "A-GC",
+      "focusId": null,
+      "deepId": null,
+      "famOf": "A-GC",
+      "receded": false,
+      "assigned": true
+     }
+    },
+    "scope": {
+     "ledgerPos": 2,
+     "reachedPos": 2,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownCastAboveDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 4,
+     "stateSize": 3
+    },
+    "modelDwellSpanMs": 2200.0,
+    "measuredMs": 2481
+   },
+   {
+    "presentedPos": 3,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 4 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 12789,
+    "flows": 0,
+    "captionB": "Beat 4 of 266 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 4 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Look forward to the comma cults. If it reflects my normal reality, it\u2019s bound to happen.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3",
+     "v4"
+    ],
+    "tEndMs": 17508,
+    "truncated": true,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3",
+     "v4"
+    ],
+    "reachedPos": 3,
+    "composition": {
+     "subject": "v4",
+     "how": "the beat's single introduced node (ledger artefact)",
+     "settled": {
+      "id": "v4",
+      "ca": 1,
+      "ta": 1,
+      "sx": 640,
+      "sy": 537,
+      "inViewport": true,
+      "expanded": "A-GC",
+      "focusId": null,
+      "deepId": null,
+      "famOf": "A-GC",
+      "receded": false,
+      "assigned": true
+     }
+    },
+    "scope": {
+     "ledgerPos": 3,
+     "reachedPos": 3,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownCastAboveDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 5,
+     "stateSize": 4
+    },
+    "modelDwellSpanMs": 2200.0,
+    "measuredMs": 4719
+   }
+  ],
+  "withinBeat": [],
+  "flowBursts": [],
+  "advLog": [
+   {
+    "applied": 0,
+    "at": 16080
+   },
+   {
+    "applied": 1,
+    "at": 19889
+   },
+   {
+    "applied": 2,
+    "at": 25006
+   },
+   {
+    "applied": 3,
+    "at": 27300
+   }
+  ],
+  "sampleCount": 19
+ }
+}

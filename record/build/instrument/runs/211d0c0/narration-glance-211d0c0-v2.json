@@ -1,0 +1,531 @@
+{
+ "beats": [
+  {
+   "presentedPos": 0,
+   "identity": {
+    "session": 0,
+    "stage": 0,
+    "label": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "kind": "monument",
+    "ctx": "The Greater Canon"
+   },
+   "pageLabel": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+   "pageKind": "monument",
+   "tourPos": 5,
+   "hasX": true,
+   "expectedHeadline": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+   "storyHidden": false,
+   "storyText": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+   "captionB": "Beat 1 of 25 \u2014 The Greater Canon",
+   "captionSpan": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 1,
+   "identity": {
+    "session": 1,
+    "stage": 3,
+    "label": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+    "kind": "monument",
+    "ctx": "Session 1 \u00b7 The Arbitration"
+   },
+   "pageLabel": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+   "pageKind": "monument",
+   "tourPos": 30,
+   "hasX": true,
+   "expectedHeadline": "The Office rules: the nested asides bind in descending weight \u2014 depth is scope, and the main clause carries the order.",
+   "storyHidden": false,
+   "storyText": "The Office rules: the nested asides bind in descending weight \u2014 depth is scope, and the main clause carries the order.",
+   "captionB": "Beat 2 of 25 \u2014 Session 1 \u00b7 The Arbitration",
+   "captionSpan": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 2,
+   "identity": {
+    "session": 0,
+    "stage": 0,
+    "label": "Session 1 \u00b7 The First Covening",
+    "kind": "stage",
+    "ctx": "The Canon"
+   },
+   "pageLabel": "Session 1 \u00b7 The First Covening",
+   "pageKind": "stage",
+   "tourPos": 48,
+   "hasX": true,
+   "expectedHeadline": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+   "storyHidden": false,
+   "storyText": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+   "captionB": "Beat 3 of 25 \u2014 The Canon",
+   "captionSpan": "Session 1 \u00b7 The First Covening",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 3,
+   "identity": {
+    "session": 2,
+    "stage": 0,
+    "label": "The Author canonizes the Lesser Canon of the Banner",
+    "kind": "monument",
+    "ctx": "Session 2 \u00b7 The Canonization"
+   },
+   "pageLabel": "The Author canonizes the Lesser Canon of the Banner",
+   "pageKind": "monument",
+   "tourPos": 50,
+   "hasX": true,
+   "expectedHeadline": "Some design notes for the new smoke page's banner: This needs to be streamlined.",
+   "storyHidden": false,
+   "storyText": "Some design notes for the new smoke page's banner: This needs to be streamlined.",
+   "captionB": "Beat 4 of 25 \u2014 Session 2 \u00b7 The Canonization",
+   "captionSpan": "The Author canonizes the Lesser Canon of the Banner",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 4,
+   "identity": {
+    "session": 2,
+    "stage": 3,
+    "label": "The Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+    "kind": "monument",
+    "ctx": "Session 2 \u00b7 The Arbitration"
+   },
+   "pageLabel": "The Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+   "pageKind": "monument",
+   "tourPos": 70,
+   "hasX": true,
+   "expectedHeadline": "The settlement is ratified with one word corrected: orders fulfil, they do not expire.",
+   "storyHidden": false,
+   "storyText": "The settlement is ratified with one word corrected: orders fulfil, they do not expire.",
+   "captionB": "Beat 5 of 25 \u2014 Session 2 \u00b7 The Arbitration",
+   "captionSpan": "The Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 5,
+   "identity": {
+    "session": 2,
+    "stage": 3,
+    "label": "The Editors' Lock Test is adopted as the settlement's final clause",
+    "kind": "monument",
+    "ctx": "Session 2 \u00b7 The Arbitration"
+   },
+   "pageLabel": "The Editors' Lock Test is adopted as the settlement's final clause",
+   "pageKind": "monument",
+   "tourPos": 71,
+   "hasX": true,
+   "expectedHeadline": "The settlement's final clause is the Editors' Lock Test, adopted as a supplementary ruling: a canon's orders end by conformance \u2014 the canon itself only by the Author's act: a re-cut, a lock, a superseding note.",
+   "storyHidden": false,
+   "storyText": "The settlement's final clause is the Editors' Lock Test, adopted as a supplementary ruling: a canon's orders end by conformance \u2014 the canon itself only by the Author's act: a re-cut, a lock, a superseding note.",
+   "captionB": "Beat 6 of 25 \u2014 Session 2 \u00b7 The Arbitration",
+   "captionSpan": "The Editors' Lock Test is adopted as the settlement's final clause",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 6,
+   "identity": {
+    "session": 0,
+    "stage": 0,
+    "label": "Session 2 \u00b7 The Lesser Canon",
+    "kind": "stage",
+    "ctx": "The Canon"
+   },
+   "pageLabel": "Session 2 \u00b7 The Lesser Canon",
+   "pageKind": "stage",
+   "tourPos": 73,
+   "hasX": true,
+   "expectedHeadline": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+   "storyHidden": false,
+   "storyText": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+   "captionB": "Beat 7 of 25 \u2014 The Canon",
+   "captionSpan": "Session 2 \u00b7 The Lesser Canon",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 7,
+   "identity": {
+    "session": 0,
+    "stage": 0,
+    "label": "Session 3 \u00b7 The Implementation Council",
+    "kind": "stage",
+    "ctx": "The Canon"
+   },
+   "pageLabel": "Session 3 \u00b7 The Implementation Council",
+   "pageKind": "stage",
+   "tourPos": 75,
+   "hasX": true,
+   "expectedHeadline": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+   "storyHidden": false,
+   "storyText": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+   "captionB": "Beat 8 of 25 \u2014 The Canon",
+   "captionSpan": "Session 3 \u00b7 The Implementation Council",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 8,
+   "identity": {
+    "session": 4,
+    "stage": 0,
+    "label": "Subcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+    "kind": "monument",
+    "ctx": "Session 4 \u00b7 The Summons"
+   },
+   "pageLabel": "Subcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+   "pageKind": "monument",
+   "tourPos": 79,
+   "hasX": true,
+   "expectedHeadline": "\u00a7V, the Glance Ruling \u2014 her verdict on the revised graph, delivered with her capture: \u201cI wouldn't call this readable at a glance.\u201d The commission's first promise, failed at its first test and entered as law.",
+   "storyHidden": false,
+   "storyText": "\u00a7V, the Glance Ruling \u2014 her verdict on the revised graph, delivered with her capture: \u201cI wouldn't call this readable at a glance.\u201d The commission's first promise, failed at its first test and entered as law.",
+   "captionB": "Beat 9 of 25 \u2014 Session 4 \u00b7 The Summons",
+   "captionSpan": "Subcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 9,
+   "identity": {
+    "session": 4,
+    "stage": 3,
+    "label": "The Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+    "kind": "monument",
+    "ctx": "Session 4 \u00b7 The Arbitration"
+   },
+   "pageLabel": "The Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+   "pageKind": "monument",
+   "tourPos": 87,
+   "hasX": true,
+   "expectedHeadline": "The gathering binds as an instrument \u2014 it makes her design words citable, screenable, and answerable as one \u2014 and no further: no law from arrangement, no synthesis but the Author's.",
+   "storyHidden": false,
+   "storyText": "The gathering binds as an instrument \u2014 it makes her design words citable, screenable, and answerable as one \u2014 and no further: no law from arrangement, no synthesis but the Author's.",
+   "captionB": "Beat 10 of 25 \u2014 Session 4 \u00b7 The Arbitration",
+   "captionSpan": "The Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 10,
+   "identity": {
+    "session": 0,
+    "stage": 0,
+    "label": "Session 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+    "kind": "stage",
+    "ctx": "The Canon"
+   },
+   "pageLabel": "Session 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+   "pageKind": "stage",
+   "tourPos": 91,
+   "hasX": true,
+   "expectedHeadline": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+   "storyHidden": false,
+   "storyText": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+   "captionB": "Beat 11 of 25 \u2014 The Canon",
+   "captionSpan": "Session 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 11,
+   "identity": {
+    "session": 5,
+    "stage": 2,
+    "label": "The Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+    "kind": "monument",
+    "ctx": "Session 5 \u00b7 The Arbitration"
+   },
+   "pageLabel": "The Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+   "pageKind": "monument",
+   "tourPos": 95,
+   "hasX": true,
+   "expectedHeadline": "The Graph passes at the glance and in the delve, and fails on the phone, where its deepest states collide.",
+   "storyHidden": false,
+   "storyText": "The Graph passes at the glance and in the delve, and fails on the phone, where its deepest states collide.",
+   "captionB": "Beat 12 of 25 \u2014 Session 5 \u00b7 The Arbitration",
+   "captionSpan": "The Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 12,
+   "identity": {
+    "session": 5,
+    "stage": 5,
+    "label": "The Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+    "kind": "monument",
+    "ctx": "Session 5 \u00b7 The Fix Pass"
+   },
+   "pageLabel": "The Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+   "pageKind": "monument",
+   "tourPos": 96,
+   "hasX": true,
+   "expectedHeadline": "The postscript is hers, and it closes the session's last open question: \u201cI didn't see anything that bothered me there.",
+   "storyHidden": false,
+   "storyText": "The postscript is hers, and it closes the session's last open question: \u201cI didn't see anything that bothered me there.",
+   "captionB": "Beat 13 of 25 \u2014 Session 5 \u00b7 The Fix Pass",
+   "captionSpan": "The Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 13,
+   "identity": {
+    "session": 0,
+    "stage": 0,
+    "label": "Session 5 \u00b7 The Covening of the Graph",
+    "kind": "stage",
+    "ctx": "The Canon"
+   },
+   "pageLabel": "Session 5 \u00b7 The Covening of the Graph",
+   "pageKind": "stage",
+   "tourPos": 97,
+   "hasX": true,
+   "expectedHeadline": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+   "storyHidden": false,
+   "storyText": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+   "captionB": "Beat 14 of 25 \u2014 The Canon",
+   "captionSpan": "Session 5 \u00b7 The Covening of the Graph",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 14,
+   "identity": {
+    "session": 6,
+    "stage": 15,
+    "label": "The Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+    "kind": "monument",
+    "ctx": "Session 6 \u00b7 The Arbitration"
+   },
+   "pageLabel": "The Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+   "pageKind": "monument",
+   "tourPos": 143,
+   "hasX": true,
+   "expectedHeadline": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+   "storyHidden": false,
+   "storyText": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+   "captionB": "Beat 15 of 25 \u2014 Session 6 \u00b7 The Arbitration",
+   "captionSpan": "The Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 15,
+   "identity": {
+    "session": 6,
+    "stage": 16,
+    "label": "The unified plan is filed \u2014 twelve items, born cited and row-keyed",
+    "kind": "monument",
+    "ctx": "Session 6 \u00b7 The Output"
+   },
+   "pageLabel": "The unified plan is filed \u2014 twelve items, born cited and row-keyed",
+   "pageKind": "monument",
+   "tourPos": 144,
+   "hasX": true,
+   "expectedHeadline": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+   "storyHidden": false,
+   "storyText": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+   "captionB": "Beat 16 of 25 \u2014 Session 6 \u00b7 The Output",
+   "captionSpan": "The unified plan is filed \u2014 twelve items, born cited and row-keyed",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 16,
+   "identity": {
+    "session": 0,
+    "stage": 0,
+    "label": "Session 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+    "kind": "stage",
+    "ctx": "The Canon"
+   },
+   "pageLabel": "Session 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+   "pageKind": "stage",
+   "tourPos": 147,
+   "hasX": true,
+   "expectedHeadline": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+   "storyHidden": false,
+   "storyText": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+   "captionB": "Beat 17 of 25 \u2014 The Canon",
+   "captionSpan": "Session 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 17,
+   "identity": {
+    "session": 7,
+    "stage": 0,
+    "label": "\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+    "kind": "monument",
+    "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+   },
+   "pageLabel": "\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+   "pageKind": "monument",
+   "tourPos": 161,
+   "hasX": true,
+   "expectedHeadline": "The Author's verdict on the playback she was shown that afternoon: she had expected thousands of beats, with monument moments dwelt on.",
+   "storyHidden": false,
+   "storyText": "The Author's verdict on the playback she was shown that afternoon: she had expected thousands of beats, with monument moments dwelt on.",
+   "captionB": "Beat 18 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes",
+   "captionSpan": "\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 18,
+   "identity": {
+    "session": 7,
+    "stage": 0,
+    "label": "\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+    "kind": "monument",
+    "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+   },
+   "pageLabel": "\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+   "pageKind": "monument",
+   "tourPos": 174,
+   "hasX": true,
+   "expectedHeadline": "The verdict's second half: the playback doesn't actually explain what's going on.",
+   "storyHidden": false,
+   "storyText": "The verdict's second half: the playback doesn't actually explain what's going on.",
+   "captionB": "Beat 19 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes",
+   "captionSpan": "\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 19,
+   "identity": {
+    "session": 7,
+    "stage": 0,
+    "label": "\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+    "kind": "monument",
+    "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+   },
+   "pageLabel": "\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+   "pageKind": "monument",
+   "tourPos": 191,
+   "hasX": true,
+   "expectedHeadline": "Depth itself is the complaint \u2014 not one control but the whole depth system read as broken.",
+   "storyHidden": false,
+   "storyText": "Depth itself is the complaint \u2014 not one control but the whole depth system read as broken.",
+   "captionB": "Beat 20 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes",
+   "captionSpan": "\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 20,
+   "identity": {
+    "session": 7,
+    "stage": 0,
+    "label": "\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+    "kind": "monument",
+    "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+   },
+   "pageLabel": "\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+   "pageKind": "monument",
+   "tourPos": 199,
+   "hasX": true,
+   "expectedHeadline": "Her closing word on the specimen that afternoon: the Theoviralogy stuff would come back to a Covening.",
+   "storyHidden": false,
+   "storyText": "Her closing word on the specimen that afternoon: the Theoviralogy stuff would come back to a Covening.",
+   "captionB": "Beat 21 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes",
+   "captionSpan": "\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 21,
+   "identity": {
+    "session": 7,
+    "stage": 4,
+    "label": "The Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+    "kind": "monument",
+    "ctx": "Session 7 \u00b7 The Arbitration"
+   },
+   "pageLabel": "The Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+   "pageKind": "monument",
+   "tourPos": 242,
+   "hasX": true,
+   "expectedHeadline": "The Office arbitrates on the complete record: the scope law settled in three clauses; depth built as the renderer; the ledger rebuilt by derivation; two schisms left standing for the Author's certification.",
+   "storyHidden": false,
+   "storyText": "The Office arbitrates on the complete record: the scope law settled in three clauses; depth built as the renderer; the ledger rebuilt by derivation; two schisms left standing for the Author's certification.",
+   "captionB": "Beat 22 of 25 \u2014 Session 7 \u00b7 The Arbitration",
+   "captionSpan": "The Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 22,
+   "identity": {
+    "session": 7,
+    "stage": 4,
+    "label": "The unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+    "kind": "monument",
+    "ctx": "Session 7 \u00b7 The Arbitration"
+   },
+   "pageLabel": "The unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+   "pageKind": "monument",
+   "tourPos": 243,
+   "hasX": true,
+   "expectedHeadline": "The output is a plan, not a verdict: the build in seven steps \u2014 instrument, generator, ledger, ceiling, edit, residues, witness \u2014 with questions riding: zero.",
+   "storyHidden": false,
+   "storyText": "The output is a plan, not a verdict: the build in seven steps \u2014 instrument, generator, ledger, ceiling, edit, residues, witness \u2014 with questions riding: zero.",
+   "captionB": "Beat 23 of 25 \u2014 Session 7 \u00b7 The Arbitration",
+   "captionSpan": "The unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 23,
+   "identity": {
+    "session": 7,
+    "stage": 5,
+    "label": "The Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+    "kind": "monument",
+    "ctx": "Session 7 \u00b7 The Build"
+   },
+   "pageLabel": "The Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+   "pageKind": "monument",
+   "tourPos": 256,
+   "hasX": true,
+   "expectedHeadline": "In the build, verification caught its own error: two entries the read-back struck stood correct in the artefact, and the mechanical pass was found resolving its own lookup.",
+   "storyHidden": false,
+   "storyText": "In the build, verification caught its own error: two entries the read-back struck stood correct in the artefact, and the mechanical pass was found resolving its own lookup.",
+   "captionB": "Beat 24 of 25 \u2014 Session 7 \u00b7 The Build",
+   "captionSpan": "The Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  },
+  {
+   "presentedPos": 24,
+   "identity": {
+    "session": 0,
+    "stage": 0,
+    "label": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+    "kind": "stage",
+    "ctx": "The Canon"
+   },
+   "pageLabel": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+   "pageKind": "stage",
+   "tourPos": 265,
+   "hasX": true,
+   "expectedHeadline": "The complete canon: everything the councils have settled, as it stands now.",
+   "storyHidden": false,
+   "storyText": "The complete canon: everything the councils have settled, as it stands now.",
+   "captionB": "Beat 25 of 25 \u2014 The Canon",
+   "captionSpan": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+   "verdict": "PASS",
+   "basis": "card text == renderer firstSentence(e.x)"
+  }
+ ],
+ "fails": [],
+ "unread": []
+}

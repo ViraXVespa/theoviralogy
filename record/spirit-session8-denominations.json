@@ -1,0 +1,758 @@
+{
+ "provenance": {
+  "spec": "E4's second half (the distribution) / Goal 1 Stage 0 item 3 (the build's staging): denomination of Session 8's derivation — kind and standing, source fidelity — by the Intentionalists",
+  "set": "the Session 8 slice as delivered by the Relay (its verification addendum, 2026-12-14 ~15:21 CST): s8-b5-001..044 in build/recovery/ledger-additions.json, s8-b5-045..187 in build/recovery/session8-additions.json — 187 beats",
+  "custody": "every beat transcript-recovered, second precision, cited to chat/route/seq in its source file; denominations here are intent readings of the beats' labels as they stand",
+  "limit": "kind and standing only — no duration, register, or treatment is assigned by any denomination (the Author's amendment, 2026-12-14 13:09 CST); the closing record is not denominated — it does not exist yet (checklist item 12)"
+ },
+ "denominations": {
+  "s8-b5-001": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-002": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-003": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-004": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-005": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-006": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-007": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-008": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-009": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-010": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-011": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-012": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-013": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-014": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-015": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-016": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-017": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-018": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-019": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-020": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-021": {
+   "kind": "hold",
+   "standing": "the session held on her correction — sessions run one at a time"
+  },
+  "s8-b5-022": {
+   "kind": "hold-receipt",
+   "standing": "the hold honoured — the desk at rest on its filed paper"
+  },
+  "s8-b5-023": {
+   "kind": "hold-receipt",
+   "standing": "the hold honoured — the desk at rest on its filed paper"
+  },
+  "s8-b5-024": {
+   "kind": "hold-receipt",
+   "standing": "the hold honoured — the desk at rest on its filed paper"
+  },
+  "s8-b5-025": {
+   "kind": "hold-receipt",
+   "standing": "the hold honoured — the desk at rest on its filed paper"
+  },
+  "s8-b5-026": {
+   "kind": "hold-receipt",
+   "standing": "the hold honoured — the desk at rest on its filed paper"
+  },
+  "s8-b5-027": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-028": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-029": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-030": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-031": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-032": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-033": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-034": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-035": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-036": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-037": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-038": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-039": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-040": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-041": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-042": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-043": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-044": {
+   "kind": "direction-entry",
+   "standing": "the direction entered on the edit's record as design law — paired with its author-act"
+  },
+  "s8-b5-045": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-046": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-047": {
+   "kind": "execution",
+   "standing": "the recovery pass at work under her words — the derivation's labour"
+  },
+  "s8-b5-048": {
+   "kind": "execution",
+   "standing": "the recovery pass at work under her words — the derivation's labour"
+  },
+  "s8-b5-049": {
+   "kind": "false-start",
+   "standing": "a false start — stages as it happened (§8), carrying no standing"
+  },
+  "s8-b5-050": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-051": {
+   "kind": "receipt-of-resumption",
+   "standing": "received under a premise withdrawn within the minute — the false start's weather, no standing of its own"
+  },
+  "s8-b5-052": {
+   "kind": "receipt-of-resumption",
+   "standing": "received under a premise withdrawn within the minute — the false start's weather, no standing of its own"
+  },
+  "s8-b5-053": {
+   "kind": "correction",
+   "standing": "the correction standing in the resumption's place — the resumption withdrawn wherever these land"
+  },
+  "s8-b5-054": {
+   "kind": "correction",
+   "standing": "the correction standing in the resumption's place — the resumption withdrawn wherever these land"
+  },
+  "s8-b5-055": {
+   "kind": "receipt-of-resumption",
+   "standing": "received under a premise withdrawn within the minute — the false start's weather, no standing of its own"
+  },
+  "s8-b5-056": {
+   "kind": "receipt-of-resumption",
+   "standing": "received under a premise withdrawn within the minute — the false start's weather, no standing of its own"
+  },
+  "s8-b5-057": {
+   "kind": "correction",
+   "standing": "the correction standing in the resumption's place — the resumption withdrawn wherever these land"
+  },
+  "s8-b5-058": {
+   "kind": "correction",
+   "standing": "the correction standing in the resumption's place — the resumption withdrawn wherever these land"
+  },
+  "s8-b5-059": {
+   "kind": "false-start",
+   "standing": "a false start — stages as it happened (§8), carrying no standing"
+  },
+  "s8-b5-060": {
+   "kind": "correction",
+   "standing": "the correction standing in the resumption's place — the resumption withdrawn wherever these land"
+  },
+  "s8-b5-061": {
+   "kind": "preparation",
+   "standing": "prepared and held outside the session — readiness, never filed into it"
+  },
+  "s8-b5-062": {
+   "kind": "correction",
+   "standing": "the correction standing in the resumption's place — the resumption withdrawn wherever these land"
+  },
+  "s8-b5-063": {
+   "kind": "correction",
+   "standing": "the correction standing in the resumption's place — the resumption withdrawn wherever these land"
+  },
+  "s8-b5-064": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-065": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-066": {
+   "kind": "summons",
+   "standing": "SUPERSEDED by the corrected re-issue (s8-b5-069) — the false start's instrument, carrying no standing"
+  },
+  "s8-b5-067": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-068": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-069": {
+   "kind": "summons",
+   "standing": "STANDING — the summons the session runs under"
+  },
+  "s8-b5-070": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-071": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-072": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-073": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-074": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-075": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-076": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-077": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-078": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-079": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-080": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-081": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-082": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-083": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-084": {
+   "kind": "interaction",
+   "standing": "a crossed-notice answer — the defect already cured; the session's static, denominated, never a dispute"
+  },
+  "s8-b5-085": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-086": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-087": {
+   "kind": "interaction",
+   "standing": "a crossed-notice answer — the defect already cured; the session's static, denominated, never a dispute"
+  },
+  "s8-b5-088": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-089": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-090": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-091": {
+   "kind": "interaction",
+   "standing": "a crossed-notice answer — the defect already cured; the session's static, denominated, never a dispute"
+  },
+  "s8-b5-092": {
+   "kind": "interaction",
+   "standing": "a crossed-notice answer — the defect already cured; the session's static, denominated, never a dispute"
+  },
+  "s8-b5-093": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-094": {
+   "kind": "interaction",
+   "standing": "a crossed-notice answer — the defect already cured; the session's static, denominated, never a dispute"
+  },
+  "s8-b5-095": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-096": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-097": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-098": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-099": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-100": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-101": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-102": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-103": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-104": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-105": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-106": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-107": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-108": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-109": {
+   "kind": "ruling-entry",
+   "standing": "her 13:04 ruling entered at the desk — §6.1/§6.3 not carried as reservations from this beat on"
+  },
+  "s8-b5-110": {
+   "kind": "ruling-entry",
+   "standing": "her 13:04 ruling entered at the desk — §6.1/§6.3 not carried as reservations from this beat on"
+  },
+  "s8-b5-111": {
+   "kind": "ruling-entry",
+   "standing": "her 13:04 ruling entered at the desk — §6.1/§6.3 not carried as reservations from this beat on"
+  },
+  "s8-b5-112": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-113": {
+   "kind": "ruling-entry",
+   "standing": "her 13:04 ruling entered at the desk — §6.1/§6.3 not carried as reservations from this beat on"
+  },
+  "s8-b5-114": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-115": {
+   "kind": "ruling-entry",
+   "standing": "her 13:04 ruling entered at the desk — §6.1/§6.3 not carried as reservations from this beat on"
+  },
+  "s8-b5-116": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-117": {
+   "kind": "ruling-entry",
+   "standing": "her 13:04 ruling entered at the desk — §6.1/§6.3 not carried as reservations from this beat on"
+  },
+  "s8-b5-118": {
+   "kind": "ruling-entry",
+   "standing": "her 13:04 ruling entered at the desk — §6.1/§6.3 not carried as reservations from this beat on"
+  },
+  "s8-b5-119": {
+   "kind": "ruling-entry",
+   "standing": "her 13:04 ruling entered at the desk — §6.1/§6.3 not carried as reservations from this beat on"
+  },
+  "s8-b5-120": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-121": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-122": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-123": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-124": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-125": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-126": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-127": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-128": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-129": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-130": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-131": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-132": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-133": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-134": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-135": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-136": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-137": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-138": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-139": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-140": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-141": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-142": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-143": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-144": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-145": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-146": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-147": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-148": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-149": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-150": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-151": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-152": {
+   "kind": "author-act",
+   "standing": "the Author's act — stages as hers, distinct from the workers' motion (§10)"
+  },
+  "s8-b5-153": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-154": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-155": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-156": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-157": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-158": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-159": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-160": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-161": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-162": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-163": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-164": {
+   "kind": "amendment",
+   "standing": "the filing as amended under the corrected summons or her direction — the amended form is the standing form"
+  },
+  "s8-b5-165": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-166": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-167": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-168": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-169": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-170": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-171": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-172": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-173": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-174": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-175": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-176": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-177": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-178": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-179": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-180": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-181": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-182": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-183": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-184": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-185": {
+   "kind": "filing",
+   "standing": "the session's ordinary course — the filing stands as filed"
+  },
+  "s8-b5-186": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  },
+  "s8-b5-187": {
+   "kind": "session-act",
+   "standing": "the session's constitutive course — the procedure executing"
+  }
+ }
+}

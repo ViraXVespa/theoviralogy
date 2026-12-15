@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "roots": [
+   "A-GC",
+   "A-CRUX",
+   "A-CH",
+   "A-LC",
+   "A-CONV"
+  ],
+  "office": [
+   "office"
+  ]
+ },
+ "holder": null,
+ "s4_progression_expanded": [
+  {
+   "stage": 0,
+   "office": false,
+   "visible": 6
+  },
+  {
+   "stage": 1,
+   "office": false,
+   "visible": 6
+  },
+  {
+   "stage": 2,
+   "office": false,
+   "visible": 6
+  },
+  {
+   "stage": 3,
+   "office": false,
+   "visible": 5
+  },
+  {
+   "stage": 4,
+   "office": false,
+   "visible": 5
+  }
+ ]
+}

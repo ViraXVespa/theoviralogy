@@ -1,0 +1,39 @@
+{
+ "phase": "counts",
+ "checks": [
+  {
+   "check": "counts (addendum A: the depth counts)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "MODEL",
+     "reading": "presented counts by grain rule: {0: 25, 1: 45, 2: 177, 3: 266}"
+    },
+    {
+     "denomination": "DOM",
+     "reading": "page playState().beats per setDepth stop: {0: 25, 1: 45, 2: 177, 3: 266}"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "ledger size 266; grain split {0: 25, 1: 20, 2: 132, 3: 89}"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "stamp disagreements model-vs-page data: []"
+    }
+   ]
+  }
+ ],
+ "modelCounts": {
+  "0": 25,
+  "1": 45,
+  "2": 177,
+  "3": 266
+ },
+ "pageCounts": {
+  "0": 25,
+  "1": 45,
+  "2": 177,
+  "3": 266
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "head": "658d241",
+ "stages": [
+  {
+   "stage": 0,
+   "ambient": [
+    "A-GC",
+    "A-CRUX",
+    "A-CH",
+    "A-OFF",
+    "A-LC",
+    "A-CONV"
+   ],
+   "focused": [
+    "A-OFF",
+    "c1",
+    "c2",
+    "c3",
+    "cg",
+    "office"
+   ],
+   "office_in_focus": true
+  },
+  {
+   "stage": 1,
+   "ambient": [
+    "A-GC",
+    "A-CRUX",
+    "A-CH",
+    "A-OFF",
+    "A-LC",
+    "A-CONV"
+   ],
+   "focused": [
+    "A-OFF"
+   ],
+   "office_in_focus": false
+  },
+  {
+   "stage": 2,
+   "ambient": [
+    "A-GC",
+    "A-CRUX",
+    "A-CH",
+    "A-OFF",
+    "A-LC",
+    "A-CONV"
+   ],
+   "focused": [
+    "A-OFF"
+   ],
+   "office_in_focus": false
+  },
+  {
+   "stage": 3,
+   "ambient": [
+    "A-GC",
+    "A-CRUX",
+    "A-CH",
+    "A-LC",
+    "A-CONV"
+   ],
+   "focused": [
+    "A-CRUX",
+    "office"
+   ],
+   "office_in_focus": true
+  },
+  {
+   "stage": 4,
+   "ambient": [
+    "A-GC",
+    "A-CRUX",
+    "A-CH",
+    "A-LC",
+    "A-CONV"
+   ],
+   "focused": [
+    "A-CRUX"
+   ],
+   "office_in_focus": false
+  }
+ ],
+ "phone_stage2": {
+  "focused": [
+   "A-OFF",
+   "c1",
+   "c2",
+   "c3",
+   "cg",
+   "office"
+  ],
+  "office_in_focus": true
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "phase": "prose",
+ "checks": [
+  {
+   "check": "4 standing-prose inventory (addendum C)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": {
+      "atRest": [
+       {
+        "el": "B",
+        "text": "\u0398",
+        "h": 13
+       },
+       {
+        "el": ".mname",
+        "text": "THEOVIRALOGY",
+        "h": 13
+       },
+       {
+        "el": ".marksub",
+        "text": "\u2014 THE GRAPH",
+        "h": 13
+       },
+       {
+        "el": "SPAN",
+        "text": "VERSE",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "RELATION",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "SECT",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "CRUX",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "OFFICE",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "CRUX \u00b7 SIZED BY LEADING POSITION",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "LESSER CANON",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "GNOSTIC",
+        "h": 11
+       },
+       {
+        "el": "#hint",
+        "text": "tap an anchor to expand \u2014 the map remaps \u00b7 tap a node to delve",
+        "h": 13
+       },
+       {
+        "el": ".timeEnd",
+        "text": "The Greater Canon",
+        "h": 11
+       },
+       {
+        "el": "B",
+        "text": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+        "h": 35
+       },
+       {
+        "el": ".timeEnd",
+        "text": "The Complete Canon",
+        "h": 11
+       }
+      ]
+     }
+    },
+    {
+     "denomination": "DOM",
+     "reading": {
+      "depthFlyoutOpen": [
+       {
+        "el": "B",
+        "text": "\u0398",
+        "h": 13
+       },
+       {
+        "el": ".mname",
+        "text": "THEOVIRALOGY",
+        "h": 13
+       },
+       {
+        "el": ".marksub",
+        "text": "\u2014 THE GRAPH",
+        "h": 13
+       },
+       {
+        "el": "B",
+        "text": "Depth 1 \u00b7 The Families \u2014 every family open, as of this stop",
+        "h": 35
+       },
+       {
+        "el": "#depthTipText",
+        "text": "Every family stands open on the map. Positions, relations, and the apparatus wait at delve depth \u2014 tap a crux to descend to them.",
+        "h": 71
+       },
+       {
+        "el": "#depthTipBeats",
+        "text": "At this depth the playback presents 44 beats; the spans between them elapse on the full record's timing \u2014 all 245 beats of it.",
+        "h": 66
+       },
+       {
+        "el": "#depthRelease",
+        "text": "Release the axis \u2014 the map unconfigured",
+        "h": 24
+       },
+       {
+        "el": ".dlab",
+        "text": "0",
+        "h": 11
+       },
+       {
+        "el": ".dlab",
+        "text": "3",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "VERSE",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "RELATION",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "SECT",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "CRUX",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "OFFICE",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "CRUX \u00b7 SIZED BY LEADING POSITION",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "LESSER CANON",
+        "h": 11
+       },
+       {
+        "el": "SPAN",
+        "text": "GNOSTIC",
+        "h": 11
+       },
+       {
+        "el": "#hint",
+        "text": "tap an anchor to expand \u2014 the map remaps \u00b7 tap a node to delve",
+        "h": 13
+       },
+       {
+        "el": ".timeEnd",
+        "text": "The Greater Canon",
+        "h": 11
+       },
+       {
+        "el": "B",
+        "text": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+        "h": 35
+       },
+       {
+        "el": ".timeEnd",
+        "text": "The Complete Canon",
+        "h": 11
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

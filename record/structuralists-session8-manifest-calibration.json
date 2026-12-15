@@ -1,0 +1,76 @@
+{
+ "per_session": {
+  "0": {
+   "beats": 16,
+   "still_beats": 2,
+   "longest": 2
+  },
+  "1": {
+   "beats": 32,
+   "still_beats": 19,
+   "longest": 17
+  },
+  "2": {
+   "beats": 24,
+   "still_beats": 10,
+   "longest": 18
+  },
+  "3": {
+   "beats": 1,
+   "still_beats": 1,
+   "longest": 4
+  },
+  "4": {
+   "beats": 15,
+   "still_beats": 14,
+   "longest": 11
+  },
+  "5": {
+   "beats": 5,
+   "still_beats": 5,
+   "longest": 12
+  },
+  "6": {
+   "beats": 49,
+   "still_beats": 46,
+   "longest": 27
+  },
+  "7": {
+   "beats": 117,
+   "still_beats": 117,
+   "longest": 118
+  }
+ },
+ "still_runs_ge8": [
+  [
+   "s1-b2-011",
+   18
+  ],
+  [
+   "s2-b3-002",
+   11
+  ],
+  [
+   "s4-b3-002",
+   16
+  ],
+  [
+   "s6-b2-001",
+   14
+  ],
+  [
+   "s6-b2-012",
+   27
+  ],
+  [
+   "s6-b4-004",
+   118
+  ]
+ ],
+ "s7": {
+  "beats": 117,
+  "still": 116,
+  "longest_run": 94,
+  "nodes": 11
+ }
+}

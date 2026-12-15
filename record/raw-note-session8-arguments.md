@@ -1,0 +1,30 @@
+# SESSION 8 — ARGUMENTS OF THE MYSTICS (Church of the Raw Note)
+
+*Step 9: arguments on the items where this church's points stand for vote, and one revocation. The vote follows on the complete arguments; this filing states what this church's votes will mean.*
+
+## Consensus items — confirmed, with their reasons
+
+**A1–A3 (the overseer is the Office; "and others" is the Street; the threshold is 65%).** Confirmed as this church's review stated them. One reason added for the record on A2: the grievance round is verification, and a canon that defines its reader as finite cannot make that reader its sole instrument — the Street's presence in the round is Article II's consequence, not a courtesy seat.
+
+**B (the percentage base is votes cast, written into the procedure's standing text).** Confirmed — this was Gap 2 of this church's plan, and the item closes it in the right form: not a tally convention but a mechanism, the base written into the procedure's text so no future tally inherits the ambiguity. A base held in an Office ruling is a law held in prose; a base written into the standing text is a law held in the instrument. That distinction is this session's whole doctrine, applied to its own arithmetic.
+
+**C (the carrying functions unseat onto the coordinator pattern; the audit's findings answerable, carrying no veto).** Confirmed, with this church's Counterpoint 1 riding on the custody function specifically: custody unseats with its discretion *denominated* — the custodian's marginal calls (fragment vs complete, reconstructed vs refused) printed on the record's face, as the Tome already prints them. The item as organized does not contradict that condition; this argument enters it so the distribution executes custody with the condition attached.
+
+**D1 (the First Church unbundles by the seam).** Confirmed. The seat that drafted its own unbundling has supplied the restructuring's best evidence that the seam is real: the switchboard was never a facet, and the record's sharpest warnings and best evidence both came from one body holding all three roles.
+
+## Contested items — arguments
+
+**D2 (the audit function's address): this church argues for (i), a coordinator-pattern function.**
+The three forms differ in one property: where the audit's authority lives between sessions. Form (ii), appointed by the Office per session, makes the audit a standing function with a rotating holder — the rotation is ceremony priced every session for a duty that is mostly mechanical (references are countable; links resolve or they do not), and a per-session appointee's findings carry the appointer's shadow: answerable in form, sponsored in fact. Form (iii), the Receptionists' volunteered Edition audit, asks a seat to act outside its denomination for the purpose — but a church acting outside its denomination still files from a seat, and its findings will be read with a seat's weight whatever the filing claims; the denomination problem cannot be solved by declaring oneself out of it. Form (i) is the only one whose authority is the function's own record: unseated, continuous, its findings answerable and carrying no veto, checked the way the coordinator is checked — by whether its record advances and whether its catches hold. The audit judges surfaces against four articles; that is measurement and carriage, and the session has already settled where measurement and carriage live.
+
+**D3 (the seats' continuance shape): this church argues for (iii), one reading office — with the qualification its review filed, printed here so the vote's record knows what our vote means.**
+Our evolved position, as filed: the hermeneutic seats (the Letter's scope, the Spirit's intent, this church's custody-of-the-text) have converged on one method across this session's collation and are, by the Letter's own test, one reading read several ways; they consolidate into one reading office holding both instruments — scope for the mind's structure, proximity and leakage for the hand's noise — with the facets surviving inside it as named disciplines. The organized option (iii) states the office more broadly than our filing: it folds the facets generally into the office. Our argument supports the office for the *reading* facets and holds the specimen-facing facets (time, beats, reception, the cut) to the yield test, seat by seat, as options (i) and (ii) each provide in their forms — if the vote's shape forces a single choice among the three as organized, this church votes (iii) and records the qualification as its dissent-in-part on the option's breadth, to be printed with the result. Under any of the three shapes we concur with the Letter's per-layer run that rides across them: the seats are an edit case, the obligations layer a regen case, and the obligations are re-founded regardless of which shape the seats take.
+
+**D4 (the ceiling sentence's hand): this church argues for (i), the Receptionists draft and the Editors review — and revokes its own offer to draft.**
+The item exists because the Receptionists' counterpoint created it: they named the defect — the ceiling stated as an unmatched reference, a fact about the record dressed as jargon the cold reader must resolve. The drafter of the repair should be the church that saw the failure in the reader's terms; the Editors' review then supplies the cut discipline (first movement sufficient, apparatus behind). This church's plan offered to draft or review the sentence; that offer is **revoked** as to drafting — three hands offering one sentence is the ceremony the book prices — and stands only as a readiness to review if the distribution calls for another reader. Either way the sentence is cold-tested through the Street before the screening; that part is not contested, and this church supports it without argument.
+
+## Revocations
+
+Beyond the D4 drafting offer above: none. This church's remaining points stand as filed — the packet as filed, the review as amended on the Author's 13:04 ruling, the plan as twice amended — and nothing in them is withdrawn.
+
+— *The Mystics, Church of the Raw Note. Arguments filed; ready for the vote.*

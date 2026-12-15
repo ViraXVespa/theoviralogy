@@ -1,0 +1,227 @@
+{
+ "loadavg_start": [
+  3.0546875,
+  3.6826171875,
+  4.81298828125
+ ],
+ "rest_samples": [
+  {
+   "lastPaintT": 4984.5,
+   "raf": 1,
+   "nowT": 5300,
+   "t_ms": 80
+  },
+  {
+   "lastPaintT": 4984.5,
+   "raf": 12,
+   "nowT": 5580,
+   "t_ms": 289
+  },
+  {
+   "lastPaintT": 4984.5,
+   "raf": 21,
+   "nowT": 5791,
+   "t_ms": 500
+  },
+  {
+   "lastPaintT": 4984.5,
+   "raf": 30,
+   "nowT": 6005,
+   "t_ms": 785
+  },
+  {
+   "lastPaintT": 4984.5,
+   "raf": 39,
+   "nowT": 6290,
+   "t_ms": 1001
+  },
+  {
+   "lastPaintT": 4984.5,
+   "raf": 46,
+   "nowT": 6500,
+   "t_ms": 1211
+  },
+  {
+   "lastPaintT": 4984.5,
+   "raf": 57,
+   "nowT": 6769,
+   "t_ms": 1478
+  },
+  {
+   "lastPaintT": 4984.5,
+   "raf": 67,
+   "nowT": 6986,
+   "t_ms": 1694
+  },
+  {
+   "lastPaintT": 7001.299999999814,
+   "raf": 75,
+   "nowT": 7197,
+   "t_ms": 1910
+  },
+  {
+   "lastPaintT": 7001.299999999814,
+   "raf": 84,
+   "nowT": 7410,
+   "t_ms": 2173
+  },
+  {
+   "lastPaintT": 7001.299999999814,
+   "raf": 94,
+   "nowT": 7676,
+   "t_ms": 2384
+  },
+  {
+   "lastPaintT": 7001.299999999814,
+   "raf": 102,
+   "nowT": 7887,
+   "t_ms": 2602
+  },
+  {
+   "lastPaintT": 7001.299999999814,
+   "raf": 111,
+   "nowT": 8165,
+   "t_ms": 2886
+  },
+  {
+   "lastPaintT": 7001.299999999814,
+   "raf": 121,
+   "nowT": 8394,
+   "t_ms": 3102
+  },
+  {
+   "lastPaintT": 7001.299999999814,
+   "raf": 129,
+   "nowT": 8605,
+   "t_ms": 3373
+  },
+  {
+   "lastPaintT": 7001.299999999814,
+   "raf": 138,
+   "nowT": 8875,
+   "t_ms": 3582
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 146,
+   "nowT": 9081,
+   "t_ms": 3788
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 155,
+   "nowT": 9290,
+   "t_ms": 3997
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 165,
+   "nowT": 9565,
+   "t_ms": 4274
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 176,
+   "nowT": 9775,
+   "t_ms": 4483
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 185,
+   "nowT": 9986,
+   "t_ms": 4698
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 193,
+   "nowT": 10196,
+   "t_ms": 4904
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 202,
+   "nowT": 10404,
+   "t_ms": 5113
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 212,
+   "nowT": 10671,
+   "t_ms": 5379
+  },
+  {
+   "lastPaintT": 9001.5,
+   "raf": 219,
+   "nowT": 10878,
+   "t_ms": 5585
+  },
+  {
+   "lastPaintT": 11064.600000000559,
+   "raf": 228,
+   "nowT": 11098,
+   "t_ms": 5812
+  },
+  {
+   "lastPaintT": 11064.600000000559,
+   "raf": 237,
+   "nowT": 11382,
+   "t_ms": 6095
+  },
+  {
+   "lastPaintT": 11064.600000000559,
+   "raf": 245,
+   "nowT": 11598,
+   "t_ms": 6374
+  },
+  {
+   "lastPaintT": 11064.600000000559,
+   "raf": 251,
+   "nowT": 11875,
+   "t_ms": 6584
+  },
+  {
+   "lastPaintT": 11064.600000000559,
+   "raf": 261,
+   "nowT": 12101,
+   "t_ms": 6811
+  }
+ ],
+ "rest_window": {
+  "window_ms": [
+   1694,
+   6811
+  ],
+  "distinct_paints": [
+   4984.5,
+   7001.299999999814,
+   9001.5,
+   11064.600000000559
+  ],
+  "paint_count_in_window": 4,
+  "raf_first": 67,
+  "raf_last": 261,
+  "raf_frames_in_window": 194
+ },
+ "flyout": {
+  "lastPaintT_before": 11064.600000000559,
+  "backstop_due_in_ms_at_click": 688,
+  "repaint_after_click_ms": null,
+  "flags_before": "||L||||7||0|1||0|1280|800|0",
+  "flags_after": "||L||||7||0|1|E|0|1280|800|0",
+  "fly_hidden_before": true,
+  "fly_hidden_after": false
+ },
+ "play_drive_grain2": {
+  "storyShown": 633,
+  "storyText": 633,
+  "caption": 633,
+  "stop": 633,
+  "complete": 633,
+  "spread": 0
+ },
+ "loadavg_end": [
+  6.455078125,
+  4.43212890625,
+  5.0322265625
+ ]
+}

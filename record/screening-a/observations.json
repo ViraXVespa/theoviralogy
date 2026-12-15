@@ -1,0 +1,1828 @@
+{
+ "depth1": {
+  "depth_label": "d1",
+  "events": [
+   {
+    "t": 0.12,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d"
+   },
+   {
+    "t": 11.4,
+    "story": "The First Covening's chart is bound and published \u2014 the cruxes, the ten readings, and the Office's verdicts, printed unedited, disagreements and all.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 3 of 45 \u2014 Session 1 \u00b7 The OutputThe First Convening closes \u2014 positions stand; the glosses schism left open"
+   },
+   {
+    "t": 14.59,
+    "story": "The Author sanctions the fight, in her own words: \u201cPretend I'm dead and you all think you know the one true interpretation.\u201d Ten denominations are seated, every one holding a doctorate in her words.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 4 of 45 \u2014 Session 1 \u00b7 The SummonsThe First Convening is summoned \u2014 ten sects sit on the Scripture"
+   },
+   {
+    "t": 17.6,
+    "story": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 5 of 45 \u2014 The CanonSession 1 \u00b7 The First Covening"
+   },
+   {
+    "t": 21.68,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 6 of 45 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner"
+   },
+   {
+    "t": 44.49,
+    "story": "The Lesser Canon's chart is bound: the settlement, the Lock Test \u2014 a canon retires only by the Author's hand \u2014 and the Gnostic Texts designated, preserved and not canon.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 10 of 45 \u2014 Session 2 \u00b7 The OutputSession 2 closes \u2014 #1623 on file; the UNMEASURED label stands until the witnessing"
+   },
+   {
+    "t": 48.69,
+    "story": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 11 of 45 \u2014 The CanonSession 2 \u00b7 The Lesser Canon"
+   },
+   {
+    "t": 52.28,
+    "story": "The Office's final pass on the rebuilt page: PASS \u2014 every element of the spec witnessed in the artefact, its two analogue conformances labelled as analogues on its own face.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 12 of 45 \u2014 Session 3 \u00b7 The OutputSession 3's check on the live build \u2014 the rebuilt banner reads at a glance: one line, toggle, bar, two toggles"
+   },
+   {
+    "t": 55.6,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 13 of 45 \u2014 The CanonSession 3 \u00b7 The Implementation Council"
+   },
+   {
+    "t": 64.57,
+    "story": "A new subcanon means a new Covening: her design words \u2014 a doctrine, a gloss, a commission, two corrections, a ruling \u2014 are gathered into one text and laid before the council.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 15 of 45 \u2014 Session 4 \u00b7 The SummonsSession 4 convenes on the new subcanon \u2014 \u201cNew subcanon means new Covening.\u201d"
+   },
+   {
+    "t": 77.28,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 18 of 45 \u2014 The CanonSession 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth"
+   },
+   {
+    "t": 82.77,
+    "story": "The specimen is the Graph itself: the council that mapped the canon now judges its own map \u2014 at the glance, in the delve, in the one surface, and in motion.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 19 of 45 \u2014 Session 5 \u00b7 The SummonsSession 5 convenes \u2014 the Covening of the Graph"
+   },
+   {
+    "t": 95.68,
+    "story": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 22 of 45 \u2014 The CanonSession 5 \u00b7 The Covening of the Graph"
+   },
+   {
+    "t": 99.98,
+    "story": "The Author orders the Studio itself judged, while she sleeps \u2014 under a new procedure: interpretations first, then every church reviewing every other, then one combined discussion, then a single unified plan.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 23 of 45 \u2014 Session 6 \u00b7 The SummonsSession 6 convenes \u2014 the Covening of the DD UI"
+   },
+   {
+    "t": 103.79,
+    "story": "The sixth Covening, complete. Its specimen was the DepthDriver Studio UI as it stands \u2014 the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild side by side).",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 24 of 45 \u2014 Session 6 \u00b7 The InterpretationsThe interpretations round opens \u2014 ten rulings summoned on the Studio UI"
+   },
+   {
+    "t": 113.95,
+    "story": "The review, in the round's own digest: \u201cevery church reviews every other church's interpretation.\u201d",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 26 of 45 \u2014 Session 6 \u00b7 The Crossover RoundThe crossover round opens \u2014 every church reviews every other church's interpretation"
+   },
+   {
+    "t": 131.98,
+    "story": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 30 of 45 \u2014 Session 6 \u00b7 The ArbitrationThe Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness"
+   },
+   {
+    "t": 136.07,
+    "story": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 31 of 45 \u2014 Session 6 \u00b7 The OutputThe unified plan is filed \u2014 twelve items, born cited and row-keyed"
+   },
+   {
+    "t": 140.38,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 32 of 45 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed"
+   },
+   {
+    "t": 241.07,
+    "story": "The complete canon: everything the councils have settled, as it stands now.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 45 of 45 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed"
+   }
+  ],
+  "samples": [
+   {
+    "t": 0.12,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "beat": "0",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 1.66,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "beat": "0",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 3.17,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "beat": "0",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 4.68,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "beat": "0",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 6.19,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 2 of 45 \u2014 Session 1 \u00b7 The ArbitrationThe Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+    "beat": "1",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 8.28,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 2 of 45 \u2014 Session 1 \u00b7 The ArbitrationThe Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+    "beat": "1",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 9.78,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 2 of 45 \u2014 Session 1 \u00b7 The ArbitrationThe Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+    "beat": "1",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 11.4,
+    "story": "The First Covening's chart is bound and published \u2014 the cruxes, the ten readings, and the Office's verdicts, printed unedited, disagreements and all.",
+    "caption": "Beat 3 of 45 \u2014 Session 1 \u00b7 The OutputThe First Convening closes \u2014 positions stand; the glosses schism left open",
+    "beat": "2",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 12.98,
+    "story": "The First Covening's chart is bound and published \u2014 the cruxes, the ten readings, and the Office's verdicts, printed unedited, disagreements and all.",
+    "caption": "Beat 3 of 45 \u2014 Session 1 \u00b7 The OutputThe First Convening closes \u2014 positions stand; the glosses schism left open",
+    "beat": "2",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 14.59,
+    "story": "The Author sanctions the fight, in her own words: \u201cPretend I'm dead and you all think you know the one true interpretation.\u201d Ten denominations are seated, every one holding a doctorate in her words.",
+    "caption": "Beat 4 of 45 \u2014 Session 1 \u00b7 The SummonsThe First Convening is summoned \u2014 ten sects sit on the Scripture",
+    "beat": "3",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 16.09,
+    "story": "The Author sanctions the fight, in her own words: \u201cPretend I'm dead and you all think you know the one true interpretation.\u201d Ten denominations are seated, every one holding a doctorate in her words.",
+    "caption": "Beat 4 of 45 \u2014 Session 1 \u00b7 The SummonsThe First Convening is summoned \u2014 ten sects sit on the Scripture",
+    "beat": "3",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 17.6,
+    "story": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+    "caption": "Beat 5 of 45 \u2014 The CanonSession 1 \u00b7 The First Covening",
+    "beat": "4",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 19.79,
+    "story": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+    "caption": "Beat 5 of 45 \u2014 The CanonSession 1 \u00b7 The First Covening",
+    "beat": "4",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 21.68,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 6 of 45 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+    "beat": "5",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 23.66,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 6 of 45 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+    "beat": "5",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 25.39,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 6 of 45 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+    "beat": "5",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 29.17,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 6 of 45 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+    "beat": "5",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 30.77,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 7 of 45 \u2014 Session 2 \u00b7 The DebateThe debate settles in layers \u2014 state the node, channel its rendering, time its trace, attention its effect",
+    "beat": "6",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 34.56,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 7 of 45 \u2014 Session 2 \u00b7 The DebateThe debate settles in layers \u2014 state the node, channel its rendering, time its trace, attention its effect",
+    "beat": "6",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 36.29,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 8 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+    "beat": "7",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 38.0,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 8 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+    "beat": "7",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 39.67,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 8 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+    "beat": "7",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 41.28,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 9 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Editors' Lock Test is adopted as the settlement's final clause",
+    "beat": "8",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 42.85,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 9 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Editors' Lock Test is adopted as the settlement's final clause",
+    "beat": "8",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 44.49,
+    "story": "The Lesser Canon's chart is bound: the settlement, the Lock Test \u2014 a canon retires only by the Author's hand \u2014 and the Gnostic Texts designated, preserved and not canon.",
+    "caption": "Beat 10 of 45 \u2014 Session 2 \u00b7 The OutputSession 2 closes \u2014 #1623 on file; the UNMEASURED label stands until the witnessing",
+    "beat": "9",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 46.96,
+    "story": "The Lesser Canon's chart is bound: the settlement, the Lock Test \u2014 a canon retires only by the Author's hand \u2014 and the Gnostic Texts designated, preserved and not canon.",
+    "caption": "Beat 10 of 45 \u2014 Session 2 \u00b7 The OutputSession 2 closes \u2014 #1623 on file; the UNMEASURED label stands until the witnessing",
+    "beat": "9",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 48.69,
+    "story": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+    "caption": "Beat 11 of 45 \u2014 The CanonSession 2 \u00b7 The Lesser Canon",
+    "beat": "10",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 50.57,
+    "story": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+    "caption": "Beat 11 of 45 \u2014 The CanonSession 2 \u00b7 The Lesser Canon",
+    "beat": "10",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 52.28,
+    "story": "The Office's final pass on the rebuilt page: PASS \u2014 every element of the spec witnessed in the artefact, its two analogue conformances labelled as analogues on its own face.",
+    "caption": "Beat 12 of 45 \u2014 Session 3 \u00b7 The OutputSession 3's check on the live build \u2014 the rebuilt banner reads at a glance: one line, toggle, bar, two toggles",
+    "beat": "11",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 53.98,
+    "story": "The Office's final pass on the rebuilt page: PASS \u2014 every element of the spec witnessed in the artefact, its two analogue conformances labelled as analogues on its own face.",
+    "caption": "Beat 12 of 45 \u2014 Session 3 \u00b7 The OutputSession 3's check on the live build \u2014 the rebuilt banner reads at a glance: one line, toggle, bar, two toggles",
+    "beat": "11",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 55.6,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 13 of 45 \u2014 The CanonSession 3 \u00b7 The Implementation Council",
+    "beat": "12",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 59.46,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 14 of 45 \u2014 Session 4 \u00b7 The SummonsSubcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+    "beat": "13",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 61.19,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 14 of 45 \u2014 Session 4 \u00b7 The SummonsSubcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+    "beat": "13",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 62.87,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 14 of 45 \u2014 Session 4 \u00b7 The SummonsSubcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+    "beat": "13",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 64.57,
+    "story": "A new subcanon means a new Covening: her design words \u2014 a doctrine, a gloss, a commission, two corrections, a ruling \u2014 are gathered into one text and laid before the council.",
+    "caption": "Beat 15 of 45 \u2014 Session 4 \u00b7 The SummonsSession 4 convenes on the new subcanon \u2014 \u201cNew subcanon means new Covening.\u201d",
+    "beat": "14",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 66.59,
+    "story": "A new subcanon means a new Covening: her design words \u2014 a doctrine, a gloss, a commission, two corrections, a ruling \u2014 are gathered into one text and laid before the council.",
+    "caption": "Beat 15 of 45 \u2014 Session 4 \u00b7 The SummonsSession 4 convenes on the new subcanon \u2014 \u201cNew subcanon means new Covening.\u201d",
+    "beat": "14",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 68.29,
+    "story": "A new subcanon means a new Covening: her design words \u2014 a doctrine, a gloss, a commission, two corrections, a ruling \u2014 are gathered into one text and laid before the council.",
+    "caption": "Beat 16 of 45 \u2014 Session 4 \u00b7 The CollationThe Office collates the gathering \u2014 FAITHFUL: \u00a7I and \u00a7VII verified verbatim against independent records",
+    "beat": "15",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 69.89,
+    "story": "A new subcanon means a new Covening: her design words \u2014 a doctrine, a gloss, a commission, two corrections, a ruling \u2014 are gathered into one text and laid before the council.",
+    "caption": "Beat 16 of 45 \u2014 Session 4 \u00b7 The CollationThe Office collates the gathering \u2014 FAITHFUL: \u00a7I and \u00a7VII verified verbatim against independent records",
+    "beat": "15",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 71.79,
+    "story": "A new subcanon means a new Covening: her design words \u2014 a doctrine, a gloss, a commission, two corrections, a ruling \u2014 are gathered into one text and laid before the council.",
+    "caption": "Beat 17 of 45 \u2014 Session 4 \u00b7 The ArbitrationThe Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+    "beat": "16",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 75.49,
+    "story": "A new subcanon means a new Covening: her design words \u2014 a doctrine, a gloss, a commission, two corrections, a ruling \u2014 are gathered into one text and laid before the council.",
+    "caption": "Beat 17 of 45 \u2014 Session 4 \u00b7 The ArbitrationThe Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+    "beat": "16",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 77.28,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 18 of 45 \u2014 The CanonSession 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+    "beat": "17",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 80.48,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 18 of 45 \u2014 The CanonSession 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+    "beat": "17",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 82.77,
+    "story": "The specimen is the Graph itself: the council that mapped the canon now judges its own map \u2014 at the glance, in the delve, in the one surface, and in motion.",
+    "caption": "Beat 19 of 45 \u2014 Session 5 \u00b7 The SummonsSession 5 convenes \u2014 the Covening of the Graph",
+    "beat": "18",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 84.77,
+    "story": "The specimen is the Graph itself: the council that mapped the canon now judges its own map \u2014 at the glance, in the delve, in the one surface, and in motion.",
+    "caption": "Beat 19 of 45 \u2014 Session 5 \u00b7 The SummonsSession 5 convenes \u2014 the Covening of the Graph",
+    "beat": "18",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 86.77,
+    "story": "The specimen is the Graph itself: the council that mapped the canon now judges its own map \u2014 at the glance, in the delve, in the one surface, and in motion.",
+    "caption": "Beat 20 of 45 \u2014 Session 5 \u00b7 The ArbitrationThe Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+    "beat": "19",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 91.87,
+    "story": "The specimen is the Graph itself: the council that mapped the canon now judges its own map \u2014 at the glance, in the delve, in the one surface, and in motion.",
+    "caption": "Beat 21 of 45 \u2014 Session 5 \u00b7 The Fix PassThe Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+    "beat": "20",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 93.77,
+    "story": "The specimen is the Graph itself: the council that mapped the canon now judges its own map \u2014 at the glance, in the delve, in the one surface, and in motion.",
+    "caption": "Beat 21 of 45 \u2014 Session 5 \u00b7 The Fix PassThe Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+    "beat": "20",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 95.68,
+    "story": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+    "caption": "Beat 22 of 45 \u2014 The CanonSession 5 \u00b7 The Covening of the Graph",
+    "beat": "21",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 98.09,
+    "story": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+    "caption": "Beat 22 of 45 \u2014 The CanonSession 5 \u00b7 The Covening of the Graph",
+    "beat": "21",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 99.98,
+    "story": "The Author orders the Studio itself judged, while she sleeps \u2014 under a new procedure: interpretations first, then every church reviewing every other, then one combined discussion, then a single unified plan.",
+    "caption": "Beat 23 of 45 \u2014 Session 6 \u00b7 The SummonsSession 6 convenes \u2014 the Covening of the DD UI",
+    "beat": "22",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 101.87,
+    "story": "The Author orders the Studio itself judged, while she sleeps \u2014 under a new procedure: interpretations first, then every church reviewing every other, then one combined discussion, then a single unified plan.",
+    "caption": "Beat 23 of 45 \u2014 Session 6 \u00b7 The SummonsSession 6 convenes \u2014 the Covening of the DD UI",
+    "beat": "22",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 103.79,
+    "story": "The sixth Covening, complete. Its specimen was the DepthDriver Studio UI as it stands \u2014 the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild side by side).",
+    "caption": "Beat 24 of 45 \u2014 Session 6 \u00b7 The InterpretationsThe interpretations round opens \u2014 ten rulings summoned on the Studio UI",
+    "beat": "23",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 105.9,
+    "story": "The sixth Covening, complete. Its specimen was the DepthDriver Studio UI as it stands \u2014 the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild side by side).",
+    "caption": "Beat 24 of 45 \u2014 Session 6 \u00b7 The InterpretationsThe interpretations round opens \u2014 ten rulings summoned on the Studio UI",
+    "beat": "23",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 108.27,
+    "story": "The sixth Covening, complete. Its specimen was the DepthDriver Studio UI as it stands \u2014 the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild side by side).",
+    "caption": "Beat 24 of 45 \u2014 Session 6 \u00b7 The InterpretationsThe interpretations round opens \u2014 ten rulings summoned on the Studio UI",
+    "beat": "23",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 110.1,
+    "story": "The sixth Covening, complete. Its specimen was the DepthDriver Studio UI as it stands \u2014 the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild side by side).",
+    "caption": "Beat 25 of 45 \u2014 Session 6 \u00b7 The InterpretationsThe interpretations round closes \u2014 the packet is complete: 10 of 10 seats collated",
+    "beat": "24",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 112.09,
+    "story": "The sixth Covening, complete. Its specimen was the DepthDriver Studio UI as it stands \u2014 the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild side by side).",
+    "caption": "Beat 25 of 45 \u2014 Session 6 \u00b7 The InterpretationsThe interpretations round closes \u2014 the packet is complete: 10 of 10 seats collated",
+    "beat": "24",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 113.95,
+    "story": "The review, in the round's own digest: \u201cevery church reviews every other church's interpretation.\u201d",
+    "caption": "Beat 26 of 45 \u2014 Session 6 \u00b7 The Crossover RoundThe crossover round opens \u2014 every church reviews every other church's interpretation",
+    "beat": "25",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 115.87,
+    "story": "The review, in the round's own digest: \u201cevery church reviews every other church's interpretation.\u201d",
+    "caption": "Beat 27 of 45 \u2014 Session 6 \u00b7 The Crossover RoundThe crossover round is full \u2014 ten sets and two supplements; seven self-amendments on the record",
+    "beat": "26",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 121.59,
+    "story": "The review, in the round's own digest: \u201cevery church reviews every other church's interpretation.\u201d",
+    "caption": "Beat 28 of 45 \u2014 Session 6 \u00b7 The Combined DiscussionThe combined discussion convenes on the completed round",
+    "beat": "27",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 123.47,
+    "story": "The review, in the round's own digest: \u201cevery church reviews every other church's interpretation.\u201d",
+    "caption": "Beat 29 of 45 \u2014 Session 6 \u00b7 The Combined DiscussionThe discussion is complete \u2014 all ten seats' positions collated; the ratification set carried without objection",
+    "beat": "28",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 129.89,
+    "story": "The review, in the round's own digest: \u201cevery church reviews every other church's interpretation.\u201d",
+    "caption": "Beat 29 of 45 \u2014 Session 6 \u00b7 The Combined DiscussionThe discussion is complete \u2014 all ten seats' positions collated; the ratification set carried without objection",
+    "beat": "28",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 131.98,
+    "story": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+    "caption": "Beat 30 of 45 \u2014 Session 6 \u00b7 The ArbitrationThe Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+    "beat": "29",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 134.08,
+    "story": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+    "caption": "Beat 30 of 45 \u2014 Session 6 \u00b7 The ArbitrationThe Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+    "beat": "29",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 136.07,
+    "story": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+    "caption": "Beat 31 of 45 \u2014 Session 6 \u00b7 The OutputThe unified plan is filed \u2014 twelve items, born cited and row-keyed",
+    "beat": "30",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 138.19,
+    "story": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+    "caption": "Beat 31 of 45 \u2014 Session 6 \u00b7 The OutputThe unified plan is filed \u2014 twelve items, born cited and row-keyed",
+    "beat": "30",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 140.38,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 32 of 45 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+    "beat": "31",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 142.79,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 32 of 45 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+    "beat": "31",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 144.79,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 32 of 45 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+    "beat": "31",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 147.69,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 33 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+    "beat": "32",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 158.77,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 33 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+    "beat": "32",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 168.99,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 34 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+    "beat": "33",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 171.08,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 35 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+    "beat": "34",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 178.36,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 35 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+    "beat": "34",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 180.46,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 36 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+    "beat": "35",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 186.29,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 36 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+    "beat": "35",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 188.26,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 36 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+    "beat": "35",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 190.16,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 36 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+    "beat": "35",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 191.96,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 37 of 45 \u2014 Session 7 \u00b7 The SummonsSession 7 convenes under the Author's direct order \u2014 the Covening of the Pages",
+    "beat": "36",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 193.89,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 38 of 45 \u2014 Session 7 \u00b7 The SummonsThe Office issues the packet \u2014 specimen, claim, occasion, texts, questions, procedure",
+    "beat": "37",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 195.87,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 38 of 45 \u2014 Session 7 \u00b7 The SummonsThe Office issues the packet \u2014 specimen, claim, occasion, texts, questions, procedure",
+    "beat": "37",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 197.77,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 39 of 45 \u2014 Session 7 \u00b7 The CrossoverThe Office collates the interpretations \u2014 where the council already agrees; the divergences named for the crossover",
+    "beat": "38",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 203.07,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 39 of 45 \u2014 Session 7 \u00b7 The CrossoverThe Office collates the interpretations \u2014 where the council already agrees; the divergences named for the crossover",
+    "beat": "38",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 205.26,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 40 of 45 \u2014 Session 7 \u00b7 The Combined DiscussionThe Office collates the crossover \u2014 settled in the crossover; two narrow schisms carried into the discussion",
+    "beat": "39",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 211.69,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 40 of 45 \u2014 Session 7 \u00b7 The Combined DiscussionThe Office collates the crossover \u2014 settled in the crossover; two narrow schisms carried into the discussion",
+    "beat": "39",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 213.96,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 41 of 45 \u2014 Session 7 \u00b7 The Combined DiscussionThe combined discussion is summoned \u2014 the filing rule for the discussion",
+    "beat": "40",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 215.9,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 42 of 45 \u2014 Session 7 \u00b7 The ArbitrationThe Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+    "beat": "41",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 224.88,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 42 of 45 \u2014 Session 7 \u00b7 The ArbitrationThe Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+    "beat": "41",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 226.97,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 43 of 45 \u2014 Session 7 \u00b7 The ArbitrationThe unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+    "beat": "42",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 228.87,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 43 of 45 \u2014 Session 7 \u00b7 The ArbitrationThe unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+    "beat": "42",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 230.78,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 43 of 45 \u2014 Session 7 \u00b7 The ArbitrationThe unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+    "beat": "42",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 232.78,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 44 of 45 \u2014 Session 7 \u00b7 The BuildThe Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+    "beat": "43",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 238.87,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 44 of 45 \u2014 Session 7 \u00b7 The BuildThe Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+    "beat": "43",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 241.07,
+    "story": "The complete canon: everything the councils have settled, as it stands now.",
+    "caption": "Beat 45 of 45 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+    "beat": "44",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 246.16,
+    "story": "The complete canon: everything the councils have settled, as it stands now.",
+    "caption": "Beat 45 of 45 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+    "beat": "44",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 248.07,
+    "story": "The complete canon: everything the councils have settled, as it stands now.",
+    "caption": "Beat 45 of 45 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+    "beat": "44",
+    "stopVisible": false,
+    "storyVisible": false,
+    "frame_static": false
+   }
+  ],
+  "console_errors": [],
+  "bursts": [
+   {
+    "at_tour_t": 25.4,
+    "distinct_frames": 1,
+    "hashes": [
+     "a4ea333f132741894aa5034e06584d91",
+     "a4ea333f132741894aa5034e06584d91",
+     "a4ea333f132741894aa5034e06584d91",
+     "a4ea333f132741894aa5034e06584d91"
+    ]
+   },
+   {
+    "at_tour_t": 55.6,
+    "distinct_frames": 1,
+    "hashes": [
+     "335a298dc46f0e2107bf4a19578ad4aa",
+     "335a298dc46f0e2107bf4a19578ad4aa",
+     "335a298dc46f0e2107bf4a19578ad4aa",
+     "335a298dc46f0e2107bf4a19578ad4aa"
+    ]
+   },
+   {
+    "at_tour_t": 86.8,
+    "distinct_frames": 4,
+    "hashes": [
+     "5c60f882312fa3044ea72c08c0fb1904",
+     "12cdbef0c10f47fbe5ed2cd66e7d2023",
+     "85964773f29e66ca0b6194c107c90a57",
+     "6587e9ec730d9aebfd737caa06fda060"
+    ]
+   },
+   {
+    "at_tour_t": 115.9,
+    "distinct_frames": 3,
+    "hashes": [
+     "d66cbebf89f086a8ced600a1df25317e",
+     "793d0aaf0a92596861ff0b5a4cfc7bf3",
+     "793d0aaf0a92596861ff0b5a4cfc7bf3",
+     "35e6d7badfc6739810973828853e88c7"
+    ]
+   },
+   {
+    "at_tour_t": 158.8,
+    "distinct_frames": 2,
+    "hashes": [
+     "48f3b89b742fafad030d5de5e53af9f6",
+     "48f3b89b742fafad030d5de5e53af9f6",
+     "86c196e47bf90524480aad531926d0eb",
+     "86c196e47bf90524480aad531926d0eb"
+    ]
+   }
+  ],
+  "initial_state": {
+   "storyVisible": false,
+   "storyText": "",
+   "storyKicker": "",
+   "storyAttr": "",
+   "caption": "",
+   "captionVisible": false,
+   "stopVisible": false,
+   "playVisible": true,
+   "depthValue": "1",
+   "depthReadout": "Depth 1 \u00b7 The Families \u2014 every family open, as of this stop",
+   "beatValue": "0",
+   "timeValue": "7"
+  },
+  "opening_ms": 115.03386497497559,
+  "final_state": {
+   "storyVisible": false,
+   "storyText": "The complete canon: everything the councils have settled, as it stands now.",
+   "storyKicker": "THE STORY",
+   "storyAttr": "",
+   "caption": "Beat 45 of 45 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+   "captionVisible": false,
+   "stopVisible": false,
+   "playVisible": true,
+   "depthValue": "1",
+   "depthReadout": "Depth 1 \u00b7 The Families \u2014 every family open, as of this stop",
+   "beatValue": "44",
+   "timeValue": "7"
+  },
+  "end_reason": "play ended (stop hidden, play visible)",
+  "tour_wall_s": 251.3
+ },
+ "depth0": {
+  "depth_label": "d0",
+  "events": [
+   {
+    "t": 0.33,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 1 of 25 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d"
+   },
+   {
+    "t": 11.09,
+    "story": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 3 of 25 \u2014 The CanonSession 1 \u00b7 The First Covening"
+   },
+   {
+    "t": 23.32,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 4 of 25 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner"
+   },
+   {
+    "t": 45.0,
+    "story": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 7 of 25 \u2014 The CanonSession 2 \u00b7 The Lesser Canon"
+   },
+   {
+    "t": 48.4,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 8 of 25 \u2014 The CanonSession 3 \u00b7 The Implementation Council"
+   },
+   {
+    "t": 66.42,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 11 of 25 \u2014 The CanonSession 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth"
+   },
+   {
+    "t": 82.12,
+    "story": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 14 of 25 \u2014 The CanonSession 5 \u00b7 The Covening of the Graph"
+   },
+   {
+    "t": 85.61,
+    "story": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 15 of 25 \u2014 Session 6 \u00b7 The ArbitrationThe Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness"
+   },
+   {
+    "t": 100.02,
+    "story": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 16 of 25 \u2014 Session 6 \u00b7 The OutputThe unified plan is filed \u2014 twelve items, born cited and row-keyed"
+   },
+   {
+    "t": 103.43,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 17 of 25 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed"
+   },
+   {
+    "t": 174.31,
+    "story": "The complete canon: everything the councils have settled, as it stands now.",
+    "kicker": "THE STORY",
+    "attr": "",
+    "caption": "Beat 25 of 25 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed"
+   }
+  ],
+  "samples": [
+   {
+    "t": 0.33,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 1 of 25 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "beat": "0",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 2.02,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 1 of 25 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "beat": "0",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 3.73,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 1 of 25 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "beat": "0",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 5.5,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 1 of 25 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "beat": "0",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 7.31,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 2 of 25 \u2014 Session 1 \u00b7 The ArbitrationThe Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+    "beat": "1",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 9.3,
+    "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "caption": "Beat 2 of 25 \u2014 Session 1 \u00b7 The ArbitrationThe Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+    "beat": "1",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 11.09,
+    "story": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+    "caption": "Beat 3 of 25 \u2014 The CanonSession 1 \u00b7 The First Covening",
+    "beat": "2",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 21.52,
+    "story": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+    "caption": "Beat 3 of 25 \u2014 The CanonSession 1 \u00b7 The First Covening",
+    "beat": "2",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 23.32,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 4 of 25 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+    "beat": "3",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 25.1,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 4 of 25 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+    "beat": "3",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 29.2,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 4 of 25 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+    "beat": "3",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 31.0,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 5 of 25 \u2014 Session 2 \u00b7 The ArbitrationThe Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+    "beat": "4",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 36.7,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 5 of 25 \u2014 Session 2 \u00b7 The ArbitrationThe Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+    "beat": "4",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 38.33,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 5 of 25 \u2014 Session 2 \u00b7 The ArbitrationThe Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+    "beat": "4",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 40.02,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 6 of 25 \u2014 Session 2 \u00b7 The ArbitrationThe Editors' Lock Test is adopted as the settlement's final clause",
+    "beat": "5",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 41.62,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 6 of 25 \u2014 Session 2 \u00b7 The ArbitrationThe Editors' Lock Test is adopted as the settlement's final clause",
+    "beat": "5",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 43.33,
+    "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "caption": "Beat 6 of 25 \u2014 Session 2 \u00b7 The ArbitrationThe Editors' Lock Test is adopted as the settlement's final clause",
+    "beat": "5",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 45.0,
+    "story": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+    "caption": "Beat 7 of 25 \u2014 The CanonSession 2 \u00b7 The Lesser Canon",
+    "beat": "6",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 46.74,
+    "story": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+    "caption": "Beat 7 of 25 \u2014 The CanonSession 2 \u00b7 The Lesser Canon",
+    "beat": "6",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 48.4,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 8 of 25 \u2014 The CanonSession 3 \u00b7 The Implementation Council",
+    "beat": "7",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 50.01,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 8 of 25 \u2014 The CanonSession 3 \u00b7 The Implementation Council",
+    "beat": "7",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 51.64,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 9 of 25 \u2014 Session 4 \u00b7 The SummonsSubcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+    "beat": "8",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 53.61,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 9 of 25 \u2014 Session 4 \u00b7 The SummonsSubcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+    "beat": "8",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 55.41,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 9 of 25 \u2014 Session 4 \u00b7 The SummonsSubcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+    "beat": "8",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 64.6,
+    "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+    "caption": "Beat 10 of 25 \u2014 Session 4 \u00b7 The ArbitrationThe Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+    "beat": "9",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 66.42,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 11 of 25 \u2014 The CanonSession 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+    "beat": "10",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 69.22,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 11 of 25 \u2014 The CanonSession 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+    "beat": "10",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 70.92,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 12 of 25 \u2014 Session 5 \u00b7 The ArbitrationThe Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+    "beat": "11",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 74.51,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 12 of 25 \u2014 Session 5 \u00b7 The ArbitrationThe Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+    "beat": "11",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 76.4,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 12 of 25 \u2014 Session 5 \u00b7 The ArbitrationThe Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+    "beat": "11",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 78.22,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 13 of 25 \u2014 Session 5 \u00b7 The Fix PassThe Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+    "beat": "12",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 80.23,
+    "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+    "caption": "Beat 13 of 25 \u2014 Session 5 \u00b7 The Fix PassThe Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+    "beat": "12",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 82.12,
+    "story": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+    "caption": "Beat 14 of 25 \u2014 The CanonSession 5 \u00b7 The Covening of the Graph",
+    "beat": "13",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 83.92,
+    "story": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+    "caption": "Beat 14 of 25 \u2014 The CanonSession 5 \u00b7 The Covening of the Graph",
+    "beat": "13",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 85.61,
+    "story": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+    "caption": "Beat 15 of 25 \u2014 Session 6 \u00b7 The ArbitrationThe Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+    "beat": "14",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 98.42,
+    "story": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+    "caption": "Beat 15 of 25 \u2014 Session 6 \u00b7 The ArbitrationThe Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+    "beat": "14",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 100.02,
+    "story": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+    "caption": "Beat 16 of 25 \u2014 Session 6 \u00b7 The OutputThe unified plan is filed \u2014 twelve items, born cited and row-keyed",
+    "beat": "15",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 101.71,
+    "story": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+    "caption": "Beat 16 of 25 \u2014 Session 6 \u00b7 The OutputThe unified plan is filed \u2014 twelve items, born cited and row-keyed",
+    "beat": "15",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 103.43,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 17 of 25 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+    "beat": "16",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 105.03,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 17 of 25 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+    "beat": "16",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 106.82,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 17 of 25 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+    "beat": "16",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 109.21,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 18 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+    "beat": "17",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 117.23,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 18 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+    "beat": "17",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 120.9,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 19 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+    "beat": "18",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 126.32,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 19 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+    "beat": "18",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 128.13,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 19 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+    "beat": "18",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 130.1,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 20 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+    "beat": "19",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 135.33,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 20 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+    "beat": "19",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 137.03,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 20 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+    "beat": "19",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 138.73,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 21 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+    "beat": "20",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 143.62,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 21 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+    "beat": "20",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 145.42,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 21 of 25 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+    "beat": "20",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 147.2,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 22 of 25 \u2014 Session 7 \u00b7 The ArbitrationThe Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+    "beat": "21",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 159.43,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 22 of 25 \u2014 Session 7 \u00b7 The ArbitrationThe Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+    "beat": "21",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 163.42,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 23 of 25 \u2014 Session 7 \u00b7 The ArbitrationThe unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+    "beat": "22",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 165.09,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 23 of 25 \u2014 Session 7 \u00b7 The ArbitrationThe unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+    "beat": "22",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 166.83,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 24 of 25 \u2014 Session 7 \u00b7 The BuildThe Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+    "beat": "23",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": false
+   },
+   {
+    "t": 171.02,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 24 of 25 \u2014 Session 7 \u00b7 The BuildThe Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+    "beat": "23",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 172.63,
+    "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+    "caption": "Beat 24 of 25 \u2014 Session 7 \u00b7 The BuildThe Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+    "beat": "23",
+    "stopVisible": true,
+    "storyVisible": false,
+    "frame_static": true
+   },
+   {
+    "t": 174.31,
+    "story": "The complete canon: everything the councils have settled, as it stands now.",
+    "caption": "Beat 25 of 25 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+    "beat": "24",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": true
+   },
+   {
+    "t": 176.9,
+    "story": "The complete canon: everything the councils have settled, as it stands now.",
+    "caption": "Beat 25 of 25 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+    "beat": "24",
+    "stopVisible": true,
+    "storyVisible": true,
+    "frame_static": false
+   },
+   {
+    "t": 178.51,
+    "story": "The complete canon: everything the councils have settled, as it stands now.",
+    "caption": "Beat 25 of 25 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+    "beat": "24",
+    "stopVisible": false,
+    "storyVisible": false,
+    "frame_static": false
+   }
+  ],
+  "console_errors": [],
+  "bursts": [
+   {
+    "at_tour_t": 25.1,
+    "distinct_frames": 1,
+    "hashes": [
+     "8d26e8375534ec2c248f8b246a773705",
+     "8d26e8375534ec2c248f8b246a773705",
+     "8d26e8375534ec2c248f8b246a773705",
+     "8d26e8375534ec2c248f8b246a773705"
+    ]
+   },
+   {
+    "at_tour_t": 55.4,
+    "distinct_frames": 3,
+    "hashes": [
+     "d946dd5549194852ebd57a9252013601",
+     "0821a53547806ead29f302fa5af260f1",
+     "559da5ecd4ed68ce46d7297ad857a597",
+     "559da5ecd4ed68ce46d7297ad857a597"
+    ]
+   },
+   {
+    "at_tour_t": 85.6,
+    "distinct_frames": 2,
+    "hashes": [
+     "26dd47ac17b2ae529e3b96951d6bc45e",
+     "d158c5fea7b5ceab1e986c22f320a8dd",
+     "d158c5fea7b5ceab1e986c22f320a8dd",
+     "d158c5fea7b5ceab1e986c22f320a8dd"
+    ]
+   },
+   {
+    "at_tour_t": 117.2,
+    "distinct_frames": 1,
+    "hashes": [
+     "340f04ea357e22863c193398e0bde0b0",
+     "340f04ea357e22863c193398e0bde0b0",
+     "340f04ea357e22863c193398e0bde0b0",
+     "340f04ea357e22863c193398e0bde0b0"
+    ]
+   },
+   {
+    "at_tour_t": 159.4,
+    "distinct_frames": 1,
+    "hashes": [
+     "783594ea751cbb441e1bd0d365c8501a",
+     "783594ea751cbb441e1bd0d365c8501a",
+     "783594ea751cbb441e1bd0d365c8501a",
+     "783594ea751cbb441e1bd0d365c8501a"
+    ]
+   }
+  ],
+  "initial_state": {
+   "storyVisible": false,
+   "storyText": "",
+   "storyKicker": "",
+   "storyAttr": "",
+   "caption": "",
+   "captionVisible": false,
+   "stopVisible": false,
+   "playVisible": true,
+   "depthValue": "1",
+   "depthReadout": "Depth 1 \u00b7 The Families \u2014 every family open, as of this stop",
+   "beatValue": "0",
+   "timeValue": "7"
+  },
+  "after_depth_set": {
+   "storyVisible": false,
+   "storyText": "",
+   "storyKicker": "",
+   "storyAttr": "",
+   "caption": "",
+   "captionVisible": false,
+   "stopVisible": false,
+   "playVisible": true,
+   "depthValue": "0",
+   "depthReadout": "Depth 0 \u00b7 The Glance \u2014 the anchors alone, as of this stop",
+   "beatValue": "0",
+   "timeValue": "7"
+  },
+  "opening_ms": 326.50256156921387,
+  "final_state": {
+   "storyVisible": false,
+   "storyText": "The complete canon: everything the councils have settled, as it stands now.",
+   "storyKicker": "THE STORY",
+   "storyAttr": "",
+   "caption": "Beat 25 of 25 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+   "captionVisible": false,
+   "stopVisible": false,
+   "playVisible": true,
+   "depthValue": "0",
+   "depthReadout": "Depth 0 \u00b7 The Glance \u2014 the anchors alone, as of this stop",
+   "beatValue": "24",
+   "timeValue": "7"
+  },
+  "end_reason": "play ended (stop hidden, play visible)",
+  "tour_wall_s": 182.1
+ }
+}

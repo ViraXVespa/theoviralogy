@@ -1,0 +1,591 @@
+{
+ "phase": "tour0",
+ "checks": [
+  {
+   "check": "3 pacing (timed play-through protocol)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "TIMED",
+     "reading": "opening (Play -> first complete beat), measured on its own drive with the focus walk kept out of its clock: 85ms; model expectation (span-before-first, cut entire): 0ms; limit 1000ms. The tour run's internal opening reading (126ms) is superseded by this measurement."
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "per-beat measured vs model expected (base + curve of own gap + span curved once over its aggregated gap): [(0, 7552, 5959), (1, 7534, 4200), (2, 4168, 3000), (3, 1094, 7638)]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "departures beyond the stated tolerance (measured > expected + 2500ms settle allowance, or measured < half the expectation; the truncated last beat excluded): [{'presentedPos': 1, 'identity': {'session': 1, 'stage': 3, 'label': 'The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts', 'kind': 'monument', 'ctx': 'Session 1 \u00b7 The Arbitration'}, 'measuredMs': 7534, 'expectedMs': 4200}]"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "predicted full tour at grain 0: 112191.06654006011ms over 24 presented beats, priced from graph/data/curve-params.json read at run time (bases {'micro': 480.0, 'monument': 4200.0, 'stage': 3000, 'standard': 850.0}, max_gap 3500.0ms, k 1800s); run stopped by: instrument budget: 4 presented beats sampled. The protocol budget-caps its sampling, so no full TIMED tour exists; the total is a MODEL reading."
+    }
+   ]
+  },
+  {
+   "check": "1 scope within the tour (introduction law)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "per-beat scope: [(0, {'ledgerPos': 5, 'extrasFuture': [], 'admittedAboveConfiguredDepth': ['v6'], 'ownIntroMissingSettled': [], 'frameSize': 2, 'stateSize': 6}), (1, {'ledgerPos': 30, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 4, 'stateSize': 14}), (2, {'ledgerPos': 48, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 4, 'stateSize': 48}), (3, {'ledgerPos': 50, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': ['L0'], 'frameSize': 4, 'stateSize': 49})]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "within-beat hidden-beat arrivals: [{'afterPresentedPos': 0, 'hidden': [{'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the plant', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r1'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the prophecy', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r2'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the self-demonstration', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r3'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the predicted corruption', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r4'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the backward reach', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r5'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the outstanding note', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r6'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the reclamation', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r7'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the carrier', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r8'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}]}, {'afterPresentedPos': 1, 'hidden': [{'hiddenBeat': {'session': 1, 'stage': 0, 'label': 'The First Convening is summoned \u2014 ten sects sit on the Scripture', 'kind': 'stage', 'ctx': 'Session 1 \u00b7 The Summons'}, 'intro': ['s-letter', 's-relay', 's-spirit', 's-parse', 's-later', 's-beat', 's-audience', 's-raw', 's-cut', 's-first', 'office'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'A crux opens in the canon \u2014 c1', 'kind': 'micro', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['c1'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'A crux opens in the canon \u2014 c2', 'kind': 'micro', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['c2'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'A crux opens in the canon \u2014 c3', 'kind': 'micro', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['c3'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'A crux opens in the canon \u2014 cg', 'kind': 'micro', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['cg'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Letter files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-desc', 'p2-corrupt', 'p3-flat', 'pg-commentary'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Relay files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-carriers', 'p3-beats'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Spirit files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-brace', 'p3-dissolved'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Later Reading files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-rekey', 'p2-suspended', 'pg-dissent'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Planted Beat files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-time', 'p2-beat'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Audience files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-aud', 'p3-event'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'The Raw Note files its position paper \u2014 submitted to the Convening', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p2-sacred', 'p3-span'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'The First Church files its position paper', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-intimacy', 'p3-received'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}]}, {'afterPresentedPos': 2, 'hidden': []}]"
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "nodes admitted above configured depth (the floor class): [(0, ['v6']), (1, []), (2, []), (3, [])]"
+    }
+   ]
+  },
+  {
+   "check": "4 narration integrity + duplication",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "presented beats with empty story text: []"
+    },
+    {
+     "denomination": "DOM",
+     "reading": "duplication findings: []"
+    }
+   ]
+  },
+  {
+   "check": "5 absent-state during play (time row)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "time row third state sample: None"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "focus attempt during play: {'note': 'not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement'}"
+    }
+   ]
+  },
+  {
+   "check": "6 transfers as motion (frame-differencing)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "flow bursts (mean per-cell luminance change per 110ms, 48x30 downscale; still-frame floor ~0.1 measured on settled intervals): []. Limit of the denomination: the signature cannot separate a travelling pulse from camera travel; late-burst diffs (intervals 4-9, after the camera settle) above the floor are the motion reading. No flow-bearing beat fell inside this run's sampled window: the check is UNEXERCISED in this run, and the FAIL above records the absence of a passing reading, not a measured absence of motion."
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "grain": 0,
+  "stoppedBy": "instrument budget: 4 presented beats sampled",
+  "predictedTourMs": 112191.06654006011,
+  "predictedOpeningMs": 0,
+  "openingMeasuredMs": 126,
+  "focusAttemptDuringPlay": {
+   "note": "not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement"
+  },
+  "timeRowThirdState": null,
+  "beats": [
+   {
+    "presentedPos": 0,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+     "kind": "monument",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 126,
+    "flows": 0,
+    "captionB": "Beat 1 of 24 \u2014 The Greater Canon",
+    "captionSpan": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "storyKicker": "THE STORY",
+    "storyText": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-LC",
+     "A-CONV"
+    ],
+    "tEndMs": 7678,
+    "frameSettled": [
+     "A-GC",
+     "v6"
+    ],
+    "scope": {
+     "ledgerPos": 5,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [
+      "v6"
+     ],
+     "ownIntroMissingSettled": [],
+     "frameSize": 2,
+     "stateSize": 6
+    },
+    "modelDwellSpanMs": 5959.358288770053,
+    "measuredMs": 7552
+   },
+   {
+    "presentedPos": 1,
+    "identity": {
+     "session": 1,
+     "stage": 3,
+     "label": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+     "kind": "monument",
+     "ctx": "Session 1 \u00b7 The Arbitration"
+    },
+    "tStartMs": 7678,
+    "flows": 0,
+    "captionB": "Beat 2 of 24 \u2014 Session 1 \u00b7 The Arbitration",
+    "captionSpan": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+    "storyKicker": "THE STORY",
+    "storyText": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v6"
+    ],
+    "tEndMs": 15212,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "scope": {
+     "ledgerPos": 30,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 4,
+     "stateSize": 14
+    },
+    "modelDwellSpanMs": 4200.0,
+    "measuredMs": 7534
+   },
+   {
+    "presentedPos": 2,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 1 \u00b7 The First Covening",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tStartMs": 15212,
+    "flows": 0,
+    "captionB": "Beat 3 of 24 \u2014 The Canon",
+    "captionSpan": "Session 1 \u00b7 The First Covening",
+    "storyKicker": "THE STORY",
+    "storyText": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "tEndMs": 19380,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "scope": {
+     "ledgerPos": 48,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 4,
+     "stateSize": 48
+    },
+    "modelDwellSpanMs": 3000.0,
+    "measuredMs": 4168
+   },
+   {
+    "presentedPos": 3,
+    "identity": {
+     "session": 2,
+     "stage": 0,
+     "label": "The Author canonizes the Lesser Canon of the Banner",
+     "kind": "monument",
+     "ctx": "Session 2 \u00b7 The Canonization"
+    },
+    "tStartMs": 19380,
+    "flows": 0,
+    "captionB": "Beat 4 of 24 \u2014 Session 2 \u00b7 The Canonization",
+    "captionSpan": "The Author canonizes the Lesser Canon of the Banner",
+    "storyKicker": "THE STORY",
+    "storyText": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "tEndMs": 20474,
+    "truncated": true,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "scope": {
+     "ledgerPos": 50,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [
+      "L0"
+     ],
+     "frameSize": 4,
+     "stateSize": 49
+    },
+    "modelDwellSpanMs": 7637.869822485207,
+    "measuredMs": 1094
+   }
+  ],
+  "withinBeat": [
+   {
+    "afterPresentedPos": 0,
+    "hidden": [
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the plant",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r1"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the prophecy",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r2"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the self-demonstration",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r3"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the predicted corruption",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r4"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the backward reach",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r5"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the outstanding note",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r6"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the reclamation",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r7"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the carrier",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r8"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     }
+    ]
+   },
+   {
+    "afterPresentedPos": 1,
+    "hidden": [
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 0,
+       "label": "The First Convening is summoned \u2014 ten sects sit on the Scripture",
+       "kind": "stage",
+       "ctx": "Session 1 \u00b7 The Summons"
+      },
+      "intro": [
+       "s-letter",
+       "s-relay",
+       "s-spirit",
+       "s-parse",
+       "s-later",
+       "s-beat",
+       "s-audience",
+       "s-raw",
+       "s-cut",
+       "s-first",
+       "office"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "A crux opens in the canon \u2014 c1",
+       "kind": "micro",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "c1"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "A crux opens in the canon \u2014 c2",
+       "kind": "micro",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "c2"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "A crux opens in the canon \u2014 c3",
+       "kind": "micro",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "c3"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "A crux opens in the canon \u2014 cg",
+       "kind": "micro",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "cg"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Letter files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-desc",
+       "p2-corrupt",
+       "p3-flat",
+       "pg-commentary"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Relay files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-carriers",
+       "p3-beats"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Spirit files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-brace",
+       "p3-dissolved"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Later Reading files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-rekey",
+       "p2-suspended",
+       "pg-dissent"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Planted Beat files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-time",
+       "p2-beat"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Audience files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-aud",
+       "p3-event"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "The Raw Note files its position paper \u2014 submitted to the Convening",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p2-sacred",
+       "p3-span"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "The First Church files its position paper",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-intimacy",
+       "p3-received"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     }
+    ]
+   },
+   {
+    "afterPresentedPos": 2,
+    "hidden": []
+   }
+  ],
+  "flowBursts": [],
+  "sampleCount": 75
+ }
+}

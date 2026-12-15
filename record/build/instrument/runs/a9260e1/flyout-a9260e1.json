@@ -1,0 +1,84 @@
+[
+ {
+  "beforePlay": {
+   "flyoutRendered": true,
+   "flyoutDisplay": "flex",
+   "flyoutW": 320,
+   "flyoutH": 228,
+   "depthBtnPressed": "true",
+   "depthIdx": 2,
+   "playing": false,
+   "live": false,
+   "beats": 177,
+   "beat": "The Author speaks \u2014 scripture, text 1 of the canon",
+   "stopHidden": true
+  },
+  "flyoutClosedAtMs": 1033,
+  "samples": [
+   {
+    "t": 1033,
+    "flyoutRendered": false,
+    "depthBtnPressed": "true",
+    "playing": true,
+    "live": true,
+    "depthIdx": 2,
+    "beat": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "stopHidden": false
+   }
+  ],
+  "settled": {
+   "flyoutRendered": false,
+   "flyoutDisplay": "none",
+   "flyoutW": 0,
+   "flyoutH": 0,
+   "depthBtnPressed": "true",
+   "depthIdx": 2,
+   "playing": true,
+   "live": true,
+   "beats": 177,
+   "beat": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+   "stopHidden": false
+  }
+ },
+ {
+  "beforePlay": {
+   "flyoutRendered": true,
+   "flyoutDisplay": "flex",
+   "flyoutW": 320,
+   "flyoutH": 228,
+   "depthBtnPressed": "true",
+   "depthIdx": 2,
+   "playing": false,
+   "live": false,
+   "beats": 177,
+   "beat": "The Author speaks \u2014 scripture, text 1 of the canon",
+   "stopHidden": true
+  },
+  "flyoutClosedAtMs": 2507,
+  "samples": [
+   {
+    "t": 2507,
+    "flyoutRendered": false,
+    "depthBtnPressed": "true",
+    "playing": true,
+    "live": true,
+    "depthIdx": 2,
+    "beat": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "stopHidden": false
+   }
+  ],
+  "settled": {
+   "flyoutRendered": false,
+   "flyoutDisplay": "none",
+   "flyoutW": 0,
+   "flyoutH": 0,
+   "depthBtnPressed": "true",
+   "depthIdx": 2,
+   "playing": true,
+   "live": true,
+   "beats": 177,
+   "beat": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+   "stopHidden": false
+  }
+ }
+]

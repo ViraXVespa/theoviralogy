@@ -1,0 +1,83 @@
+{
+ "phase": "absent",
+ "checks": [
+  {
+   "check": "5 absent-state at rest (stop button)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": {
+      "btnStop_at_rest": {
+       "hiddenProp": true,
+       "display": "none",
+       "w": 0,
+       "h": 0
+      },
+      "btnStop_focus": {
+       "keyboardRoute": {
+        "targetReached": false,
+        "walk": [
+         "btnLabels",
+         "btnReset",
+         "btnAll",
+         "btnTime",
+         "btnDepth",
+         "btnCov",
+         "btnPlay",
+         "timeSlider",
+         "",
+         "btnLabels",
+         "btnReset",
+         "btnAll",
+         "btnTime",
+         "btnDepth",
+         "btnCov",
+         "btnPlay",
+         "timeSlider",
+         "",
+         "btnLabels",
+         "btnReset",
+         "btnAll",
+         "btnTime",
+         "btnDepth",
+         "btnCov",
+         "btnPlay",
+         "timeSlider",
+         "",
+         "btnLabels",
+         "btnReset",
+         "btnAll",
+         "btnTime",
+         "btnDepth",
+         "btnCov",
+         "btnPlay",
+         "timeSlider",
+         "",
+         "btnLabels",
+         "btnReset",
+         "btnAll",
+         "btnTime",
+         "btnDepth",
+         "btnCov",
+         "btnPlay",
+         "timeSlider",
+         ""
+        ]
+       },
+       "domRoute": {
+        "activeElementAfterFocusCall": ""
+       }
+      },
+      "timeRow_at_rest": {
+       "hiddenProp": false,
+       "display": "flex",
+       "w": 1252,
+       "h": 38
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,750 @@
+{
+ "0": {
+  "loadavg": [
+   2.27001953125,
+   4.81787109375,
+   4.05712890625
+  ],
+  "gate_wait_s": 270,
+  "drives": [
+   {
+    "storyShown": 1386,
+    "storyText": 1386,
+    "caption": 1386,
+    "stop": 1386,
+    "complete": 1386,
+    "longtasks": [
+     {
+      "start": 278912,
+      "dur": 73
+     },
+     {
+      "start": 279112,
+      "dur": 65
+     },
+     {
+      "start": 279202,
+      "dur": 399
+     },
+     {
+      "start": 279601,
+      "dur": 133
+     },
+     {
+      "start": 279791,
+      "dur": 87
+     },
+     {
+      "start": 280105,
+      "dur": 81
+     }
+    ]
+   },
+   {
+    "storyShown": 514,
+    "storyText": 514,
+    "caption": 514,
+    "stop": 514,
+    "complete": 514,
+    "longtasks": [
+     {
+      "start": 6291,
+      "dur": 170
+     },
+     {
+      "start": 6590,
+      "dur": 68
+     },
+     {
+      "start": 6690,
+      "dur": 72
+     },
+     {
+      "start": 6804,
+      "dur": 59
+     }
+    ]
+   },
+   {
+    "storyShown": 866,
+    "storyText": 866,
+    "caption": 866,
+    "stop": 866,
+    "complete": 866,
+    "longtasks": [
+     {
+      "start": 7233,
+      "dur": 74
+     },
+     {
+      "start": 7319,
+      "dur": 285
+     },
+     {
+      "start": 7605,
+      "dur": 93
+     },
+     {
+      "start": 7851,
+      "dur": 56
+     },
+     {
+      "start": 7933,
+      "dur": 70
+     },
+     {
+      "start": 8338,
+      "dur": 59
+     }
+    ]
+   },
+   {
+    "storyShown": 524,
+    "storyText": 524,
+    "caption": 524,
+    "stop": 524,
+    "complete": 524,
+    "longtasks": [
+     {
+      "start": 7763,
+      "dur": 107
+     },
+     {
+      "start": 8085,
+      "dur": 67
+     }
+    ]
+   },
+   {
+    "storyShown": 412,
+    "storyText": 412,
+    "caption": 412,
+    "stop": 412,
+    "complete": 412,
+    "longtasks": [
+     {
+      "start": 7211,
+      "dur": 66
+     },
+     {
+      "start": 7310,
+      "dur": 66
+     },
+     {
+      "start": 7410,
+      "dur": 71
+     }
+    ]
+   }
+  ]
+ },
+ "1": {
+  "loadavg": [
+   1.64794921875,
+   4.28466796875,
+   3.91015625
+  ],
+  "gate_wait_s": 0,
+  "drives": [
+   {
+    "storyShown": 503,
+    "storyText": 503,
+    "caption": 503,
+    "stop": 503,
+    "complete": 503,
+    "longtasks": [
+     {
+      "start": 5244,
+      "dur": 72
+     },
+     {
+      "start": 5317,
+      "dur": 98
+     },
+     {
+      "start": 5418,
+      "dur": 83
+     },
+     {
+      "start": 5525,
+      "dur": 89
+     },
+     {
+      "start": 5840,
+      "dur": 59
+     }
+    ]
+   },
+   {
+    "storyShown": 907,
+    "storyText": 907,
+    "caption": 907,
+    "stop": 907,
+    "complete": 907,
+    "longtasks": [
+     {
+      "start": 5601,
+      "dur": 81
+     },
+     {
+      "start": 5706,
+      "dur": 85
+     },
+     {
+      "start": 5905,
+      "dur": 80
+     },
+     {
+      "start": 5995,
+      "dur": 123
+     },
+     {
+      "start": 6119,
+      "dur": 186
+     },
+     {
+      "start": 6396,
+      "dur": 105
+     },
+     {
+      "start": 6505,
+      "dur": 98
+     },
+     {
+      "start": 6804,
+      "dur": 75
+     }
+    ]
+   },
+   {
+    "storyShown": 495,
+    "storyText": 495,
+    "caption": 495,
+    "stop": 495,
+    "complete": 495,
+    "longtasks": [
+     {
+      "start": 5704,
+      "dur": 88
+     },
+     {
+      "start": 5794,
+      "dur": 87
+     },
+     {
+      "start": 5987,
+      "dur": 99
+     },
+     {
+      "start": 6093,
+      "dur": 91
+     },
+     {
+      "start": 6203,
+      "dur": 77
+     }
+    ]
+   },
+   {
+    "storyShown": 496,
+    "storyText": 496,
+    "caption": 496,
+    "stop": 496,
+    "complete": 496,
+    "longtasks": [
+     {
+      "start": 5530,
+      "dur": 80
+     },
+     {
+      "start": 5626,
+      "dur": 87
+     },
+     {
+      "start": 5713,
+      "dur": 81
+     },
+     {
+      "start": 5929,
+      "dur": 78
+     },
+     {
+      "start": 6232,
+      "dur": 63
+     }
+    ]
+   },
+   {
+    "storyShown": 515,
+    "storyText": 515,
+    "caption": 515,
+    "stop": 515,
+    "complete": 515,
+    "longtasks": [
+     {
+      "start": 5203,
+      "dur": 179
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "loadavg": [
+   0.9658203125,
+   3.82421875,
+   3.76904296875
+  ],
+  "gate_wait_s": 0,
+  "drives": [
+   {
+    "storyShown": 879,
+    "storyText": 879,
+    "caption": 879,
+    "stop": 879,
+    "complete": 879,
+    "longtasks": [
+     {
+      "start": 8629,
+      "dur": 83
+     },
+     {
+      "start": 8734,
+      "dur": 81
+     },
+     {
+      "start": 8823,
+      "dur": 82
+     },
+     {
+      "start": 8942,
+      "dur": 75
+     },
+     {
+      "start": 9045,
+      "dur": 104
+     },
+     {
+      "start": 9195,
+      "dur": 104
+     },
+     {
+      "start": 9300,
+      "dur": 101
+     },
+     {
+      "start": 9438,
+      "dur": 69
+     },
+     {
+      "start": 9534,
+      "dur": 58
+     }
+    ]
+   },
+   {
+    "storyShown": 1107,
+    "storyText": 1107,
+    "caption": 1107,
+    "stop": 1107,
+    "complete": 1107,
+    "longtasks": [
+     {
+      "start": 6599,
+      "dur": 91
+     },
+     {
+      "start": 7158,
+      "dur": 118
+     },
+     {
+      "start": 7277,
+      "dur": 113
+     },
+     {
+      "start": 7391,
+      "dur": 100
+     },
+     {
+      "start": 7657,
+      "dur": 121
+     },
+     {
+      "start": 7785,
+      "dur": 148
+     }
+    ]
+   },
+   {
+    "storyShown": 783,
+    "storyText": 783,
+    "caption": 783,
+    "stop": 783,
+    "complete": 783,
+    "longtasks": [
+     {
+      "start": 6725,
+      "dur": 82
+     },
+     {
+      "start": 6812,
+      "dur": 92
+     },
+     {
+      "start": 7126,
+      "dur": 79
+     },
+     {
+      "start": 7206,
+      "dur": 91
+     },
+     {
+      "start": 7297,
+      "dur": 99
+     },
+     {
+      "start": 7397,
+      "dur": 99
+     },
+     {
+      "start": 7504,
+      "dur": 89
+     },
+     {
+      "start": 7634,
+      "dur": 61
+     },
+     {
+      "start": 7931,
+      "dur": 64
+     }
+    ]
+   },
+   {
+    "storyShown": 995,
+    "storyText": 995,
+    "caption": 995,
+    "stop": 995,
+    "complete": 995,
+    "longtasks": [
+     {
+      "start": 7419,
+      "dur": 91
+     },
+     {
+      "start": 7515,
+      "dur": 81
+     },
+     {
+      "start": 7729,
+      "dur": 91
+     },
+     {
+      "start": 7820,
+      "dur": 176
+     },
+     {
+      "start": 7998,
+      "dur": 128
+     },
+     {
+      "start": 8129,
+      "dur": 187
+     },
+     {
+      "start": 8399,
+      "dur": 150
+     }
+    ]
+   },
+   {
+    "storyShown": 1206,
+    "storyText": 1206,
+    "caption": 1206,
+    "stop": 1206,
+    "complete": 1206,
+    "longtasks": [
+     {
+      "start": 8812,
+      "dur": 74
+     },
+     {
+      "start": 9285,
+      "dur": 198
+     },
+     {
+      "start": 9484,
+      "dur": 217
+     },
+     {
+      "start": 9710,
+      "dur": 169
+     },
+     {
+      "start": 9885,
+      "dur": 119
+     },
+     {
+      "start": 10012,
+      "dur": 91
+     },
+     {
+      "start": 10117,
+      "dur": 60
+     }
+    ]
+   }
+  ]
+ },
+ "3": {
+  "loadavg": [
+   2.3515625,
+   3.6806640625,
+   3.71826171875
+  ],
+  "gate_wait_s": 0,
+  "drives": [
+   {
+    "storyShown": 1632,
+    "storyText": 1632,
+    "caption": 1632,
+    "stop": 1632,
+    "complete": 1632,
+    "longtasks": [
+     {
+      "start": 8792,
+      "dur": 115
+     },
+     {
+      "start": 8915,
+      "dur": 192
+     },
+     {
+      "start": 9109,
+      "dur": 115
+     },
+     {
+      "start": 9228,
+      "dur": 94
+     },
+     {
+      "start": 9391,
+      "dur": 295
+     },
+     {
+      "start": 9687,
+      "dur": 119
+     },
+     {
+      "start": 9807,
+      "dur": 109
+     },
+     {
+      "start": 9918,
+      "dur": 192
+     },
+     {
+      "start": 10116,
+      "dur": 94
+     },
+     {
+      "start": 10210,
+      "dur": 103
+     },
+     {
+      "start": 10315,
+      "dur": 99
+     },
+     {
+      "start": 10429,
+      "dur": 88
+     },
+     {
+      "start": 10533,
+      "dur": 67
+     }
+    ]
+   },
+   {
+    "storyShown": 615,
+    "storyText": 615,
+    "caption": 615,
+    "stop": 615,
+    "complete": 615,
+    "longtasks": [
+     {
+      "start": 8097,
+      "dur": 93
+     },
+     {
+      "start": 8530,
+      "dur": 91
+     },
+     {
+      "start": 8687,
+      "dur": 136
+     },
+     {
+      "start": 8903,
+      "dur": 107
+     },
+     {
+      "start": 9010,
+      "dur": 90
+     }
+    ]
+   },
+   {
+    "storyShown": 918,
+    "storyText": 918,
+    "caption": 918,
+    "stop": 918,
+    "complete": 918,
+    "longtasks": [
+     {
+      "start": 8608,
+      "dur": 164
+     },
+     {
+      "start": 8814,
+      "dur": 74
+     },
+     {
+      "start": 8891,
+      "dur": 94
+     },
+     {
+      "start": 8986,
+      "dur": 86
+     },
+     {
+      "start": 9110,
+      "dur": 67
+     },
+     {
+      "start": 9208,
+      "dur": 73
+     },
+     {
+      "start": 9282,
+      "dur": 103
+     },
+     {
+      "start": 9392,
+      "dur": 122
+     },
+     {
+      "start": 9577,
+      "dur": 114
+     }
+    ]
+   },
+   {
+    "storyShown": 792,
+    "storyText": 792,
+    "caption": 792,
+    "stop": 792,
+    "complete": 792,
+    "longtasks": [
+     {
+      "start": 8920,
+      "dur": 84
+     },
+     {
+      "start": 9131,
+      "dur": 81
+     },
+     {
+      "start": 9215,
+      "dur": 84
+     },
+     {
+      "start": 9327,
+      "dur": 87
+     },
+     {
+      "start": 9414,
+      "dur": 90
+     },
+     {
+      "start": 9512,
+      "dur": 93
+     },
+     {
+      "start": 9727,
+      "dur": 71
+     },
+     {
+      "start": 9826,
+      "dur": 76
+     },
+     {
+      "start": 9923,
+      "dur": 71
+     }
+    ]
+   },
+   {
+    "storyShown": 1686,
+    "storyText": 1686,
+    "caption": 1686,
+    "stop": 1686,
+    "complete": 1686,
+    "longtasks": [
+     {
+      "start": 8215,
+      "dur": 101
+     },
+     {
+      "start": 8333,
+      "dur": 198
+     },
+     {
+      "start": 8600,
+      "dur": 104
+     },
+     {
+      "start": 8827,
+      "dur": 109
+     },
+     {
+      "start": 8995,
+      "dur": 100
+     },
+     {
+      "start": 9100,
+      "dur": 122
+     },
+     {
+      "start": 9229,
+      "dur": 165
+     },
+     {
+      "start": 9395,
+      "dur": 112
+     },
+     {
+      "start": 9508,
+      "dur": 116
+     },
+     {
+      "start": 9624,
+      "dur": 181
+     },
+     {
+      "start": 9810,
+      "dur": 92
+     },
+     {
+      "start": 9931,
+      "dur": 76
+     },
+     {
+      "start": 10022,
+      "dur": 85
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+=== TOUR depth 1 (default, untouched) ===
+d1 done: 115.03386497497559 ms opening, 20 beats, 251.3 s, play ended (stop hidden, play visible)
+=== TOUR depth 0 (via depth controls) ===
+d0 done: 326.50256156921387 ms opening, 11 beats, 182.1 s, play ended (stop hidden, play visible)
+saved observations.json

@@ -1,0 +1,19 @@
+{
+ "depth_at_load": "1",
+ "first_card_visible_s": 0.301,
+ "first_text_s": 0.301,
+ "fully_present_s": 0.549,
+ "timeline": [
+  {
+   "t": 0.301,
+   "story": "One message becomes the canon: the Author's words about her own words — how they are to be read, argued over, and followed in intent rather than letter.",
+   "kicker": "THE STORY",
+   "cap": "Beat 1 of 45 — The Greater Canon\nThe Author designates the canon — “Now this. This is scripture.”"
+  },
+  {
+   "t": 0.549,
+   "note": "text stable x3 polls",
+   "story": "One message becomes the canon: the Author's words about her own words — how they are to be read, argued over, and followed in intent rather than letter."
+  }
+ ]
+}

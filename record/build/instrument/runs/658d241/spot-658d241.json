@@ -1,0 +1,223 @@
+{
+ "head": "658d241",
+ "grain": 3,
+ "samples": [
+  {
+   "nLit": 76,
+   "stillMin": 5793.399999999907,
+   "stillMean": 6119,
+   "maxDisp": 0,
+   "lastPaintT": 8468,
+   "rafN": 0,
+   "nowT": 9939,
+   "wall_offset_ms": 2
+  },
+  {
+   "nLit": 76,
+   "stillMin": 6043.5999999996275,
+   "stillMean": 6369,
+   "maxDisp": 0,
+   "lastPaintT": 8468,
+   "rafN": 15,
+   "nowT": 10199,
+   "wall_offset_ms": 263
+  },
+  {
+   "nLit": 76,
+   "stillMin": 6310.199999999721,
+   "stillMean": 6636,
+   "maxDisp": 0,
+   "lastPaintT": 8468,
+   "rafN": 31,
+   "nowT": 10453,
+   "wall_offset_ms": 517
+  },
+  {
+   "nLit": 76,
+   "stillMin": 6560.299999999814,
+   "stillMean": 6886,
+   "maxDisp": 0,
+   "lastPaintT": 10485,
+   "rafN": 46,
+   "nowT": 10707,
+   "wall_offset_ms": 771
+  },
+  {
+   "nLit": 76,
+   "stillMin": 6810.0999999996275,
+   "stillMean": 7135,
+   "maxDisp": 0,
+   "lastPaintT": 10485,
+   "rafN": 61,
+   "nowT": 10961,
+   "wall_offset_ms": 1025
+  },
+  {
+   "nLit": 76,
+   "stillMin": 7060,
+   "stillMean": 7385,
+   "maxDisp": 0,
+   "lastPaintT": 10485,
+   "rafN": 76,
+   "nowT": 11215,
+   "wall_offset_ms": 1279
+  },
+  {
+   "nLit": 76,
+   "stillMin": 7326.699999999721,
+   "stillMean": 7652,
+   "maxDisp": 0,
+   "lastPaintT": 10485,
+   "rafN": 92,
+   "nowT": 11470,
+   "wall_offset_ms": 1533
+  },
+  {
+   "nLit": 76,
+   "stillMin": 7576.699999999721,
+   "stillMean": 7902,
+   "maxDisp": 0,
+   "lastPaintT": 10485,
+   "rafN": 107,
+   "nowT": 11723,
+   "wall_offset_ms": 1787
+  },
+  {
+   "nLit": 76,
+   "stillMin": 7826.699999999721,
+   "stillMean": 8152,
+   "maxDisp": 0,
+   "lastPaintT": 10485,
+   "rafN": 122,
+   "nowT": 11977,
+   "wall_offset_ms": 2041
+  },
+  {
+   "nLit": 76,
+   "stillMin": 8076.5999999996275,
+   "stillMean": 8402,
+   "maxDisp": 0,
+   "lastPaintT": 10485,
+   "rafN": 137,
+   "nowT": 12231,
+   "wall_offset_ms": 2295
+  },
+  {
+   "nLit": 76,
+   "stillMin": 8326.599999999627,
+   "stillMean": 8652,
+   "maxDisp": 0,
+   "lastPaintT": 10485,
+   "rafN": 152,
+   "nowT": 12485,
+   "wall_offset_ms": 2549
+  },
+  {
+   "nLit": 76,
+   "stillMin": 8593.299999999814,
+   "stillMean": 8919,
+   "maxDisp": 0,
+   "lastPaintT": 12502,
+   "rafN": 168,
+   "nowT": 12738,
+   "wall_offset_ms": 2802
+  },
+  {
+   "nLit": 76,
+   "stillMin": 8843.399999999907,
+   "stillMean": 9169,
+   "maxDisp": 0,
+   "lastPaintT": 12502,
+   "rafN": 183,
+   "nowT": 12992,
+   "wall_offset_ms": 3056
+  },
+  {
+   "nLit": 76,
+   "stillMin": 9094.399999999907,
+   "stillMean": 9420,
+   "maxDisp": 0,
+   "lastPaintT": 12502,
+   "rafN": 198,
+   "nowT": 13245,
+   "wall_offset_ms": 3311
+  },
+  {
+   "nLit": 76,
+   "stillMin": 9343.19999999972,
+   "stillMean": 9669,
+   "maxDisp": 0,
+   "lastPaintT": 12502,
+   "rafN": 213,
+   "nowT": 13501,
+   "wall_offset_ms": 3565
+  },
+  {
+   "nLit": 76,
+   "stillMin": 9609.899999999907,
+   "stillMean": 9935,
+   "maxDisp": 0,
+   "lastPaintT": 12502,
+   "rafN": 229,
+   "nowT": 13755,
+   "wall_offset_ms": 3818
+  },
+  {
+   "nLit": 76,
+   "stillMin": 9860.099999999627,
+   "stillMean": 10185,
+   "maxDisp": 0,
+   "lastPaintT": 12502,
+   "rafN": 244,
+   "nowT": 14008,
+   "wall_offset_ms": 4072
+  },
+  {
+   "nLit": 76,
+   "stillMin": 10109.899999999907,
+   "stillMean": 10435,
+   "maxDisp": 0,
+   "lastPaintT": 12502,
+   "rafN": 259,
+   "nowT": 14262,
+   "wall_offset_ms": 4326
+  },
+  {
+   "nLit": 76,
+   "stillMin": 10359.899999999907,
+   "stillMean": 10685,
+   "maxDisp": 0,
+   "lastPaintT": 12502,
+   "rafN": 274,
+   "nowT": 14516,
+   "wall_offset_ms": 4580
+  },
+  {
+   "nLit": 76,
+   "stillMin": 10626.599999999627,
+   "stillMean": 10952,
+   "maxDisp": 0,
+   "lastPaintT": 14518,
+   "rafN": 290,
+   "nowT": 14770,
+   "wall_offset_ms": 4834
+  },
+  {
+   "nLit": 76,
+   "stillMin": 10876.69999999972,
+   "stillMean": 11202,
+   "maxDisp": 0,
+   "lastPaintT": 14518,
+   "rafN": 305,
+   "nowT": 15024,
+   "wall_offset_ms": 5087
+  }
+ ],
+ "gate_loadavg": [
+  2.95,
+  3.62,
+  5.45
+ ],
+ "gate_wait_s": 20,
+ "updated": "2026-12-14T15:47:59Z"
+}

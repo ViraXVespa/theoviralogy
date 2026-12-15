@@ -1,0 +1,546 @@
+{
+ "polls": 30,
+ "nullSnaps": 0,
+ "rows": [
+  {
+   "tMs": 1493,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 0.952,
+    "ta": 1,
+    "sx": 527,
+    "sy": 781,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 1976,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 2284,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 2586,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 2976,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 3381,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 3683,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 4006,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 4385,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 4680,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 4986,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 5318,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 5698,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 6002,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 6285,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 6587,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 6881,
+   "tourPos": 5,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 527,
+    "sy": 792,
+    "inViewport": true,
+    "expanded": "A-GC",
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 8178,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 361,
+    "sy": 434,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 8567,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 270,
+    "sy": 241,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 8894,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 9291,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 9689,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 10072,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 10493,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 10873,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 11188,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 11499,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 11874,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 12191,
+   "tourPos": 30,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  },
+  {
+   "tMs": 12475,
+   "tourPos": 31,
+   "snap": {
+    "id": "v6",
+    "ca": 1,
+    "ta": 1,
+    "sx": 266,
+    "sy": 231,
+    "inViewport": true,
+    "expanded": null,
+    "focusId": null,
+    "deepId": null,
+    "famOf": "A-GC",
+    "receded": false,
+    "assigned": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "loadavg_start": [
+  2.1630859375,
+  4.83447265625,
+  5.20556640625
+ ],
+ "pre": {
+  "lastPaintT": 4990.4000000003725,
+  "nowT": 5426.300000000745,
+  "flags": "||L||||7||0|1||0|1280|800|0",
+  "raf": 1
+ },
+ "click_dispatch_wall_ms": 1647,
+ "samples": [
+  {
+   "lastPaintT": 7089.700000000186,
+   "nowT": 7212,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 17,
+   "flyHidden": false,
+   "wall_ms": 128
+  },
+  {
+   "lastPaintT": 7216.600000000559,
+   "nowT": 7411,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 18,
+   "flyHidden": false,
+   "wall_ms": 319
+  },
+  {
+   "lastPaintT": 7437.5,
+   "nowT": 7503,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 20,
+   "flyHidden": false,
+   "wall_ms": 407
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 7597,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 22,
+   "flyHidden": false,
+   "wall_ms": 501
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 7699,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 26,
+   "flyHidden": false,
+   "wall_ms": 602
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 7791,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 29,
+   "flyHidden": false,
+   "wall_ms": 696
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 7898,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 33,
+   "flyHidden": false,
+   "wall_ms": 803
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 7999,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 37,
+   "flyHidden": false,
+   "wall_ms": 906
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8097,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 39,
+   "flyHidden": false,
+   "wall_ms": 1001
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8204,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 44,
+   "flyHidden": false,
+   "wall_ms": 1109
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8296,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 47,
+   "flyHidden": false,
+   "wall_ms": 1201
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8393,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 49,
+   "flyHidden": false,
+   "wall_ms": 1298
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8492,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 53,
+   "flyHidden": false,
+   "wall_ms": 1398
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8594,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 56,
+   "flyHidden": false,
+   "wall_ms": 1500
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8693,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 60,
+   "flyHidden": false,
+   "wall_ms": 1597
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8799,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 65,
+   "flyHidden": false,
+   "wall_ms": 1707
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 8896,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 68,
+   "flyHidden": false,
+   "wall_ms": 1800
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 9001,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 73,
+   "flyHidden": false,
+   "wall_ms": 1906
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 9100,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 77,
+   "flyHidden": false,
+   "wall_ms": 2003
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 9192,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 80,
+   "flyHidden": false,
+   "wall_ms": 2097
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 9293,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 83,
+   "flyHidden": false,
+   "wall_ms": 2201
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 9401,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 88,
+   "flyHidden": false,
+   "wall_ms": 2307
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 9496,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 91,
+   "flyHidden": false,
+   "wall_ms": 2403
+  },
+  {
+   "lastPaintT": 7590.600000000559,
+   "nowT": 9594,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 95,
+   "flyHidden": false,
+   "wall_ms": 2508
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 9705,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 97,
+   "flyHidden": false,
+   "wall_ms": 2618
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 9795,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 100,
+   "flyHidden": false,
+   "wall_ms": 2702
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 9895,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 104,
+   "flyHidden": false,
+   "wall_ms": 2798
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 9997,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 107,
+   "flyHidden": false,
+   "wall_ms": 2903
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10093,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 111,
+   "flyHidden": false,
+   "wall_ms": 2999
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10192,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 115,
+   "flyHidden": false,
+   "wall_ms": 3104
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10296,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 120,
+   "flyHidden": false,
+   "wall_ms": 3202
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10400,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 123,
+   "flyHidden": false,
+   "wall_ms": 3305
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10506,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 127,
+   "flyHidden": false,
+   "wall_ms": 3411
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10600,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 131,
+   "flyHidden": false,
+   "wall_ms": 3505
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10711,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 135,
+   "flyHidden": false,
+   "wall_ms": 3619
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10810,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 139,
+   "flyHidden": false,
+   "wall_ms": 3717
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 10898,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 143,
+   "flyHidden": false,
+   "wall_ms": 3805
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 11003,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 146,
+   "flyHidden": false,
+   "wall_ms": 3912
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 11097,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 150,
+   "flyHidden": false,
+   "wall_ms": 4001
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 11195,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 152,
+   "flyHidden": false,
+   "wall_ms": 4100
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 11293,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 156,
+   "flyHidden": false,
+   "wall_ms": 4199
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 11393,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 160,
+   "flyHidden": false,
+   "wall_ms": 4297
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 11493,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 164,
+   "flyHidden": false,
+   "wall_ms": 4398
+  },
+  {
+   "lastPaintT": 9599.800000000745,
+   "nowT": 11599,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 169,
+   "flyHidden": false,
+   "wall_ms": 4504
+  },
+  {
+   "lastPaintT": 11612.800000000745,
+   "nowT": 11694,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 172,
+   "flyHidden": false,
+   "wall_ms": 4600
+  },
+  {
+   "lastPaintT": 11612.800000000745,
+   "nowT": 11794,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 175,
+   "flyHidden": false,
+   "wall_ms": 4697
+  },
+  {
+   "lastPaintT": 11612.800000000745,
+   "nowT": 11894,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 179,
+   "flyHidden": false,
+   "wall_ms": 4797
+  },
+  {
+   "lastPaintT": 11612.800000000745,
+   "nowT": 11994,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 183,
+   "flyHidden": false,
+   "wall_ms": 4898
+  },
+  {
+   "lastPaintT": 11612.800000000745,
+   "nowT": 12095,
+   "flags": "||L||||7||0|1|E|0|1280|800|0",
+   "raf": 188,
+   "flyHidden": false,
+   "wall_ms": 5002
+  }
+ ],
+ "first_changed_sample": {
+  "lastPaintT": 7089.700000000186,
+  "nowT": 7212,
+  "flags": "||L||||7||0|1|E|0|1280|800|0",
+  "raf": 17,
+  "flyHidden": false,
+  "wall_ms": 128
+ },
+ "loadavg_end": [
+  1.68310546875,
+  4.59716796875,
+  5.12158203125
+ ]
+}

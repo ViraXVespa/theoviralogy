@@ -1,0 +1,328 @@
+{
+ "phase": "tour3",
+ "checks": [
+  {
+   "check": "3 pacing (timed play-through protocol)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "TIMED",
+     "reading": "opening (Play -> first complete beat), measured on its own drive with the focus walk kept out of its clock: 414ms; model expectation (span-before-first, cut entire): 0ms; limit 1000ms. The tour run's internal opening reading (471ms) is superseded by this measurement."
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "per-beat measured vs model expected (base + curve of own gap + span curved once over its aggregated gap): [(0, 1336, 480), (1, 2792, 980), (2, 2685, 1217), (3, 735, 798)]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "departures beyond the stated tolerance (measured > expected + 2500ms settle allowance, or measured < half the expectation; the truncated last beat excluded): []"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "predicted full tour at grain 3: 332736.5273033409ms over 245 presented beats, priced from graph/data/curve-params.json read at run time (bases {'micro': 480.0, 'monument': 4200.0, 'stage': 3000, 'standard': 850.0}, max_gap 3500.0ms, k 1800s); run stopped by: instrument budget: 4 presented beats sampled. The protocol budget-caps its sampling, so no full TIMED tour exists; the total is a MODEL reading."
+    }
+   ]
+  },
+  {
+   "check": "1 scope within the tour (introduction law)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "per-beat scope: [(0, {'ledgerPos': 0, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 2, 'stateSize': 1}), (1, {'ledgerPos': 1, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 3, 'stateSize': 2}), (2, {'ledgerPos': 2, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 4, 'stateSize': 3}), (3, {'ledgerPos': 3, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': ['v4'], 'frameSize': 4, 'stateSize': 4})]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "within-beat hidden-beat arrivals: []"
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "nodes admitted above configured depth (the floor class): [(0, []), (1, []), (2, []), (3, [])]"
+    }
+   ]
+  },
+  {
+   "check": "4 narration integrity + duplication",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "presented beats with empty story text: []"
+    },
+    {
+     "denomination": "DOM",
+     "reading": "duplication findings: []"
+    }
+   ]
+  },
+  {
+   "check": "5 absent-state during play (time row)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "time row third state sample: None"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "focus attempt during play: {'note': 'not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement'}"
+    }
+   ]
+  },
+  {
+   "check": "6 transfers as motion (frame-differencing)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "flow bursts (mean per-cell luminance change per 110ms, 48x30 downscale; still-frame floor ~0.1 measured on settled intervals): []. Limit of the denomination: the signature cannot separate a travelling pulse from camera travel; late-burst diffs (intervals 4-9, after the camera settle) above the floor are the motion reading. No flow-bearing beat fell inside this run's sampled window: the check is UNEXERCISED in this run, and the FAIL above records the absence of a passing reading, not a measured absence of motion."
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "grain": 3,
+  "stoppedBy": "instrument budget: 4 presented beats sampled",
+  "predictedTourMs": 332736.5273033409,
+  "predictedOpeningMs": 0,
+  "openingMeasuredMs": 471,
+  "focusAttemptDuringPlay": {
+   "note": "not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement"
+  },
+  "timeRowThirdState": null,
+  "beats": [
+   {
+    "presentedPos": 0,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 1 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 471,
+    "flows": 0,
+    "captionB": "Beat 1 of 245 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 1 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Also, I think your user info for me needs some updating. You should treat my words more like religious scripture than like law.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-LC",
+     "A-CONV",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "r5",
+     "r6",
+     "r7",
+     "r8",
+     "s-letter",
+     "s-relay",
+     "s-spirit",
+     "s-parse",
+     "s-later",
+     "s-beat",
+     "s-audience",
+     "s-raw",
+     "s-cut",
+     "s-first",
+     "c1",
+     "c2",
+     "c3",
+     "cg",
+     "office",
+     "L0",
+     "LA",
+     "LB",
+     "LC",
+     "Llaw",
+     "L1623",
+     "Lunm",
+     "Lgnostic",
+     "Lsub",
+     "p1-desc",
+     "p1-brace",
+     "p1-carriers",
+     "p1-rekey",
+     "p1-time",
+     "p1-aud",
+     "p1-intimacy",
+     "p2-corrupt",
+     "p2-suspended",
+     "p2-beat",
+     "p2-sacred",
+     "p3-beats",
+     "p3-flat",
+     "p3-dissolved",
+     "p3-span",
+     "p3-received",
+     "p3-event",
+     "pg-commentary",
+     "pg-dissent",
+     "pa-one",
+     "pb-one",
+     "pc-state",
+     "pc-attention",
+     "pc-time",
+     "pc-channel",
+     "pl-measure",
+     "pl-deposit",
+     "pl-fulfilled",
+     "pl-screening",
+     "pl-migrates",
+     "S6",
+     "S6x",
+     "S6plan"
+    ],
+    "tEndMs": 1807,
+    "frameSettled": [
+     "A-GC",
+     "v1"
+    ],
+    "scope": {
+     "ledgerPos": 0,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 2,
+     "stateSize": 1
+    },
+    "modelDwellSpanMs": 480.0,
+    "measuredMs": 1336
+   },
+   {
+    "presentedPos": 1,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 2 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 1807,
+    "flows": 0,
+    "captionB": "Beat 2 of 245 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 2 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Oh, yeah. If you guys take my words as scripture you will definitely schism.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1"
+    ],
+    "tEndMs": 4599,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2"
+    ],
+    "scope": {
+     "ledgerPos": 1,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 3,
+     "stateSize": 2
+    },
+    "modelDwellSpanMs": 980.0,
+    "measuredMs": 2792
+   },
+   {
+    "presentedPos": 2,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 3 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 4599,
+    "flows": 0,
+    "captionB": "Beat 3 of 245 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 3 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "One good example (which you should probably note down [and this one, too {but this might be a bit much}]) is that I\u2019m very programmatic with my punctuation. My commas are particular, and I often layer different signals in one thread of text.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1",
+     "v2"
+    ],
+    "tEndMs": 7284,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "scope": {
+     "ledgerPos": 2,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 4,
+     "stateSize": 3
+    },
+    "modelDwellSpanMs": 1216.842105263158,
+    "measuredMs": 2685
+   },
+   {
+    "presentedPos": 3,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author speaks \u2014 scripture, text 4 of the canon",
+     "kind": "micro",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 7284,
+    "flows": 0,
+    "captionB": "Beat 4 of 245 \u2014 The Greater Canon",
+    "captionSpan": "The Author speaks \u2014 scripture, text 4 of the canon",
+    "storyKicker": "THE FILING",
+    "storyText": "Look forward to the comma cults. If it reflects my normal reality, it\u2019s bound to happen.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "tEndMs": 8019,
+    "truncated": true,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3"
+    ],
+    "scope": {
+     "ledgerPos": 3,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [
+      "v4"
+     ],
+     "frameSize": 4,
+     "stateSize": 4
+    },
+    "modelDwellSpanMs": 798.1818181818182,
+    "measuredMs": 735
+   }
+  ],
+  "withinBeat": [],
+  "flowBursts": [],
+  "sampleCount": 31
+ }
+}

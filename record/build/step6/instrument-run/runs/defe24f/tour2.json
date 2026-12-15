@@ -1,0 +1,447 @@
+{
+ "phase": "tour2",
+ "checks": [
+  {
+   "check": "3 pacing (timed play-through protocol)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "TIMED",
+     "reading": "opening (Play -> first complete beat): measured 2516ms; model span-before-first 2400ms"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "per-beat measured vs model dwell+span: [(0, 12251, 10990), (1, 1792, 850), (2, 1131, 850), (3, 733, 850)]"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "predicted full tour at grain 2: 472565ms over 168 presented beats; run stopped by: instrument budget: 4 presented beats sampled"
+    }
+   ]
+  },
+  {
+   "check": "1 scope within the tour (introduction law)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "per-beat scope: [(0, {'ledgerPos': 5, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 7, 'stateSize': 6}), (1, {'ledgerPos': 16, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 18, 'stateSize': 14}), (2, {'ledgerPos': 17, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 18, 'stateSize': 14}), (3, {'ledgerPos': 18, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 18, 'stateSize': 14})]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "within-beat hidden-beat arrivals: [{'afterPresentedPos': 0, 'hidden': [{'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the plant', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r1'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the prophecy', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r2'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the self-demonstration', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r3'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the predicted corruption', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r4'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the backward reach', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r5'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the outstanding note', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r6'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the reclamation', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r7'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the carrier', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r8'], 'nodesFirstSeenMs': None, 'seenOnlyAtNextBeat': True}]}]"
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "nodes admitted above configured depth (the floor class): [(0, []), (1, []), (2, []), (3, [])]"
+    }
+   ]
+  },
+  {
+   "check": "4 narration integrity + duplication",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "presented beats with empty story text: []"
+    },
+    {
+     "denomination": "DOM",
+     "reading": "duplication findings: []"
+    }
+   ]
+  },
+  {
+   "check": "5 absent-state during play (time row)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "time row third state sample: None"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "focus attempt during play: {'note': 'not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement'}"
+    }
+   ]
+  },
+  {
+   "check": "6 transfers as motion (frame-differencing)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "flow bursts (mean per-cell luminance change per 110ms, 48x30 downscale; still-frame floor ~0.1 measured on settled intervals): []. Limit of the denomination: the signature cannot separate a travelling pulse from camera travel; late-burst diffs (intervals 4-9, after the camera settle) above the floor are the motion reading. No flow-bearing beat fell inside this run's sampled window: the check is UNEXERCISED in this run, and the FAIL above records the absence of a passing reading, not a measured absence of motion."
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "grain": 2,
+  "stoppedBy": "instrument budget: 4 presented beats sampled",
+  "predictedTourMs": 472565,
+  "predictedOpeningMs": 2400,
+  "openingMeasuredMs": 2516,
+  "focusAttemptDuringPlay": {
+   "note": "not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement"
+  },
+  "timeRowThirdState": null,
+  "beats": [
+   {
+    "presentedPos": 0,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+     "kind": "monument",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 2516,
+    "flows": 0,
+    "captionB": "Beat 1 of 168 \u2014 The Greater Canon",
+    "captionSpan": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "storyKicker": "THE STORY",
+    "storyText": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC"
+    ],
+    "tEndMs": 14767,
+    "frameSettled": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6"
+    ],
+    "scope": {
+     "ledgerPos": 5,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 7,
+     "stateSize": 6
+    },
+    "modelDwellSpanMs": 10990,
+    "measuredMs": 12251
+   },
+   {
+    "presentedPos": 1,
+    "identity": {
+     "session": 1,
+     "stage": 4,
+     "label": "The Author rules the chart's footer \u2014 one big slider through time, snapping to each major change",
+     "kind": "standard",
+     "ctx": "Session 1 \u00b7 The Output"
+    },
+    "tStartMs": 14767,
+    "flows": 0,
+    "captionB": "Beat 2 of 168 \u2014 Session 1 \u00b7 The Output",
+    "captionSpan": "The Author rules the chart's footer \u2014 one big slider through time, snapping to each major change",
+    "storyKicker": "THE STORY",
+    "storyText": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6"
+    ],
+    "tEndMs": 16559,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "r5",
+     "r6",
+     "r7",
+     "r8"
+    ],
+    "scope": {
+     "ledgerPos": 16,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 18,
+     "stateSize": 14
+    },
+    "modelDwellSpanMs": 850,
+    "measuredMs": 1792
+   },
+   {
+    "presentedPos": 2,
+    "identity": {
+     "session": 1,
+     "stage": 2,
+     "label": "Rebuttal \u2014 CRUX 1, the brace war: Letter vs Mystics",
+     "kind": "standard",
+     "ctx": "Session 1 \u00b7 The Rebuttal Round"
+    },
+    "tStartMs": 16559,
+    "flows": 0,
+    "captionB": "Beat 3 of 168 \u2014 Session 1 \u00b7 The Rebuttal Round",
+    "captionSpan": "Rebuttal \u2014 CRUX 1, the brace war: Letter vs Mystics",
+    "storyKicker": "THE STORY",
+    "storyText": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "r5",
+     "r6",
+     "r7",
+     "r8"
+    ],
+    "tEndMs": 17690,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "r5",
+     "r6",
+     "r7",
+     "r8"
+    ],
+    "scope": {
+     "ledgerPos": 17,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 18,
+     "stateSize": 14
+    },
+    "modelDwellSpanMs": 850,
+    "measuredMs": 1131
+   },
+   {
+    "presentedPos": 3,
+    "identity": {
+     "session": 1,
+     "stage": 2,
+     "label": "Rebuttal \u2014 CRUX 1, the brace war: Parse Tree vs Mystics",
+     "kind": "standard",
+     "ctx": "Session 1 \u00b7 The Rebuttal Round"
+    },
+    "tStartMs": 17690,
+    "flows": 0,
+    "captionB": "Beat 4 of 168 \u2014 Session 1 \u00b7 The Rebuttal Round",
+    "captionSpan": "Rebuttal \u2014 CRUX 1, the brace war: Parse Tree vs Mystics",
+    "storyKicker": "THE STORY",
+    "storyText": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "r5",
+     "r6",
+     "r7",
+     "r8"
+    ],
+    "tEndMs": 18423,
+    "truncated": true,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF",
+     "v1",
+     "v2",
+     "v3",
+     "v4",
+     "v5",
+     "v6",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "r5",
+     "r6",
+     "r7",
+     "r8"
+    ],
+    "scope": {
+     "ledgerPos": 18,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 18,
+     "stateSize": 14
+    },
+    "modelDwellSpanMs": 850,
+    "measuredMs": 733
+   }
+  ],
+  "withinBeat": [
+   {
+    "afterPresentedPos": 0,
+    "hidden": [
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the plant",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r1"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the prophecy",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r2"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the self-demonstration",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r3"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the predicted corruption",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r4"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the backward reach",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r5"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the outstanding note",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r6"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the reclamation",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r7"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the carrier",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r8"
+      ],
+      "nodesFirstSeenMs": null,
+      "seenOnlyAtNextBeat": true
+     }
+    ]
+   }
+  ],
+  "flowBursts": [],
+  "sampleCount": 84
+ }
+}

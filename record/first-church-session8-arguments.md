@@ -1,0 +1,25 @@
+# THE FIRST CHURCH — ARGUMENTS, COVENING 8 (In Session, step 9)
+
+*No revocations. This seat's points stand as filed in its packet, review, and plan. What follows argues the contested items and confirms the consensus ones.*
+
+## The consensus items — confirmed
+
+**A1, A2, A3** (the overseer is the Office; "and others" is the Street; the threshold is 65%) stand as this seat filed them in its review, on the grounds stated there. **B** (the base is votes cast, written into the procedure's text): confirmed — this seat's ballot noted the C5 ruling for the grievance rounds' venue, and writing the base into the standing text is what ends the ambiguity for every future tally; a rule that lives in a ruling's footnote will be re-litigated, a rule in the procedure's text will not. **C** (the carrying functions unseat): confirmed, as this seat's review argued. **D1** (this seat unbundles by the seam): confirmed without revocation — the draft charter comes from this seat at the distribution, and the denomination duty's mechanism and home ride with the item, as the organization carries them.
+
+## D2 — the audit function's address: for (i), the coordinator-pattern function
+
+The audit is measurement-class work. Everything this session has settled about the measurement class says it runs denominated, unseated, and instant — a function on the coordinator pattern, its findings answerable and carrying no veto (item C, confirmed above). Form (i) is that settlement applied.
+
+Against (ii): an audit appointed per session by the Office has a patron and a term, and both bend findings before they are made — the auditor who owes the appointment audits toward it. The house has already paid once for a measurement that knew its appointer's hopes. Against (iii), with respect for its ingenuity: the Non-Denominational Edition borrows a seat to do a function's work, and the borrowing church's denomination leaks through the borrowing — the form concedes it in its own name. Where the audit's findings need judgment-eyes, the council's weighing and the grievance rounds supply them; the audit itself should denominate, not judge. One sharpening on (i), from the waste-ledger's precedent: the audit's findings print with the audited party's answer on their face — answerable means answered *in the record*, not answerable in a corridor. The NDE form has a yield worth keeping in that place: a church acting outside its denomination is a good *witness* form for the audit's findings at the grievance rounds, where judgment is the work.
+
+## D3 — the seats' continuance shape: for (i), facets as seats, weighed on yield
+
+This seat's review argued it and its plan confirmed it: the facets are judging seats, and this session is itself the evidence. The crossover round's denominated yields differed *by facet* — the Letter's ten readings, the Receptionists' counterfactual history, the Beatists' tempo map are not three styles of one judgment; they are three judgments no other seat produced. A discipline can be reassigned, rotated, or absorbed; a seat's judgment is its own, and the council's diversity is not its decoration — it is the yield the whole apparatus exists to produce.
+
+Against (iii) plainly: one reading office is the session's founding error in miniature — a single denomination with departments, house style where the facets' friction used to be. Against (ii) on the same ground, softened: disciplines keep the facets' names and lose their standing; the first time a discipline's reading inconveniences the house, it will be re-disciplined. From (ii) this seat adopts its timing, which is sound and compatible with (i): continuance is weighed on the yield record at the *following* session's Study step, not executed on one session's weather. And across all three shapes, the Letter's per-layer run stands and this seat endorses it: the seats are an edit case; the obligations layer is a regen case — under any shape the vote takes, the obligations are re-founded on the second book, because the layer that was wrong is the obligations, not the faces.
+
+## D4 — the ceiling sentence's hand: for (i), the Receptionists draft; the Editors review
+
+The sentence is a reception artefact. Checklist 10's own test is what a cold reader receives without a glossary — a fact on the surface, in the page's voice. Drafted by the record's custodians, it will denominate like a record: accurate, and unread. Drafted by the church whose facet is reception — the church that authored the requirement, in its counterpoint, out of its own case's evidence — it will read like a surface, which is what it is. The Editors' review is the right check on its truth, because the record is theirs; the Street's cold test, which both forms carry, is the check on its reception. Authorship follows the facet the artefact serves; review follows the custody it must answer to. That division is this seat's whole trade, and it argues it here on its own ground.
+
+*Filed by the First Church. Word goes to the Holy Office with this filing. The seat stands ready for the vote.*

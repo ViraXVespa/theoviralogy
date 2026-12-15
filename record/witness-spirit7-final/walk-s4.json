@@ -1,0 +1,70 @@
+{
+ "head": "658d241",
+ "progState0": {
+  "session": 4,
+  "progStage": 4,
+  "effProg": 4,
+  "unreached": false,
+  "stage": "The Output \u2014 \u00a7VIII demoted; the Office at delve depth",
+  "stages": [
+   "The Summons \u2014 a new subcanon means a new Covening",
+   "The Collation \u2014 the gathering verified faithful",
+   "The Debate \u2014 the \u00a7VIII matter; the cut executed mid-debate",
+   "The Arbitration \u2014 anchor law; the bench rules against its own seat",
+   "The Output \u2014 \u00a7VIII demoted; the Office at delve depth"
+  ],
+  "sliderMax": 4,
+  "sliderValue": 4
+ },
+ "progMax": null,
+ "stages": [
+  {
+   "stage": 0,
+   "painted": 6,
+   "office": []
+  },
+  {
+   "stage": 1,
+   "painted": 6,
+   "office": []
+  },
+  {
+   "stage": 2,
+   "painted": 6,
+   "office": []
+  },
+  {
+   "stage": 3,
+   "painted": 5,
+   "office": []
+  },
+  {
+   "stage": 4,
+   "painted": 5,
+   "office": []
+  }
+ ],
+ "focus_office": "focused",
+ "after_focus": {
+  "painted": 2,
+  "office": [
+   {
+    "id": "office",
+    "label": ""
+   }
+  ]
+ },
+ "labels": {
+  "aria": "",
+  "texts": [
+   "\u2014 SESSION 4 \u00b7 ITS OWN GRAPH",
+   "the session card \u2014 its stages and its output",
+   "Session 4 \u00b7 first stage",
+   "Session 4 \u00b7 The Output \u2014 \u00a7VIII demoted; the Office at delve depth",
+   "Session 4 \u00b7 last stage",
+   "PROVENANCE \u2014 INTRODUCED IN SESSION 1 \u00b7 THE FIRST COVENING (THE COUNCIL",
+   "The Holy Office stood in the initial set until Session 4\u2019s arbitration",
+   "const LEDGER_BEATS = [{\"id\":\"s0-b1-001\",\"sess\":0,\"stage\":0,\"class\":\"B1"
+  ]
+ }
+}

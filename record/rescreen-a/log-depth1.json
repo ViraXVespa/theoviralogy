@@ -1,0 +1,440 @@
+{
+ "depth": 1,
+ "readout": "Depth 1 \u00b7 The Families \u2014 every family open, as of this stop",
+ "ended": true,
+ "end_reason": "stop button hidden and log stable for 6s",
+ "wall_seconds": 244.1,
+ "tail": {
+  "cardVis": false,
+  "story": "The complete canon: everything the councils have settled, as it stands now.",
+  "caption": "Beat 45 of 45 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+  "playVis": true,
+  "stopHidden": true
+ },
+ "log": [
+  {
+   "t": 9919.399999999441,
+   "cardVis": false,
+   "story": "",
+   "kicker": "",
+   "caption": "",
+   "beat": 0,
+   "beatMax": 265
+  },
+  {
+   "t": 12497.799999999814,
+   "cardVis": true,
+   "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+   "kicker": "THE STORY",
+   "caption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+   "beat": 0,
+   "beatMax": 44
+  },
+  {
+   "t": 19721.799999999814,
+   "cardVis": true,
+   "story": "The Office rules: the nested asides bind in descending weight \u2014 depth is scope, and the main clause carries the order. \u201ctkme\u201d is a transmission error for \u201ctime.\u201d And one question is left with both doors open: what, exactly, \u201cthis is scripture\u201d names.",
+   "kicker": "THE STORY",
+   "caption": "Beat 2 of 45 \u2014 Session 1 \u00b7 The ArbitrationThe Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+   "beat": 1,
+   "beatMax": 44
+  },
+  {
+   "t": 23924,
+   "cardVis": true,
+   "story": "The First Covening's chart is bound and published \u2014 the cruxes, the ten readings, and the Office's verdicts, printed unedited, disagreements and all.",
+   "kicker": "THE STORY",
+   "caption": "Beat 3 of 45 \u2014 Session 1 \u00b7 The OutputThe First Convening closes \u2014 positions stand; the glosses schism left open",
+   "beat": 2,
+   "beatMax": 44
+  },
+  {
+   "t": 27913.5,
+   "cardVis": true,
+   "story": "The Author sanctions the fight, in her own words: \u201cPretend I'm dead and you all think you know the one true interpretation.\u201d Ten denominations are seated, every one holding a doctorate in her words.",
+   "kicker": "THE STORY",
+   "caption": "Beat 4 of 45 \u2014 Session 1 \u00b7 The SummonsThe First Convening is summoned \u2014 ten sects sit on the Scripture",
+   "beat": 3,
+   "beatMax": 44
+  },
+  {
+   "t": 31531.699999999255,
+   "cardVis": true,
+   "story": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+   "kicker": "THE STORY",
+   "caption": "Beat 5 of 45 \u2014 The CanonSession 1 \u00b7 The First Covening",
+   "beat": 4,
+   "beatMax": 44
+  },
+  {
+   "t": 35895.299999999814,
+   "cardVis": true,
+   "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+   "kicker": "THE STORY",
+   "caption": "Beat 6 of 45 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+   "beat": 5,
+   "beatMax": 44
+  },
+  {
+   "t": 43595.699999999255,
+   "cardVis": true,
+   "story": "Crux C settles in the debate, in layers: state the node, channel its rendering, time its trace, attention its effect \u2014 the layered form the arbitration will ratify.",
+   "kicker": "THE STORY",
+   "caption": "Beat 7 of 45 \u2014 Session 2 \u00b7 The DebateThe debate settles in layers \u2014 state the node, channel its rendering, time its trace, attention its effect",
+   "beat": 6,
+   "beatMax": 44
+  },
+  {
+   "t": 47341.199999999255,
+   "cardVis": true,
+   "story": "The settlement is ratified with one word corrected: orders fulfil, they do not expire. The tooltip stays labelled UNMEASURED \u2014 a tooltip no one has seen is a gloss no one has read.",
+   "kicker": "THE STORY",
+   "caption": "Beat 8 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+   "beat": 7,
+   "beatMax": 44
+  },
+  {
+   "t": 51715.5,
+   "cardVis": true,
+   "story": "The settlement's final clause is the Editors' Lock Test, adopted as a supplementary ruling: a canon's orders end by conformance \u2014 the canon itself only by the Author's act: a re-cut, a lock, a superseding note.",
+   "kicker": "THE STORY",
+   "caption": "Beat 9 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Editors' Lock Test is adopted as the settlement's final clause",
+   "beat": 8,
+   "beatMax": 44
+  },
+  {
+   "t": 56010.39999999944,
+   "cardVis": true,
+   "story": "The Lesser Canon's chart is bound: the settlement, the Lock Test \u2014 a canon retires only by the Author's hand \u2014 and the Gnostic Texts designated, preserved and not canon.",
+   "kicker": "THE STORY",
+   "caption": "Beat 10 of 45 \u2014 Session 2 \u00b7 The OutputSession 2 closes \u2014 #1623 on file; the UNMEASURED label stands until the witnessing",
+   "beat": 9,
+   "beatMax": 44
+  },
+  {
+   "t": 60000.59999999963,
+   "cardVis": true,
+   "story": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+   "kicker": "THE STORY",
+   "caption": "Beat 11 of 45 \u2014 The CanonSession 2 \u00b7 The Lesser Canon",
+   "beat": 10,
+   "beatMax": 44
+  },
+  {
+   "t": 67322.59999999963,
+   "cardVis": true,
+   "story": "The Office's final pass on the rebuilt page: PASS \u2014 every element of the spec witnessed in the artefact, its two analogue conformances labelled as analogues on its own face.",
+   "kicker": "THE STORY",
+   "caption": "Beat 12 of 45 \u2014 Session 3 \u00b7 The OutputSession 3's check on the live build \u2014 the rebuilt banner reads at a glance: one line, toggle, bar, two toggles",
+   "beat": 11,
+   "beatMax": 44
+  },
+  {
+   "t": 71321.29999999981,
+   "cardVis": true,
+   "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+   "kicker": "THE STORY",
+   "caption": "Beat 13 of 45 \u2014 The CanonSession 3 \u00b7 The Implementation Council",
+   "beat": 12,
+   "beatMax": 44
+  },
+  {
+   "t": 78891.89999999944,
+   "cardVis": true,
+   "story": "\u00a7V, the Glance Ruling \u2014 her verdict on the revised graph, delivered with her capture: \u201cI wouldn't call this readable at a glance.\u201d The commission's first promise, failed at its first test and entered as law.",
+   "kicker": "THE STORY",
+   "caption": "Beat 14 of 45 \u2014 Session 4 \u00b7 The SummonsSubcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+   "beat": 13,
+   "beatMax": 44
+  },
+  {
+   "t": 85003.29999999981,
+   "cardVis": true,
+   "story": "A new subcanon means a new Covening: her design words \u2014 a doctrine, a gloss, a commission, two corrections, a ruling \u2014 are gathered into one text and laid before the council.",
+   "kicker": "THE STORY",
+   "caption": "Beat 15 of 45 \u2014 Session 4 \u00b7 The SummonsSession 4 convenes on the new subcanon \u2014 \u201cNew subcanon means new Covening.\u201d",
+   "beat": 14,
+   "beatMax": 44
+  },
+  {
+   "t": 91393.69999999925,
+   "cardVis": true,
+   "story": "The collation verifies the gathering before any ruling: \u00a7I and \u00a7VII stand verbatim against independent records, \u00a7II verified, \u00a7\u00a7III\u2013VI consistent in substance \u2014 the gathering is FAITHFUL, with one transmission note of a single minute.",
+   "kicker": "THE STORY",
+   "caption": "Beat 16 of 45 \u2014 Session 4 \u00b7 The CollationThe Office collates the gathering \u2014 FAITHFUL: \u00a7I and \u00a7VII verified verbatim against independent records",
+   "beat": 15,
+   "beatMax": 44
+  },
+  {
+   "t": 97600.39999999944,
+   "cardVis": true,
+   "story": "The gathering binds as an instrument \u2014 it makes her design words citable, screenable, and answerable as one \u2014 and no further: no law from arrangement, no synthesis but the Author's.",
+   "kicker": "THE STORY",
+   "caption": "Beat 17 of 45 \u2014 Session 4 \u00b7 The ArbitrationThe Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+   "beat": 16,
+   "beatMax": 44
+  },
+  {
+   "t": 105239,
+   "cardVis": true,
+   "story": "After the Design Subcanon: her design words are gathered into law, the seven tests are adopted, and the Holy Office sits at delve depth.",
+   "kicker": "THE STORY",
+   "caption": "Beat 18 of 45 \u2014 The CanonSession 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+   "beat": 17,
+   "beatMax": 44
+  },
+  {
+   "t": 113192.29999999981,
+   "cardVis": true,
+   "story": "The specimen is the Graph itself: the council that mapped the canon now judges its own map \u2014 at the glance, in the delve, in the one surface, and in motion.",
+   "kicker": "THE STORY",
+   "caption": "Beat 19 of 45 \u2014 Session 5 \u00b7 The SummonsSession 5 convenes \u2014 the Covening of the Graph",
+   "beat": 18,
+   "beatMax": 44
+  },
+  {
+   "t": 116606.29999999981,
+   "cardVis": true,
+   "story": "The Graph passes at the glance and in the delve, and fails on the phone, where its deepest states collide. The relations are ordered promoted; the phone delve, repaired.",
+   "kicker": "THE STORY",
+   "caption": "Beat 20 of 45 \u2014 Session 5 \u00b7 The ArbitrationThe Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+   "beat": 19,
+   "beatMax": 44
+  },
+  {
+   "t": 120811.19999999925,
+   "cardVis": true,
+   "story": "The postscript is hers, and it closes the session's last open question: \u201cI didn't see anything that bothered me there. Inversion stands unless there's a good reason to reverse it.\u201d A reversal must be brought to her, not preferred at a desk.",
+   "kicker": "THE STORY",
+   "caption": "Beat 21 of 45 \u2014 Session 5 \u00b7 The Fix PassThe Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+   "beat": 20,
+   "beatMax": 44
+  },
+  {
+   "t": 128394.69999999925,
+   "cardVis": true,
+   "story": "After the Covening of the Graph: the map itself has been judged \u2014 the relations ordered promoted, the phone delve ordered repaired.",
+   "kicker": "THE STORY",
+   "caption": "Beat 22 of 45 \u2014 The CanonSession 5 \u00b7 The Covening of the Graph",
+   "beat": 21,
+   "beatMax": 44
+  },
+  {
+   "t": 134911.7999999998,
+   "cardVis": true,
+   "story": "The Author orders the Studio itself judged, while she sleeps \u2014 under a new procedure: interpretations first, then every church reviewing every other, then one combined discussion, then a single unified plan.",
+   "kicker": "THE STORY",
+   "caption": "Beat 23 of 45 \u2014 Session 6 \u00b7 The SummonsSession 6 convenes \u2014 the Covening of the DD UI",
+   "beat": 22,
+   "beatMax": 44
+  },
+  {
+   "t": 141595.2999999998,
+   "cardVis": true,
+   "story": "The sixth Covening, complete. Its specimen was the DepthDriver Studio UI as it stands \u2014 the live studio, all surfaces, in its two-front state (the legacy web tree and the SPA rebuild side by side).",
+   "kicker": "THE STORY",
+   "caption": "Beat 24 of 45 \u2014 Session 6 \u00b7 The InterpretationsThe interpretations round opens \u2014 ten rulings summoned on the Studio UI",
+   "beat": 23,
+   "beatMax": 44
+  },
+  {
+   "t": 147001.5,
+   "cardVis": true,
+   "story": "The interpretations round closes with the packet complete: ten of ten seats collated \u2014 every church's reading of the Studio filed before any church reads another's.",
+   "kicker": "THE STORY",
+   "caption": "Beat 25 of 45 \u2014 Session 6 \u00b7 The InterpretationsThe interpretations round closes \u2014 the packet is complete: 10 of 10 seats collated",
+   "beat": 24,
+   "beatMax": 44
+  },
+  {
+   "t": 151002.59999999963,
+   "cardVis": true,
+   "story": "The review, in the round's own digest: \u201cevery church reviews every other church's interpretation.\u201d",
+   "kicker": "THE STORY",
+   "caption": "Beat 26 of 45 \u2014 Session 6 \u00b7 The Crossover RoundThe crossover round opens \u2014 every church reviews every other church's interpretation",
+   "beat": 25,
+   "beatMax": 44
+  },
+  {
+   "t": 154124.7999999998,
+   "cardVis": true,
+   "story": "The crossover round stands full: ten sets of reviews and two supplements \u2014 and seven self-amendments, churches correcting their own rulings on the record, the Editors twice.",
+   "kicker": "THE STORY",
+   "caption": "Beat 27 of 45 \u2014 Session 6 \u00b7 The Crossover RoundThe crossover round is full \u2014 ten sets and two supplements; seven self-amendments on the record",
+   "beat": 26,
+   "beatMax": 44
+  },
+  {
+   "t": 157209.39999999944,
+   "cardVis": true,
+   "story": "The combined discussion convenes on the completed round: ten seats will state their positions on the whole record, and the schisms are answered in the open.",
+   "kicker": "THE STORY",
+   "caption": "Beat 28 of 45 \u2014 Session 6 \u00b7 The Combined DiscussionThe combined discussion convenes on the completed round",
+   "beat": 27,
+   "beatMax": 44
+  },
+  {
+   "t": 160231.89999999944,
+   "cardVis": true,
+   "story": "The discussion is complete: all ten seats' positions collated, the ratification set carried without objection \u2014 the record goes to arbitration whole.",
+   "kicker": "THE STORY",
+   "caption": "Beat 29 of 45 \u2014 Session 6 \u00b7 The Combined DiscussionThe discussion is complete \u2014 all ten seats' positions collated; the ratification set carried without objection",
+   "beat": 28,
+   "beatMax": 44
+  },
+  {
+   "t": 163320.89999999944,
+   "cardVis": true,
+   "story": "On the complete record \u2014 ten rulings, ninety-one reviews, one discussion \u2014 the Office holds: the Studio is prepared to pass; the passing is the Author's to witness.",
+   "kicker": "THE STORY",
+   "caption": "Beat 30 of 45 \u2014 Session 6 \u00b7 The ArbitrationThe Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+   "beat": 29,
+   "beatMax": 44
+  },
+  {
+   "t": 167527.2999999998,
+   "cardVis": true,
+   "story": "The output is a plan, not a verdict: twelve items for rebuilding the Studio, each carrying its front, its build, and its denomination of cost \u2014 the walk first among them.",
+   "kicker": "THE STORY",
+   "caption": "Beat 31 of 45 \u2014 Session 6 \u00b7 The OutputThe unified plan is filed \u2014 twelve items, born cited and row-keyed",
+   "beat": 30,
+   "beatMax": 44
+  },
+  {
+   "t": 173733.2999999998,
+   "cardVis": true,
+   "story": "After Session 6: a unified plan for the Studio is filed \u2014 twelve items, the walk first \u2014 and the canon carries the whole proceedings.",
+   "kicker": "THE STORY",
+   "caption": "Beat 32 of 45 \u2014 The CanonSession 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+   "beat": 31,
+   "beatMax": 44
+  },
+  {
+   "t": 181814.59999999963,
+   "cardVis": true,
+   "story": "The Author's verdict on the playback she was shown that afternoon: she had expected thousands of beats, with monument moments dwelt on. The Covening that follows is the house's answer to this sentence.",
+   "kicker": "THE STORY",
+   "caption": "Beat 33 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+   "beat": 32,
+   "beatMax": 44
+  },
+  {
+   "t": 188830.5,
+   "cardVis": true,
+   "story": "The verdict's second half: the playback doesn't actually explain what's going on. A telling a cold viewer can follow becomes the session's standing obligation.",
+   "kicker": "THE STORY",
+   "caption": "Beat 34 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+   "beat": 33,
+   "beatMax": 44
+  },
+  {
+   "t": 195491.5,
+   "cardVis": true,
+   "story": "Depth itself is the complaint \u2014 not one control but the whole depth system read as broken. The session's answer is depth rebuilt as the renderer: one ceiling, in force everywhere.",
+   "kicker": "THE STORY",
+   "caption": "Beat 35 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+   "beat": 34,
+   "beatMax": 44
+  },
+  {
+   "t": 202825.89999999944,
+   "cardVis": true,
+   "story": "Her closing word on the specimen that afternoon: the Theoviralogy stuff would come back to a Covening. The order itself stands as the next beat of the record.",
+   "kicker": "THE STORY",
+   "caption": "Beat 36 of 45 \u2014 Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+   "beat": 35,
+   "beatMax": 44
+  },
+  {
+   "t": 208700.2999999998,
+   "cardVis": true,
+   "story": "The Author, going to sleep, orders the Covening held now \u2014 the pages judged as a set, and built from the results. Ten churches are summoned on the specimen: the graph pages as they stand.",
+   "kicker": "THE STORY",
+   "caption": "Beat 37 of 45 \u2014 Session 7 \u00b7 The SummonsSession 7 convenes under the Author's direct order \u2014 the Covening of the Pages",
+   "beat": 36,
+   "beatMax": 44
+  },
+  {
+   "t": 211711.2999999998,
+   "cardVis": true,
+   "story": "The Office issues the packet \u2014 specimen, claim, occasion, texts, five questions \u2014 and the filing rule: every church writes its reading where the Office reads.",
+   "kicker": "THE STORY",
+   "caption": "Beat 38 of 45 \u2014 Session 7 \u00b7 The SummonsThe Office issues the packet \u2014 specimen, claim, occasion, texts, questions, procedure",
+   "beat": 37,
+   "beatMax": 44
+  },
+  {
+   "t": 214937.89999999944,
+   "cardVis": true,
+   "story": "Ten interpretations stand filed. The Office collates them: where the council already agrees, and the divergences named for the crossover.",
+   "kicker": "THE STORY",
+   "caption": "Beat 39 of 45 \u2014 Session 7 \u00b7 The CrossoverThe Office collates the interpretations \u2014 where the council already agrees; the divergences named for the crossover",
+   "beat": 38,
+   "beatMax": 44
+  },
+  {
+   "t": 218017.59999999963,
+   "cardVis": true,
+   "story": "The crossover is complete \u2014 every church has reviewed every other. The Office collates it: what settled there, and what remains for the discussion.",
+   "kicker": "THE STORY",
+   "caption": "Beat 40 of 45 \u2014 Session 7 \u00b7 The Combined DiscussionThe Office collates the crossover \u2014 settled in the crossover; two narrow schisms carried into the discussion",
+   "beat": 39,
+   "beatMax": 44
+  },
+  {
+   "t": 221134.5,
+   "cardVis": true,
+   "story": "The combined discussion is summoned on the completed rounds \u2014 the last stage before a single arbitration on the whole record.",
+   "kicker": "THE STORY",
+   "caption": "Beat 41 of 45 \u2014 Session 7 \u00b7 The Combined DiscussionThe combined discussion is summoned \u2014 the filing rule for the discussion",
+   "beat": 40,
+   "beatMax": 44
+  },
+  {
+   "t": 224219.2999999998,
+   "cardVis": true,
+   "story": "The Office arbitrates on the complete record: the scope law settled in three clauses; depth built as the renderer; the ledger rebuilt by derivation; two schisms left standing for the Author's certification.",
+   "kicker": "THE STORY",
+   "caption": "Beat 42 of 45 \u2014 Session 7 \u00b7 The ArbitrationThe Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+   "beat": 41,
+   "beatMax": 44
+  },
+  {
+   "t": 228513.2999999998,
+   "cardVis": true,
+   "story": "The output is a plan, not a verdict: the build in seven steps \u2014 instrument, generator, ledger, ceiling, edit, residues, witness \u2014 with questions riding: zero.",
+   "kicker": "THE STORY",
+   "caption": "Beat 43 of 45 \u2014 Session 7 \u00b7 The ArbitrationThe unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+   "beat": 42,
+   "beatMax": 44
+  },
+  {
+   "t": 232794.7999999998,
+   "cardVis": true,
+   "story": "In the build, verification caught its own error: two entries the read-back struck stood correct in the artefact, and the mechanical pass was found resolving its own lookup. The Office arbitrates \u2014 the strikes vacated, the verification rebuilt to resolve by path.",
+   "kicker": "THE STORY",
+   "caption": "Beat 44 of 45 \u2014 Session 7 \u00b7 The BuildThe Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+   "beat": 43,
+   "beatMax": 44
+  },
+  {
+   "t": 238432,
+   "cardVis": true,
+   "story": "The complete canon: everything the councils have settled, as it stands now.",
+   "kicker": "THE STORY",
+   "caption": "Beat 45 of 45 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+   "beat": 44,
+   "beatMax": 44
+  },
+  {
+   "t": 242519.39999999944,
+   "cardVis": false,
+   "story": "The complete canon: everything the councils have settled, as it stands now.",
+   "kicker": "THE STORY",
+   "caption": "Beat 45 of 45 \u2014 The CanonThe Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+   "beat": 44,
+   "beatMax": 44
+  }
+ ],
+ "clickT": 12141.099999999627
+}

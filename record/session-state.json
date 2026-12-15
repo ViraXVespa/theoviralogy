@@ -1,0 +1,16 @@
+{
+  "active": true,
+  "note": "The Covening gate's source of truth. The Holy Office sets active=true with the session number at a session's Initiation, and active=false when the Covening is declared complete. The gate script (~/hooks/scripts/covening-gate.sh) reads this file first; it falls back to the record (newest summons + corpus closing entries) only if this file is missing or unparseable. RECESS LIFTED (2026-12-14 18:36 CST): the reconvene trigger fired — pairs 11 and 12's verdicts on the final form (4959bc4) both landed; the engagement bar does not hold at any stop, so the session reconvenes to a build-response round, staged by the build lead. Session 8 is active in its work beat.",
+  "recess": {
+    "reconvene_trigger": "Pairs 11 and 12's verdicts on the final form (4959bc4) both landed. Pair 11's stands filed; the trigger in substance waits on pair 12. On the trigger the session reconvenes to what the verdicts decide: witness set and closing beats if the form holds, a build-response round if it breaks.",
+    "ruled_at": "2026-12-14 17:43 CST",
+    "ruled_by": "the Author",
+    "ruling": "Recess the session — desks to GameRight until pairs 11–12 land on the final form.",
+    "state": "Session 8 remains in session, parked in its work beat by the Author's ruling — not a stall, not a close. Build steps 1–4 complete (4959bc4); pair 11's final-form verdict filed 17:25 CST; pair 12's final-form verdicts outstanding; the closing witness set unconvened. Seats stand down to the GameRight queue; the Temporalists (pair 11) and the Beatists (pair 12) continue their verdicts through the recess. A parked-by-ruling session must not trip the activity-stall test or draw pokes.",
+    "lifted_at": "2026-12-14 18:36 CST",
+    "lifted_by": "the reconvene trigger firing: pairs 11 and 12 verdicts on the final form (4959bc4) both landed"
+  },
+  "recessed": false,
+  "session": 8,
+  "updated_by": "the Holy Office (reconvene annotation, 2026-12-14 18:36 CST)"
+}

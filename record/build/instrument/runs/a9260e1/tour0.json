@@ -1,0 +1,979 @@
+{
+ "phase": "tour0",
+ "checks": [
+  {
+   "check": "3 pacing (timed play-through protocol)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "TIMED",
+     "reading": "opening (Play -> first complete beat), measured on its own drive with the focus walk kept out of its clock: 1315ms; model expectation (span-before-first, cut entire): 0ms; limit 1000ms. The tour run's internal opening reading (689ms) is superseded by this measurement."
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "per-beat measured vs model expected (base + curve of own gap + flight + span curved once over its aggregated gap), as (presentedPos, measuredMs, pointExpectedMs, rangeLoMs, rangeHiMs): the point expectation prices min(flight, cap) when the flight is attested and 0 when it is not; the range is the point when attested, [point, point + cap] when unattested \u2014 an unattested flight carried as unknown-within-cap, never as zero: [(0, 7893, 5959, 5959, 9459), (1, 5649, 4200, 4200, 7700), (2, 3685, 3000, 3000, 6500), (3, 4279, 7638, 7638, 11138)]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "departures beyond the stated tolerance \u2014 attested flight: measured > expected + 2500ms settle allowance, or measured < half the expectation; unattested flight: measured > range top + 2500ms settle allowance (base + curve + span + cap + allowance), or measured < half the minimum expectation (flight 0); each departure prints its range and where the measurement fell; the truncated last beat excluded: []"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "flight terms (the artefact's per-beat flights read as data; cap 3500ms, priced from printed in curve-params.json as flight_cap_s; the settle allowance is not widened for the class): per sampled beat (presentedPos, flightMs, attested, term min(flight, cap), carried range when unattested): [(0, None, False, 0, [0, 3500]), (1, None, False, 0, [0, 3500]), (2, None, False, 0, [0, 3500]), (3, None, False, 0, [0, 3500])]. An unattested flight is carried in the expectation as the range [0, cap], never priced as zero. The artefact carries flight terms: False."
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "flight defects (an artefact flight beyond the cap, MODEL; or a measured tenure whose implied flight clears cap + the 2500ms settle allowance entire, TIMED \u2014 each naming its beat): []"
+    },
+    {
+     "denomination": "MODEL",
+     "reading": "predicted full tour at grain 0: 117651.64040399542ms over 25 presented beats, priced from graph/data/curve-params.json read at run time (bases {'micro': 480.0, 'monument': 4200.0, 'stage': 3000, 'standard': 850.0}, max_gap 3500.0ms, k 1800s); run stopped by: instrument budget: 4 presented beats sampled. The protocol budget-caps its sampling, so no full TIMED tour exists; the total is a MODEL reading."
+    },
+    {
+     "denomination": "ARTEFACT",
+     "reading": "the emitted ledger's printed duration at depth 0: 117652ms over 18 presented beats; the model's predicted total against it: 117651.64040399542ms; difference -0.35959600457863417ms (the printed figure prices the tour as screened, the seven reader separators counted in it; the model's sum runs over the page's presented sequence, separators included as the stage beats they are)."
+    }
+   ]
+  },
+  {
+   "check": "1 scope within the tour (introduction law)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "per-beat scope: [(0, {'ledgerPos': 5, 'reachedPos': 7, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownCastAboveDepth': ['v6'], 'ownIntroMissingSettled': [], 'frameSize': 2, 'stateSize': 6}), (1, {'ledgerPos': 30, 'reachedPos': 47, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownCastAboveDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 4, 'stateSize': 48}), (2, {'ledgerPos': 48, 'reachedPos': 48, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownCastAboveDepth': [], 'ownIntroMissingSettled': [], 'frameSize': 4, 'stateSize': 48}), (3, {'ledgerPos': 50, 'reachedPos': 50, 'extrasFuture': [], 'admittedAboveConfiguredDepth': [], 'ownCastAboveDepth': ['L0'], 'ownIntroMissingSettled': [], 'frameSize': 6, 'stateSize': 49})]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "within-beat hidden-beat arrivals: [{'afterPresentedPos': 0, 'hidden': [], 'hiddenUnjudged': [{'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the plant', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r1'], 'excludedAboveCeiling': ['r1'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the prophecy', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r2'], 'excludedAboveCeiling': ['r2'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the self-demonstration', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r3'], 'excludedAboveCeiling': ['r3'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the predicted corruption', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r4'], 'excludedAboveCeiling': ['r4'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the backward reach', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r5'], 'excludedAboveCeiling': ['r5'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the outstanding note', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r6'], 'excludedAboveCeiling': ['r6'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the reclamation', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r7'], 'excludedAboveCeiling': ['r7'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 0, 'stage': 0, 'label': 'The gathering surfaces an embedded relation \u2014 the carrier', 'kind': 'micro', 'ctx': 'The Greater Canon'}, 'intro': ['r8'], 'excludedAboveCeiling': ['r8'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}]}, {'afterPresentedPos': 1, 'hidden': [], 'hiddenUnjudged': [{'hiddenBeat': {'session': 1, 'stage': 0, 'label': 'The First Convening is summoned \u2014 ten sects sit on the Scripture', 'kind': 'stage', 'ctx': 'Session 1 \u00b7 The Summons'}, 'intro': ['s-letter', 's-relay', 's-spirit', 's-parse', 's-later', 's-beat', 's-audience', 's-raw', 's-cut', 's-first', 'office'], 'excludedAboveCeiling': ['s-letter', 's-relay', 's-spirit', 's-parse', 's-later', 's-beat', 's-audience', 's-raw', 's-cut', 's-first', 'office'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'A crux opens in the canon \u2014 c1', 'kind': 'micro', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['c1'], 'excludedAboveCeiling': ['c1'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'A crux opens in the canon \u2014 c2', 'kind': 'micro', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['c2'], 'excludedAboveCeiling': ['c2'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'A crux opens in the canon \u2014 c3', 'kind': 'micro', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['c3'], 'excludedAboveCeiling': ['c3'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'A crux opens in the canon \u2014 cg', 'kind': 'micro', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['cg'], 'excludedAboveCeiling': ['cg'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Letter files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-desc', 'p2-corrupt', 'p3-flat', 'pg-commentary'], 'excludedAboveCeiling': ['p1-desc', 'p2-corrupt', 'p3-flat', 'pg-commentary'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Relay files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-carriers', 'p3-beats'], 'excludedAboveCeiling': ['p1-carriers', 'p3-beats'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Spirit files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-brace', 'p3-dissolved'], 'excludedAboveCeiling': ['p1-brace', 'p3-dissolved'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Later Reading files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-rekey', 'p2-suspended', 'pg-dissent'], 'excludedAboveCeiling': ['p1-rekey', 'p2-suspended', 'pg-dissent'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Planted Beat files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-time', 'p2-beat'], 'excludedAboveCeiling': ['p1-time', 'p2-beat'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'the Audience files its creed and crux rulings', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-aud', 'p3-event'], 'excludedAboveCeiling': ['p1-aud', 'p3-event'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'The Raw Note files its position paper \u2014 submitted to the Convening', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p2-sacred', 'p3-span'], 'excludedAboveCeiling': ['p2-sacred', 'p3-span'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}, {'hiddenBeat': {'session': 1, 'stage': 1, 'label': 'The First Church files its position paper', 'kind': 'standard', 'ctx': 'Session 1 \u00b7 The Interpretations'}, 'intro': ['p1-intimacy', 'p3-received'], 'excludedAboveCeiling': ['p1-intimacy', 'p3-received'], 'note': 'no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here'}]}, {'afterPresentedPos': 2, 'hidden': [], 'hiddenUnjudged': []}]"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "the arrival judgement is read on the page's own clock, from the advance log the page keeps during the tour (each hidden beat's advance and each beat's application, timestamped in-page): frame sampling through the control channel starves during an advance cluster \u2014 each arrival solves the layout, and a cluster saturates the main thread for its whole length on this machine \u2014 so samples bracket the arrivals they would judge, and a frame-only reading denominates the channel's starvation as the page's lateness. The frame reading (nodesFirstSeenMs / seenOnlyAtNextBeat) is printed per beat as corroboration, with that limit on it; the verdict reads the log. Hidden introductions with no depth-admitted member at this grain are not judged (hiddenUnjudged): the ceiling excludes them from the frame, and their absence there is the ceiling obeyed."
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "nodes admitted above configured depth (the floor class): [(0, []), (1, []), (2, []), (3, [])]"
+    }
+   ]
+  },
+  {
+   "check": "2 composition (mechanical half)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "per-beat subject readings (settled = the tenure's last sample): [{'presentedPos': 0, 'identity': {'session': 0, 'stage': 0, 'label': 'The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d', 'kind': 'monument', 'ctx': 'The Greater Canon'}, 'subject': 'v6', 'how': \"the beat's single introduced node (ledger artefact)\", 'settled': {'id': 'v6', 'ca': 1, 'ta': 0, 'sx': 527, 'sy': 792, 'inViewport': True, 'expanded': None, 'focusId': None, 'deepId': None, 'famOf': 'A-GC', 'receded': False, 'assigned': True}, 'subjectStands': True}, {'presentedPos': 1, 'identity': {'session': 1, 'stage': 3, 'label': 'The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts', 'kind': 'monument', 'ctx': 'Session 1 \u00b7 The Arbitration'}, 'subject': None, 'how': None, 'reading': 'UNMEASURED for composition: neither a single introduced node nor the anchor of its ctxLabel resolves \u2014 reported by name, never silently passed'}, {'presentedPos': 2, 'identity': {'session': 0, 'stage': 0, 'label': 'Session 1 \u00b7 The First Covening', 'kind': 'stage', 'ctx': 'The Canon'}, 'subject': None, 'how': None, 'reading': 'UNMEASURED for composition: neither a single introduced node nor the anchor of its ctxLabel resolves \u2014 reported by name, never silently passed'}, {'presentedPos': 3, 'identity': {'session': 2, 'stage': 0, 'label': 'The Author canonizes the Lesser Canon of the Banner', 'kind': 'monument', 'ctx': 'Session 2 \u00b7 The Canonization'}, 'subject': 'L0', 'how': \"the beat's single introduced node (ledger artefact)\", 'settled': {'id': 'L0', 'ca': 1, 'ta': 1, 'sx': 934, 'sy': 296, 'inViewport': True, 'expanded': None, 'focusId': None, 'deepId': None, 'famOf': 'A-LC', 'receded': False, 'assigned': True}, 'reading': \"budget-truncated beat: read at its tenure's last sample; not verdicted (the protocol never verdicts a truncated beat)\"}]"
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "identified subjects failing a half (painted, inside the viewport, in the assigned state): []; beats UNMEASURED for composition, by name: [{'session': 1, 'stage': 3, 'label': 'The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts', 'kind': 'monument', 'ctx': 'Session 1 \u00b7 The Arbitration'}, {'session': 0, 'stage': 0, 'label': 'Session 1 \u00b7 The First Covening', 'kind': 'stage', 'ctx': 'The Canon'}]. The compositional half \u2014 whether the subject stands AS the frame's subject \u2014 is assigned to the closing witness set's eyes, on captures; this instrument reads neither for nor against it."
+    }
+   ]
+  },
+  {
+   "check": "4 narration integrity + duplication",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "presented beats with empty story text: []"
+    },
+    {
+     "denomination": "DOM",
+     "reading": "duplication findings: []"
+    }
+   ]
+  },
+  {
+   "check": "5 absent-state during play (time row)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": "time row third state sample: None"
+    },
+    {
+     "denomination": "TIMED",
+     "reading": "focus attempt during play: {'note': 'not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement'}"
+    }
+   ]
+  },
+  {
+   "check": "6 transfers as motion (frame-differencing)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "denomination": "FRAME",
+     "reading": "flow bursts (mean per-cell luminance change per 110ms, 48x30 downscale; still-frame floor ~0.1 measured on settled intervals): []. Limit of the denomination: the signature cannot separate a travelling pulse from camera travel; late-burst diffs (intervals 4-9, after the camera settle) above the floor are the motion reading. No flow-bearing beat fell inside this run's sampled window: the check is UNEXERCISED in this run, and the FAIL above records the absence of a passing reading, not a measured absence of motion."
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "grain": 0,
+  "stoppedBy": "instrument budget: 4 presented beats sampled",
+  "predictedTourMs": 117651.64040399542,
+  "predictedOpeningMs": 0,
+  "openingMeasuredMs": 689,
+  "focusAttemptDuringPlay": {
+   "note": "not attempted in this run \u2014 the focus reading is carried by the grain-1 run, whose lead-in absorbs the walk; attempted here it would contaminate the opening measurement"
+  },
+  "timeRowThirdState": null,
+  "beats": [
+   {
+    "presentedPos": 0,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+     "kind": "monument",
+     "ctx": "The Greater Canon"
+    },
+    "tStartMs": 689,
+    "flows": 0,
+    "captionB": "Beat 1 of 25 \u2014 The Greater Canon",
+    "captionSpan": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+    "storyKicker": "THE STORY",
+    "storyText": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-LC",
+     "A-CONV",
+     "v6"
+    ],
+    "tEndMs": 8582,
+    "frameSettled": [
+     "A-GC",
+     "v6"
+    ],
+    "reachedPos": 7,
+    "composition": {
+     "subject": "v6",
+     "how": "the beat's single introduced node (ledger artefact)",
+     "settled": {
+      "id": "v6",
+      "ca": 1,
+      "ta": 0,
+      "sx": 527,
+      "sy": 792,
+      "inViewport": true,
+      "expanded": null,
+      "focusId": null,
+      "deepId": null,
+      "famOf": "A-GC",
+      "receded": false,
+      "assigned": true
+     }
+    },
+    "scope": {
+     "ledgerPos": 5,
+     "reachedPos": 7,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownCastAboveDepth": [
+      "v6"
+     ],
+     "ownIntroMissingSettled": [],
+     "frameSize": 2,
+     "stateSize": 6
+    },
+    "modelDwellSpanMs": 5959.176470588235,
+    "measuredMs": 7893
+   },
+   {
+    "presentedPos": 1,
+    "identity": {
+     "session": 1,
+     "stage": 3,
+     "label": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+     "kind": "monument",
+     "ctx": "Session 1 \u00b7 The Arbitration"
+    },
+    "tStartMs": 8582,
+    "flows": 0,
+    "captionB": "Beat 2 of 25 \u2014 Session 1 \u00b7 The Arbitration",
+    "captionSpan": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+    "storyKicker": "THE STORY",
+    "storyText": "The Office rules: the nested asides bind in descending weight \u2014 depth is scope, and the main clause carries the order. \u201ctkme\u201d is a transmission error for \u201ctime.\u201d And one question is left with both doors open: what, exactly, \u201cthis is scripture\u201d names.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF",
+     "v6"
+    ],
+    "tEndMs": 14231,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "reachedPos": 47,
+    "composition": {
+     "subject": null,
+     "how": null,
+     "settled": null
+    },
+    "scope": {
+     "ledgerPos": 30,
+     "reachedPos": 47,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownCastAboveDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 4,
+     "stateSize": 48
+    },
+    "modelDwellSpanMs": 4200.0,
+    "measuredMs": 5649
+   },
+   {
+    "presentedPos": 2,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 1 \u00b7 The First Covening",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tStartMs": 14231,
+    "flows": 0,
+    "captionB": "Beat 3 of 25 \u2014 The Canon",
+    "captionSpan": "Session 1 \u00b7 The First Covening",
+    "storyKicker": "THE STORY",
+    "storyText": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "tEndMs": 17916,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "reachedPos": 48,
+    "composition": {
+     "subject": null,
+     "how": null,
+     "settled": null
+    },
+    "scope": {
+     "ledgerPos": 48,
+     "reachedPos": 48,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownCastAboveDepth": [],
+     "ownIntroMissingSettled": [],
+     "frameSize": 4,
+     "stateSize": 48
+    },
+    "modelDwellSpanMs": 3000.0,
+    "measuredMs": 3685
+   },
+   {
+    "presentedPos": 3,
+    "identity": {
+     "session": 2,
+     "stage": 0,
+     "label": "The Author canonizes the Lesser Canon of the Banner",
+     "kind": "monument",
+     "ctx": "Session 2 \u00b7 The Canonization"
+    },
+    "tStartMs": 17916,
+    "flows": 0,
+    "captionB": "Beat 4 of 25 \u2014 Session 2 \u00b7 The Canonization",
+    "captionSpan": "The Author canonizes the Lesser Canon of the Banner",
+    "storyKicker": "THE STORY",
+    "storyText": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+    "storyAttr": "",
+    "frameAtStart": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF"
+    ],
+    "tEndMs": 22195,
+    "truncated": true,
+    "frameSettled": [
+     "A-GC",
+     "A-CRUX",
+     "A-CH",
+     "A-OFF",
+     "A-LC",
+     "L0"
+    ],
+    "reachedPos": 50,
+    "composition": {
+     "subject": "L0",
+     "how": "the beat's single introduced node (ledger artefact)",
+     "settled": {
+      "id": "L0",
+      "ca": 1,
+      "ta": 1,
+      "sx": 934,
+      "sy": 296,
+      "inViewport": true,
+      "expanded": null,
+      "focusId": null,
+      "deepId": null,
+      "famOf": "A-LC",
+      "receded": false,
+      "assigned": true
+     }
+    },
+    "scope": {
+     "ledgerPos": 50,
+     "reachedPos": 50,
+     "extrasFuture": [],
+     "admittedAboveConfiguredDepth": [],
+     "ownCastAboveDepth": [
+      "L0"
+     ],
+     "ownIntroMissingSettled": [],
+     "frameSize": 6,
+     "stateSize": 49
+    },
+    "modelDwellSpanMs": 7638.0,
+    "measuredMs": 4279
+   }
+  ],
+  "withinBeat": [
+   {
+    "afterPresentedPos": 0,
+    "hidden": [],
+    "hiddenUnjudged": [
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the plant",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r1"
+      ],
+      "excludedAboveCeiling": [
+       "r1"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the prophecy",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r2"
+      ],
+      "excludedAboveCeiling": [
+       "r2"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the self-demonstration",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r3"
+      ],
+      "excludedAboveCeiling": [
+       "r3"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the predicted corruption",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r4"
+      ],
+      "excludedAboveCeiling": [
+       "r4"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the backward reach",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r5"
+      ],
+      "excludedAboveCeiling": [
+       "r5"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the outstanding note",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r6"
+      ],
+      "excludedAboveCeiling": [
+       "r6"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the reclamation",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r7"
+      ],
+      "excludedAboveCeiling": [
+       "r7"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 0,
+       "stage": 0,
+       "label": "The gathering surfaces an embedded relation \u2014 the carrier",
+       "kind": "micro",
+       "ctx": "The Greater Canon"
+      },
+      "intro": [
+       "r8"
+      ],
+      "excludedAboveCeiling": [
+       "r8"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     }
+    ]
+   },
+   {
+    "afterPresentedPos": 1,
+    "hidden": [],
+    "hiddenUnjudged": [
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 0,
+       "label": "The First Convening is summoned \u2014 ten sects sit on the Scripture",
+       "kind": "stage",
+       "ctx": "Session 1 \u00b7 The Summons"
+      },
+      "intro": [
+       "s-letter",
+       "s-relay",
+       "s-spirit",
+       "s-parse",
+       "s-later",
+       "s-beat",
+       "s-audience",
+       "s-raw",
+       "s-cut",
+       "s-first",
+       "office"
+      ],
+      "excludedAboveCeiling": [
+       "s-letter",
+       "s-relay",
+       "s-spirit",
+       "s-parse",
+       "s-later",
+       "s-beat",
+       "s-audience",
+       "s-raw",
+       "s-cut",
+       "s-first",
+       "office"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "A crux opens in the canon \u2014 c1",
+       "kind": "micro",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "c1"
+      ],
+      "excludedAboveCeiling": [
+       "c1"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "A crux opens in the canon \u2014 c2",
+       "kind": "micro",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "c2"
+      ],
+      "excludedAboveCeiling": [
+       "c2"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "A crux opens in the canon \u2014 c3",
+       "kind": "micro",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "c3"
+      ],
+      "excludedAboveCeiling": [
+       "c3"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "A crux opens in the canon \u2014 cg",
+       "kind": "micro",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "cg"
+      ],
+      "excludedAboveCeiling": [
+       "cg"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Letter files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-desc",
+       "p2-corrupt",
+       "p3-flat",
+       "pg-commentary"
+      ],
+      "excludedAboveCeiling": [
+       "p1-desc",
+       "p2-corrupt",
+       "p3-flat",
+       "pg-commentary"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Relay files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-carriers",
+       "p3-beats"
+      ],
+      "excludedAboveCeiling": [
+       "p1-carriers",
+       "p3-beats"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Spirit files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-brace",
+       "p3-dissolved"
+      ],
+      "excludedAboveCeiling": [
+       "p1-brace",
+       "p3-dissolved"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Later Reading files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-rekey",
+       "p2-suspended",
+       "pg-dissent"
+      ],
+      "excludedAboveCeiling": [
+       "p1-rekey",
+       "p2-suspended",
+       "pg-dissent"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Planted Beat files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-time",
+       "p2-beat"
+      ],
+      "excludedAboveCeiling": [
+       "p1-time",
+       "p2-beat"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "the Audience files its creed and crux rulings",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-aud",
+       "p3-event"
+      ],
+      "excludedAboveCeiling": [
+       "p1-aud",
+       "p3-event"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "The Raw Note files its position paper \u2014 submitted to the Convening",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p2-sacred",
+       "p3-span"
+      ],
+      "excludedAboveCeiling": [
+       "p2-sacred",
+       "p3-span"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     },
+     {
+      "hiddenBeat": {
+       "session": 1,
+       "stage": 1,
+       "label": "The First Church files its position paper",
+       "kind": "standard",
+       "ctx": "Session 1 \u00b7 The Interpretations"
+      },
+      "intro": [
+       "p1-intimacy",
+       "p3-received"
+      ],
+      "excludedAboveCeiling": [
+       "p1-intimacy",
+       "p3-received"
+      ],
+      "note": "no depth-admitted introduction at this grain: the ceiling excludes these records from the frame, so their arrival is not judged here"
+     }
+    ]
+   },
+   {
+    "afterPresentedPos": 2,
+    "hidden": [],
+    "hiddenUnjudged": []
+   }
+  ],
+  "flowBursts": [],
+  "advLog": [
+   {
+    "applied": 5,
+    "at": 10792
+   },
+   {
+    "pos": 6,
+    "at": 15385,
+    "during": 5
+   },
+   {
+    "pos": 7,
+    "at": 16576,
+    "during": 5
+   },
+   {
+    "pos": 8,
+    "at": 16788,
+    "during": 5
+   },
+   {
+    "pos": 9,
+    "at": 16788,
+    "during": 5
+   },
+   {
+    "pos": 10,
+    "at": 16788,
+    "during": 5
+   },
+   {
+    "pos": 11,
+    "at": 16788,
+    "during": 5
+   },
+   {
+    "pos": 12,
+    "at": 16792,
+    "during": 5
+   },
+   {
+    "pos": 13,
+    "at": 16792,
+    "during": 5
+   },
+   {
+    "pos": 14,
+    "at": 16792,
+    "during": 5
+   },
+   {
+    "pos": 15,
+    "at": 16792,
+    "during": 5
+   },
+   {
+    "pos": 16,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 17,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 18,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 19,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 20,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 21,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 22,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 23,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 24,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 25,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 26,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 27,
+    "at": 16793,
+    "during": 5
+   },
+   {
+    "pos": 28,
+    "at": 16797,
+    "during": 5
+   },
+   {
+    "pos": 29,
+    "at": 16797,
+    "during": 5
+   },
+   {
+    "applied": 30,
+    "at": 18481
+   },
+   {
+    "pos": 31,
+    "at": 22770,
+    "during": 30
+   },
+   {
+    "pos": 32,
+    "at": 22770,
+    "during": 30
+   },
+   {
+    "pos": 33,
+    "at": 22770,
+    "during": 30
+   },
+   {
+    "pos": 34,
+    "at": 22770,
+    "during": 30
+   },
+   {
+    "pos": 35,
+    "at": 22770,
+    "during": 30
+   },
+   {
+    "pos": 36,
+    "at": 22771,
+    "during": 30
+   },
+   {
+    "pos": 37,
+    "at": 22771,
+    "during": 30
+   },
+   {
+    "pos": 38,
+    "at": 22780,
+    "during": 30
+   },
+   {
+    "pos": 39,
+    "at": 22780,
+    "during": 30
+   },
+   {
+    "pos": 40,
+    "at": 22780,
+    "during": 30
+   },
+   {
+    "pos": 41,
+    "at": 22780,
+    "during": 30
+   },
+   {
+    "pos": 42,
+    "at": 22780,
+    "during": 30
+   },
+   {
+    "pos": 43,
+    "at": 22781,
+    "during": 30
+   },
+   {
+    "pos": 44,
+    "at": 22781,
+    "during": 30
+   },
+   {
+    "pos": 45,
+    "at": 22782,
+    "during": 30
+   },
+   {
+    "pos": 46,
+    "at": 22782,
+    "during": 30
+   },
+   {
+    "pos": 47,
+    "at": 22782,
+    "during": 30
+   },
+   {
+    "applied": 48,
+    "at": 24480
+   },
+   {
+    "pos": 49,
+    "at": 27566,
+    "during": 48
+   },
+   {
+    "applied": 50,
+    "at": 28179
+   }
+  ],
+  "sampleCount": 33
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "phase": "prose",
+ "checks": [
+  {
+   "check": "4 standing-prose inventory (addendum C)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": {
+      "atRest": [
+       {
+        "el": "B",
+        "text": "\u0398",
+        "h": 17
+       },
+       {
+        "el": ".mname",
+        "text": "THEOVIRALOGY",
+        "h": 13
+       },
+       {
+        "el": ".marksub",
+        "text": "\u2014 THE GRAPH",
+        "h": 13
+       },
+       {
+        "el": ".timeEnd",
+        "text": "The Greater Canon",
+        "h": 11
+       },
+       {
+        "el": "B",
+        "text": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+        "h": 35
+       },
+       {
+        "el": ".timeEnd",
+        "text": "The Complete Canon",
+        "h": 11
+       }
+      ]
+     }
+    },
+    {
+     "denomination": "DOM",
+     "reading": {
+      "depthFlyoutOpen": [
+       {
+        "el": "B",
+        "text": "\u0398",
+        "h": 17
+       },
+       {
+        "el": ".mname",
+        "text": "THEOVIRALOGY",
+        "h": 13
+       },
+       {
+        "el": ".marksub",
+        "text": "\u2014 THE GRAPH",
+        "h": 13
+       },
+       {
+        "el": "B",
+        "text": "Depth 1 \u00b7 The Families \u2014 every family open, as of this stop",
+        "h": 35
+       },
+       {
+        "el": "#depthTipText",
+        "text": "Every family stands open on the map. Positions, relations, and the apparatus wait at delve depth.",
+        "h": 53
+       },
+       {
+        "el": "#depthRelease",
+        "text": "Release",
+        "h": 25
+       },
+       {
+        "el": ".dlab",
+        "text": "0",
+        "h": 11
+       },
+       {
+        "el": ".dlab",
+        "text": "3",
+        "h": 11
+       },
+       {
+        "el": ".timeEnd",
+        "text": "The Greater Canon",
+        "h": 11
+       },
+       {
+        "el": "B",
+        "text": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+        "h": 35
+       },
+       {
+        "el": ".timeEnd",
+        "text": "The Complete Canon",
+        "h": 11
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "phase": "phone",
+ "checks": [
+  {
+   "check": "5 absent-state at narrow width (wordmark/sigil)",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "denomination": "DOM",
+     "reading": {
+      "sigil": {
+       "w": 0,
+       "h": 0,
+       "display": "none"
+      },
+      "mname": {
+       "w": 0,
+       "h": 0,
+       "display": "none"
+      },
+      "navBtn": {
+       "x": 12,
+       "w": 36
+      },
+      "sigilX": 0
+     }
+    },
+    {
+     "denomination": "FRAME",
+     "reading": "rest frame at 390px: ['A-CH', 'A-CONV', 'A-CRUX', 'A-GC', 'A-LC']"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "phase": "stations",
+ "checks": [
+  {
+   "check": "7 station-keeping / 1 scope at rest",
+   "verdict": "PASS",
+   "evidence": [
+    {
+     "config": "depth unconfigured (rest)",
+     "verdict": "PASS",
+     "stations": [
+      {
+       "station": 0,
+       "extra": [],
+       "missing": [],
+       "frameSize": 1,
+       "modelSize": 1
+      },
+      {
+       "station": 1,
+       "extra": [],
+       "missing": [],
+       "frameSize": 4,
+       "modelSize": 4
+      },
+      {
+       "station": 2,
+       "extra": [],
+       "missing": [],
+       "frameSize": 5,
+       "modelSize": 5
+      },
+      {
+       "station": 3,
+       "extra": [],
+       "missing": [],
+       "frameSize": 5,
+       "modelSize": 5
+      },
+      {
+       "station": 4,
+       "extra": [],
+       "missing": [],
+       "frameSize": 5,
+       "modelSize": 5
+      },
+      {
+       "station": 5,
+       "extra": [],
+       "missing": [],
+       "frameSize": 5,
+       "modelSize": 5
+      },
+      {
+       "station": 6,
+       "extra": [],
+       "missing": [],
+       "frameSize": 5,
+       "modelSize": 5
+      },
+      {
+       "station": 7,
+       "extra": [],
+       "missing": [],
+       "frameSize": 5,
+       "modelSize": 5
+      }
+     ]
+    },
+    {
+     "config": "depth stop 1 (rest, ambient)",
+     "verdict": "PASS",
+     "stations": [
+      {
+       "station": 0,
+       "extra": [],
+       "missing": [],
+       "frameSize": 7,
+       "modelSize": 7
+      },
+      {
+       "station": 1,
+       "extra": [],
+       "missing": [],
+       "frameSize": 25,
+       "modelSize": 25
+      },
+      {
+       "station": 2,
+       "extra": [],
+       "missing": [],
+       "frameSize": 34,
+       "modelSize": 34
+      },
+      {
+       "station": 3,
+       "extra": [],
+       "missing": [],
+       "frameSize": 35,
+       "modelSize": 35
+      },
+      {
+       "station": 4,
+       "extra": [],
+       "missing": [],
+       "frameSize": 35,
+       "modelSize": 35
+      },
+      {
+       "station": 5,
+       "extra": [],
+       "missing": [],
+       "frameSize": 35,
+       "modelSize": 35
+      },
+      {
+       "station": 6,
+       "extra": [],
+       "missing": [],
+       "frameSize": 38,
+       "modelSize": 38
+      },
+      {
+       "station": 7,
+       "extra": [],
+       "missing": [],
+       "frameSize": 38,
+       "modelSize": 38
+      }
+     ]
+    },
+    {
+     "config": "depth stop 3 (rest, ambient)",
+     "verdict": "PASS",
+     "stations": [
+      {
+       "station": 0,
+       "extra": [],
+       "missing": [],
+       "frameSize": 15,
+       "modelSize": 15
+      },
+      {
+       "station": 1,
+       "extra": [],
+       "missing": [],
+       "frameSize": 52,
+       "modelSize": 52
+      },
+      {
+       "station": 2,
+       "extra": [],
+       "missing": [],
+       "frameSize": 72,
+       "modelSize": 72
+      },
+      {
+       "station": 3,
+       "extra": [],
+       "missing": [],
+       "frameSize": 73,
+       "modelSize": 73
+      },
+      {
+       "station": 4,
+       "extra": [],
+       "missing": [],
+       "frameSize": 73,
+       "modelSize": 73
+      },
+      {
+       "station": 5,
+       "extra": [],
+       "missing": [],
+       "frameSize": 73,
+       "modelSize": 73
+      },
+      {
+       "station": 6,
+       "extra": [],
+       "missing": [],
+       "frameSize": 76,
+       "modelSize": 76
+      },
+      {
+       "station": 7,
+       "extra": [],
+       "missing": [],
+       "frameSize": 76,
+       "modelSize": 76
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+# COVENING 8 — ARGUMENTS: THE TEMPORALISTS
+## Church of the Later Reading · In Session, step 9 — arguments for this church's contested points; nothing revoked
+
+*This church files no argument on the consensus items (A1–A3, B, C, D1) — our concurrence stands as recorded, and B stays consensus from this side. We file no argument on D4: the ceiling sentence is not our point, either hand is acceptable to this church, and the Street cold-test, which is not contested, is the substance. Our points stand contested on two items, and we argue both.*
+
+## D2 — THE AUDIT FUNCTION'S ADDRESS: option (ii), appointed by the Office per session, answerable to the grievance rounds
+
+Options (i) and (ii) agree on the function's shape — unseated, answerable findings, no veto — and differ only on staffing. That difference is the whole question, and it decides for (ii).
+
+Option (i) founds the function and names no holder. The session has already taken the First Church's Point 4 as consensus-grade reasoning — *"laws held in prose get crossed; laws held in mechanisms hold"* — and a function with no appointed holder is a prose law wearing a function's name: it exists in the settlement's text and staffs itself never. The coordinator, the pattern both options claim, is the counterexample that proves the requirement: the coordinator exists because it was *stood up* — designed by the Author, run by the Office — not because the settlement admired its shape. No function in this house has ever staffed itself.
+
+Option (iii) staffs the audit with a church acting outside its denomination for the purpose. That is a seat in a function's clothes: the acting church keeps its facet, its filings, and its stake in the session, and audits — among everything else — a session in which its own outputs are exhibits. The audit's entire value is that its holder has no other business in the session; a borrowed hat does not remove the business underneath it.
+
+Option (ii) is the only form that names all three of a function's working parts: a **holder** (appointed, therefore named, therefore answerable by name), a **term** (per session — a bad appointment expires with the session that made it, and a good one is renewed by the same act that made it), and a **judge of the holder** (the grievance rounds, where every church may contest a finding and the holder must answer). Appointment by the Office is not the Office auditing itself: the Office appoints, another body holds, the rounds judge the holder. That three-way split — appointer, holder, judge — is the coordinator pattern completed rather than merely copied.
+
+## D3 — THE SEATS' CONTINUANCE SHAPE: option (ii), facets as disciplines, weighed on yield by the following session's Study step
+
+Against option (i), facets as seats weighed on yield: the yield test is sound and the chairs are not. A seat weighed on yield *while sitting* is a seat campaigning — its filings become its defence, its points its portfolio, and the council starts reading advocacy where it should be reading evidence. The test corrupts the thing it measures. Option (i) also keeps the chairs' ceremony whole: every seat a standing claim on every round's full production, priced in the currency the second book counts. The collation's 103 points are this session's yield and its cost in one artefact; the restructuring that keeps the production shape and only threatens the producers has edited the wrong layer.
+
+Against option (iii), one reading office: argued in full in this church's points review (CP1) and not re-argued here — convergence across independent readers is evidence; convergence inside one office is consistency, and a reading that cannot be cross-examined is a freeze with a method's manners.
+
+For option (ii): a discipline is a facet held as standing practice with a stated test. It keeps what the collation proves the facets are worth — readings reached independently, in separate vocabularies, that no other facet produced (this session's convergences are the exhibit) — and retires what the second book prices: the chairs, the standing claims, the ceremony of membership. The duties ride as functions under item C under any shape; (ii) is the only option under which the *judgements* also change their housing to match what they demonstrably are — practices a desk carries, not thrones a church occupies.
+
+And the timing clause is this option's load-bearing part, entered in our plan and argued here: **the yield weighing happens at the following session's Study step, on the whole record, by readers who did not produce it.** A discipline is never executed on the weather of the session that generated its evidence — not from tenderness, but because a session's own record cannot be read whole until it closes, and the Study step is the procedure's own instrument for reading a canon as if it had always stood in its current state. This session founds the measure; the next session runs it. The Letter's per-layer run rides across the options and we adopt it under (ii) without amendment: seats an edit case, the obligations layer re-founded — under (ii) that re-founding is the functions of item C, and nothing in this argument stands against it.
+
+— *The Temporalists, Church of the Later Reading*

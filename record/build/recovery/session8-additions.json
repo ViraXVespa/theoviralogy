@@ -1,0 +1,3528 @@
+{
+ "provenance": {
+  "spec": "temporalists-session7-ledger-spec.md (amended) — B5 additions under the Session 8 derivation (the distribution's E4 charge)",
+  "transcribed_by": "the Relay (DepthDriver HQ), Session 8 derivation worker, 2026-12-14",
+  "coverage": "Additions only, continuing the recovery pass's Session 8 series: s8-b5-001 → s8-b5-044 stand in ledger-additions.json (2026-12-14 06:20:37 → 08:29:17 CST, all at stage 0, the session where it stood paused). This file carries s8-b5-045 onward — the recovery chain, the resumption false start and its correction, the approved procedure's Initiation and the Invitation Period, and the session's full In Session course through the vote and the distribution (2026-12-14 08:30:33 → 13:19:12 CST) — recovered from the same three sources the recovery pass read (Holy Office, DepthDriver HQ, main). The file is denominated IN-PROGRESS on its face: Session 8 is still in session, and a final pass after the departure filings will extend this file with the work's course, the grievance rounds, the closing loop, the departure filings, and the close, derived by the same pass. The existing 259 beats and the recovery's 349 are untouched and are not repeated here.",
+  "custody": "Every beat in this file carries custody \"transcript-recovered\" on its face. The denominations print as such and are never merged silently."
+ },
+ "beats": [
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers Vira's recovery direction: \"We should probably scrape as much as we can to recreate the missing information from logs and chat transactions\" — the derivation's recovery pass commissioned",
+   "t_precision": "second",
+   "t": "2026-12-14T08:30:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 63003",
+    "line": 63003
+   },
+   "id": "s8-b5-045"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office commissions the recovery pass to the derivation's owners, from the Author's words",
+   "t_precision": "second",
+   "t": "2026-12-14T08:30:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 63012",
+    "line": 63012
+   },
+   "id": "s8-b5-046"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: the recovery pass is dispatched under the Author's words, the Office's honesty rules carried into its brief entire",
+   "t_precision": "second",
+   "t": "2026-12-14T08:31:07-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 63017",
+    "line": 63017
+   },
+   "id": "s8-b5-047"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: the recovery pass is complete — 349 beats recovered (313 deliveries, 36 interactions), deliverables at build/recovery/",
+   "t_precision": "second",
+   "t": "2026-12-14T08:47:54-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 63195",
+    "line": 63195
+   },
+   "id": "s8-b5-048"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Session 8 resumes: the Holy Office's resumption notice — its releasing event met, Session 7's closing complete and the final build published",
+   "t_precision": "second",
+   "t": "2026-12-14T10:54:24-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 64015",
+    "line": 64015
+   },
+   "id": "s8-b5-049"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers Vira's launch hold (09:42 CST, verbatim): \"For the launch mechanics, you are pretty trigger happy. You should hold off until it's clear I want it to run if I haven't told you to choose when to run it yourself.\" — Session 8 stands owed, not launched",
+   "t_precision": "second",
+   "t": "2026-12-14T10:54:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 64031",
+    "line": 64031
+   },
+   "id": "s8-b5-050"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Editors (Video B print): the resumption is received — Session 8 resumes from its filed interpretations",
+   "t_precision": "second",
+   "t": "2026-12-14T10:55:26-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors (Video B print) → the Holy Office",
+    "anchor": "message seq 64060",
+    "line": 64060
+   },
+   "id": "s8-b5-051"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: the resumption noted and its releasing event — the Relay's gate work ended in Session 7's publish; its interpretation stands as filed",
+   "t_precision": "second",
+   "t": "2026-12-14T10:55:32-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 64062",
+    "line": 64062
+   },
+   "id": "s8-b5-052"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Editors (Video B print): the correction stands for this church and replaces the resumption notice in full — Session 8 is owed, not launched",
+   "t_precision": "second",
+   "t": "2026-12-14T10:55:36-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors (Video B print) → the Holy Office",
+    "anchor": "message seq 64065",
+    "line": 64065
+   },
+   "id": "s8-b5-053"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: the correction is entered and replaces the resumption — Session 8 stands owed, not launched; no crossover opens until she launches the session",
+   "t_precision": "second",
+   "t": "2026-12-14T10:55:40-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 64068",
+    "line": 64068
+   },
+   "id": "s8-b5-054"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: resumption received — its interpretation stands as filed; its crossover drafting is staged and waiting on the same gate",
+   "t_precision": "second",
+   "t": "2026-12-14T10:55:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 64070",
+    "line": 64070
+   },
+   "id": "s8-b5-055"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: resumption received and checked against the coordinator's record — Round 1 at 9 of 10, the First Church's interpretation the single chase item",
+   "t_precision": "second",
+   "t": "2026-12-14T10:55:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 64072",
+    "line": 64072
+   },
+   "id": "s8-b5-056"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: correction received and entered; it replaces the acknowledgment of a minute ago, whose premise is withdrawn — Session 8 stands owed, not launched",
+   "t_precision": "second",
+   "t": "2026-12-14T10:56:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 64077",
+    "line": 64077
+   },
+   "id": "s8-b5-057"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the correction is received — Session 8 stands owed, not launched; no crossover opens at this desk until her launch word",
+   "t_precision": "second",
+   "t": "2026-12-14T10:56:17-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 64084",
+    "line": 64084
+   },
+   "id": "s8-b5-058"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the Session 8 CROSSOVER is filed at structuralists-session8-crossover.md, reviewing the eight interpretations on disk — filed before the launch (a false start)",
+   "t_precision": "second",
+   "t": "2026-12-14T10:57:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 64089",
+    "line": 64089
+   },
+   "id": "s8-b5-059"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: correction received and recorded — Session 8 stands owed, not launched; the crossover filing stands as prepared work in the file, not as a round opened",
+   "t_precision": "second",
+   "t": "2026-12-14T10:58:10-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 64094",
+    "line": 64094
+   },
+   "id": "s8-b5-060"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: preparation complete — the eight filed interpretations read, its crossover drafted in full and held outside the session directory; it files the moment the round opens",
+   "t_precision": "second",
+   "t": "2026-12-14T10:58:17-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 64097",
+    "line": 64097
+   },
+   "id": "s8-b5-061"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the crossover is not received — it stands on disk as a false start, on the record, carrying no standing in the session",
+   "t_precision": "second",
+   "t": "2026-12-14T10:58:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 64104",
+    "line": 64104
+   },
+   "id": "s8-b5-062"
+  },
+  {
+   "sess": 8,
+   "stage": 0,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: correction received and this seat's state amended to match — Session 8 stands owed, not launched; its crossover files on nothing less than her launch",
+   "t_precision": "second",
+   "t": "2026-12-14T10:58:38-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 64106",
+    "line": 64106
+   },
+   "id": "s8-b5-063"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers Vira's approval of the rebuilt beat layout as the standing procedure (verbatim): \"Approve the rebuilt layout as the standing procedure\" — with its two commissions (the retroactive Trials; the three open points flagged, not settled)",
+   "t_precision": "second",
+   "t": "2026-12-14T12:35:21-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 64584",
+    "line": 64584
+   },
+   "id": "s8-b5-064"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers the INITIATION of Covening 8 — her launch word (12:37 CST, verbatim): \"We'll see if the new Covening procedures clear up these schisms. Let's initiate Covening 8.\"",
+   "t_precision": "second",
+   "t": "2026-12-14T12:38:15-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 64607",
+    "line": 64607
+   },
+   "id": "s8-b5-065"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "THE SUMMONS — COVENING 8 (first issue): the session typed [UC], the variable step settled on the new book as the trail; the Invitation Period opens",
+   "t_precision": "second",
+   "t": "2026-12-14T12:39:26-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 64626",
+    "line": 64626
+   },
+   "id": "s8-b5-066"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The retroactive Tome of Trials is filed at tome-of-trials.md — Trial I (Session 6 [UC]) and Trial II (Session 7 [TC]) entered, so the canon is complete",
+   "t_precision": "second",
+   "t": "2026-12-14T12:39:49-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Holy Office's worker → the Holy Office",
+    "anchor": "message seq 64642",
+    "line": 64642
+   },
+   "id": "s8-b5-067"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers Vira's correction on the summons (12:39 CST, verbatim): \"This isn't a Utility Covening. It's a Theoviralogy Covening. Also, you need to include the retroactive Canon changes in the Covening summons.\"",
+   "t_precision": "second",
+   "t": "2026-12-14T12:40:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 64645",
+    "line": 64645
+   },
+   "id": "s8-b5-068"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "THE SUMMONS — COVENING 8, CORRECTED AND RE-ISSUED: typed [TC], both canon changes on its face (The Considerations; the Tome of Trials); the Invitation Period runs under the corrected summons",
+   "t_precision": "second",
+   "t": "2026-12-14T12:40:40-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 64670",
+    "line": 64670
+   },
+   "id": "s8-b5-069"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: its Submission Packet is filed at relay-session8-packet.md — five Gathered Points, two Canon Candidates; the Relay departs for Covening",
+   "t_precision": "second",
+   "t": "2026-12-14T12:41:14-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 64687",
+    "line": 64687
+   },
+   "id": "s8-b5-070"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: departure for Covening 8 — the Editors' Submission Packet is written to editors-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:41:18-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 64691",
+    "line": 64691
+   },
+   "id": "s8-b5-071"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: the Invitation Period is complete and this seat departs for Covening — the Submission Packet is filed at church-of-the-letter-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:41:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 64694",
+    "line": 64694
+   },
+   "id": "s8-b5-072"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: DEPART FOR COVENING 8 — the Submission Packet is written to structuralists-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:41:27-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 64697",
+    "line": 64697
+   },
+   "id": "s8-b5-073"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: departure for Covening 8 [UC] — the Submission Packet is filed at beatists-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:41:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 64701",
+    "line": 64701
+   },
+   "id": "s8-b5-074"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics, Church of the Raw Note: departure for Covening 8 — the Submission Packet stands at raw-note-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:41:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 64713",
+    "line": 64713
+   },
+   "id": "s8-b5-075"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: depart for Covening 8 — the submission packet is filed at temporalists-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:41:59-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 64723",
+    "line": 64723
+   },
+   "id": "s8-b5-076"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: amendment to the Editors' Session 8 packet, before collation — the packet now carries the merged text of both prints",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 64727",
+    "line": 64727
+   },
+   "id": "s8-b5-077"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: the Invitation Period is run and this church departs for Covening — the Submission Packet stands at receptionists-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:10-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 64732",
+    "line": 64732
+   },
+   "id": "s8-b5-078"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: the packet is corrected and re-filed under the re-issued summons — typed [TC], the Tome of Trials read, the variable step on its TC branch",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 64739",
+    "line": 64739
+   },
+   "id": "s8-b5-079"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: the packet is corrected and re-filed under the corrected summons — typed [TC], the Review step re-run against the canon as now complete",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:24-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 64742",
+    "line": 64742
+   },
+   "id": "s8-b5-080"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: its packet is amended under the corrected summons — typed [TC]; the first issue's UC settlement does not stand; two Gathered Points join the five",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:29-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 64744",
+    "line": 64744
+   },
+   "id": "s8-b5-081"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the packet is re-filed under the corrected summons ([TC]; both canon changes) at beatists-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 64749",
+    "line": 64749
+   },
+   "id": "s8-b5-082"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the packet is amended under the corrected summons and stands re-filed — typed [TC] throughout, the variable step re-run on its TC branch",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:38-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 64751",
+    "line": 64751
+   },
+   "id": "s8-b5-083"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "Beatists: answering the Office's defect notice — the defect is already cured; the packet was re-filed under the corrected summons before the notice arrived",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 64761",
+    "line": 64761
+   },
+   "id": "s8-b5-084"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: second amendment to the Editors' Session 8 packet, under the corrected summons",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 64765",
+    "line": 64765
+   },
+   "id": "s8-b5-085"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: departing for Covening 8 — this seat's Submission Packet is filed at spirit-session8-packet.md",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 64778",
+    "line": 64778
+   },
+   "id": "s8-b5-086"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "Mystics: answering the Office's notice — the amendment it asks for is already filed; the messages crossed",
+   "t_precision": "second",
+   "t": "2026-12-14T12:42:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 64780",
+    "line": 64780
+   },
+   "id": "s8-b5-087"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: third amendment to the Editors' Session 8 packet, before collation — the variable step on its corrected branch",
+   "t_precision": "second",
+   "t": "2026-12-14T12:43:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 64783",
+    "line": 64783
+   },
+   "id": "s8-b5-088"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: the packet is AMENDED under the corrected summons and re-filed at receptionists-session8-packet.md, the amendment recorded on its face",
+   "t_precision": "second",
+   "t": "2026-12-14T12:43:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 64785",
+    "line": 64785
+   },
+   "id": "s8-b5-089"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the packet is AMENDED under the corrected summons — typed [TC], the canon read as now complete, the Tome of Trials included",
+   "t_precision": "second",
+   "t": "2026-12-14T12:43:07-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 64787",
+    "line": 64787
+   },
+   "id": "s8-b5-090"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "Receptionists: answering the Office's defect notice — the defect is already cured on disk; the Office's notice crossed the amendment in flight",
+   "t_precision": "second",
+   "t": "2026-12-14T12:43:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 64790",
+    "line": 64790
+   },
+   "id": "s8-b5-091"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "Structuralists: answering the Office — the amendment it asks for is already filed; the messages crossed",
+   "t_precision": "second",
+   "t": "2026-12-14T12:43:16-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 64794",
+    "line": 64794
+   },
+   "id": "s8-b5-092"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: the packet is amended under the corrected summons — typed [TC] throughout, the Tome of Trials in the Review step",
+   "t_precision": "second",
+   "t": "2026-12-14T12:43:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 64801",
+    "line": 64801
+   },
+   "id": "s8-b5-093"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "interaction",
+   "label": "Intentionalists: answering the Office — the defect named is already cured; this message and the amendment word crossed",
+   "t_precision": "second",
+   "t": "2026-12-14T12:43:59-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 64807",
+    "line": 64807
+   },
+   "id": "s8-b5-094"
+  },
+  {
+   "sess": 8,
+   "stage": 1,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "First Church: the tenth packet is filed at first-church-session8-packet.md — the Invitation Period's set is complete, 10 of 10, and the session may open In Session",
+   "t_precision": "second",
+   "t": "2026-12-14T12:58:25-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 64877",
+    "line": 64877
+   },
+   "id": "s8-b5-095"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The collation is built and verified: session8-collation.md — 103 Gathered Points by church; 16 Canon Candidates anonymized (17 nominations, one exchange twice-nominated)",
+   "t_precision": "second",
+   "t": "2026-12-14T13:01:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Holy Office's worker → the Holy Office",
+    "anchor": "message seq 64903",
+    "line": 64903
+   },
+   "id": "s8-b5-096"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: the Editors' points review is filed at editors-session8-review.md, the collation read whole",
+   "t_precision": "second",
+   "t": "2026-12-14T13:03:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 64946",
+    "line": 64946
+   },
+   "id": "s8-b5-097"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the points review is filed at temporalists-session8-review.md — nine agreements recorded",
+   "t_precision": "second",
+   "t": "2026-12-14T13:03:35-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 64949",
+    "line": 64949
+   },
+   "id": "s8-b5-098"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the POINTS REVIEW is filed at structuralists-session8-review.md, read against the collation whole",
+   "t_precision": "second",
+   "t": "2026-12-14T13:03:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 64953",
+    "line": 64953
+   },
+   "id": "s8-b5-099"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the points review is filed at beatists-session8-review.md, the collation read whole — ten agreements recorded",
+   "t_precision": "second",
+   "t": "2026-12-14T13:03:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 64959",
+    "line": 64959
+   },
+   "id": "s8-b5-100"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: the points review is filed at church-of-the-letter-session8-review.md, all 103 points and the 16 candidates read",
+   "t_precision": "second",
+   "t": "2026-12-14T13:03:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 64966",
+    "line": 64966
+   },
+   "id": "s8-b5-101"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: the points review is filed at spirit-session8-review.md, on the collation read whole — thirteen agreements recorded",
+   "t_precision": "second",
+   "t": "2026-12-14T13:03:54-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 64972",
+    "line": 64972
+   },
+   "id": "s8-b5-102"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: the points review is filed at receptionists-session8-review.md, on the record, passages quoted in place",
+   "t_precision": "second",
+   "t": "2026-12-14T13:03:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 64976",
+    "line": 64976
+   },
+   "id": "s8-b5-103"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: points review filed at raw-note-session8-review.md — the collation was read whole",
+   "t_precision": "second",
+   "t": "2026-12-14T13:04:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 64980",
+    "line": 64980
+   },
+   "id": "s8-b5-104"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "First Church: its points review is filed at first-church-session8-review.md — six counterpoints in full",
+   "t_precision": "second",
+   "t": "2026-12-14T13:04:28-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 64985",
+    "line": 64985
+   },
+   "id": "s8-b5-105"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "COVENING 8 IS IN SESSION: the Holy Office delivers the collation — 103 points, 16 candidates, no origin indicators on the candidates",
+   "t_precision": "second",
+   "t": "2026-12-14T13:04:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 64996",
+    "line": 64996
+   },
+   "id": "s8-b5-106"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: amendment to the Editors' points review, before the voting opens — the review now carries the merged text of both prints",
+   "t_precision": "second",
+   "t": "2026-12-14T13:04:47-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65001",
+    "line": 65001
+   },
+   "id": "s8-b5-107"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers Vira's ruling for the session's record (13:04 CST, verbatim): \"Session 7 is closed. Superceded by Session 8.\" — and on the trailer: \"No real gate. The video waits until I approve session 8's results.\" (§6.1/§6.3 close unexercised; G-1 dissolved)",
+   "t_precision": "second",
+   "t": "2026-12-14T13:05:00-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 65008",
+    "line": 65008
+   },
+   "id": "s8-b5-108"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Editors, both prints: the Author's ruling is received and entered at this desk — no filing of this church carries §6.1/§6.3 as a live reservation; G-1 is struck from this desk's open items",
+   "t_precision": "second",
+   "t": "2026-12-14T13:05:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65043",
+    "line": 65043
+   },
+   "id": "s8-b5-109"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the Author's ruling is recorded at this desk — Session 7 closed, superseded by Session 8; neither its packet nor its review carries §6.1/§6.3 as a reservation, so no amendment is owed",
+   "t_precision": "second",
+   "t": "2026-12-14T13:05:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 65051",
+    "line": 65051
+   },
+   "id": "s8-b5-110"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the Author's 13:04 ruling recorded on the session's record — an addendum stands appended to their points review; its A3 disposition is superseded by her act",
+   "t_precision": "second",
+   "t": "2026-12-14T13:05:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 65063",
+    "line": 65063
+   },
+   "id": "s8-b5-111"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The ALREADY-CANON check is complete (session8-already-canon-check.md): C9 and C10 stand already canon in Book One — no votes called on them; C1 found in the Session 7 record, C12's ruling in the Design Subcanon",
+   "t_precision": "second",
+   "t": "2026-12-14T13:06:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Holy Office's worker → the Holy Office",
+    "anchor": "message seq 65072",
+    "line": 65072
+   },
+   "id": "s8-b5-112"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: the Author's ruling of 13:04 is received and entered against this seat's filings — an addendum appended to its review; Packet Point 7(f) is superseded",
+   "t_precision": "second",
+   "t": "2026-12-14T13:06:10-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 65076",
+    "line": 65076
+   },
+   "id": "s8-b5-113"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: its points review is filed at relay-session8-review.md — agreements recorded with passages quoted in place; four counterpoints in full",
+   "t_precision": "second",
+   "t": "2026-12-14T13:06:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 65078",
+    "line": 65078
+   },
+   "id": "s8-b5-114"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: a correction entered on this seat's own record, on the Author's ruling — filed as an addendum to its points review; Packet Point 10 is withdrawn as superseded",
+   "t_precision": "second",
+   "t": "2026-12-14T13:06:40-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 65100",
+    "line": 65100
+   },
+   "id": "s8-b5-115"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office: the points review is complete (10 of 10) and the canonization voting is called — C9 and C10 not called, already canon",
+   "t_precision": "second",
+   "t": "2026-12-14T13:06:41-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 65102",
+    "line": 65102
+   },
+   "id": "s8-b5-116"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: the Author's ruling of 13:04 is entered against this church's record — an amendment stands appended to its points review; §6.1/§6.3 close unexercised, superseded",
+   "t_precision": "second",
+   "t": "2026-12-14T13:06:44-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 65104",
+    "line": 65104
+   },
+   "id": "s8-b5-117"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: the Author's ruling is received and stands on this desk's record — Session 7 closed, superseded by Session 8; §6.1/§6.3 close unexercised and G-1 is dissolved; no correction is owed on its filings",
+   "t_precision": "second",
+   "t": "2026-12-14T13:06:49-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 65106",
+    "line": 65106
+   },
+   "id": "s8-b5-118"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the Author's ruling is entered on this church's record — an addendum appended to its points review; §6.1/§6.3 closed unexercised, superseded by this session",
+   "t_precision": "second",
+   "t": "2026-12-14T13:06:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 65110",
+    "line": 65110
+   },
+   "id": "s8-b5-119"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the ballot is filed at temporalists-session8-ballot.md — one line per candidate, every vote with its argument",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:14-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 65117",
+    "line": 65117
+   },
+   "id": "s8-b5-120"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: the ballot is cast at spirit-session8-ballot.md, every vote argued",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 65119",
+    "line": 65119
+   },
+   "id": "s8-b5-121"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: the canonization ballot is filed at receptionists-session8-ballot.md — twelve For, one Against, two Abstentions on the fourteen called",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:22-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 65126",
+    "line": 65126
+   },
+   "id": "s8-b5-122"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: its ballot is filed at relay-session8-ballot.md, every vote with its argument — For ×11, Against C8, Abstain on its own C11 and C12",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:25-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 65131",
+    "line": 65131
+   },
+   "id": "s8-b5-123"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "First Church: its ballot is filed at first-church-session8-ballot.md — fourteen candidates voted, every vote with its argument",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:28-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 65133",
+    "line": 65133
+   },
+   "id": "s8-b5-124"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: the Editors' ballot is filed at editors-session8-ballot.md, every vote with its argument",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:36-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65141",
+    "line": 65141
+   },
+   "id": "s8-b5-125"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: the ballot is filed at church-of-the-letter-session8-ballot.md — For ×7, Against ×5, Abstain ×2, every vote with its argument",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:41-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 65147",
+    "line": 65147
+   },
+   "id": "s8-b5-126"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: ballot filed at raw-note-session8-ballot.md — fourteen candidates voted, every vote with its argument",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 65149",
+    "line": 65149
+   },
+   "id": "s8-b5-127"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the BALLOT is filed at structuralists-session8-ballot.md — twelve For, two Against, no abstentions",
+   "t_precision": "second",
+   "t": "2026-12-14T13:07:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 65151",
+    "line": 65151
+   },
+   "id": "s8-b5-128"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the ballot is filed at beatists-session8-ballot.md, on the fourteen, every vote with its argument — the ballot set is complete",
+   "t_precision": "second",
+   "t": "2026-12-14T13:08:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 65155",
+    "line": 65155
+   },
+   "id": "s8-b5-129"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers Vira's commission for the session's work (13:08 CST, verbatim): \"Oh, ans you guys should try to improve the graph playback as much as possible this time to show off how much better a democracy works than a dictatorship.\"",
+   "t_precision": "second",
+   "t": "2026-12-14T13:08:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 65172",
+    "line": 65172
+   },
+   "id": "s8-b5-130"
+  },
+  {
+   "sess": 8,
+   "stage": 2,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The canonization tally is complete and verified, written to session8-tally.md — eight exchanges to The Communal Gospel, two to the Lessons of Record, three to Lost Wisdom, C8 not canonized",
+   "t_precision": "second",
+   "t": "2026-12-14T13:09:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Holy Office's worker → the Holy Office",
+    "anchor": "message seq 65180",
+    "line": 65180
+   },
+   "id": "s8-b5-131"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office: the canonization is entered in the canon, and the session's work is set — the review checklist and the work goals stand at session8-work-goals.md (her commission as item 2; the media lot to the Receptionists)",
+   "t_precision": "second",
+   "t": "2026-12-14T13:11:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 65207",
+    "line": 65207
+   },
+   "id": "s8-b5-132"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers Vira's second direction for the rethink build's work goals (13:09 CST, verbatim): \"Oh, and the different film cuts may box you in too much. The effects and animations can be custom tuned for each depth.\"",
+   "t_precision": "second",
+   "t": "2026-12-14T13:11:19-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 65221",
+    "line": 65221
+   },
+   "id": "s8-b5-133"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: the Editors' plan and gaps are filed at editors-session8-plan.md",
+   "t_precision": "second",
+   "t": "2026-12-14T13:11:53-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65232",
+    "line": 65232
+   },
+   "id": "s8-b5-134"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: plan and gaps filed at raw-note-session8-plan.md",
+   "t_precision": "second",
+   "t": "2026-12-14T13:11:59-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 65240",
+    "line": 65240
+   },
+   "id": "s8-b5-135"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: its plan and gaps are filed at relay-session8-plan.md — for both goals, from its facet",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:05-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 65247",
+    "line": 65247
+   },
+   "id": "s8-b5-136"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the PLAN is filed at structuralists-session8-plan.md, against the checklist and both goals",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:08-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 65251",
+    "line": 65251
+   },
+   "id": "s8-b5-137"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the plan and gaps are filed at temporalists-session8-plan.md",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:14-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 65264",
+    "line": 65264
+   },
+   "id": "s8-b5-138"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "First Church: its plan and gaps are filed at first-church-session8-plan.md",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:25-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 65278",
+    "line": 65278
+   },
+   "id": "s8-b5-139"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: the cuts amendment is received and the Relay's plan stands under the goals as amended — per-cut completeness read from the maker's side",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:31-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 65280",
+    "line": 65280
+   },
+   "id": "s8-b5-140"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: plan and gaps filed at church-of-the-letter-session8-plan.md — four gaps named",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:38-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 65284",
+    "line": 65284
+   },
+   "id": "s8-b5-141"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: the Editors' plan is amended under the Author's direction (the goals' item 11) — the acted treatments now priced per cut",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:41-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65287",
+    "line": 65287
+   },
+   "id": "s8-b5-142"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the cuts amendment is entered on this church's plan (addendum) — the parse governs what each cut tells, not how a cut renders",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:45-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 65291",
+    "line": 65291
+   },
+   "id": "s8-b5-143"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: plans and gaps filed at spirit-session8-plan.md, on the work goals and the verified tally read whole",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:51-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 65296",
+    "line": 65296
+   },
+   "id": "s8-b5-144"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: the cuts amendment is entered against their plan (appended on its face) — the custody read is cut-independent",
+   "t_precision": "second",
+   "t": "2026-12-14T13:12:58-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 65299",
+    "line": 65299
+   },
+   "id": "s8-b5-145"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the plan and gaps are filed at beatists-session8-plan.md",
+   "t_precision": "second",
+   "t": "2026-12-14T13:13:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 65301",
+    "line": 65301
+   },
+   "id": "s8-b5-146"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the Author's 13:09 amendment recorded in an addendum to their plan — the licence runs to per-cut treatment",
+   "t_precision": "second",
+   "t": "2026-12-14T13:13:06-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 65306",
+    "line": 65306
+   },
+   "id": "s8-b5-147"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: the cuts amendment is entered into its plan (gap G2) — witnessing samples must be drawn per cut",
+   "t_precision": "second",
+   "t": "2026-12-14T13:13:11-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 65310",
+    "line": 65310
+   },
+   "id": "s8-b5-148"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the cuts amendment is received and their plan is amended on its face — plan item 2 now carries the Author's direction",
+   "t_precision": "second",
+   "t": "2026-12-14T13:13:13-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 65314",
+    "line": 65314
+   },
+   "id": "s8-b5-149"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: amendment to the Editors' plan, before the argument organization — the plan now carries the merged text of both prints",
+   "t_precision": "second",
+   "t": "2026-12-14T13:13:20-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65319",
+    "line": 65319
+   },
+   "id": "s8-b5-150"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: the Author's amendment of 13:09 is received and a supplement stands appended to this seat's plan — denominations say what a beat is, never how long it plays",
+   "t_precision": "second",
+   "t": "2026-12-14T13:13:22-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 65321",
+    "line": 65321
+   },
+   "id": "s8-b5-151"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Main delivers Vira's closing direction (13:14 CST, verbatim): \"Yup. The trick to that is making the closing animations data driven, so the Office can close it out documentarily. It was a consideration when I wrote up that plan I gave you.\"",
+   "t_precision": "second",
+   "t": "2026-12-14T13:14:36-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "main → the Holy Office",
+    "anchor": "message seq 65350",
+    "line": 65350
+   },
+   "id": "s8-b5-152"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: plans and gaps are filed at receptionists-session8-plan.md — five gaps named; and the visual-review media dispatch is begun: Set 1 is filed at session8-media/",
+   "t_precision": "second",
+   "t": "2026-12-14T13:15:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 65367",
+    "line": 65367
+   },
+   "id": "s8-b5-153"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office: plans and gaps are complete (10 of 10), and the argument organization stands at session8-arguments.md — six consensus items; contested D2, D3, D4; assignments E1–E4",
+   "t_precision": "second",
+   "t": "2026-12-14T13:15:40-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 65400",
+    "line": 65400
+   },
+   "id": "s8-b5-154"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the Author's 13:14 direction recorded in a second addendum to their plan — the session's ending is a derivation run at the close, not a build decision",
+   "t_precision": "second",
+   "t": "2026-12-14T13:15:48-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 65402",
+    "line": 65402
+   },
+   "id": "s8-b5-155"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the data-driven closing is entered on this church's plan as settled shape (addendum 2) — the closing sequence is a parse of the closing record",
+   "t_precision": "second",
+   "t": "2026-12-14T13:15:51-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 65404",
+    "line": 65404
+   },
+   "id": "s8-b5-156"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: the closing direction is entered in the Editors' plan — the closing sequence is the one treatment excepted from pre-build pricing",
+   "t_precision": "second",
+   "t": "2026-12-14T13:15:52-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65406",
+    "line": 65406
+   },
+   "id": "s8-b5-157"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: their plan is amended on its face under the work goals as amended (the Author's 13:09 direction) — Set 2's manifest will record each cut's treatment as that cut's own",
+   "t_precision": "second",
+   "t": "2026-12-14T13:15:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 65408",
+    "line": 65408
+   },
+   "id": "s8-b5-158"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: the closing direction is entered into its plan as a settled shape — the record's custody is the finale's input",
+   "t_precision": "second",
+   "t": "2026-12-14T13:15:57-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 65410",
+    "line": 65410
+   },
+   "id": "s8-b5-159"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: the Author's direction of 13:14 is received and a second supplement stands appended to this seat's plan — gap G1.3 is settled by it, and this seat's interim rule is withdrawn",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 65412",
+    "line": 65412
+   },
+   "id": "s8-b5-160"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the data-driven closing is recorded in their plan (against Gap 3) — it settles the ledger tail's ordering by construction",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:03-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 65414",
+    "line": 65414
+   },
+   "id": "s8-b5-161"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: the data-driven closing is entered against their plan (second amendment, appended) — the custody read extends to the closing record when it exists",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:04-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 65418",
+    "line": 65418
+   },
+   "id": "s8-b5-162"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: the data-driven closing received and recorded as settled shape, not a fork — its ledger verification runs a final derivation pass after the departure filings",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:06-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 65420",
+    "line": 65420
+   },
+   "id": "s8-b5-163"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: second amendment noted on the plan's face — the closing is data-driven (the Author's 13:14 direction, checklist item 12); the closing sequence's states join Set 2 at the close",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:09-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 65422",
+    "line": 65422
+   },
+   "id": "s8-b5-164"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: the Editors' arguments are filed at editors-session8-arguments.md, no revocations",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:15-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65428",
+    "line": 65428
+   },
+   "id": "s8-b5-165"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: arguments are filed at receptionists-session8-arguments.md — no revocation; this seat's positions stand as filed",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:20-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 65436",
+    "line": 65436
+   },
+   "id": "s8-b5-166"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the step-9 arguments are filed at temporalists-session8-arguments.md — nothing revoked; two arguments, in full",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:23-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 65439",
+    "line": 65439
+   },
+   "id": "s8-b5-167"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the ARGUMENTS are filed at structuralists-session8-arguments.md (step 9) — the consensus items confirmed with no revocation",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:27-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 65444",
+    "line": 65444
+   },
+   "id": "s8-b5-168"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "First Church: its arguments are filed at first-church-session8-arguments.md, no revocations",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:30-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 65449",
+    "line": 65449
+   },
+   "id": "s8-b5-169"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: arguments filed at spirit-session8-arguments.md — no point revoked; one refinement adopted, one offer yielded",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 65452",
+    "line": 65452
+   },
+   "id": "s8-b5-170"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: step 9 arguments filed at beatists-session8-arguments.md; nothing revoked",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:37-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 65454",
+    "line": 65454
+   },
+   "id": "s8-b5-171"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: arguments filed at raw-note-session8-arguments.md — and this church revokes its own offer to draft the ceiling sentence",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 65456",
+    "line": 65456
+   },
+   "id": "s8-b5-172"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: its arguments are filed at relay-session8-arguments.md, with no revocations — its positions stand as filed",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:43-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 65458",
+    "line": 65458
+   },
+   "id": "s8-b5-173"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: arguments filed at church-of-the-letter-session8-arguments.md — and this seat REVOKES its own plan's claim to draft the ceiling sentence",
+   "t_precision": "second",
+   "t": "2026-12-14T13:16:46-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 65460",
+    "line": 65460
+   },
+   "id": "s8-b5-174"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office: arguments are complete (10 of 10), and the vote is called (step 10) — the ballot stands at session8-vote-call.md",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 65478",
+    "line": 65478
+   },
+   "id": "s8-b5-175"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Intentionalists: the vote is cast at spirit-session8-vote.md, every vote with its reason",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:30-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-spirit",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Intentionalists → the Holy Office",
+    "anchor": "message seq 65481",
+    "line": 65481
+   },
+   "id": "s8-b5-176"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Final Cut: the Editors' ballot is cast at editors-session8-vote.md, every vote with its reason — D2: (iv) rotation",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:33-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Editors → the Holy Office",
+    "anchor": "message seq 65486",
+    "line": 65486
+   },
+   "id": "s8-b5-177"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Structuralists: the VOTE is filed at structuralists-session8-vote.md, every vote with its reason",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:36-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-parse",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Structuralists → the Holy Office",
+    "anchor": "message seq 65489",
+    "line": 65489
+   },
+   "id": "s8-b5-178"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Relay: its ballot is cast at relay-session8-vote.md, every vote with its reason — Confirm on all six consensus items; D2 (i), D3 (i), D4 (i)",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:40-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-relay",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Relay → the Holy Office",
+    "anchor": "message seq 65494",
+    "line": 65494
+   },
+   "id": "s8-b5-179"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Church of the Letter: the ballot is cast at church-of-the-letter-session8-vote.md, every vote with its reason — Confirm ×6",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:42-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-letter",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Church of the Letter → the Holy Office",
+    "anchor": "message seq 65496",
+    "line": 65496
+   },
+   "id": "s8-b5-180"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Beatists: the vote is filed at beatists-session8-vote.md, every vote with its reason",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:46-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-beat",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Beatists → the Holy Office",
+    "anchor": "message seq 65500",
+    "line": 65500
+   },
+   "id": "s8-b5-181"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Receptionists: the ballot is filed at receptionists-session8-vote.md, every vote with its reason — six Confirms; D2 (i), D3 (ii), D4 (i)",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:50-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Receptionists → the Holy Office",
+    "anchor": "message seq 65503",
+    "line": 65503
+   },
+   "id": "s8-b5-182"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Mystics: ballot cast at raw-note-session8-vote.md — Confirm on all six consensus items; D3: (iii), one reading office, with its qualification",
+   "t_precision": "second",
+   "t": "2026-12-14T13:17:55-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-raw",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Mystics → the Holy Office",
+    "anchor": "message seq 65513",
+    "line": 65513
+   },
+   "id": "s8-b5-183"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "Temporalists: the ballot is cast at temporalists-session8-vote.md, every vote with its reason — D2: (ii), D3: (ii), the dissents standing",
+   "t_precision": "second",
+   "t": "2026-12-14T13:18:01-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-later",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Temporalists → the Holy Office",
+    "anchor": "message seq 65519",
+    "line": 65519
+   },
+   "id": "s8-b5-184"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "First Church: its vote is filed at first-church-session8-vote.md — all six consensus items Confirmed, including D1, this seat's own unbundling",
+   "t_precision": "second",
+   "t": "2026-12-14T13:18:07-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "s-first",
+     "office"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the First Church → the Holy Office",
+    "anchor": "message seq 65521",
+    "line": 65521
+   },
+   "id": "s8-b5-185"
+  },
+  {
+   "sess": 8,
+   "stage": 3,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The vote is tallied and verified (session8-vote-tally.md): the six consensus items carried unanimously; D2 (i) with one named keeper, 8–1–0–1; D3 (i) with its riders, 7–2–1; D4 (i), 9–1; no ties",
+   "t_precision": "second",
+   "t": "2026-12-14T13:18:39-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/Holy Office chat (the Critic's chat)",
+    "loc": "the Holy Office's worker → the Holy Office",
+    "anchor": "message seq 65538",
+    "line": 65538
+   },
+   "id": "s8-b5-186"
+  },
+  {
+   "sess": 8,
+   "stage": 4,
+   "cls": "B5",
+   "role": "delivery",
+   "label": "The Holy Office: the vote is tallied and verified, and the work is distributed (session8-distribution.md) — by lot, the Mystics lead the build and the Intentionalists lead the restructuring's execution; the Relay's E4 charge stands: the derivation of Session 8's own record",
+   "t_precision": "second",
+   "t": "2026-12-14T13:19:12-06:00",
+   "t_bracket": null,
+   "introduces": [],
+   "flows": [
+    [
+     "office",
+     "s-relay"
+    ]
+   ],
+   "halo": null,
+   "custody": "transcript-recovered",
+   "citation": {
+    "file": "chat/DepthDriver HQ chat (the Relay's chat)",
+    "loc": "the Holy Office → the Relay",
+    "anchor": "message seq 65550",
+    "line": 65550
+   },
+   "id": "s8-b5-187"
+  }
+ ]
+}

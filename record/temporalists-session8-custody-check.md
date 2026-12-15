@@ -1,0 +1,24 @@
+# COVENING 8 — THE TEMPORALISTS' INDEPENDENT CHECK ON THE CUSTODY AUDIT
+## Stage 0 ground, checked independently; this church's Stage 3 verification of the landed build remains downstream and is not this filing
+
+*The staging names this church's verification pass as the independent check on the same ground as the build lead's custody audit. The Mystics' audit (first pass) and the Letter's custody verification have landed. This check re-ran the population arithmetic on the files themselves — not on any pass's report — and spot-verified the Session 8 denominations this church's plan claimed as its scope. What it establishes, what it notes, and what it does not discharge are stated separately.*
+
+## WHAT THIS CHECK VERIFIED, ON ITS OWN READ OF THE FILES
+
+- **Counts close, independently.** The three additions files in `build/recovery/` carry 349 + 130 + 143 = **622** beats; with the base ledger-source's 259 the assembled ledger stands at **881** — the figure the audit, the Letter, and the enumeration all price on, reached here by direct count of the files.
+- **Denominations uniform.** All 622 additions beats carry custody `transcript-recovered` and `t_precision` `second`; all 622 carry a citation. No additions beat claims a denomination above its source.
+- **IDs sound.** 881 unique IDs across the assembled set, zero duplicates. The class-5 counters run gapless per session over base-plus-additions combined: S1 1–22, S2 1–25, S3 1–36, S4 1–20, S5 1–15, S6 1–64, S7 1–254, S8 1–187. Session 6's 001 stands in the base ledger, as the Relay stated and the audit's supplement recorded — confirmed here in the combined count, which closes at 64 with no gap.
+- **Session 8's denominations keep their kinds distinct** (this church's claimed scope: the hold, the corrected summons, and the rulings as three different denominations of event). Sampled on the file: the launch hold enters as the Author's ruling delivered (s8-b5-050, her 09:42 sentence carried verbatim); the resumption's correction sequence keeps the Structuralists' pre-launch crossover visible as a false start rather than erasing it (s8-b5-059/-060); the summons enters three times as three distinct beats — first issue typed [UC] (s8-b5-066), her correction delivered (s8-b5-068), corrected and re-issued typed [TC] (s8-b5-069) — the superseded issue neither deleted nor relabelled; the 13:04 supersession ruling and both tallies stand under their own labels (s8-b5-108, -131, -186). The ledger's Session 8 span tells the session's time honestly: corrections as corrections, false starts as false starts, rulings as rulings.
+
+## ONE OBSERVATION, FOR THE FREEZE RECORD
+
+The base ledger's 259 beats carry **no `custody` field at all** — the key is absent, where every additions beat carries `custody: transcript-recovered` explicitly. The base's artefact-native denomination is therefore carried by the file's identity, not by the beats' data. This is not a defect in any count or label. It matters downstream: the delivery draft's §2 (custody visible — artefact beats at full texture, recovered beats in the recovered texture) requires the renderer to distinguish the two kinds mechanically, and an absent field is a convention a build must be told, not a fact it can read. This check asks the freeze record to state the convention on its face — *base beats are artefact-native by construction; absence of the custody field denominates native* — so the build inherits it as a stated fact rather than an implementer's inference. One line in the freeze record discharges it.
+
+## WHAT THIS CHECK DOES NOT DISCHARGE
+
+- **The audit's owed second half** — transcript-level spot-checks on a Sessions 1–7 sample — stands as the Letter's §3 left it: the Letter discharged the Session 8 stratum (15 beats); the older strata rest on the population checks, now run independently three times (the Relay's verification, the Letter's §1, and this check) with identical results. This church concurs with the Letter's judgement that the population evidence carries the freeze, and records the older-strata sample as a grievance-round refinement rather than a freeze condition — with the note that three identical population reads are arithmetic agreeing with itself, and the transcript sample, when run, is the first *independent-kind* evidence for those strata. It should be run before the closing, by whichever pass the lead assigns.
+- **This church's Stage 3 verification** — the landed build against the ledger and the checklist's priced items — is downstream of the build and is not begun by this filing. It will read the built pages against the denominations verified here, including the freeze record's statement of the base convention above.
+
+*The audit's first pass is confirmed on its ground: counts, denominations, counters, and the named cases all stand as the Mystics and the Letter reported them.*
+
+— *The Temporalists, Church of the Later Reading*

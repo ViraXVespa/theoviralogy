@@ -1,0 +1,134 @@
+{
+ "depthReadoutAtLoad": "Depth 1 \u00b7 The Families \u2014 every family open, as of this stop",
+ "events": [
+  {
+   "t": 1.034,
+   "beat": 0,
+   "beatCaption": "Beat 1 of 45 \u2014 The Greater CanonThe Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+   "cardVisible": true,
+   "story": "One message becomes the canon: the Author's words about her own words \u2014 how they are to be read, argued over, and followed in intent rather than letter.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 7.914,
+   "beat": 1,
+   "beatCaption": "Beat 2 of 45 \u2014 Session 1 \u00b7 The ArbitrationThe Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+   "cardVisible": true,
+   "story": "The Office rules: the nested asides bind in descending weight \u2014 depth is scope, and the main clause carries the order. \u201ctkme\u201d is a transmission error for \u201ctime.\u201d And one question is left with both doors open: what, exactly, \u201cthis is scripture\u201d names.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 12.206,
+   "beat": 2,
+   "beatCaption": "Beat 3 of 45 \u2014 Session 1 \u00b7 The OutputThe First Convening closes \u2014 positions stand; the glosses schism left open",
+   "cardVisible": true,
+   "story": "The First Covening's chart is bound and published \u2014 the cruxes, the ten readings, and the Office's verdicts, printed unedited, disagreements and all.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 15.338,
+   "beat": 3,
+   "beatCaption": "Beat 4 of 45 \u2014 Session 1 \u00b7 The SummonsThe First Convening is summoned \u2014 ten sects sit on the Scripture",
+   "cardVisible": true,
+   "story": "The Author sanctions the fight, in her own words: \u201cPretend I'm dead and you all think you know the one true interpretation.\u201d Ten denominations are seated, every one holding a doctorate in her words.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 19.333,
+   "beat": 4,
+   "beatCaption": "Beat 5 of 45 \u2014 The CanonSession 1 \u00b7 The First Covening",
+   "cardVisible": true,
+   "story": "After the First Covening: three cruxes stand open, ten readings are on the record, and the glosses are marked as commentary \u2014 first among equals, and dangerous to mistake for canon.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 22.899,
+   "beat": 5,
+   "beatCaption": "Beat 6 of 45 \u2014 Session 2 \u00b7 The CanonizationThe Author canonizes the Lesser Canon of the Banner",
+   "cardVisible": true,
+   "story": "Some design notes for the new smoke page's banner: This needs to be streamlined. Instead of a single expand button, it needs to be modularized.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 30.527,
+   "beat": 6,
+   "beatCaption": "Beat 7 of 45 \u2014 Session 2 \u00b7 The DebateThe debate settles in layers \u2014 state the node, channel its rendering, time its trace, attention its effect",
+   "cardVisible": true,
+   "story": "Crux C settles in the debate, in layers: state the node, channel its rendering, time its trace, attention its effect \u2014 the layered form the arbitration will ratify.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 33.625,
+   "beat": 7,
+   "beatCaption": "Beat 8 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+   "cardVisible": true,
+   "story": "The settlement is ratified with one word corrected: orders fulfil, they do not expire. The tooltip stays labelled UNMEASURED \u2014 a tooltip no one has seen is a gloss no one has read.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 37.806,
+   "beat": 8,
+   "beatCaption": "Beat 9 of 45 \u2014 Session 2 \u00b7 The ArbitrationThe Editors' Lock Test is adopted as the settlement's final clause",
+   "cardVisible": true,
+   "story": "The settlement's final clause is the Editors' Lock Test, adopted as a supplementary ruling: a canon's orders end by conformance \u2014 the canon itself only by the Author's act: a re-cut, a lock, a superseding note.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 42.034,
+   "beat": 9,
+   "beatCaption": "Beat 10 of 45 \u2014 Session 2 \u00b7 The OutputSession 2 closes \u2014 #1623 on file; the UNMEASURED label stands until the witnessing",
+   "cardVisible": true,
+   "story": "The Lesser Canon's chart is bound: the settlement, the Lock Test \u2014 a canon retires only by the Author's hand \u2014 and the Gnostic Texts designated, preserved and not canon.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 45.826,
+   "beat": 10,
+   "beatCaption": "Beat 11 of 45 \u2014 The CanonSession 2 \u00b7 The Lesser Canon",
+   "cardVisible": true,
+   "story": "After the Lesser Canon: her banner notes join the canon, the surviving defect is filed as errata, and the law is settled \u2014 attention expires; orders fulfil; canon doesn't.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 52.329,
+   "beat": 11,
+   "beatCaption": "Beat 12 of 45 \u2014 Session 3 \u00b7 The OutputSession 3's check on the live build \u2014 the rebuilt banner reads at a glance: one line, toggle, bar, two toggles",
+   "cardVisible": true,
+   "story": "The Office's final pass on the rebuilt page: PASS \u2014 every element of the spec witnessed in the artefact, its two analogue conformances labelled as analogues on its own face.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 56.128,
+   "beat": 12,
+   "beatCaption": "Beat 13 of 45 \u2014 The CanonSession 3 \u00b7 The Implementation Council",
+   "cardVisible": true,
+   "story": "After the Implementation Council: the reference page stands rebuilt to the Lesser Canon's spec, and the Office's pass is on its record.",
+   "kicker": "THE STORY",
+   "playing": true
+  },
+  {
+   "t": 62.837,
+   "beat": 13,
+   "beatCaption": "Beat 14 of 45 \u2014 Session 4 \u00b7 The SummonsSubcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+   "cardVisible": true,
+   "story": "\u00a7V, the Glance Ruling \u2014 her verdict on the revised graph, delivered with her capture: \u201cI wouldn't call this readable at a glance.\u201d The commission's first promise, failed at its first test and entered as law.",
+   "kicker": "THE STORY",
+   "playing": true
+  }
+ ],
+ "clickWall": 1797265707.4360878,
+ "firstCardVisibleAt_s": 1.0335235595703125,
+ "firstBeatAdvanceAt_s": 7.913742780685425
+}

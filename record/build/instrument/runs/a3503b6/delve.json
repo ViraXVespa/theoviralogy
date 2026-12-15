@@ -1,0 +1,69 @@
+{
+ "phase": "delve",
+ "checks": [
+  {
+   "check": "1 scope in delve states (station 2, stop 3)",
+   "verdict": "FAIL",
+   "evidence": [
+    {
+     "state": "expand A-CH",
+     "subject": "A-CH",
+     "extrasAfterStation": [],
+     "missingFromFamily": [],
+     "frameSize": 11
+    },
+    {
+     "state": "expand A-CONV",
+     "subject": "A-CONV",
+     "extrasAfterStation": [],
+     "missingFromFamily": [
+      "A-CONV",
+      "A-CRUX",
+      "A-GC",
+      "A-LC",
+      "A-OFF"
+     ],
+     "frameSize": 1
+    },
+    {
+     "state": "expand A-CRUX",
+     "subject": "A-CRUX",
+     "extrasAfterStation": [],
+     "missingFromFamily": [],
+     "frameSize": 24
+    },
+    {
+     "state": "expand A-GC",
+     "subject": "A-GC",
+     "extrasAfterStation": [],
+     "missingFromFamily": [],
+     "frameSize": 7
+    },
+    {
+     "state": "expand A-LC",
+     "subject": "A-LC",
+     "extrasAfterStation": [],
+     "missingFromFamily": [],
+     "frameSize": 20
+    },
+    {
+     "state": "expand A-OFF",
+     "subject": "A-OFF",
+     "extrasAfterStation": [],
+     "missingFromFamily": [
+      "A-OFF",
+      "office"
+     ],
+     "frameSize": 0
+    },
+    {
+     "state": "focus c1 (a crux)",
+     "subject": "c1",
+     "extrasAfterStation": [],
+     "missingFromFamily": [],
+     "frameSize": 10
+    }
+   ]
+  }
+ ]
+}

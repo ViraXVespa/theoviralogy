@@ -1,0 +1,235 @@
+{
+ "head": "658d241",
+ "limit_ms": 1000,
+ "grains": {
+  "0": {
+   "loadavg": [
+    2.9,
+    3.86,
+    5.78
+   ],
+   "gate_wait_s": 5,
+   "drives": [
+    {
+     "storyShown": 59,
+     "storyText": 59,
+     "caption": 59,
+     "stop": 59,
+     "complete": 59,
+     "longtasks": []
+    },
+    {
+     "storyShown": 60,
+     "storyText": 60,
+     "caption": 60,
+     "stop": 60,
+     "complete": 60,
+     "longtasks": []
+    },
+    {
+     "storyShown": 61,
+     "storyText": 61,
+     "caption": 61,
+     "stop": 61,
+     "complete": 61,
+     "longtasks": []
+    },
+    {
+     "storyShown": 84,
+     "storyText": 84,
+     "caption": 84,
+     "stop": 84,
+     "complete": 84,
+     "longtasks": []
+    },
+    {
+     "storyShown": 63,
+     "storyText": 63,
+     "caption": 63,
+     "stop": 63,
+     "complete": 63,
+     "longtasks": []
+    }
+   ]
+  },
+  "1": {
+   "loadavg": [
+    2.94,
+    3.79,
+    5.7
+   ],
+   "gate_wait_s": 0,
+   "drives": [
+    {
+     "storyShown": 89,
+     "storyText": 89,
+     "caption": 89,
+     "stop": 89,
+     "complete": 89,
+     "longtasks": []
+    },
+    {
+     "storyShown": 98,
+     "storyText": 98,
+     "caption": 98,
+     "stop": 98,
+     "complete": 98,
+     "longtasks": []
+    },
+    {
+     "storyShown": 101,
+     "storyText": 101,
+     "caption": 101,
+     "stop": 101,
+     "complete": 101,
+     "longtasks": []
+    },
+    {
+     "storyShown": 105,
+     "storyText": 105,
+     "caption": 105,
+     "stop": 105,
+     "complete": 105,
+     "longtasks": []
+    },
+    {
+     "storyShown": 123,
+     "storyText": 123,
+     "caption": 123,
+     "stop": 123,
+     "complete": 123,
+     "longtasks": []
+    }
+   ]
+  },
+  "2": {
+   "loadavg": [
+    2.97,
+    3.76,
+    5.66
+   ],
+   "gate_wait_s": 0,
+   "drives": [
+    {
+     "storyShown": 175,
+     "storyText": 175,
+     "caption": 175,
+     "stop": 175,
+     "complete": 175,
+     "longtasks": []
+    },
+    {
+     "storyShown": 112,
+     "storyText": 112,
+     "caption": 112,
+     "stop": 112,
+     "complete": 112,
+     "longtasks": []
+    },
+    {
+     "storyShown": 230,
+     "storyText": 230,
+     "caption": 230,
+     "stop": 230,
+     "complete": 230,
+     "longtasks": [
+      {
+       "start": 3999,
+       "dur": 74
+      }
+     ]
+    },
+    {
+     "storyShown": 207,
+     "storyText": 207,
+     "caption": 207,
+     "stop": 207,
+     "complete": 207,
+     "longtasks": []
+    },
+    {
+     "storyShown": 145,
+     "storyText": 145,
+     "caption": 145,
+     "stop": 145,
+     "complete": 145,
+     "longtasks": []
+    }
+   ]
+  },
+  "3": {
+   "loadavg": [
+    2.9,
+    3.68,
+    5.56
+   ],
+   "gate_wait_s": 15,
+   "drives": [
+    {
+     "storyShown": 276,
+     "storyText": 276,
+     "caption": 276,
+     "stop": 276,
+     "complete": 276,
+     "longtasks": [
+      {
+       "start": 4548,
+       "dur": 66
+      },
+      {
+       "start": 4637,
+       "dur": 61
+      }
+     ]
+    },
+    {
+     "storyShown": 252,
+     "storyText": 252,
+     "caption": 252,
+     "stop": 252,
+     "complete": 252,
+     "longtasks": [
+      {
+       "start": 4528,
+       "dur": 76
+      },
+      {
+       "start": 4604,
+       "dur": 67
+      }
+     ]
+    },
+    {
+     "storyShown": 134,
+     "storyText": 134,
+     "caption": 134,
+     "stop": 134,
+     "complete": 134,
+     "longtasks": []
+    },
+    {
+     "storyShown": 201,
+     "storyText": 201,
+     "caption": 201,
+     "stop": 201,
+     "complete": 201,
+     "longtasks": [
+      {
+       "start": 4547,
+       "dur": 59
+      }
+     ]
+    },
+    {
+     "storyShown": 98,
+     "storyText": 98,
+     "caption": 98,
+     "stop": 98,
+     "complete": 98,
+     "longtasks": []
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-14T15:47:23Z"
+}

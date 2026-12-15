@@ -1,0 +1,922 @@
+{
+ "grain0": {
+  "beats": [
+   {
+    "presentedPos": 0,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+     "kind": "monument",
+     "ctx": "The Greater Canon"
+    },
+    "tenureMs": 6507,
+    "modelDwellSpanMs": 5959.176470588235,
+    "truncated": false
+   },
+   {
+    "presentedPos": 1,
+    "identity": {
+     "session": 1,
+     "stage": 3,
+     "label": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+     "kind": "monument",
+     "ctx": "Session 1 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4897,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 2,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 1 \u00b7 The First Covening",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 3693,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 3,
+    "identity": {
+     "session": 2,
+     "stage": 0,
+     "label": "The Author canonizes the Lesser Canon of the Banner",
+     "kind": "monument",
+     "ctx": "Session 2 \u00b7 The Canonization"
+    },
+    "tenureMs": 7724,
+    "modelDwellSpanMs": 7638.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 4,
+    "identity": {
+     "session": 2,
+     "stage": 3,
+     "label": "The Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+     "kind": "monument",
+     "ctx": "Session 2 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4286,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 5,
+    "identity": {
+     "session": 2,
+     "stage": 3,
+     "label": "The Editors' Lock Test is adopted as the settlement's final clause",
+     "kind": "monument",
+     "ctx": "Session 2 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4798,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 6,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 2 \u00b7 The Lesser Canon",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 4309,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 7,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 3 \u00b7 The Implementation Council",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 5397,
+    "modelDwellSpanMs": 4000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 8,
+    "identity": {
+     "session": 4,
+     "stage": 0,
+     "label": "Subcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+     "kind": "monument",
+     "ctx": "Session 4 \u00b7 The Summons"
+    },
+    "tenureMs": 5090,
+    "modelDwellSpanMs": 4862.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 9,
+    "identity": {
+     "session": 4,
+     "stage": 3,
+     "label": "The Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+     "kind": "monument",
+     "ctx": "Session 4 \u00b7 The Arbitration"
+    },
+    "tenureMs": 5395,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 10,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 4624,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 11,
+    "identity": {
+     "session": 5,
+     "stage": 2,
+     "label": "The Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+     "kind": "monument",
+     "ctx": "Session 5 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4399,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 12,
+    "identity": {
+     "session": 5,
+     "stage": 5,
+     "label": "The Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+     "kind": "monument",
+     "ctx": "Session 5 \u00b7 The Fix Pass"
+    },
+    "tenureMs": 5598,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 13,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 5 \u00b7 The Covening of the Graph",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 3783,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 14,
+    "identity": {
+     "session": 6,
+     "stage": 15,
+     "label": "The Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+     "kind": "monument",
+     "ctx": "Session 6 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4531,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 15,
+    "identity": {
+     "session": 6,
+     "stage": 16,
+     "label": "The unified plan is filed \u2014 twelve items, born cited and row-keyed",
+     "kind": "monument",
+     "ctx": "Session 6 \u00b7 The Output"
+    },
+    "tenureMs": 5302,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 16,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 7172,
+    "modelDwellSpanMs": 6344.059405940594,
+    "truncated": false
+   },
+   {
+    "presentedPos": 17,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+    },
+    "tenureMs": 7186,
+    "modelDwellSpanMs": 6930.288659793814,
+    "truncated": false
+   },
+   {
+    "presentedPos": 18,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+    },
+    "tenureMs": 6516,
+    "modelDwellSpanMs": 6560.460750853243,
+    "truncated": false
+   },
+   {
+    "presentedPos": 19,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+    },
+    "tenureMs": 7100,
+    "modelDwellSpanMs": 7100.69185619956,
+    "truncated": false
+   },
+   {
+    "presentedPos": 20,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+    },
+    "tenureMs": 5812,
+    "modelDwellSpanMs": 5795.7692307692305,
+    "truncated": false
+   },
+   {
+    "presentedPos": 21,
+    "identity": {
+     "session": 7,
+     "stage": 4,
+     "label": "The Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4204,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 22,
+    "identity": {
+     "session": 7,
+     "stage": 4,
+     "label": "The unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4379,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 23,
+    "identity": {
+     "session": 7,
+     "stage": 5,
+     "label": "The Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 The Build"
+    },
+    "tenureMs": 5495,
+    "modelDwellSpanMs": 5461.194029850746,
+    "truncated": false
+   },
+   {
+    "presentedPos": 24,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 3022,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   }
+  ],
+  "nBeats": 25
+ },
+ "grain1": {
+  "beats": [
+   {
+    "presentedPos": 0,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Author designates the canon \u2014 \u201cNow this. This is scripture.\u201d",
+     "kind": "monument",
+     "ctx": "The Greater Canon"
+    },
+    "tenureMs": 1735,
+    "modelDwellSpanMs": 5959.176470588235,
+    "truncated": false
+   },
+   {
+    "presentedPos": 1,
+    "identity": {
+     "session": 1,
+     "stage": 3,
+     "label": "The Holy Office arbitrates the First Convening \u2014 closing notes and per-sect verdicts",
+     "kind": "monument",
+     "ctx": "Session 1 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4406,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 2,
+    "identity": {
+     "session": 1,
+     "stage": 4,
+     "label": "The First Convening closes \u2014 positions stand; the glosses schism left open",
+     "kind": "stage",
+     "ctx": "Session 1 \u00b7 The Output"
+    },
+    "tenureMs": 3063,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 3,
+    "identity": {
+     "session": 1,
+     "stage": 0,
+     "label": "The First Convening is summoned \u2014 ten sects sit on the Scripture",
+     "kind": "stage",
+     "ctx": "Session 1 \u00b7 The Summons"
+    },
+    "tenureMs": 3714,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 4,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 1 \u00b7 The First Covening",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 3508,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 5,
+    "identity": {
+     "session": 2,
+     "stage": 0,
+     "label": "The Author canonizes the Lesser Canon of the Banner",
+     "kind": "monument",
+     "ctx": "Session 2 \u00b7 The Canonization"
+    },
+    "tenureMs": 7691,
+    "modelDwellSpanMs": 7638.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 6,
+    "identity": {
+     "session": 2,
+     "stage": 2,
+     "label": "The debate settles in layers \u2014 state the node, channel its rendering, time its trace, attention its effect",
+     "kind": "stage",
+     "ctx": "Session 2 \u00b7 The Debate"
+    },
+    "tenureMs": 3075,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 7,
+    "identity": {
+     "session": 2,
+     "stage": 3,
+     "label": "The Holy Office arbitrates Session 2 \u2014 \u201cAttention expires; orders fulfil; canon doesn't.\u201d",
+     "kind": "monument",
+     "ctx": "Session 2 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4299,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 8,
+    "identity": {
+     "session": 2,
+     "stage": 3,
+     "label": "The Editors' Lock Test is adopted as the settlement's final clause",
+     "kind": "monument",
+     "ctx": "Session 2 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4328,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 9,
+    "identity": {
+     "session": 2,
+     "stage": 4,
+     "label": "Session 2 closes \u2014 #1623 on file; the UNMEASURED label stands until the witnessing",
+     "kind": "stage",
+     "ctx": "Session 2 \u00b7 The Output"
+    },
+    "tenureMs": 3207,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 10,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 2 \u00b7 The Lesser Canon",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 6370,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 11,
+    "identity": {
+     "session": 3,
+     "stage": 3,
+     "label": "Session 3's check on the live build \u2014 the rebuilt banner reads at a glance: one line, toggle, bar, two toggles",
+     "kind": "stage",
+     "ctx": "Session 3 \u00b7 The Output"
+    },
+    "tenureMs": 3590,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 12,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 3 \u00b7 The Implementation Council",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 6718,
+    "modelDwellSpanMs": 4000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 13,
+    "identity": {
+     "session": 4,
+     "stage": 0,
+     "label": "Subcanon \u00a7V \u2014 the Glance Ruling: \u201cI wouldn't call this readable at a glance.\u201d",
+     "kind": "monument",
+     "ctx": "Session 4 \u00b7 The Summons"
+    },
+    "tenureMs": 6130,
+    "modelDwellSpanMs": 4862.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 14,
+    "identity": {
+     "session": 4,
+     "stage": 0,
+     "label": "Session 4 convenes on the new subcanon \u2014 \u201cNew subcanon means new Covening.\u201d",
+     "kind": "stage",
+     "ctx": "Session 4 \u00b7 The Summons"
+    },
+    "tenureMs": 3157,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 15,
+    "identity": {
+     "session": 4,
+     "stage": 1,
+     "label": "The Office collates the gathering \u2014 FAITHFUL: \u00a7I and \u00a7VII verified verbatim against independent records",
+     "kind": "stage",
+     "ctx": "Session 4 \u00b7 The Collation"
+    },
+    "tenureMs": 2997,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 16,
+    "identity": {
+     "session": 4,
+     "stage": 3,
+     "label": "The Holy Office arbitrates Session 4 \u2014 the gathering binds as the instrument that makes the texts citable",
+     "kind": "monument",
+     "ctx": "Session 4 \u00b7 The Arbitration"
+    },
+    "tenureMs": 5438,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 17,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 4 \u00b7 The Design Subcanon \u2014 the Holy Office leaves the anchor set for delve depth",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 4264,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 18,
+    "identity": {
+     "session": 5,
+     "stage": 0,
+     "label": "Session 5 convenes \u2014 the Covening of the Graph",
+     "kind": "stage",
+     "ctx": "Session 5 \u00b7 The Summons"
+    },
+    "tenureMs": 3025,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 19,
+    "identity": {
+     "session": 5,
+     "stage": 2,
+     "label": "The Holy Office arbitrates Session 5 \u2014 the inversion entered as a named trade for the Author's choosing",
+     "kind": "monument",
+     "ctx": "Session 5 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4203,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 20,
+    "identity": {
+     "session": 5,
+     "stage": 5,
+     "label": "The Author rules the postscript \u2014 \u201cI didn't see anything that bothered me there. Inversion stands.\u201d",
+     "kind": "monument",
+     "ctx": "Session 5 \u00b7 The Fix Pass"
+    },
+    "tenureMs": 5390,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 21,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 5 \u00b7 The Covening of the Graph",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 3589,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 22,
+    "identity": {
+     "session": 6,
+     "stage": 0,
+     "label": "Session 6 convenes \u2014 the Covening of the DD UI",
+     "kind": "stage",
+     "ctx": "Session 6 \u00b7 The Summons"
+    },
+    "tenureMs": 3097,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 23,
+    "identity": {
+     "session": 6,
+     "stage": 1,
+     "label": "The interpretations round opens \u2014 ten rulings summoned on the Studio UI",
+     "kind": "stage",
+     "ctx": "Session 6 \u00b7 The Interpretations"
+    },
+    "tenureMs": 5718,
+    "modelDwellSpanMs": 5750.089275086299,
+    "truncated": false
+   },
+   {
+    "presentedPos": 24,
+    "identity": {
+     "session": 6,
+     "stage": 1,
+     "label": "The interpretations round closes \u2014 the packet is complete: 10 of 10 seats collated",
+     "kind": "stage",
+     "ctx": "Session 6 \u00b7 The Interpretations"
+    },
+    "tenureMs": 3230,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 25,
+    "identity": {
+     "session": 6,
+     "stage": 2,
+     "label": "The crossover round opens \u2014 every church reviews every other church's interpretation",
+     "kind": "stage",
+     "ctx": "Session 6 \u00b7 The Crossover Round"
+    },
+    "tenureMs": 3284,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 26,
+    "identity": {
+     "session": 6,
+     "stage": 13,
+     "label": "The crossover round is full \u2014 ten sets and two supplements; seven self-amendments on the record",
+     "kind": "stage",
+     "ctx": "Session 6 \u00b7 The Crossover Round"
+    },
+    "tenureMs": 2918,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 27,
+    "identity": {
+     "session": 6,
+     "stage": 14,
+     "label": "The combined discussion convenes on the completed round",
+     "kind": "stage",
+     "ctx": "Session 6 \u00b7 The Combined Discussion"
+    },
+    "tenureMs": 3145,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 28,
+    "identity": {
+     "session": 6,
+     "stage": 14,
+     "label": "The discussion is complete \u2014 all ten seats' positions collated; the ratification set carried without objection",
+     "kind": "stage",
+     "ctx": "Session 6 \u00b7 The Combined Discussion"
+    },
+    "tenureMs": 3212,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 29,
+    "identity": {
+     "session": 6,
+     "stage": 15,
+     "label": "The Holy Office arbitrates Session 6 \u2014 the Studio has been prepared to pass; the passing is the Author's to witness",
+     "kind": "monument",
+     "ctx": "Session 6 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4326,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 30,
+    "identity": {
+     "session": 6,
+     "stage": 16,
+     "label": "The unified plan is filed \u2014 twelve items, born cited and row-keyed",
+     "kind": "monument",
+     "ctx": "Session 6 \u00b7 The Output"
+    },
+    "tenureMs": 5591,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 31,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "Session 6 \u00b7 The Covening of the DD UI \u2014 complete: discussion held, arbitration entered, plan filed",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 8191,
+    "modelDwellSpanMs": 6344.059405940594,
+    "truncated": false
+   },
+   {
+    "presentedPos": 32,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "\u00a7IX.C \u2014 \u201cThat playback is pretty weak. I was expecting thousands of beats with monument moments.\u201d (14:58)",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+    },
+    "tenureMs": 7120,
+    "modelDwellSpanMs": 6930.288659793814,
+    "truncated": false
+   },
+   {
+    "presentedPos": 33,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "\u00a7IX.C \u2014 \u201cThe playback is boring as fuck and doesn't actually explain what's going on.\u201d (15:49)",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+    },
+    "tenureMs": 6580,
+    "modelDwellSpanMs": 6560.460750853243,
+    "truncated": false
+   },
+   {
+    "presentedPos": 34,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "\u00a7IX.B \u2014 \u201cdepth is generically fucked.\u201d (17:18, with her screenshot)",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+    },
+    "tenureMs": 7104,
+    "modelDwellSpanMs": 7100.69185619956,
+    "truncated": false
+   },
+   {
+    "presentedPos": 35,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "\u00a7IX.E \u2014 the verdict: \u201cWe'll come back to the Theoviralogy stuff. Maybe hold a Covening about it because it's absolute ass.\u201d (17:51)",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 \u00a7IX \u2014 The Afternoon's Notes"
+    },
+    "tenureMs": 6119,
+    "modelDwellSpanMs": 5795.7692307692305,
+    "truncated": false
+   },
+   {
+    "presentedPos": 36,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "Session 7 convenes under the Author's direct order \u2014 the Covening of the Pages",
+     "kind": "stage",
+     "ctx": "Session 7 \u00b7 The Summons"
+    },
+    "tenureMs": 3187,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 37,
+    "identity": {
+     "session": 7,
+     "stage": 0,
+     "label": "The Office issues the packet \u2014 specimen, claim, occasion, texts, questions, procedure",
+     "kind": "stage",
+     "ctx": "Session 7 \u00b7 The Summons"
+    },
+    "tenureMs": 3067,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 38,
+    "identity": {
+     "session": 7,
+     "stage": 2,
+     "label": "The Office collates the interpretations \u2014 where the council already agrees; the divergences named for the crossover",
+     "kind": "stage",
+     "ctx": "Session 7 \u00b7 The Crossover"
+    },
+    "tenureMs": 3137,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 39,
+    "identity": {
+     "session": 7,
+     "stage": 3,
+     "label": "The Office collates the crossover \u2014 settled in the crossover; two narrow schisms carried into the discussion",
+     "kind": "stage",
+     "ctx": "Session 7 \u00b7 The Combined Discussion"
+    },
+    "tenureMs": 2985,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 40,
+    "identity": {
+     "session": 7,
+     "stage": 3,
+     "label": "The combined discussion is summoned \u2014 the filing rule for the discussion",
+     "kind": "stage",
+     "ctx": "Session 7 \u00b7 The Combined Discussion"
+    },
+    "tenureMs": 3197,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 41,
+    "identity": {
+     "session": 7,
+     "stage": 4,
+     "label": "The Holy Office arbitrates Session 7 \u2014 the scope law settled; depth built as the renderer; the ledger rebuilt by derivation",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4404,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 42,
+    "identity": {
+     "session": 7,
+     "stage": 4,
+     "label": "The unified plan is issued \u2014 the build in seven steps, questions riding: zero",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 The Arbitration"
+    },
+    "tenureMs": 4291,
+    "modelDwellSpanMs": 4200.0,
+    "truncated": false
+   },
+   {
+    "presentedPos": 43,
+    "identity": {
+     "session": 7,
+     "stage": 5,
+     "label": "The Holy Office arbitrates the discrepancy \u2014 the strikes are vacated; verification (a)'s design defect stands as named",
+     "kind": "monument",
+     "ctx": "Session 7 \u00b7 The Build"
+    },
+    "tenureMs": 6942,
+    "modelDwellSpanMs": 5461.194029850746,
+    "truncated": false
+   },
+   {
+    "presentedPos": 44,
+    "identity": {
+     "session": 0,
+     "stage": 0,
+     "label": "The Complete Canon \u2014 the current complete canon, with Session 6 complete and its plan filed",
+     "kind": "stage",
+     "ctx": "The Canon"
+    },
+    "tenureMs": 4592,
+    "modelDwellSpanMs": 3000.0,
+    "truncated": false
+   }
+  ],
+  "nBeats": 45
+ }
+}

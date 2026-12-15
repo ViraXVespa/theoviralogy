@@ -1,0 +1,62 @@
+[
+ {
+  "text": "\u2630",
+  "cls": "h-[var(--tap)] w-[var(--tap)] flex-none cursor-pointer round",
+  "w": 44,
+  "aria": "Menu"
+ },
+ {
+  "text": "Idle",
+  "cls": "grid min-w-0 cursor-pointer grid-cols-[auto_minmax(0,1fr)] i",
+  "w": 40,
+  "aria": null
+ },
+ {
+  "text": "",
+  "cls": "btn small-btn smoke-status-btn",
+  "w": 40,
+  "aria": "Not proven yet \u2014 33 of 101 passing \u00b7 20 need your eyes \u00b7 18 still to run of the 40 owed."
+ },
+ {
+  "text": "",
+  "cls": "seg-ok",
+  "w": 61,
+  "aria": "Green is passed \u00b7 33"
+ },
+ {
+  "text": "",
+  "cls": "seg-fail",
+  "w": 40,
+  "aria": "Red is failed \u00b7 22"
+ },
+ {
+  "text": "",
+  "cls": "seg-warn",
+  "w": 50,
+  "aria": "Solid orange is needs a look \u00b7 27"
+ },
+ {
+  "text": "",
+  "cls": "seg-stale",
+  "w": 33,
+  "aria": "Woven orange is out of date \u00b7 18"
+ },
+ {
+  "text": "",
+  "cls": "seg-skip",
+  "w": 2,
+  "aria": "Grey is skipped \u00b7 1"
+ },
+ {
+  "text": "Filters",
+  "cls": "btn small-btn ghost",
+  "w": 59,
+  "aria": null
+ },
+ {
+  "text": "Settings",
+  "cls": "btn small-btn ghost",
+  "w": 71,
+  "aria": null
+ }
+]

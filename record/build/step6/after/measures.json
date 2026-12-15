@@ -1,0 +1,223 @@
+{
+ "rest": {
+  "timebarH": 59,
+  "timehVar": "59px",
+  "legendVisible": false,
+  "legendH": null,
+  "snLegendItems": 8,
+  "hintText": null,
+  "markText": "Θ  THEOVIRALOGY — THE GRAPH",
+  "sigilBox": {
+   "x": 58,
+   "y": 26,
+   "w": 15,
+   "h": 17
+  },
+  "covBox": {
+   "x": 12,
+   "w": 36
+  },
+  "timeEnds": [
+   "The Greater Canon",
+   "The Complete Canon"
+  ],
+  "timeReadout": "The Complete Canon — the current complete canon, with Session 6 complete and its plan filed"
+ },
+ "stations": [
+  {
+   "station": 0,
+   "office": false,
+   "A-OFF": false,
+   "frameSize": 1
+  },
+  {
+   "station": 1,
+   "office": false,
+   "A-OFF": true,
+   "frameSize": 4
+  },
+  {
+   "station": 2,
+   "office": false,
+   "A-OFF": true,
+   "frameSize": 5
+  },
+  {
+   "station": 3,
+   "office": false,
+   "A-OFF": true,
+   "frameSize": 5
+  },
+  {
+   "station": 4,
+   "office": false,
+   "A-OFF": false,
+   "frameSize": 5
+  },
+  {
+   "station": 5,
+   "office": false,
+   "A-OFF": false,
+   "frameSize": 5
+  },
+  {
+   "station": 6,
+   "office": false,
+   "A-OFF": false,
+   "frameSize": 5
+  },
+  {
+   "station": 7,
+   "office": false,
+   "A-OFF": false,
+   "frameSize": 5
+  }
+ ],
+ "officeStations": 0,
+ "flyout": {
+  "readout": "Depth 1 · The Families — every family open, as of this stop",
+  "tipText": "Every family stands open on the map. Positions, relations, and the apparatus wait at delve depth.",
+  "tipBeats": null,
+  "releaseText": "Release",
+  "releaseBox": {
+   "w": 82.46875,
+   "h": 25
+  },
+  "flyH": 228,
+  "tips": {
+   "0": "The anchors alone — the canon's shape at a look. Families open only by your tap, and what lives at delve depth stays there. || <absent>",
+   "1": "Every family stands open on the map. Positions, relations, and the apparatus wait at delve depth. || <absent>",
+   "2": "Positions ring their cruxes, the relations stand between their verses, and the threads show — the argument's full weave, at tally scale. || <absent>",
+   "3": "Everything, at full record: complete headings, tallies, provenance lines, and the apparatus riding along. || <absent>"
+  }
+ },
+ "nodePos": {
+  "x": 342.6555607814282,
+  "y": 406.4138269944425,
+  "ca": 1,
+  "title": "Church of the Letter",
+  "label": "Letter"
+ },
+ "nodeTap": {
+  "detailHidden": false,
+  "h2": "Church of the Letter",
+  "kicker": "SECT · DENOMINATION",
+  "crumbsHidden": false,
+  "crumbsText": "The Ten Churches✕"
+ },
+ "beats": {
+  "sampled": [
+   {
+    "b": "Beat 1 of 44 — The Greater Canon",
+    "s": "The Author designates the canon — “Now this. This is scripture.”",
+    "idx": 0,
+    "kind": "monument"
+   },
+   {
+    "b": "Beat 2 of 44 — Session 1 · The Arbitration",
+    "s": "The Holy Office arbitrates the First Convening — closing notes and per-sect verdicts",
+    "idx": 1,
+    "kind": "monument"
+   },
+   {
+    "b": "Beat 3 of 44 — Session 1 · The Output",
+    "s": "The First Convening closes — positions stand; the glosses schism left open",
+    "idx": 2,
+    "kind": "stage"
+   },
+   {
+    "b": "Beat 4 of 44 — Session 1 · The Summons",
+    "s": "The First Convening is summoned — ten sects sit on the Scripture",
+    "idx": 3,
+    "kind": "stage"
+   },
+   {
+    "b": "Beat 5 of 44 — The Canon",
+    "s": "Session 1 · The First Covening",
+    "idx": 4,
+    "kind": "stage"
+   },
+   {
+    "b": "Beat 6 of 44 — Session 2 · The Canonization",
+    "s": "The Author canonizes the Lesser Canon of the Banner",
+    "idx": 5,
+    "kind": "monument"
+   },
+   {
+    "b": "Beat 7 of 44 — Session 2 · The Debate",
+    "s": "The debate settles in layers — state the node, channel its rendering, time its trace, attention its effect",
+    "idx": 6,
+    "kind": "stage"
+   },
+   {
+    "b": "Beat 8 of 44 — Session 2 · The Arbitration",
+    "s": "The Holy Office arbitrates Session 2 — “Attention expires; orders fulfil; canon doesn't.”",
+    "idx": 7,
+    "kind": "monument"
+   },
+   {
+    "b": "Beat 9 of 44 — Session 2 · The Arbitration",
+    "s": "The Editors' Lock Test is adopted as the settlement's final clause",
+    "idx": 8,
+    "kind": "monument"
+   },
+   {
+    "b": "Beat 10 of 44 — Session 2 · The Output",
+    "s": "Session 2 closes — #1623 on file; the UNMEASURED label stands until the witnessing",
+    "idx": 9,
+    "kind": "stage"
+   }
+  ],
+  "duplications": []
+ },
+ "stripRest": {
+  "timebarH": 59,
+  "timehVar": "59px"
+ },
+ "session6": {
+  "mark": "Θ  THEOVIRALOGY — SESSION 6 · ITS OWN GRAPH",
+  "sliderAria": "Session progression — the stages of this Covening, in order",
+  "sliderMin": "0",
+  "sliderMax": "16",
+  "sliderVal": "16",
+  "timeEnds": [
+   "Session 6 · first stage",
+   "Session 6 · last stage"
+  ],
+  "readout": "Session 6 · The Output — the unified SPA plan — FILED (twelve items)",
+  "timebarH": 59
+ },
+ "phone": {
+  "sigil": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "display": "none"
+  },
+  "mname": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "display": "none"
+  },
+  "marksub": {
+   "x": 0,
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "display": "none"
+  },
+  "cov": {
+   "x": 12,
+   "y": 10,
+   "w": 36,
+   "h": 36,
+   "display": "grid"
+  },
+  "timebarH": 106,
+  "timehVar": "106px",
+  "legendDisplay": "<absent>"
+ }
+}
