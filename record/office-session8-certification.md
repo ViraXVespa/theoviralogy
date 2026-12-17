@@ -62,3 +62,35 @@ Complete (`office-session8-grievance-outcome.md`): the churches filed no grievan
 This certification certifies the canon as it stands at the closing (§3) and the closing record's components at their denominations. **It assigns no tier, ratifies nothing that needs no ratification, and does not approve the session** — the approval is the closing loop's (step 14), voting the session's approval only, at the closing threshold of **65% of votes cast**, its figure printed with its base when it lands. There follows: the loop; the departures (steps 15–16); Out of Session (publication — the record sync gated by `record-sync-check.py` and stated in the push's report, the build's result landed without importing the build branch's raw history; the whole-corpus fidelity check re-run before publication, incl. the 4.48 residual's cure; `session-state.json` set inactive, the courier standing down under its rule); and the session's results to the Author as one finished artefact — **her approval of Session 8's results being what the trailer waits on.**
 
 **The backport rides the approval surface** as named work behind the closing, at the Office's between-sessions placement: seven films in the order 7, 6, 5, 1, 2, 3, 4, each derived from its session's published page — the derivations complete (126 beats across six ledgers, eight gaps denominated, none filled) — built and proved on this session's model when the programme opens.
+
+---
+
+## THE AUTHOR'S VERDICT ON THE SESSION'S RESULTS — NO (2026-12-15 10:45 CST)
+
+Delivered by the Author on the published surface, in main, her words
+verbatim: "It's pretty gross and nothing like what I asked for... No
+fun animations, 50% of the timeline is Session 8, no humorous beats,
+no recess animation, no locusts, depth seems wrong... Really, all
+that seems even remotely accounted for is text, which makes me
+think that's all you looked at."
+
+**The session's results stand UNAPPROVED.** The certification above
+stands re-denominated by this verdict at its true scope: it
+certified the record's fidelity, witnessed in text — the captures'
+correspondence, the counts, the denominations, the quotations. It
+did not certify the film as a film. The claim ledger's third column
+carried motion at full speed as untested by design; it did not
+carry what the verdict names — the animations (the rethink's
+per-depth effects), the corpus balance (Session 8's 1,849 beats
+dominating the timeline against the backport's 126, which sat
+behind the approval surface unbuilt), the humorous beats, the
+recess animation (directed 2026-12-14 19:00 CST and treated as
+landed on a treatment's evidence), the locusts (her plague,
+denominated as a pacing figure and never built), and depth as
+rendered. None of those stood in any instrument's scope, and the
+witness set's exhibit verdict is hereby denominated a verdict
+about the record, not about the film. G-1 does not release on this
+session's results. Her list is the rebuild's specification, item
+for item; no re-presentation of these results comes to her as an
+approval ask — what returns is a film that answers the list, or
+nothing.

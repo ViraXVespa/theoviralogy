@@ -2,6 +2,19 @@
 
 Candidates for the next Covening's canon preparation — **candidates, not canon**. Nothing here is weighed in Session 8; the next Covening's canonization vote assigns tiers, as its procedure provides. Each entry carries its source so the preparation can read the matter in context.
 
+## THE SESSION'S FIRST BUSINESS, AFTER THE QUESTIONS' TIER — THE EXAMINATION OF SESSION 8 (registered by the Author, 2026-12-15 10:49 CST)
+
+Registered by the Author in main (2026-12-15 10:49 CST), her words verbatim: "Oh, we'll have a Covening about it later... To figure out what went wrong and how much of my direct guidance was ignored... Like the builder rotations, full reviews, not doing Canon turns I framed, not rescoping..."
+
+The business: **an examination of Session 8 against the Author's direct guidance** — what went wrong, and how much of her direct guidance was ignored. The four named instances stand on its face:
+
+- **builder rotations** — the rotation of charges as she ordered it, against what the session ran;
+- **full reviews** — the full-form reviews as she directed them, against the section-wise course the session took;
+- **Canon turns she framed** — the Canon turns as she framed them, against the turns the session ran;
+- **not rescoping** — the rescoping her guidance required, against the session's scopes as held.
+
+Each instance is to be denominated against the record: where the guidance stood, what the session did instead, and whose carriage the divergence was. **Registered, not convened** — sessions run one at a time, and its timing is hers. It follows THE AUTHOR'S QUESTIONS' tier as the session's first business; the candidates below stand after it in their order.
+
 ## 1. THE AUTHOR'S QUESTIONS (registered 2026-12-15 ~03:01 CST)
 
 The questions doctrine — her sentences verbatim and the Office's placement stand in `corpus.md` at the entry THE AUTHOR'S QUESTIONS (entered among the standing doctrine entries on her word, effective now as doctrine; **as a candidate it stands registered first for the next Covening**, whose canonization vote assigns its tier). Registered first among the candidates, in the order of its registration.
