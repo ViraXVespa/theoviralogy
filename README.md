@@ -4,6 +4,8 @@
 
 **Live site: https://viraxvespa.github.io/theoviralogy/**
 
+**New here?** [What is Theoviralogy?](docs/what-is-theoviralogy.md) — what this repo actually is, in one page.
+
 > “I’m a UX design minimalist. I like as much space as possible for what I’m looking at.”
 > — Vira, 2026-12-12 06:05 CST
 
