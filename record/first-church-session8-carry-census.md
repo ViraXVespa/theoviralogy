@@ -74,3 +74,23 @@ The Author's disposition, verbatim: "We'll fix everything Covening related later
 - **No Covening convenes; nothing church-side stays in flight.** This census, so addended, is the close's checklist: when she calls the work back, it resumes from this page — every item owned, every state named, nothing depending on a seat's recollection.
 
 *Addended by the First Church, 2026-12-17, in the same act as the canonization of the Question Operation (corpus, STANDING PROCEDURE — THE QUESTION OPERATION) and the graph-library migration commissioned beside it (that act expressly not deferred with the rest).*
+
+**Scope ruling entered (2026-12-17 07:43 CST):** the Author, verbatim — "It scoped over everything written and was keyed on the word 'later' in the first sentence." The canonization and the graph-library migration belonged to the later fixing, with this census's repairs; both stand under this deferral as clarified (the canonization as entered, noted done ahead of its scope; the migration parked at its reverted, whole state). The only for-now act was the clean close, and it stands complete.
+
+## FINAL ENTRIES — THE NEXT COVENING'S CHARGE LIST (the Author's closing disposition, 2026-12-17 07:52 CST)
+
+The Author, verbatim: "Park the graph library stuff, too, and note everything we need to address in the next Covening to fix the standing flaws that need to be handled. Also, make sure we note that we're not keeping anything from the existing graph pages on the next convention. Scrapping everything except the session data points and rebuilding it all anew using my specifications listed out across the different Covenings. That rebuild and addressing the process issues will be the focus of that Covening whenever I decide to convene it." ("convention" as transmitted; read as Covening.) Recorded here as noting only — no work is done on any of it in this act.
+
+**1. The graph library work is parked, with everything else.** The migration, its parked scratch state (~/workspace/scratch/graph-lib/), and its resumption all stand deferred until the Covening work returns. The evaluation record (first-church-session8-graph-library.md) stands as record.
+
+**2. The next Covening's charge list — the standing flaws to address, noted in full:**
+- **Completion before dissolution, enacted as procedure law**: the carry-forward mechanism's three doors closed — precedent carries, deferral built into voted design, the "discharged or carried" closing form.
+- **The census's unfinished business**: Class B's six items to complete; Class C's deferral-by-design definitions to strike or re-found (the Questions' tier placement; the two Study-step weighings); Classes D and E re-filed out of the debt column.
+- **The undebated canon**: the Question Operation entry — debated and ratified, or struck and re-entered properly. Its provenance defect is the item.
+- **The Office's two doors**: filings land in the staging tree unentered and unnoticed (the morning of 2026-12-17's denominations as the type case) — one queue discipline to settle.
+- **The unnoticed absences**: filings owed since 2026-12-15 (the Temporalists' closing-record verification; the Letter's three charges) with no absence-noticing duty standing — the close's reserved acts need an owner who notices.
+- **The registered examination** (builder rotations, full reviews, Canon turns not done as framed, rescoping) — already registered 2026-12-15, standing as that Covening's business.
+
+**3. The graph rebuild — that Covening's build focus, specified exactly:** nothing is kept from the existing graph pages except the session data points. Everything else is scrapped — the hand-rolled pages, and the parked migration's shell with them; the rebuild starts anew, built to her specifications as listed out across the different Covenings. The evaluation record informs it as record; it is not a starting artifact. The rebuild and the process issues together are the focus of that Covening, whenever she convenes it.
+
+*Entered by the First Church, 2026-12-17, as the stand-down's final entries. The seat is down.*
